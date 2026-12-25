@@ -662,10 +662,8 @@ def phase_hidden(root=ROOT):
     now = now_rome(); recovered = 0; still = 0
     for offer in offers:
         if offer.get("status") != "hidden_no_image": continue
-        rel = None
-        for _ in range(3):
-            rel = download_amazon_image(offer, root, now)
-            if rel: break
+        import time as _time; _time.sleep(5)
+        rel = download_amazon_image(offer, root, now)
         if rel:
             offer["status"] = "published"; offer["image"] = rel; offer["image_url"] = f"{RAW_BASE}/{rel}"
             offer["image_source"] = "amazon_logo"; offer["logo_small"] = True

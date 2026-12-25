@@ -2,7 +2,7 @@ name: OrizzontiSconti ogni ora
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "*/10 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -42,7 +42,16 @@ jobs:
             echo "Nessun dato nuovo da committare."
           else
             git commit -m "Offerte OrizzontiSconti $(date -u +%F' '%H:%M' UTC')"
-            git pull --rebase origin main && git push
+            for attempt in 1 2 3 4 5; do
+              if git pull --rebase origin main && git push; then
+                break
+              fi
+              git rebase --abort || true
+              if [ "$attempt" -eq 5 ]; then
+                exit 1
+              fi
+              sleep 5
+            done
           fi
 
       - name: Pubblica su Telegram e rimuovi scadute
@@ -59,7 +68,16 @@ jobs:
             echo "Nessuno stato Telegram da committare."
           else
             git commit -m "Stato Telegram OrizzontiSconti $(date -u +%F' '%H:%M' UTC')"
-            git pull --rebase origin main && git push
+            for attempt in 1 2 3 4 5; do
+              if git pull --rebase origin main && git push; then
+                break
+              fi
+              git rebase --abort || true
+              if [ "$attempt" -eq 5 ]; then
+                exit 1
+              fi
+              sleep 5
+            done
           fi
 
       - name: Segnala secret mancante

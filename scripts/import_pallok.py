@@ -202,7 +202,7 @@ def segments_for_message(msg):
 def title_from_segment(segment):
     lines = [l.strip() for l in segment.splitlines() if l.strip()]
     bold = [l for l in lines if "**" in l and "€" not in l]
-    for cand in bold + lines:
+    for cand in list(reversed(bold)) + lines:
         t = clean_title(cand)
         low = t.lower()
         if len(t) >= 4 and "€" not in t and not any(k in low for k in ("minimo storico","prezzo precedente","invece di","in offerta a","nuovi ribassi","disclaimer","attiva le notifiche")):
@@ -245,7 +245,9 @@ def candidates_from_html(page_html, now, resolver=resolve_link):
     for msg in parse_messages(page_html):
         if msg["datetime"] < now - timedelta(hours=48) or msg["datetime"] > now + timedelta(minutes=5):
             skipped.append((msg["id"], "oltre 48 ore")); continue
-        for segment, link in segments_for_message(msg):
+        msg_segments = segments_for_message(msg)
+        multi_product = len({link for _seg, link in msg_segments}) > 1
+        for segment, link in msg_segments:
             low = segment.lower()
             if not is_amazon_link(link):
                 skipped.append((msg["id"], "link non Amazon")); continue
@@ -268,7 +270,8 @@ def candidates_from_html(page_html, now, resolver=resolve_link):
                 "price_new": new, "price_old": old, "discount": discount,
                 "coupon_page": "coupon" in low,
                 "amazon_url": build_amazon_url(asin, keep),
-                "source_message_id": msg["id"], "source_image_url": msg.get("photo"),
+                "source_message_id": msg["id"],
+                "source_image_url": None if multi_product else msg.get("photo"),
                 "source_published_at": iso(msg["datetime"]),
                 "status": "published", "telegram_status": "pending",
                 "telegram_message_id": None,

@@ -487,6 +487,23 @@ def phase_publish(root=ROOT, token=None):
     offers = data.get("offers", [])
     summary = {"published": 0, "deleted_expired": 0, "telegram_missing": not bool(token), "errors": 0, "queued": 0}
     now = now_rome()
+    try:
+        req = urllib.request.Request("https://provasitoora.it/sconti/?votes=1", headers=UA)
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            site_votes = json.loads(resp.read().decode("utf-8", "replace"))
+    except Exception:
+        site_votes = {}
+    for offer in offers:
+        v = site_votes.get(offer.get("asin", ""), {}) if isinstance(site_votes, dict) else {}
+        if v.get("hidden") and offer.get("status") == "published":
+            offer["status"] = "hidden_votes"
+            if token and offer.get("telegram_message_id"):
+                try:
+                    telegram_call(token, "deleteMessage", {"chat_id": CHANNEL, "message_id": offer["telegram_message_id"]})
+                    summary["deleted_expired"] += 1
+                except Exception:
+                    summary["errors"] += 1
+            offer["telegram_status"] = "deleted"
     for offer in offers:
         expired = offer.get("expires_at") and datetime.fromisoformat(offer["expires_at"]) <= now
         if expired and offer.get("status") == "published":

@@ -488,7 +488,7 @@ def phase_prepare(root=ROOT, page_html=None, now=None, resolver=resolve_link):
             summary["skipped"] += 1; continue  # resta per il prossimo controllo
         seen.add(key); active_asins.add(cand["asin"]); seen_titles.add(title_key)
         cand["checked_at"] = iso(now_rome()); cand["published_at"] = cand["checked_at"]
-        cand["expires_at"] = iso(now_rome() + timedelta(hours=24))
+        cand["expires_at"] = iso(now_rome() + timedelta(days=5))
         rel = download_amazon_image(cand, root, now)
         if not rel:
             summary["skipped_no_image"] = summary.get("skipped_no_image", 0) + 1

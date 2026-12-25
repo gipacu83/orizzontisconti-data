@@ -7,11 +7,12 @@
     "errors": 12,
     "queued": 0
   },
-  "last_run_at": "2026-12-25T15:34:13+01:00",
+  "last_run_at": "2026-12-25T15:38:05+01:00",
   "last_summary": {
-    "new": 0,
-    "skipped": 103,
+    "new": 1,
+    "skipped": 102,
     "paused": false,
+    "skipped_no_image": 1,
     "hidden_no_image": 11
   },
   "paused": false,
@@ -25,6 +26,7 @@
     "pallok/83841|B0GX6PMM5N",
     "pallok/83842|B0GDLNJ7MR",
     "pallok/83843|B0DHCZXBKC",
+    "pallok/83844|B0FBH27WGW",
     "ultimaofferta/60306|B0FJ9XG43W"
   ]
 }

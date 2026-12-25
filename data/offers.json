@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:34:16+01:00",
+  "updated_at": "2026-12-25T15:38:05+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -3256,6 +3256,31 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-25T14:43:58+01:00"
+    },
+    {
+      "id": "20261225-B0FBH27WGW",
+      "asin": "B0FBH27WGW",
+      "title": "Samsung Galaxy Watch8 40mm",
+      "category": "Tecnologia",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 189.04,
+      "price_old": 199.0,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FBH27WGW?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83844",
+      "source_image_url": null,
+      "source_published_at": "2026-12-25T15:32:51+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-25T15:36:00+01:00",
+      "published_at": "2026-12-25T15:36:00+01:00",
+      "expires_at": "2026-12-30T15:36:00+01:00",
+      "image": "images/2026-12-25/B0FBH27WGW.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0FBH27WGW.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

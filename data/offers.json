@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:33:23+01:00",
+  "updated_at": "2026-12-25T16:38:26+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -66,15 +66,17 @@
       "amazon_url": "https://www.amazon.it/dp/B0CF2RT4HZ?tag=orizzontiscon-21",
       "source_message_id": "pallok/83831",
       "source_published_at": "2026-12-24T17:25:40+01:00",
-      "status": "hidden_no_image",
+      "status": "published",
       "telegram_status": "deleted",
       "telegram_message_id": 4,
       "checked_at": "2026-12-25T02:17:51+01:00",
       "published_at": "2026-12-25T02:17:51+01:00",
       "expires_at": "2026-12-26T02:17:51+01:00",
-      "image": "images/2026-12-25/B0CF2RT4HZ.png",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0CF2RT4HZ.png",
-      "telegram_published_at": "2026-12-25T02:21:51+01:00"
+      "image": "images/2026-12-25/B0CF2RT4HZ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0CF2RT4HZ.jpg",
+      "telegram_published_at": "2026-12-25T02:21:51+01:00",
+      "image_source": "amazon_logo",
+      "telegram_dirty": true
     },
     {
       "id": "20261223-B0F2F9R5ZJ",
@@ -423,15 +425,17 @@
       "amazon_url": "https://www.amazon.it/dp/B0HWKS2R6T?tag=orizzontiscon-21",
       "source_message_id": "pallok/83825",
       "source_published_at": "2026-12-24T12:45:49+01:00",
-      "status": "hidden_no_image",
+      "status": "published",
       "telegram_status": "deleted",
       "telegram_message_id": 18,
       "checked_at": "2026-12-25T02:21:42+01:00",
       "published_at": "2026-12-25T02:21:42+01:00",
       "expires_at": "2026-12-26T02:21:42+01:00",
-      "image": "images/2026-12-25/B0HWKS2R6T.png",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0HWKS2R6T.png",
-      "telegram_published_at": "2026-12-25T02:46:47+01:00"
+      "image": "images/2026-12-25/B0HWKS2R6T.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0HWKS2R6T.jpg",
+      "telegram_published_at": "2026-12-25T02:46:47+01:00",
+      "image_source": "amazon_logo",
+      "telegram_dirty": true
     },
     {
       "id": "20261224-B0DJ9MBH4W",
@@ -2160,14 +2164,15 @@
       "source_message_id": "pallok/83820",
       "source_image_url": null,
       "source_published_at": "2026-12-24T09:39:22+01:00",
-      "status": "hidden_no_image",
+      "status": "published",
       "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-25T08:16:41+01:00",
       "published_at": "2026-12-25T08:16:41+01:00",
       "expires_at": "2026-12-26T08:16:41+01:00",
-      "image": "images/2026-12-25/B00DUDWCTQ.png",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B00DUDWCTQ.png"
+      "image": "images/2026-12-25/B00DUDWCTQ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B00DUDWCTQ.jpg",
+      "image_source": "amazon_logo"
     },
     {
       "id": "20261224-B089NVS464",
@@ -2235,7 +2240,7 @@
       "source_message_id": "pallok/83827",
       "source_image_url": null,
       "source_published_at": "2026-12-24T14:15:46+01:00",
-      "status": "hidden_no_image",
+      "status": "published",
       "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-25T08:16:47+01:00",
@@ -2243,7 +2248,7 @@
       "expires_at": "2026-12-30T08:16:47+01:00",
       "image": "images/2026-12-25/B0GT8GLWZH.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0GT8GLWZH.jpg",
-      "image_source": "amazon"
+      "image_source": "amazon_logo"
     },
     {
       "id": "20261224-B0C9D4WHY1",
@@ -2311,7 +2316,7 @@
       "source_message_id": "pallok/83832",
       "source_image_url": null,
       "source_published_at": "2026-12-24T18:08:54+01:00",
-      "status": "hidden_no_image",
+      "status": "published",
       "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-25T08:16:52+01:00",
@@ -2319,7 +2324,7 @@
       "expires_at": "2026-12-30T08:16:52+01:00",
       "image": "images/2026-12-25/B0HQH8WFMF.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0HQH8WFMF.jpg",
-      "image_source": "amazon"
+      "image_source": "amazon_logo"
     },
     {
       "id": "20261224-B0F437BB9P",
@@ -2518,7 +2523,7 @@
       "source_message_id": "pallok/83805",
       "source_image_url": null,
       "source_published_at": "2026-12-23T13:50:12+01:00",
-      "status": "hidden_no_image",
+      "status": "published",
       "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-25T08:17:09+01:00",
@@ -2526,7 +2531,7 @@
       "expires_at": "2026-12-30T08:17:09+01:00",
       "image": "images/2026-12-25/B009K1RRGK.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B009K1RRGK.jpg",
-      "image_source": "amazon"
+      "image_source": "amazon_logo"
     },
     {
       "id": "20261223-B0DLHRSZTY",
@@ -2568,7 +2573,7 @@
       "source_message_id": "pallok/83806",
       "source_image_url": null,
       "source_published_at": "2026-12-23T14:45:01+01:00",
-      "status": "hidden_no_image",
+      "status": "published",
       "telegram_status": "deleted",
       "telegram_message_id": 38,
       "checked_at": "2026-12-25T08:17:12+01:00",
@@ -2576,8 +2581,9 @@
       "expires_at": "2026-12-30T08:17:12+01:00",
       "image": "images/2026-12-25/B0GGTFKV5F.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0GGTFKV5F.jpg",
-      "image_source": "amazon",
-      "telegram_published_at": "2026-12-25T11:05:37+01:00"
+      "image_source": "amazon_logo",
+      "telegram_published_at": "2026-12-25T11:05:37+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261223-B0HH1R23T2",
@@ -2646,14 +2652,15 @@
       "source_message_id": "pallok/83809",
       "source_image_url": null,
       "source_published_at": "2026-12-23T16:42:57+01:00",
-      "status": "hidden_no_image",
+      "status": "published",
       "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-25T08:17:17+01:00",
       "published_at": "2026-12-25T08:17:17+01:00",
       "expires_at": "2026-12-26T08:17:17+01:00",
-      "image": "images/2026-12-25/B0FLCNKG41.png",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0FLCNKG41.png"
+      "image": "images/2026-12-25/B0FLCNKG41.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0FLCNKG41.jpg",
+      "image_source": "amazon_logo"
     },
     {
       "id": "20261223-B00E3WTWPU",
@@ -2695,14 +2702,15 @@
       "source_message_id": "pallok/83810",
       "source_image_url": null,
       "source_published_at": "2026-12-23T17:35:58+01:00",
-      "status": "hidden_no_image",
+      "status": "published",
       "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-25T08:17:20+01:00",
       "published_at": "2026-12-25T08:17:20+01:00",
       "expires_at": "2026-12-26T08:17:20+01:00",
-      "image": "images/2026-12-25/B0HFRXZKZC.png",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0HFRXZKZC.png"
+      "image": "images/2026-12-25/B0HFRXZKZC.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0HFRXZKZC.jpg",
+      "image_source": "amazon_logo"
     },
     {
       "id": "20261223-B0G38DH1R3",
@@ -2744,14 +2752,15 @@
       "source_message_id": "pallok/83812",
       "source_image_url": null,
       "source_published_at": "2026-12-23T19:14:53+01:00",
-      "status": "hidden_no_image",
+      "status": "published",
       "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-25T08:17:22+01:00",
       "published_at": "2026-12-25T08:17:22+01:00",
       "expires_at": "2026-12-26T08:17:22+01:00",
-      "image": "images/2026-12-25/B0DBJ5VZ8Z.png",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0DBJ5VZ8Z.png"
+      "image": "images/2026-12-25/B0DBJ5VZ8Z.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0DBJ5VZ8Z.jpg",
+      "image_source": "amazon_logo"
     },
     {
       "id": "20261223-B08S5PFDGV",

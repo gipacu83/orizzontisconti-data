@@ -411,7 +411,7 @@ def telegram_caption(offer):
     if offer.get("discount"): price += f"  (-{offer['discount']}%)"
     lines.append(price)
     if offer.get("coupon_page"): lines.append("Coupon da spuntare nella pagina Amazon.")
-    pass
+    lines += ["", '<a href="https://provasitoora.it/sconti/disclaimer/">Disclaimer</a>']
     return "\n".join(lines)
 
 def publish_telegram(token, offer, image_path):

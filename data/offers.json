@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:31:11+01:00",
+  "updated_at": "2026-12-25T12:36:16+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -1733,7 +1733,8 @@
       "expires_at": "2026-12-30T02:46:10+01:00",
       "image": "images/2026-12-25/B007JTPP50.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B007JTPP50.jpg",
-      "image_source": "amazon_logo"
+      "image_source": "amazon_logo",
+      "logo_small": true
     },
     {
       "id": "20261223-B0D6W7JD74",
@@ -1774,14 +1775,15 @@
       "source_message_id": "pallok/83811",
       "source_image_url": "https://cdn4.telesco.pe/file/hMAQLbgEXAmxeETlYotQA-wf8RTD4jRw-WQDdxoBjthKT9Py6pIXcZVURNcr43lGxrh8IN3mbtHNVfo7tLCbjUFZlwPuC9Fe_YGeLTCAkQlipAEnYDeWI0rUFzHXzHF-RmOKTYzkcf9BOESExz6sdekt8H-yofwXa6xGYzYhrljYfJRm8yZTWoGwgF1oLeyjcVy_IFr8s8jXVdAMXkSGJuc_Ew_ZhvfLsvRt6Fa5PtblaycjYWmy6prBEb6t2Zh8seSFqY7LhHaYp91oAbAF1Q20vz2vSLapyt4GVm3rng3PfR4JbbcZOViNZdEIHosM8m0-KKG7uqfzwpumq7PZlw.jpg",
       "source_published_at": "2026-12-23T18:22:07+01:00",
-      "status": "hidden_no_image",
+      "status": "published",
       "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-25T02:46:11+01:00",
       "published_at": "2026-12-25T02:46:11+01:00",
       "expires_at": "2026-12-30T02:46:11+01:00",
       "image": "images/2026-12-25/B0G2XHKXBG.jpg",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0G2XHKXBG.jpg"
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0G2XHKXBG.jpg",
+      "image_source": "amazon_logo"
     },
     {
       "id": "20261223-B0FL23CPSJ",
@@ -2127,7 +2129,8 @@
       "expires_at": "2026-12-30T02:46:23+01:00",
       "image": "images/2026-12-25/B07HBP9W6P.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B07HBP9W6P.jpg",
-      "image_source": "amazon_logo"
+      "image_source": "amazon_logo",
+      "logo_small": true
     },
     {
       "id": "20261224-B00DUDWCTQ",
@@ -2943,7 +2946,8 @@
       "expires_at": "2026-12-30T09:11:31+01:00",
       "image": "images/2026-12-25/B00KSW6UFO.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B00KSW6UFO.jpg",
-      "image_source": "amazon_logo"
+      "image_source": "amazon_logo",
+      "logo_small": true
     },
     {
       "id": "20261225-B0H71GMT5B",

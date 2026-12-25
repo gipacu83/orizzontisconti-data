@@ -7,16 +7,17 @@
     "errors": 8,
     "queued": 47
   },
-  "last_run_at": "2026-12-25T12:03:58+01:00",
+  "last_run_at": "2026-12-25T12:10:13+01:00",
   "last_summary": {
-    "new": 0,
-    "skipped": 124,
+    "new": 1,
+    "skipped": 122,
     "paused": false,
-    "skipped_no_image": 3,
-    "hidden_no_image": 47
+    "skipped_no_image": 5,
+    "hidden_no_image": 35
   },
   "paused": false,
   "seen": [
+    "pallok/83836|B0HPQTFM11",
     "pallok/83837|B0H71GMT5B"
   ]
 }

@@ -618,6 +618,9 @@ def phase_publish(root=ROOT, token=None):
                     edit_telegram(token, offer, root/offer["image"])
                 except Exception as exc:
                     msg = str(exc)
+                    if hasattr(exc, "read"):
+                        try: msg += " " + exc.read().decode("utf-8", "ignore")
+                        except Exception: pass
                     if "message is not modified" in msg:
                         pass
                     elif "message to edit not found" in msg:

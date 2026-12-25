@@ -1,5 +1,5 @@
 {
-  "last_publish_at": "2026-12-25T14:19:26+01:00",
+  "last_publish_at": "2026-12-25T14:15:36+01:00",
   "last_publish_summary": {
     "published": 5,
     "deleted_expired": 0,
@@ -7,10 +7,10 @@
     "errors": 14,
     "queued": 12
   },
-  "last_run_at": "2026-12-25T14:19:23+01:00",
+  "last_run_at": "2026-12-25T14:22:21+01:00",
   "last_summary": {
     "new": 0,
-    "skipped": 106,
+    "skipped": 107,
     "paused": false,
     "hidden_no_image": 11
   },

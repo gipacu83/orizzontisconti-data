@@ -1,0 +1,69 @@
+name: OrizzontiSconti ogni ora
+
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: orizzontisconti-hourly
+  cancel-in-progress: false
+
+jobs:
+  import-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installa Pillow
+        run: pip install --quiet "Pillow>=10,<12"
+
+      - name: Configura git
+        run: |
+          git config user.name "OrizzontiSconti Bot"
+          git config user.email "actions@github.com"
+
+      - name: Importa offerte e genera immagini
+        run: python scripts/import_pallok.py --phase prepare
+
+      - name: Commit dati e immagini
+        run: |
+          git add data images
+          if git diff --cached --quiet; then
+            echo "Nessun dato nuovo da committare."
+          else
+            git commit -m "Offerte OrizzontiSconti $(date -u +%F' '%H:%M' UTC')"
+            git push
+          fi
+
+      - name: Pubblica su Telegram e rimuovi scadute
+        id: publish
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python scripts/import_pallok.py --phase publish
+
+      - name: Commit stato Telegram
+        if: always()
+        run: |
+          git add data images
+          if git diff --cached --quiet; then
+            echo "Nessuno stato Telegram da committare."
+          else
+            git commit -m "Stato Telegram OrizzontiSconti $(date -u +%F' '%H:%M' UTC')"
+            git push
+          fi
+
+      - name: Segnala secret mancante
+        if: steps.publish.outputs.telegram_missing == 'true'
+        run: |
+          echo "::error::Secret TELEGRAM_BOT_TOKEN mancante: dati e immagini sono stati committati, pubblicazione Telegram saltata. Aggiungi il secret in Settings > Secrets and variables > Actions."
+          exit 1

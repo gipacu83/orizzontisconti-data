@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:13:01+01:00",
+  "updated_at": "2026-12-25T12:18:35+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -313,15 +313,17 @@
       "amazon_url": "https://www.amazon.it/dp/B0FCXVC25Y?tag=orizzontiscon-21",
       "source_message_id": "pallok/83821",
       "source_published_at": "2026-12-24T10:09:28+01:00",
-      "status": "hidden_no_image",
+      "status": "published",
       "telegram_status": "deleted",
       "telegram_message_id": 14,
       "checked_at": "2026-12-25T02:21:41+01:00",
       "published_at": "2026-12-25T02:21:41+01:00",
       "expires_at": "2026-12-26T02:21:41+01:00",
-      "image": "images/2026-12-25/B0FCXVC25Y.png",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0FCXVC25Y.png",
-      "telegram_published_at": "2026-12-25T02:46:47+01:00"
+      "image": "images/2026-12-25/B0FCXVC25Y.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0FCXVC25Y.jpg",
+      "telegram_published_at": "2026-12-25T02:46:47+01:00",
+      "image_source": "amazon_logo",
+      "telegram_dirty": true
     },
     {
       "id": "20261224-B081K3PXKR",
@@ -2159,14 +2161,15 @@
       "source_message_id": "pallok/83830",
       "source_image_url": null,
       "source_published_at": "2026-12-24T16:30:03+01:00",
-      "status": "hidden_no_image",
+      "status": "published",
       "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-25T08:16:50+01:00",
       "published_at": "2026-12-25T08:16:50+01:00",
       "expires_at": "2026-12-26T08:16:50+01:00",
-      "image": "images/2026-12-25/B0C9S6BZY6.png",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0C9S6BZY6.png"
+      "image": "images/2026-12-25/B0C9S6BZY6.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0C9S6BZY6.jpg",
+      "image_source": "amazon_logo"
     },
     {
       "id": "20261224-B0HQH8WFMF",
@@ -2865,6 +2868,30 @@
       "expires_at": "2026-12-30T12:08:13+01:00",
       "image": "images/2026-12-25/B0HPQTFM11.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0HPQTFM11.jpg",
+      "image_source": "amazon_logo"
+    },
+    {
+      "id": "20261225-B0H26LPQT2",
+      "asin": "B0H26LPQT2",
+      "title": "Samsung 65\" NeoQLED 4K QD Mini LED",
+      "category": "Tecnologia",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 730.55,
+      "price_old": 769.0,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H26LPQT2?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83840",
+      "source_image_url": null,
+      "source_published_at": "2026-12-25T10:07:49+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-25T12:17:17+01:00",
+      "published_at": "2026-12-25T12:17:17+01:00",
+      "expires_at": "2026-12-30T12:17:17+01:00",
+      "image": "images/2026-12-25/B0H26LPQT2.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0H26LPQT2.jpg",
       "image_source": "amazon_logo"
     }
   ]

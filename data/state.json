@@ -1,1 +1,12 @@
-{"last_publish_at":null,"last_publish_summary":null,"last_run_at":null,"last_summary":null,"paused":false,"seen":[]}
+{
+  "last_publish_at": null,
+  "last_publish_summary": null,
+  "last_run_at": "2026-12-25T02:04:04+01:00",
+  "last_summary": {
+    "new": 0,
+    "skipped": 23,
+    "paused": false
+  },
+  "paused": false,
+  "seen": []
+}

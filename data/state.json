@@ -7,18 +7,22 @@
     "errors": 7,
     "queued": 85
   },
-  "last_run_at": "2026-12-25T12:25:28+01:00",
+  "last_run_at": "2026-12-25T12:31:09+01:00",
   "last_summary": {
-    "new": 0,
+    "new": 4,
     "skipped": 123,
     "paused": false,
-    "skipped_no_image": 5,
-    "hidden_no_image": 22
+    "skipped_no_image": 1,
+    "hidden_no_image": 19
   },
   "paused": false,
   "seen": [
     "pallok/83836|B0HPQTFM11",
     "pallok/83837|B0H71GMT5B",
-    "pallok/83840|B0H26LPQT2"
+    "pallok/83840|B0GZLFC5ZL",
+    "pallok/83840|B0H26LPQT2",
+    "pallok/83840|B0HFXMYKBX",
+    "pallok/83841|B0GX6PMM5N",
+    "pallok/83842|B0GDLNJ7MR"
   ]
 }

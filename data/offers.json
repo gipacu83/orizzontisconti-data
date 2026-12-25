@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:25:32+01:00",
+  "updated_at": "2026-12-25T12:31:09+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -307,7 +307,9 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0GCM493X8.jpg",
       "telegram_published_at": "2026-12-25T12:25:32+01:00",
       "telegram_error": "HTTP Error 400: Bad Request",
-      "image_source": "amazon_logo"
+      "image_source": "amazon_logo",
+      "logo_small": true,
+      "telegram_dirty": true
     },
     {
       "id": "20261224-B0FCXVC25Y",
@@ -622,7 +624,8 @@
       "telegram_published_at": "2026-12-25T08:41:46+01:00",
       "source_image_url": "https://cdn4.telesco.pe/file/GN4GKc1oURNg5TsUSVQSqlM_-prk5xQoAq6rOcymF3CbnyN3RCtVon1G316CN7MKt4fBHHJIcN1fp3Svk1eEK4y0qxqZNEzxoqAIeLXkDOqoumFia9dpN6jChSMyfzXUtLvASUCfvZ6kZafgy_cyz_RHlxT73Zd_60OjfBbc7gVmMPOhA-79ysyMaMVJHccowri86CZ_mVpIiU3pvaZsFyzdeCR2GYMYh2yB0R1PzvxP7s711YRDFAvb8N1PZ2B14udKUplFFiwEG3z6h-wW9CM0CWvztip136Xtk5DKGJjS-9LC_Ie2qRdd2y2j5jtBP_Ofi4nDtsWOEWHJrM_57w.jpg",
       "image_source": "amazon_logo",
-      "telegram_dirty": true
+      "telegram_dirty": true,
+      "logo_small": true
     },
     {
       "id": "20261224-B0HGFHFM16",
@@ -1726,7 +1729,7 @@
       "source_message_id": "pallok/83810",
       "source_image_url": null,
       "source_published_at": "2026-12-23T17:35:58+01:00",
-      "status": "hidden_no_image",
+      "status": "published",
       "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-25T02:46:10+01:00",
@@ -1734,7 +1737,7 @@
       "expires_at": "2026-12-30T02:46:10+01:00",
       "image": "images/2026-12-25/B007JTPP50.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B007JTPP50.jpg",
-      "image_source": "amazon"
+      "image_source": "amazon_logo"
     },
     {
       "id": "20261223-B0D6W7JD74",
@@ -1931,7 +1934,8 @@
       "expires_at": "2026-12-26T02:46:15+01:00",
       "image": "images/2026-12-25/B0GPF1F8S7.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0GPF1F8S7.jpg",
-      "image_source": "amazon_logo"
+      "image_source": "amazon_logo",
+      "logo_small": true
     },
     {
       "id": "20261223-B0069RR5Z6",
@@ -2119,7 +2123,7 @@
       "source_message_id": "pallok/83792",
       "source_image_url": null,
       "source_published_at": "2026-12-23T07:55:06+01:00",
-      "status": "hidden_no_image",
+      "status": "published",
       "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-25T02:46:23+01:00",
@@ -2127,7 +2131,7 @@
       "expires_at": "2026-12-30T02:46:23+01:00",
       "image": "images/2026-12-25/B07HBP9W6P.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B07HBP9W6P.jpg",
-      "image_source": "amazon"
+      "image_source": "amazon_logo"
     },
     {
       "id": "20261224-B00DUDWCTQ",
@@ -2843,7 +2847,8 @@
       "expires_at": "2026-12-30T09:11:24+01:00",
       "image": "images/2026-12-25/B0C8FBB4T4.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0C8FBB4T4.jpg",
-      "image_source": "amazon_logo"
+      "image_source": "amazon_logo",
+      "logo_small": true
     },
     {
       "id": "20261225-B0F1X9DSFC",
@@ -2934,7 +2939,7 @@
       "source_message_id": "ultimaofferta/60260",
       "source_image_url": null,
       "source_published_at": "2026-12-23T18:56:03+01:00",
-      "status": "hidden_no_image",
+      "status": "published",
       "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-25T09:11:31+01:00",
@@ -2942,7 +2947,7 @@
       "expires_at": "2026-12-30T09:11:31+01:00",
       "image": "images/2026-12-25/B00KSW6UFO.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B00KSW6UFO.jpg",
-      "image_source": null
+      "image_source": "amazon_logo"
     },
     {
       "id": "20261225-B0H71GMT5B",
@@ -3016,6 +3021,106 @@
       "expires_at": "2026-12-30T12:17:17+01:00",
       "image": "images/2026-12-25/B0H26LPQT2.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0H26LPQT2.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261225-B0GZLFC5ZL",
+      "asin": "B0GZLFC5ZL",
+      "title": "Samsung Smart TV 65\" Crystal UHD 4K",
+      "category": "Tecnologia",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 427.97,
+      "price_old": 450.49,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GZLFC5ZL?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83840",
+      "source_image_url": null,
+      "source_published_at": "2026-12-25T10:07:49+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-25T12:29:23+01:00",
+      "published_at": "2026-12-25T12:29:23+01:00",
+      "expires_at": "2026-12-30T12:29:23+01:00",
+      "image": "images/2026-12-25/B0GZLFC5ZL.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0GZLFC5ZL.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261225-B0HFXMYKBX",
+      "asin": "B0HFXMYKBX",
+      "title": "Haier S85 Smart TV QLED 65'' 4K",
+      "category": "Tecnologia",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 474.05,
+      "price_old": 499.0,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HFXMYKBX?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83840",
+      "source_image_url": null,
+      "source_published_at": "2026-12-25T10:07:49+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-25T12:29:25+01:00",
+      "published_at": "2026-12-25T12:29:25+01:00",
+      "expires_at": "2026-12-30T12:29:25+01:00",
+      "image": "images/2026-12-25/B0HFXMYKBX.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0HFXMYKBX.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261225-B0GX6PMM5N",
+      "asin": "B0GX6PMM5N",
+      "title": "Powerbank 67W 20.000mAh",
+      "category": "Tecnologia",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 29.99,
+      "price_old": 55.99,
+      "discount": 46,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GX6PMM5N?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83841",
+      "source_image_url": null,
+      "source_published_at": "2026-12-25T11:23:44+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-25T12:29:26+01:00",
+      "published_at": "2026-12-25T12:29:26+01:00",
+      "expires_at": "2026-12-30T12:29:26+01:00",
+      "image": "images/2026-12-25/B0GX6PMM5N.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0GX6PMM5N.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261225-B0GDLNJ7MR",
+      "asin": "B0GDLNJ7MR",
+      "title": "007 First Light Playstation 5",
+      "category": "Tecnologia",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 45.9,
+      "price_old": 55.99,
+      "discount": 18,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GDLNJ7MR?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83842",
+      "source_image_url": null,
+      "source_published_at": "2026-12-25T12:11:07+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-25T12:29:27+01:00",
+      "published_at": "2026-12-25T12:29:27+01:00",
+      "expires_at": "2026-12-30T12:29:27+01:00",
+      "image": "images/2026-12-25/B0GDLNJ7MR.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0GDLNJ7MR.jpg",
       "image_source": "amazon_logo",
       "logo_small": true
     }

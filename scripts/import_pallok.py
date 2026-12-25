@@ -211,7 +211,7 @@ def title_from_segment(segment):
 
 def is_amazon_link(url):
     host = (urllib.parse.urlparse(url).hostname or "").lower()
-    return host in ("link.amazon","amzn.to","link.amazon.com") or host.endswith(".amazon.it") or host == "amazon.it"
+    return host in ("link.amazon", "tidd.ly", "amzn.to", "amzn.eu","amzn.to","link.amazon.com") or host.endswith(".amazon.it") or host == "amazon.it"
 
 def extract_asin(url):
     m = re.search(r"/(?:dp|gp/product|product)/([A-Z0-9]{10})\b", url)

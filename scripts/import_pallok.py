@@ -17,7 +17,7 @@ SOURCE_URLS = [u.strip() for u in os.environ.get("SOURCE_URLS", "https://t.me/s/
 RAW_BASE = "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main"
 MAX_NEW = int(os.environ.get("MAX_NEW_PER_RUN", "40"))
 MAX_TELEGRAM = int(os.environ.get("MAX_TELEGRAM_PER_RUN", "5"))
-UA = {"User-Agent": "Mozilla/5.0 (compatible; OrizzontiSconti/2.0)"}
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36", "Accept-Language": "it-IT,it;q=0.9"}
 
 # ---------- util ----------
 def now_rome():

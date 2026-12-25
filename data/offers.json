@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:06:51+01:00",
+  "updated_at": "2026-12-25T17:22:10+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -3295,6 +3295,31 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-25T15:44:44+01:00"
+    },
+    {
+      "id": "20261225-B0F7Y5JZST",
+      "asin": "B0F7Y5JZST",
+      "title": "LEGO Coniglietto pasquale",
+      "category": "Bambini",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 6.49,
+      "price_old": 9.09,
+      "discount": 29,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0F7Y5JZST?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83845",
+      "source_image_url": null,
+      "source_published_at": "2026-12-25T17:11:58+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-25T17:17:03+01:00",
+      "published_at": "2026-12-25T17:17:03+01:00",
+      "expires_at": "2026-12-30T17:17:03+01:00",
+      "image": "images/2026-12-25/B0F7Y5JZST.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0F7Y5JZST.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

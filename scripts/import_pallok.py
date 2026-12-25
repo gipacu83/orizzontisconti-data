@@ -13,7 +13,7 @@ ROME = ZoneInfo("Europe/Rome")
 ROOT = Path(__file__).resolve().parent.parent
 TAG = os.environ.get("AMAZON_TAG", "orizzontiscon-21")
 CHANNEL = os.environ.get("TELEGRAM_CHANNEL", "@orizzontisconti")
-SOURCE_URL = os.environ.get("SOURCE_URL", "https://t.me/s/pallok")
+SOURCE_URLS = [u.strip() for u in os.environ.get("SOURCE_URLS", "https://t.me/s/pallok,https://t.me/s/ultimaofferta").split(",") if u.strip()]
 RAW_BASE = "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main"
 MAX_NEW = int(os.environ.get("MAX_NEW_PER_RUN", "40"))
 MAX_TELEGRAM = int(os.environ.get("MAX_TELEGRAM_PER_RUN", "10"))
@@ -441,23 +441,28 @@ def fetch_url(url):
         return resp.read().decode("utf-8", "replace")
 
 def fetch_source(now=None):
-    """Legge le pagine preview Pallok indietro fino a coprire 48 ore."""
+    """Legge le pagine preview dei canali sorgente indietro fino a 48 ore."""
     now = now or now_rome()
     cutoff = now - timedelta(hours=48)
-    pages, url = [], SOURCE_URL
-    for _ in range(12):
-        page = fetch_url(url)
-        pages.append(page)
-        msgs = parse_messages(page)
-        if not msgs:
-            break
-        oldest = min(msgs, key=lambda m: m["datetime"])
-        if oldest["datetime"] < cutoff:
-            break
-        mid = oldest["id"].split("/")[-1]
-        if not mid.isdigit():
-            break
-        url = f"{SOURCE_URL}?before={mid}"
+    pages = []
+    for source_url in SOURCE_URLS:
+        url = source_url
+        for _ in range(12):
+            try:
+                page = fetch_url(url)
+            except Exception:
+                break
+            pages.append(page)
+            msgs = parse_messages(page)
+            if not msgs:
+                break
+            oldest = min(msgs, key=lambda m: m["datetime"])
+            if oldest["datetime"] < cutoff:
+                break
+            mid = oldest["id"].split("/")[-1]
+            if not mid.isdigit():
+                break
+            url = f"{source_url}?before={mid}"
     return "\n".join(pages)
 
 def phase_prepare(root=ROOT, page_html=None, now=None, resolver=resolve_link):

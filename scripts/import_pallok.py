@@ -16,7 +16,7 @@ CHANNEL = os.environ.get("TELEGRAM_CHANNEL", "@orizzontisconti")
 SOURCE_URLS = [u.strip() for u in os.environ.get("SOURCE_URLS", "https://t.me/s/pallok,https://t.me/s/ultimaofferta").split(",") if u.strip()]
 RAW_BASE = "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main"
 MAX_NEW = int(os.environ.get("MAX_NEW_PER_RUN", "40"))
-MAX_TELEGRAM = int(os.environ.get("MAX_TELEGRAM_PER_RUN", "2"))
+MAX_TELEGRAM = int(os.environ.get("MAX_TELEGRAM_PER_RUN", "5"))
 UA = {"User-Agent": "Mozilla/5.0 (compatible; OrizzontiSconti/2.0)"}
 
 # ---------- util ----------
@@ -427,26 +427,6 @@ def publish_telegram(token, offer, image_path):
     if not res.get("ok"): raise RuntimeError(str(res.get("description", "Telegram error")))
     return res["result"]["message_id"]
 
-def publish_telegram_group(token, group, root):
-    """Un post multi-prodotto: foto del primo, elenco e un pulsante per prodotto."""
-    lines = []
-    for offer in group:
-        price = f"<b>{money(offer['price_new'])}</b>"
-        if offer.get("price_old"): price += f" invece di <s>{money(offer['price_old'])}</s>"
-        if offer.get("discount"): price += f"  (-{offer['discount']}%)"
-        lines.append(f"<b>{html.escape(offer['title'])}</b>\n{price}")
-    lines += ["", '<a href="https://provasitoora.it/sconti/disclaimer/">Disclaimer</a>']
-    keyboard = {"inline_keyboard": [
-        [{"text": f"Vedi su Amazon: {offer['title'][:45]}", "url": offer["amazon_url"]}]
-        for offer in group
-    ]}
-    res = telegram_call(token, "sendPhoto",
-                        {"chat_id": CHANNEL, "caption": "\n\n".join(lines),
-                         "parse_mode": "HTML", "reply_markup": json.dumps(keyboard)},
-                        "photo", root / group[0]["image"])
-    if not res.get("ok"): raise RuntimeError(str(res.get("description", "Telegram error")))
-    return res["result"]["message_id"]
-
 def edit_telegram(token, offer, image_path):
     keyboard = {"inline_keyboard": [[{"text": "Vedi l'offerta su Amazon", "url": offer["amazon_url"]}]]}
     media = {"type": "photo", "media": "attach://photo",
@@ -581,7 +561,6 @@ def phase_publish(root=ROOT, token=None):
                     summary["deleted_expired"] += 1
                 except Exception:
                     summary["errors"] += 1
-            offer["telegram_status"] = "deleted"
     for offer in offers:
         if offer.get("status") == "hidden_no_image" and offer.get("telegram_message_id") and offer.get("telegram_status") != "deleted":
             if token:
@@ -590,7 +569,6 @@ def phase_publish(root=ROOT, token=None):
                     summary["deleted_expired"] += 1
                 except Exception:
                     summary["errors"] += 1
-            offer["telegram_status"] = "deleted"
     for offer in offers:
         expired = offer.get("expires_at") and datetime.fromisoformat(offer["expires_at"]) <= now
         if expired and offer.get("status") == "published":
@@ -601,7 +579,7 @@ def phase_publish(root=ROOT, token=None):
                     summary["deleted_expired"] += 1
                 except Exception:
                     summary["errors"] += 1
-            offer["telegram_status"] = "deleted" if offer.get("telegram_message_id") else "expired"
+            if not offer.get("telegram_message_id"): offer["telegram_status"] = "expired"
             continue
         if offer.get("status") != "published":
             continue

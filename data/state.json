@@ -6,12 +6,16 @@
     "telegram_missing": true,
     "errors": 0
   },
-  "last_run_at": "2026-12-25T02:04:04+01:00",
+  "last_run_at": "2026-12-25T02:17:51+01:00",
   "last_summary": {
-    "new": 0,
-    "skipped": 23,
+    "new": 3,
+    "skipped": 70,
     "paused": false
   },
   "paused": false,
-  "seen": []
+  "seen": [
+    "pallok/83819|B0FL7YV2LY",
+    "pallok/83820|B00006J4FE",
+    "pallok/83831|B0CF2RT4HZ"
+  ]
 }

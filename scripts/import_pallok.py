@@ -126,7 +126,7 @@ def parse_messages(page_html):
         except ValueError:
             continue
         photo = None
-        for n in node.find_all(lambda x: has_class(x, "tgme_widget_message_photo_wrap")):
+        for n in node.find_all(lambda x: "telesco.pe" in (x.attrs.get("style") or "")):
             m = re.search(r"background-image:url\('([^']+)'\)", n.attrs.get("style") or "")
             if m: photo = html.unescape(m.group(1)); break
         msgs.append({"id": post_id, "datetime": dt, "text": text, "links": links, "photo": photo})

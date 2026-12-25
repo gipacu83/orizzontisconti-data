@@ -342,9 +342,9 @@ def download_amazon_image(offer, root, now):
                          "Accept-Language": "it-IT,it;q=0.9"})
             with urllib.request.urlopen(req, timeout=15) as resp:
                 page = resp.read().decode("utf-8", "replace")
-            ids = re.findall(r"m\.media-amazon\.com/images/I/([A-Za-z0-9%+_-]+?)\.", page)
-            for image_id in dict.fromkeys(ids[:1]):  # solo la prima immagine della pagina Amazon
-                urls.append(f"https://m.media-amazon.com/images/I/{image_id}._AC_SL1500_.jpg")
+            hires = re.findall(r'"hiRes":"(https://m\.media-amazon\.com/images/I/[^"]+\.jpg)"', page)
+            if hires:
+                urls.append(hires[0])  # prima immagine prodotto della pagina Amazon
             if urls:
                 break
         except Exception:
@@ -530,12 +530,13 @@ def phase_prepare(root=ROOT, page_html=None, now=None, resolver=resolve_link):
     summary["new"] = added; summary["skipped"] += len(skipped)
     state["seen"] = sorted(seen)[-5000:]
     for offer in offers:
-        if offer.get("status") == "published":
+        if offer.get("status") in ("published", "hidden_no_image"):
             try:
                 rel = download_amazon_image(offer, root, now)
             except Exception:
                 rel = None
             if rel:
+                offer["status"] = "published"
                 if offer.get("image_source") != "amazon_logo":
                     offer["image_source"] = "amazon_logo"
                     if offer.get("telegram_message_id"):

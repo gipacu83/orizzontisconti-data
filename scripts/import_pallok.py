@@ -1,0 +1,447 @@
+#!/usr/bin/env python3
+"""OrizzontiSconti: importa @pallok (solo oggi, Europe/Rome), genera card,
+salva dati/immagini nel repo e pubblica su Telegram. Nessun segreto nei file:
+il token arriva solo dalla variabile d'ambiente TELEGRAM_BOT_TOKEN."""
+import argparse, hashlib, html, json, os, re, sys, textwrap, unicodedata
+import urllib.error, urllib.parse, urllib.request, uuid
+from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROME = ZoneInfo("Europe/Rome")
+ROOT = Path(__file__).resolve().parent.parent
+TAG = os.environ.get("AMAZON_TAG", "orizzontiscon-21")
+CHANNEL = os.environ.get("TELEGRAM_CHANNEL", "@orizzontisconti")
+SOURCE_URL = os.environ.get("SOURCE_URL", "https://t.me/s/pallok")
+RAW_BASE = "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main"
+MAX_NEW = int(os.environ.get("MAX_NEW_PER_RUN", "6"))
+UA = {"User-Agent": "Mozilla/5.0 (compatible; OrizzontiSconti/2.0)"}
+
+# ---------- util ----------
+def now_rome():
+    return datetime.now(ROME)
+
+def iso(dt):
+    return dt.astimezone(ROME).isoformat(timespec="seconds")
+
+def load_json(path, fallback):
+    try:
+        return json.loads(Path(path).read_text(encoding="utf-8"))
+    except Exception:
+        return fallback
+
+def save_json(path, data):
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
+    tmp = Path(str(path) + ".tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    tmp.replace(path)
+
+def money(v):
+    if v is None: return ""
+    return f"{v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".") + " €"
+
+def parse_price(raw):
+    raw = raw.strip().replace(".", "").replace(",", ".")
+    try: return round(float(raw), 2)
+    except ValueError: return None
+
+# ---------- parsing Telegram preview ----------
+class Node:
+    def __init__(self, tag, attrs):
+        self.tag, self.attrs, self.children = tag, dict(attrs), []
+    def text(self):
+        out = []
+        for c in self.children:
+            out.append(c if isinstance(c, str) else c.text())
+        return "".join(out)
+    def find_all(self, pred):
+        found = [self] if pred(self) else []
+        for c in self.children:
+            if isinstance(c, Node): found += c.find_all(pred)
+        return found
+
+class Dom(HTMLParser):
+    VOID = {"br","img","hr","meta","link","input"}
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.root = Node("root", {}); self.stack = [self.root]
+    def handle_starttag(self, tag, attrs):
+        n = Node(tag, attrs); self.stack[-1].children.append(n)
+        if tag not in self.VOID: self.stack.append(n)
+    def handle_startendtag(self, tag, attrs):
+        self.stack[-1].children.append(Node(tag, attrs))
+    def handle_endtag(self, tag):
+        for i in range(len(self.stack)-1, 0, -1):
+            if self.stack[i].tag == tag:
+                del self.stack[i:]; break
+    def handle_data(self, data):
+        self.stack[-1].children.append(data)
+
+def has_class(node, name):
+    return name in (node.attrs.get("class") or "").split()
+
+def marked_text(node, links):
+    """Testo con [[LINKn]] al posto dei link e **grassetto** preservato."""
+    parts = []
+    def walk(n):
+        if isinstance(n, str):
+            parts.append(n); return
+        if n.tag == "br":
+            parts.append("\n"); return
+        if n.tag == "a" and n.attrs.get("href"):
+            links.append(html.unescape(n.attrs["href"]))
+            parts.append(f" [[LINK{len(links)-1}]] ")
+            return
+        if n.tag in ("b", "strong"): parts.append("**")
+        if n.tag in ("s", "del", "strike"): parts.append("~~")
+        for c in n.children: walk(c)
+        if n.tag in ("b", "strong"): parts.append("**")
+        if n.tag in ("s", "del", "strike"): parts.append("~~")
+        if n.tag in ("p", "div"): parts.append("\n")
+    walk(node)
+    txt = "".join(parts)
+    txt = re.sub(r"[ \t]+", " ", txt)
+    txt = re.sub(r"\n\s*\n+", "\n", txt)
+    return txt.strip()
+
+def parse_messages(page_html):
+    dom = Dom(); dom.feed(page_html)
+    msgs = []
+    for node in dom.root.find_all(lambda n: "data-post" in n.attrs):
+        post_id = node.attrs.get("data-post", "")
+        times = node.find_all(lambda n: n.tag == "time" and n.attrs.get("datetime"))
+        texts = node.find_all(lambda n: has_class(n, "tgme_widget_message_text"))
+        if not times or not texts: continue
+        links = []
+        text = marked_text(texts[0], links)
+        # pulsanti inline sotto il messaggio
+        for a in node.find_all(lambda n: n.tag == "a" and has_class(n, "tgme_widget_message_inline_button")):
+            href = html.unescape(a.attrs.get("href") or "")
+            if href and href not in links:
+                links.append(href); text += f"\n[[LINK{len(links)-1}]]"
+        try:
+            dt = datetime.fromisoformat(times[0].attrs["datetime"].replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        msgs.append({"id": post_id, "datetime": dt, "text": text, "links": links})
+    return msgs
+
+# ---------- estrazione offerte ----------
+BAD_MARKERS = ("prezzo aumentato", "offerta scaduta", "scaduta", "terminata",
+               "non disponibile", "esaurita", "prezzo tornato")
+CODE_RE = re.compile(r"(?:codice|code|coupon)\s*(?:sconto\s*)?[:\-]?\s*([A-Z0-9]{5,20})\b")
+PRICE_RE = re.compile(r"(\d{1,3}(?:\.\d{3})*,\d{2}|\d+,\d{2})\s*€")
+
+def clean_title(raw):
+    t = re.sub(r"\*\*|~~", "", raw)
+    t = re.sub(r"^[^\wÀ-ÿ]+", "", t).strip(" -–—:👉")
+    t = re.sub(r"\s+", " ", t)
+    return t[:140]
+
+def guess_category(text):
+    t = text.lower()
+    rules = [
+        ("Tecnologia", "smartphone iphone samsung xiaomi cuffie auricolari laptop notebook monitor tv ssd micro sd tablet console playstation xbox router smartwatch rtx omen gaming"),
+        ("Casa e cucina", "cucina padella pentola friggitrice aspirapolvere robot caffè bialetti olio asse da stiro tumbler borraccia lampada materasso"),
+        ("Moda", "scarpe sneakers adidas nike puma giacca bomber cintura maglia pantaloni vestito borsa occhiali"),
+        ("Sport", "running palestra manubri bici bicicletta trekking zaino sport"),
+        ("Bellezza", "profumo crema shampoo balsamo trucco skincare massaggiatore"),
+        ("Bambini", "bambini neonato giocattolo lego peluche"),
+        ("Animali", "cane gatto crocchette lettiera acquario"),
+        ("Auto e fai da te", "auto trapano avvitatore utensili presa multipla hama cavo caricatore"),
+    ]
+    for cat, words in rules:
+        if any(re.search(r"\b" + re.escape(w) + r"\b", t) for w in words.split()): return cat
+    return "Altro"
+
+def extract_prices(segment):
+    low = segment.lower()
+    prices = [parse_price(p) for p in PRICE_RE.findall(segment)]
+    prices = [p for p in prices if p]
+    new = old = None
+    m = re.search(r"(?:a|minimo storico a|in offerta a|ora a|solo)\s*\**\s*(\d{1,3}(?:\.\d{3})*,\d{2})\s*€", low)
+    if m: new = parse_price(m.group(1))
+    m = re.search(r"invece di\s*\**\s*(\d{1,3}(?:\.\d{3})*,\d{2})\s*€", low)
+    if m: old = parse_price(m.group(1))
+    m = re.search(r"prezzo precedente\s*\**\s*(\d{1,3}(?:\.\d{3})*,\d{2})\s*€", low)
+    if m: old = parse_price(m.group(1))
+    if new is None and prices: new = min(prices)
+    if old is None and len(prices) > 1:
+        cand = [p for p in prices if p != new]
+        if cand: old = max(cand)
+    if old is not None and new is not None and old <= new: old = None
+    return new, old
+
+def segments_for_message(msg):
+    """Divide un post multi-prodotto: ogni link chiude il segmento che lo precede."""
+    text = msg["text"]
+    out, pos = [], 0
+    for m in re.finditer(r"\[\[LINK(\d+)\]\]", text):
+        seg = text[pos:m.start()].strip()
+        out.append((seg, msg["links"][int(m.group(1))]))
+        pos = m.end()
+    return out
+
+def title_from_segment(segment):
+    lines = [l.strip() for l in segment.splitlines() if l.strip()]
+    bold = [l for l in lines if "**" in l and "€" not in l]
+    for cand in bold + lines:
+        t = clean_title(cand)
+        low = t.lower()
+        if len(t) >= 4 and not any(k in low for k in ("minimo storico","prezzo precedente","invece di","nuovi ribassi","disclaimer","attiva le notifiche")):
+            return t
+    return ""
+
+def is_amazon_link(url):
+    host = (urllib.parse.urlparse(url).hostname or "").lower()
+    return host in ("link.amazon","amzn.to","link.amazon.com") or host.endswith(".amazon.it") or host == "amazon.it"
+
+def extract_asin(url):
+    m = re.search(r"/(?:dp|gp/product|product)/([A-Z0-9]{10})\b", url)
+    if m: return m.group(1), {}
+    q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
+    for key in ("asin","ASIN"):
+        if q.get(key) and re.fullmatch(r"[A-Z0-9]{10}", q[key][0]):
+            return q[key][0], {}
+    keep = {k: q[k][0] for k in ("th","psc","smid") if q.get(k)}
+    return None, keep
+
+def build_amazon_url(asin, keep=None):
+    params = dict(keep or {}); params["tag"] = TAG
+    return f"https://www.amazon.it/dp/{asin}?" + urllib.parse.urlencode(params)
+
+def resolve_link(url, opener=None):
+    """Segue i redirect e restituisce (asin, parametri_da_conservare, url_finale)."""
+    asin, keep = extract_asin(url)
+    if asin: return asin, keep, url
+    req = urllib.request.Request(url, headers=UA, method="GET")
+    try:
+        with (opener or urllib.request.urlopen)(req, timeout=20) as resp:
+            final = resp.geturl()
+    except Exception:
+        return None, {}, url
+    asin, keep = extract_asin(final)
+    return asin, keep, final
+
+def candidates_from_html(page_html, today, resolver=resolve_link):
+    found, skipped = [], []
+    for msg in parse_messages(page_html):
+        if msg["datetime"].astimezone(ROME).date() != today:
+            skipped.append((msg["id"], "non di oggi")); continue
+        for segment, link in segments_for_message(msg):
+            low = segment.lower()
+            if not is_amazon_link(link):
+                skipped.append((msg["id"], "link non Amazon")); continue
+            if any(b in low for b in BAD_MARKERS) or "~~" in segment:
+                skipped.append((msg["id"], "scaduta/prezzo aumentato")); continue
+            if CODE_RE.search(segment):
+                skipped.append((msg["id"], "codice promozionale riservato")); continue
+            title = title_from_segment(segment)
+            new, old = extract_prices(segment)
+            if not title or new is None:
+                skipped.append((msg["id"], "titolo/prezzo mancanti")); continue
+            asin, keep, _final = resolver(link)
+            if not asin:
+                skipped.append((msg["id"], "ASIN non risolto")); continue
+            discount = round((1 - new/old) * 100) if old else None
+            found.append({
+                "id": f"{msg['datetime'].astimezone(ROME):%Y%m%d}-{asin}",
+                "asin": asin, "title": title, "category": guess_category(segment),
+                "description": "Offerta segnalata oggi e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+                "price_new": new, "price_old": old, "discount": discount,
+                "coupon_page": "coupon" in low,
+                "amazon_url": build_amazon_url(asin, keep),
+                "source_message_id": msg["id"],
+                "source_published_at": iso(msg["datetime"]),
+                "status": "published", "telegram_status": "pending",
+                "telegram_message_id": None,
+            })
+    return found, skipped
+
+# ---------- immagine card ----------
+def font(size, bold=True):
+    from PIL import ImageFont
+    names = ["DejaVuSans-Bold.ttf" if bold else "DejaVuSans.ttf",
+             "LiberationSans-Bold.ttf" if bold else "LiberationSans-Regular.ttf"]
+    for base in ("/usr/share/fonts/truetype/dejavu/", "/usr/share/fonts/truetype/liberation/"):
+        for n in names:
+            p = base + n
+            if os.path.exists(p): return ImageFont.truetype(p, size)
+    return ImageFont.load_default()
+
+def make_card(offer, dest):
+    from PIL import Image, ImageDraw
+    W, H = 1200, 630
+    img = Image.new("RGB", (W, H), (23, 23, 23))
+    d = ImageDraw.Draw(img)
+    for x in range(W):  # gradiente arancione/giallo in alto
+        t = x / W
+        d.line([(x, 0), (x, 150)], fill=(int(255), int(122 + 70*t), int(24 + 30*t)))
+    d.rounded_rectangle([48, 34, 132, 118], 22, fill=(23, 23, 23))
+    d.text((90, 76), "%", font=font(58), fill=(255, 176, 32), anchor="mm")
+    d.text((156, 58), "OrizzontiSconti", font=font(46), fill=(36, 19, 0))
+    d.text((158, 108), offer["category"].upper(), font=font(25), fill=(90, 50, 0))
+    if offer.get("discount"):
+        label = f"-{offer['discount']}%"
+        d.rounded_rectangle([W-250, 36, W-48, 116], 40, fill=(230, 57, 70))
+        d.text((W-149, 76), label, font=font(52), fill=(255, 255, 255), anchor="mm")
+    title = offer["title"]
+    lines = textwrap.wrap(title, width=34)[:4]
+    y = 205
+    for line in lines:
+        d.text((56, y), line, font=font(52), fill=(255, 255, 255)); y += 64
+    price_y = max(y + 18, 452)
+    d.text((56, price_y), money(offer["price_new"]), font=font(76), fill=(255, 176, 32))
+    if offer.get("price_old"):
+        pw = d.textlength(money(offer["price_new"]), font=font(76))
+        old = money(offer["price_old"])
+        d.text((76 + pw, price_y + 26), old, font=font(40, False), fill=(170, 160, 150))
+        ow = d.textlength(old, font=font(40, False))
+        d.line([(76+pw, price_y+48), (76+pw+ow, price_y+48)], fill=(170,160,150), width=4)
+    if offer.get("coupon_page"):
+        d.rounded_rectangle([W-360, price_y+8, W-56, price_y+76], 34, fill=(255,176,32))
+        d.text((W-208, price_y+42), "COUPON IN PAGINA", font=font(27), fill=(36,19,0), anchor="mm")
+    d.text((56, H-58), "Prezzo controllato oggi · verifica su Amazon prima dell'acquisto",
+           font=font(27, False), fill=(210, 198, 182))
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    img.save(dest, "PNG", optimize=True)
+    return dest
+
+# ---------- Telegram ----------
+def telegram_call(token, method, fields, file_field=None, file_path=None):
+    url = f"https://api.telegram.org/bot{token}/{method}"
+    if file_field:
+        boundary = "----os" + uuid.uuid4().hex
+        body = b""
+        for k, v in fields.items():
+            body += f"--{boundary}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode()
+        body += (f"--{boundary}\r\nContent-Disposition: form-data; name=\"{file_field}\"; "
+                 f"filename=\"{Path(file_path).name}\"\r\nContent-Type: image/png\r\n\r\n").encode()
+        body += Path(file_path).read_bytes() + f"\r\n--{boundary}--\r\n".encode()
+        req = urllib.request.Request(url, data=body, headers={"Content-Type": f"multipart/form-data; boundary={boundary}"})
+    else:
+        req = urllib.request.Request(url, data=urllib.parse.urlencode(fields).encode(),
+                                     headers={"Content-Type": "application/x-www-form-urlencoded"})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+def telegram_caption(offer):
+    lines = [f"<b>{html.escape(offer['title'])}</b>", ""]
+    price = f"<b>{money(offer['price_new'])}</b>"
+    if offer.get("price_old"): price += f" invece di <s>{money(offer['price_old'])}</s>"
+    if offer.get("discount"): price += f"  (-{offer['discount']}%)"
+    lines.append(price)
+    if offer.get("coupon_page"): lines.append("Coupon da spuntare nella pagina Amazon.")
+    lines += ["", "Prezzo controllato oggi: può cambiare. Verifica prima dell'acquisto.",
+              "<i>In qualità di Affiliato Amazon ricevo un guadagno dagli acquisti idonei.</i>"]
+    return "\n".join(lines)
+
+def publish_telegram(token, offer, image_path):
+    keyboard = {"inline_keyboard": [[{"text": "Vedi l'offerta su Amazon", "url": offer["amazon_url"]}]]}
+    res = telegram_call(token, "sendPhoto",
+                        {"chat_id": CHANNEL, "caption": telegram_caption(offer),
+                         "parse_mode": "HTML", "reply_markup": json.dumps(keyboard)},
+                        "photo", image_path)
+    if not res.get("ok"): raise RuntimeError(str(res.get("description", "Telegram error")))
+    return res["result"]["message_id"]
+
+# ---------- fasi ----------
+def fetch_source():
+    req = urllib.request.Request(SOURCE_URL, headers=UA)
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return resp.read().decode("utf-8", "replace")
+
+def phase_prepare(root=ROOT, page_html=None, today=None, resolver=resolve_link):
+    state = load_json(root/"data/state.json", {"paused": False, "seen": []})
+    data = load_json(root/"data/offers.json", {"offers": []})
+    offers = data.get("offers", [])
+    summary = {"new": 0, "skipped": 0, "paused": bool(state.get("paused"))}
+    if state.get("paused"):
+        state["last_run_at"] = iso(now_rome()); state["last_summary"] = summary
+        save_json(root/"data/state.json", state); return summary
+    today = today or now_rome().date()
+    found, skipped = candidates_from_html(page_html if page_html is not None else fetch_source(), today, resolver)
+    seen = set(state.get("seen", []))
+    active_asins = {o["asin"] for o in offers if o.get("status") == "published"}
+    added = 0
+    for cand in found:
+        key = f"{cand['source_message_id']}|{cand['asin']}"
+        if key in seen or cand["asin"] in active_asins:
+            summary["skipped"] += 1; continue
+        if added >= MAX_NEW:
+            summary["skipped"] += 1; continue  # resta per il prossimo controllo
+        seen.add(key); active_asins.add(cand["asin"])
+        cand["checked_at"] = iso(now_rome()); cand["published_at"] = cand["checked_at"]
+        cand["expires_at"] = iso(now_rome() + timedelta(hours=24))
+        rel = f"images/{today.isoformat()}/{cand['asin']}.png"
+        make_card(cand, root/rel)
+        cand["image"] = rel; cand["image_url"] = f"{RAW_BASE}/{rel}"
+        offers.append(cand); added += 1
+    summary["new"] = added; summary["skipped"] += len(skipped)
+    state["seen"] = sorted(seen)[-5000:]
+    state["last_run_at"] = iso(now_rome()); state["last_summary"] = summary
+    save_json(root/"data/offers.json", {"updated_at": iso(now_rome()), "offers": offers})
+    save_json(root/"data/state.json", state)
+    return summary
+
+def phase_publish(root=ROOT, token=None):
+    token = token if token is not None else os.environ.get("TELEGRAM_BOT_TOKEN", "")
+    data = load_json(root/"data/offers.json", {"offers": []})
+    offers = data.get("offers", [])
+    summary = {"published": 0, "deleted_expired": 0, "telegram_missing": not bool(token), "errors": 0}
+    now = now_rome()
+    for offer in offers:
+        expired = offer.get("expires_at") and datetime.fromisoformat(offer["expires_at"]) <= now
+        if expired and offer.get("status") == "published":
+            offer["status"] = "expired"
+            if token and offer.get("telegram_message_id"):
+                try:
+                    telegram_call(token, "deleteMessage",
+                                  {"chat_id": CHANNEL, "message_id": offer["telegram_message_id"]})
+                    summary["deleted_expired"] += 1
+                except Exception:
+                    summary["errors"] += 1
+            offer["telegram_status"] = "deleted" if offer.get("telegram_message_id") else "expired"
+            continue
+        if offer.get("status") != "published" or offer.get("telegram_status") == "published":
+            continue
+        if not token:
+            offer["telegram_status"] = "pending_no_token"; continue
+        try:
+            offer["telegram_message_id"] = publish_telegram(token, offer, root/offer["image"])
+            offer["telegram_status"] = "published"; offer["telegram_published_at"] = iso(now)
+            summary["published"] += 1
+        except Exception as exc:  # mai loggare il token
+            offer["telegram_status"] = "error"
+            offer["telegram_error"] = re.sub(r"bot[0-9]+:[A-Za-z0-9_-]+", "bot***", str(exc))[:300]
+            summary["errors"] += 1
+    save_json(root/"data/offers.json", {"updated_at": iso(now), "offers": offers})
+    state = load_json(root/"data/state.json", {"paused": False, "seen": []})
+    state["last_publish_at"] = iso(now); state["last_publish_summary"] = summary
+    save_json(root/"data/state.json", state)
+    return summary
+
+def write_summary(title, summary):
+    text = f"## {title}\n\n" + "\n".join(f"- {k}: {v}" for k, v in summary.items()) + "\n"
+    print(text)
+    path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if path:
+        with open(path, "a", encoding="utf-8") as fh: fh.write(text)
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out and "telegram_missing" in summary:
+        with open(out, "a", encoding="utf-8") as fh:
+            fh.write(f"telegram_missing={'true' if summary['telegram_missing'] else 'false'}\n")
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--phase", choices=["prepare", "publish", "all"], default="all")
+    args = ap.parse_args()
+    if args.phase in ("prepare", "all"):
+        write_summary("OrizzontiSconti — import Pallok", phase_prepare())
+    if args.phase in ("publish", "all"):
+        write_summary("OrizzontiSconti — pubblicazione Telegram", phase_publish())
+    return 0
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -7,13 +7,13 @@
     "errors": 7,
     "queued": 46
   },
-  "last_run_at": "2026-12-25T11:56:55+01:00",
+  "last_run_at": "2026-12-25T12:03:58+01:00",
   "last_summary": {
-    "new": 1,
-    "skipped": 120,
+    "new": 0,
+    "skipped": 124,
     "paused": false,
-    "skipped_no_image": 6,
-    "hidden_no_image": 54
+    "skipped_no_image": 3,
+    "hidden_no_image": 47
   },
   "paused": false,
   "seen": [

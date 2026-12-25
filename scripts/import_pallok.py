@@ -614,7 +614,16 @@ def phase_publish(root=ROOT, token=None):
             summary["queued"] += 1; continue
         try:
             if offer.get("telegram_dirty") and offer.get("telegram_message_id"):
-                edit_telegram(token, offer, root/offer["image"])
+                try:
+                    edit_telegram(token, offer, root/offer["image"])
+                except Exception as exc:
+                    msg = str(exc)
+                    if "message is not modified" in msg:
+                        pass
+                    elif "message to edit not found" in msg:
+                        offer["telegram_message_id"] = publish_telegram(token, offer, root/offer["image"])
+                    else:
+                        raise
                 offer.pop("telegram_dirty", None)
             else:
                 offer["telegram_message_id"] = publish_telegram(token, offer, root/offer["image"])

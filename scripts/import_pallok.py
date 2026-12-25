@@ -130,8 +130,7 @@ def parse_messages(page_html):
 
 # ---------- estrazione offerte ----------
 BAD_MARKERS = ("prezzo aumentato", "offerta scaduta", "scaduta", "terminata",
-               "non disponibile", "esaurita", "prezzo tornato", "🔞", "durex",
-               "preservativ", "lubrificante", "sex toy")
+               "non disponibile", "esaurita", "prezzo tornato")
 CODE_RE = re.compile(r"(?:codice|code|coupon)\s*(?:sconto\s*)?[:\-]?\s*([A-Z0-9]{5,20})\b")
 PRICE_RE = re.compile(r"(\d{1,3}(?:\.\d{3})*,\d{2}|\d+,\d{2})\s*€")
 

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T00:23:11+01:00",
+  "updated_at": "2026-12-26T00:23:14+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -151,11 +151,10 @@
       "expires_at": "2026-12-30T02:21:40+01:00",
       "image": "images/2026-12-26/B0B485L3KM.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0B485L3KM.jpg",
-      "telegram_published_at": "2026-12-25T12:48:29+01:00",
+      "telegram_published_at": "2026-12-26T00:23:14+01:00",
       "image_source": "amazon_logo",
       "telegram_error": "HTTP Error 400: Bad Request {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message\"}",
-      "logo_small": true,
-      "telegram_dirty": true
+      "logo_small": true
     },
     {
       "id": "20261224-B0C2QMJGF5",
@@ -178,11 +177,10 @@
       "expires_at": "2026-12-26T02:21:40+01:00",
       "image": "images/2026-12-26/B0C2QMJGF5.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0C2QMJGF5.jpg",
-      "telegram_published_at": "2026-12-25T16:33:23+01:00",
+      "telegram_published_at": "2026-12-26T00:23:14+01:00",
       "image_source": "amazon_logo",
       "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
-      "logo_small": true,
-      "telegram_dirty": true
+      "logo_small": true
     },
     {
       "id": "20261224-B0CSFFDBD5",
@@ -205,11 +203,10 @@
       "expires_at": "2026-12-30T02:21:40+01:00",
       "image": "images/2026-12-26/B0CSFFDBD5.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0CSFFDBD5.jpg",
-      "telegram_published_at": "2026-12-25T15:01:56+01:00",
+      "telegram_published_at": "2026-12-26T00:23:14+01:00",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_error": "HTTP Error 400: Bad Request {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message\"}",
-      "telegram_dirty": true
+      "telegram_error": "HTTP Error 400: Bad Request {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message\"}"
     },
     {
       "id": "20261224-B0D9HJL462",
@@ -232,10 +229,9 @@
       "expires_at": "2026-12-30T02:21:40+01:00",
       "image": "images/2026-12-26/B0D9HJL462.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0D9HJL462.jpg",
-      "telegram_published_at": "2026-12-25T12:25:32+01:00",
+      "telegram_published_at": "2026-12-26T00:23:14+01:00",
       "image_source": "amazon_logo",
-      "logo_small": true,
-      "telegram_dirty": true
+      "logo_small": true
     },
     {
       "id": "20261224-B0D6YTFWCY",
@@ -258,11 +254,10 @@
       "expires_at": "2026-12-26T02:21:41+01:00",
       "image": "images/2026-12-26/B0D6YTFWCY.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0D6YTFWCY.jpg",
-      "telegram_published_at": "2026-12-25T16:30:27+01:00",
+      "telegram_published_at": "2026-12-26T00:23:14+01:00",
       "image_source": "amazon_logo",
       "telegram_error": "HTTP Error 400: Bad Request {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: message to edit not found\"}",
-      "logo_small": true,
-      "telegram_dirty": true
+      "logo_small": true
     },
     {
       "id": "20261224-B0GCM493X8",

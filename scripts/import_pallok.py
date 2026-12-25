@@ -492,14 +492,14 @@ def phase_prepare(root=ROOT, page_html=None, now=None, resolver=resolve_link):
             summary["skipped"] += 1; continue
         if added >= MAX_NEW:
             summary["skipped"] += 1; continue  # resta per il prossimo controllo
-        seen.add(key); active_asins.add(cand["asin"]); seen_titles.add(title_key)
         cand["checked_at"] = iso(now_rome()); cand["published_at"] = cand["checked_at"]
         cand["expires_at"] = iso(now_rome() + timedelta(days=5))
         rel = download_amazon_image(cand, root, now)
         if not rel:
             summary["skipped_no_image"] = summary.get("skipped_no_image", 0) + 1
             continue
-        cand["image"] = rel; cand["image_url"] = f"{RAW_BASE}/{rel}"
+        cand["image"] = rel; cand["image_url"] = f"{RAW_BASE}/{rel}"; cand["image_source"] = "amazon_logo"
+        seen.add(key); active_asins.add(cand["asin"]); seen_titles.add(title_key)
         offers.append(cand); added += 1
     fresh = {c["asin"]: c for c in found}
     for offer in offers:

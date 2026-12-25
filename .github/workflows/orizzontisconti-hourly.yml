@@ -42,7 +42,7 @@ jobs:
             echo "Nessun dato nuovo da committare."
           else
             git commit -m "Offerte OrizzontiSconti $(date -u +%F' '%H:%M' UTC')"
-            git push
+            git pull --rebase origin main && git push
           fi
 
       - name: Pubblica su Telegram e rimuovi scadute
@@ -59,7 +59,7 @@ jobs:
             echo "Nessuno stato Telegram da committare."
           else
             git commit -m "Stato Telegram OrizzontiSconti $(date -u +%F' '%H:%M' UTC')"
-            git push
+            git pull --rebase origin main && git push
           fi
 
       - name: Segnala secret mancante

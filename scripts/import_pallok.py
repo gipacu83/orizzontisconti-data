@@ -343,19 +343,12 @@ def download_amazon_image(offer, root, now):
             with urllib.request.urlopen(req, timeout=15) as resp:
                 page = resp.read().decode("utf-8", "replace")
             ids = re.findall(r"m\.media-amazon\.com/images/I/([A-Za-z0-9%+_-]+?)\.", page)
-            for image_id in dict.fromkeys(ids[:5]):
+            for image_id in dict.fromkeys(ids[:1]):  # solo la prima immagine della pagina Amazon
                 urls.append(f"https://m.media-amazon.com/images/I/{image_id}._AC_SL1500_.jpg")
             if urls:
                 break
         except Exception:
             continue
-    # 2) varianti dirette per ASIN
-    urls += [
-        f"https://images-na.ssl-images-amazon.com/images/P/{asin}.01._AC_SL1200_.jpg",
-        f"https://images-na.ssl-images-amazon.com/images/P/{asin}.01.LZZZZZZZ.jpg",
-        f"https://images-na.ssl-images-amazon.com/images/P/{asin}.01._SCLZZZZZZZ_.jpg",
-        f"https://m.media-amazon.com/images/P/{asin}.01._AC_SL1200_.jpg",
-    ]
     # Solo foto prodotto Amazon: mai foto del canale sorgente (logo Pallok).
     from PIL import Image
     import io

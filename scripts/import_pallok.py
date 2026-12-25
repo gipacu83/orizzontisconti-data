@@ -622,7 +622,11 @@ def phase_publish(root=ROOT, token=None):
             summary["published"] += 1
         except Exception as exc:  # mai loggare il token
             offer["telegram_status"] = "error"
-            offer["telegram_error"] = re.sub(r"bot[0-9]+:[A-Za-z0-9_-]+", "bot***", str(exc))[:300]
+            detail = str(exc)
+            if hasattr(exc, "read"):
+                try: detail += " " + exc.read().decode("utf-8", "ignore")
+                except Exception: pass
+            offer["telegram_error"] = re.sub(r"bot[0-9]+:[A-Za-z0-9_-]+", "bot***", detail)[:500]
             summary["errors"] += 1
     save_json(root/"data/offers.json", {"updated_at": iso(now), "offers": offers})
     state = load_json(root/"data/state.json", {"paused": False, "seen": []})

@@ -12,7 +12,7 @@ permissions:
 # Nota: GitHub tiene al massimo una run in attesa per gruppo di concurrency;
 # eventuali altre run in coda vengono cancellate (non quella in esecuzione).
 concurrency:
-  group: orizzontisconti-hourly
+  group: orizzontisconti-hidden
   cancel-in-progress: false
 
 jobs:

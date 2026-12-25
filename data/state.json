@@ -1,11 +1,11 @@
 {
-  "last_publish_at": "2026-12-25T08:41:46+01:00",
+  "last_publish_at": "2026-12-25T09:13:15+01:00",
   "last_publish_summary": {
     "published": 10,
-    "deleted_expired": 12,
+    "deleted_expired": 0,
     "telegram_missing": false,
-    "errors": 0,
-    "queued": 53
+    "errors": 1,
+    "queued": 64
   },
   "last_run_at": "2026-12-25T09:13:13+01:00",
   "last_summary": {

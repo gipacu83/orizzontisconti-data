@@ -421,6 +421,26 @@ def publish_telegram(token, offer, image_path):
     if not res.get("ok"): raise RuntimeError(str(res.get("description", "Telegram error")))
     return res["result"]["message_id"]
 
+def publish_telegram_group(token, group, root):
+    """Un post multi-prodotto: foto del primo, elenco e un pulsante per prodotto."""
+    lines = []
+    for offer in group:
+        price = f"<b>{money(offer['price_new'])}</b>"
+        if offer.get("price_old"): price += f" invece di <s>{money(offer['price_old'])}</s>"
+        if offer.get("discount"): price += f"  (-{offer['discount']}%)"
+        lines.append(f"<b>{html.escape(offer['title'])}</b>\n{price}")
+    lines += ["", '<a href="https://provasitoora.it/sconti/disclaimer/">Disclaimer</a>']
+    keyboard = {"inline_keyboard": [
+        [{"text": f"Vedi su Amazon: {offer['title'][:45]}", "url": offer["amazon_url"]}]
+        for offer in group
+    ]}
+    res = telegram_call(token, "sendPhoto",
+                        {"chat_id": CHANNEL, "caption": "\n\n".join(lines),
+                         "parse_mode": "HTML", "reply_markup": json.dumps(keyboard)},
+                        "photo", root / group[0]["image"])
+    if not res.get("ok"): raise RuntimeError(str(res.get("description", "Telegram error")))
+    return res["result"]["message_id"]
+
 def edit_telegram(token, offer, image_path):
     keyboard = {"inline_keyboard": [[{"text": "Vedi l'offerta su Amazon", "url": offer["amazon_url"]}]]}
     media = {"type": "photo", "media": "attach://photo",
@@ -582,6 +602,22 @@ def phase_publish(root=ROOT, token=None):
             if offer.get("telegram_status") != "published":
                 offer["telegram_status"] = "pending_queue"
             summary["queued"] += 1; continue
+        group = [o for o in offers if o.get("source_message_id") == offer.get("source_message_id")
+                 and o.get("status") == "published" and o.get("telegram_status") != "published"
+                 and not o.get("telegram_message_id")]
+        if len(group) > 1 and not offer.get("telegram_dirty"):
+            try:
+                mid = publish_telegram_group(token, group, root)
+                for o in group:
+                    o["telegram_message_id"] = mid
+                    o["telegram_status"] = "published"; o["telegram_published_at"] = iso(now)
+                summary["published"] += 1
+            except Exception as exc:
+                for o in group:
+                    o["telegram_status"] = "error"
+                    o["telegram_error"] = re.sub(r"bot[0-9]+:[A-Za-z0-9_-]+", "bot***", str(exc))[:300]
+                summary["errors"] += 1
+            continue
         try:
             if offer.get("telegram_dirty") and offer.get("telegram_message_id"):
                 edit_telegram(token, offer, root/offer["image"])

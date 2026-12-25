@@ -349,7 +349,7 @@ def download_amazon_image(offer, root, now):
     dest = root / rel
     urls = []
     # 1) ID immagine dalla pagina prodotto Amazon -> versione SL1500
-    for host in ("www.amazon.it", "www.amazon.de", "www.amazon.fr", "www.amazon.es"):
+    for host in ("www.amazon.it", "www.amazon.de", "www.amazon.fr", "www.amazon.es", "www.amazon.co.uk", "www.amazon.com", "www.amazon.nl", "www.amazon.pl"):
         try:
             req = urllib.request.Request(
                 f"https://{host}/dp/{asin}",
@@ -657,12 +657,33 @@ def write_summary(title, summary):
         with open(out, "a", encoding="utf-8") as fh:
             fh.write(f"telegram_missing={'true' if summary['telegram_missing'] else 'false'}\n")
 
+def phase_hidden(root=ROOT):
+    data = load_json(root/"data/offers.json", {"offers": []}); offers = data.get("offers", [])
+    now = now_rome(); recovered = 0; still = 0
+    for offer in offers:
+        if offer.get("status") != "hidden_no_image": continue
+        rel = None
+        for _ in range(3):
+            rel = download_amazon_image(offer, root, now)
+            if rel: break
+        if rel:
+            offer["status"] = "published"; offer["image"] = rel; offer["image_url"] = f"{RAW_BASE}/{rel}"
+            offer["image_source"] = "amazon_logo"; offer["logo_small"] = True
+            if offer.get("telegram_message_id"): offer["telegram_dirty"] = True
+            recovered += 1
+        else: still += 1
+    save_json(root/"data/offers.json", {"updated_at": iso(now), "offers": offers})
+    return {"hidden_recovered": recovered, "hidden_still": still}
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--phase", choices=["prepare", "publish", "all"], default="all")
+    ap.add_argument("--phase", choices=["prepare", "publish", "all", "hidden"], default="all")
     args = ap.parse_args()
     if args.phase in ("prepare", "all"):
         write_summary("OrizzontiSconti — import Pallok", phase_prepare())
+    if args.phase == "hidden":
+        write_summary("OrizzontiSconti — recupero nascosti", phase_hidden())
+        write_summary("OrizzontiSconti — pubblicazione Telegram", phase_publish())
     if args.phase in ("publish", "all"):
         write_summary("OrizzontiSconti — pubblicazione Telegram", phase_publish())
     return 0

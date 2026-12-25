@@ -138,11 +138,15 @@ BAD_MARKERS = ("prezzo aumentato", "offerta scaduta", "scaduta", "terminata",
 CODE_RE = re.compile(r"(?:codice|code|coupon)\s*(?:sconto\s*)?[:\-]?\s*([A-Z0-9]{5,20})\b")
 PRICE_RE = re.compile(r"(\d{1,3}(?:\.\d{3})*,\d{2}|\d+,\d{2})\s*€")
 
+def strip_emoji(text):
+    text = re.sub(r"[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F\u200D]", "", str(text or ""))
+    return re.sub(r"\s+", " ", text).strip()
+
 def clean_title(raw):
     t = re.sub(r"\*\*|~~", "", raw)
     t = re.sub(r"^[^\wÀ-ÿ]+", "", t).strip(" -–—:👉")
     t = re.sub(r"\s+", " ", t)
-    return t[:140]
+    return strip_emoji(t)[:140]
 
 def guess_category(text):
     t = text.lower()
@@ -377,9 +381,7 @@ def download_amazon_image(offer, root, now):
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_bytes(best[1])
         return rel
-    rel = f"images/{now.date().isoformat()}/{asin}.png"
-    make_card(offer, root / rel)
-    return rel
+    return None  # nessuna card generata: senza foto vera l'offerta non si pubblica
 
 # ---------- Telegram ----------
 def telegram_call(token, method, fields, file_field=None, file_path=None):
@@ -406,8 +408,7 @@ def telegram_caption(offer):
     if offer.get("discount"): price += f"  (-{offer['discount']}%)"
     lines.append(price)
     if offer.get("coupon_page"): lines.append("Coupon da spuntare nella pagina Amazon.")
-    lines += ["", "Prezzo controllato oggi: può cambiare. Verifica prima dell'acquisto.",
-              "<i>In qualità di Affiliato Amazon ricevo un guadagno dagli acquisti idonei.</i>"]
+    pass
     return "\n".join(lines)
 
 def publish_telegram(token, offer, image_path):
@@ -479,8 +480,13 @@ def phase_prepare(root=ROOT, page_html=None, now=None, resolver=resolve_link):
         cand["checked_at"] = iso(now_rome()); cand["published_at"] = cand["checked_at"]
         cand["expires_at"] = iso(now_rome() + timedelta(hours=24))
         rel = download_amazon_image(cand, root, now)
+        if not rel:
+            summary["skipped_no_image"] = summary.get("skipped_no_image", 0) + 1
+            continue
         cand["image"] = rel; cand["image_url"] = f"{RAW_BASE}/{rel}"
         offers.append(cand); added += 1
+    for offer in offers:
+        if offer.get("title"): offer["title"] = strip_emoji(offer["title"])
     fresh = {c["asin"]: c for c in found}
     for offer in offers:
         c = fresh.get(offer.get("asin"))
@@ -495,12 +501,18 @@ def phase_prepare(root=ROOT, page_html=None, now=None, resolver=resolve_link):
         if offer.get("status") == "published":
             try:
                 rel = download_amazon_image(offer, root, now)
+            except Exception:
+                rel = None
+            if rel:
                 if rel != offer.get("image"):
                     offer["image"] = rel; offer["image_url"] = f"{RAW_BASE}/{rel}"
                     if offer.get("telegram_message_id"):
                         offer["telegram_dirty"] = True
-            except Exception:
-                pass
+            elif str(offer.get("image", "")).endswith(".jpg") and (root / offer["image"]).exists():
+                pass  # foto vera già presente nel repo
+            else:
+                offer["status"] = "hidden_no_image"
+                summary["hidden_no_image"] = summary.get("hidden_no_image", 0) + 1
     state["last_run_at"] = iso(now_rome()); state["last_summary"] = summary
     save_json(root/"data/offers.json", {"updated_at": iso(now_rome()), "offers": offers})
     save_json(root/"data/state.json", state)
@@ -523,6 +535,15 @@ def phase_publish(root=ROOT, token=None):
         if v.get("hidden") and offer.get("status") == "published":
             offer["status"] = "hidden_votes"
             if token and offer.get("telegram_message_id"):
+                try:
+                    telegram_call(token, "deleteMessage", {"chat_id": CHANNEL, "message_id": offer["telegram_message_id"]})
+                    summary["deleted_expired"] += 1
+                except Exception:
+                    summary["errors"] += 1
+            offer["telegram_status"] = "deleted"
+    for offer in offers:
+        if offer.get("status") == "hidden_no_image" and offer.get("telegram_message_id") and offer.get("telegram_status") != "deleted":
+            if token:
                 try:
                     telegram_call(token, "deleteMessage", {"chat_id": CHANNEL, "message_id": offer["telegram_message_id"]})
                     summary["deleted_expired"] += 1

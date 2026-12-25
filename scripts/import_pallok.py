@@ -321,39 +321,64 @@ def make_card(offer, dest):
     return dest
 
 def download_amazon_image(offer, root, now):
-    """Scarica la foto prodotto Amazon per ASIN; fallback card generata."""
+    """Foto prodotto ad alta risoluzione: pagina Amazon, varianti ASIN, foto post."""
     asin = offer["asin"]
     rel = f"images/{now.date().isoformat()}/{asin}.jpg"
-    dest = root/rel
-    urls = [
+    dest = root / rel
+    urls = []
+    # 1) ID immagine dalla pagina prodotto Amazon -> versione SL1500
+    for host in ("www.amazon.it", "www.amazon.de", "www.amazon.fr", "www.amazon.es"):
+        try:
+            req = urllib.request.Request(
+                f"https://{host}/dp/{asin}",
+                headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36",
+                         "Accept-Language": "it-IT,it;q=0.9"})
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                page = resp.read().decode("utf-8", "replace")
+            ids = re.findall(r"m\.media-amazon\.com/images/I/([A-Za-z0-9%+_-]+?)\.", page)
+            for image_id in dict.fromkeys(ids[:5]):
+                urls.append(f"https://m.media-amazon.com/images/I/{image_id}._AC_SL1500_.jpg")
+            if urls:
+                break
+        except Exception:
+            continue
+    # 2) varianti dirette per ASIN
+    urls += [
         f"https://images-na.ssl-images-amazon.com/images/P/{asin}.01._AC_SL1200_.jpg",
         f"https://images-na.ssl-images-amazon.com/images/P/{asin}.01.LZZZZZZZ.jpg",
         f"https://images-na.ssl-images-amazon.com/images/P/{asin}.01._SCLZZZZZZZ_.jpg",
-        f"https://images-na.ssl-images-amazon.com/images/P/{asin}.01._AC_UL1500_.jpg",
         f"https://m.media-amazon.com/images/P/{asin}.01._AC_SL1200_.jpg",
-        f"https://m.media-amazon.com/images/P/{asin}.01.LZZZZZZZ.jpg",
     ]
+    # 3) foto del post sorgente
     if offer.get("source_image_url"):
         urls.append(offer["source_image_url"])
+    from PIL import Image
+    import io
+    best = None
     for url in urls:
         try:
             req = urllib.request.Request(url, headers=UA)
             with urllib.request.urlopen(req, timeout=20) as resp:
                 data = resp.read()
-            if len(data) < 2000 or not (data.startswith(b"\xff\xd8") or data.startswith(b"\x89PNG")):
+            if len(data) < 3000 or not (data.startswith(b"\xff\xd8") or data.startswith(b"\x89PNG")):
                 continue
-            from PIL import Image
-            import io
             img = Image.open(io.BytesIO(data)); img.verify()
-            if img.size[0] < 100 or img.size[1] < 100:
+            w, h = img.size
+            if w < 200 or h < 200:
                 continue
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            dest.write_bytes(data)
-            return rel
+            score = min(w, h) * 1000 + len(data) // 1024
+            if best is None or score > best[0]:
+                best = (score, data)
+            if min(w, h) >= 900:
+                break
         except Exception:
             continue
+    if best is not None:
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(best[1])
+        return rel
     rel = f"images/{now.date().isoformat()}/{asin}.png"
-    make_card(offer, root/rel)
+    make_card(offer, root / rel)
     return rel
 
 # ---------- Telegram ----------

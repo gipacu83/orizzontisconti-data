@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:36:13+01:00",
+  "updated_at": "2026-12-25T18:49:42+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -3347,6 +3347,31 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-25T17:50:05+01:00"
+    },
+    {
+      "id": "20261225-B0HMR6XKRK",
+      "asin": "B0HMR6XKRK",
+      "title": "LOLBOX Macchina da boxe musicale Bluetooth con LED",
+      "category": "Casa e cucina",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 37.99,
+      "price_old": 99.99,
+      "discount": 62,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HMR6XKRK?tag=orizzontiscon-21",
+      "source_message_id": "ultimaofferta/60312",
+      "source_image_url": null,
+      "source_published_at": "2026-12-25T18:45:10+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-25T18:46:27+01:00",
+      "published_at": "2026-12-25T18:46:27+01:00",
+      "expires_at": "2026-12-30T18:46:27+01:00",
+      "image": "images/2026-12-25/B0HMR6XKRK.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0HMR6XKRK.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

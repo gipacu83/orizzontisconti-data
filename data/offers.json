@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:48:29+01:00",
+  "updated_at": "2026-12-25T12:53:46+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -998,7 +998,7 @@
       "amazon_url": "https://www.amazon.it/dp/B003AOAEVS?tag=orizzontiscon-21",
       "source_message_id": "pallok/83804",
       "source_published_at": "2026-12-23T13:26:30+01:00",
-      "status": "hidden_no_image",
+      "status": "published",
       "telegram_status": "deleted",
       "telegram_message_id": 37,
       "checked_at": "2026-12-25T02:21:46+01:00",
@@ -1006,8 +1006,9 @@
       "expires_at": "2026-12-30T02:21:46+01:00",
       "image": "images/2026-12-25/B003AOAEVS.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B003AOAEVS.jpg",
-      "image_source": "amazon",
-      "telegram_published_at": "2026-12-25T11:05:37+01:00"
+      "image_source": "amazon_logo",
+      "telegram_published_at": "2026-12-25T11:05:37+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261223-B0D8V48KWK",

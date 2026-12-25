@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:38:05+01:00",
+  "updated_at": "2026-12-25T15:38:08+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -515,7 +515,7 @@
       "telegram_published_at": "2026-12-25T02:46:47+01:00",
       "image_source": "amazon_logo",
       "telegram_dirty": true,
-      "telegram_error": "HTTP Error 400: Bad Request {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: message to edit not found\"}",
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
       "logo_small": true
     },
     {
@@ -3272,15 +3272,16 @@
       "source_image_url": null,
       "source_published_at": "2026-12-25T15:32:51+01:00",
       "status": "published",
-      "telegram_status": "pending",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 182,
       "checked_at": "2026-12-25T15:36:00+01:00",
       "published_at": "2026-12-25T15:36:00+01:00",
       "expires_at": "2026-12-30T15:36:00+01:00",
       "image": "images/2026-12-25/B0FBH27WGW.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0FBH27WGW.jpg",
       "image_source": "amazon_logo",
-      "logo_small": true
+      "logo_small": true,
+      "telegram_published_at": "2026-12-25T15:38:08+01:00"
     }
   ]
 }

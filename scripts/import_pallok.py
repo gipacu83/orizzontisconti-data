@@ -238,7 +238,22 @@ def resolve_link(url, opener=None):
     except Exception:
         return None, {}, url
     asin, keep = extract_asin(final)
-    return asin, keep, final
+    if asin: return asin, keep, final
+    # link.amazon a volte non redirige ai bot: fallback amzlinks
+    mcode = re.search(r"link\.amazon/([A-Za-z0-9]+)", url)
+    if mcode:
+        try:
+            req2 = urllib.request.Request(f"https://amzlinks.in/{mcode.group(1)}", headers=UA)
+            with urllib.request.urlopen(req2, timeout=20) as resp:
+                body = resp.read().decode("utf-8", "replace")
+            href = re.search(r'href="([^"]+)"', body)
+            if href:
+                final2 = html.unescape(href.group(1))
+                asin, keep = extract_asin(final2)
+                if asin: return asin, keep, final2
+        except Exception:
+            pass
+    return None, {}, final
 
 def candidates_from_html(page_html, now, resolver=resolve_link):
     found, skipped = [], []

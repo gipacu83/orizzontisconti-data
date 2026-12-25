@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:38:29+01:00",
+  "updated_at": "2026-12-25T16:39:16+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -2238,14 +2238,15 @@
       "source_image_url": null,
       "source_published_at": "2026-12-24T14:15:46+01:00",
       "status": "published",
-      "telegram_status": "pending_queue",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 200,
       "checked_at": "2026-12-25T08:16:47+01:00",
       "published_at": "2026-12-25T08:16:47+01:00",
       "expires_at": "2026-12-30T08:16:47+01:00",
       "image": "images/2026-12-25/B0GT8GLWZH.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0GT8GLWZH.jpg",
-      "image_source": "amazon_logo"
+      "image_source": "amazon_logo",
+      "telegram_published_at": "2026-12-25T16:39:16+01:00"
     },
     {
       "id": "20261224-B0C9D4WHY1",
@@ -2314,14 +2315,15 @@
       "source_image_url": null,
       "source_published_at": "2026-12-24T18:08:54+01:00",
       "status": "published",
-      "telegram_status": "pending_queue",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 201,
       "checked_at": "2026-12-25T08:16:52+01:00",
       "published_at": "2026-12-25T08:16:52+01:00",
       "expires_at": "2026-12-30T08:16:52+01:00",
       "image": "images/2026-12-25/B0HQH8WFMF.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0HQH8WFMF.jpg",
-      "image_source": "amazon_logo"
+      "image_source": "amazon_logo",
+      "telegram_published_at": "2026-12-25T16:39:16+01:00"
     },
     {
       "id": "20261224-B0F437BB9P",
@@ -2521,14 +2523,15 @@
       "source_image_url": null,
       "source_published_at": "2026-12-23T13:50:12+01:00",
       "status": "published",
-      "telegram_status": "pending_queue",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 202,
       "checked_at": "2026-12-25T08:17:09+01:00",
       "published_at": "2026-12-25T08:17:09+01:00",
       "expires_at": "2026-12-30T08:17:09+01:00",
       "image": "images/2026-12-25/B009K1RRGK.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B009K1RRGK.jpg",
-      "image_source": "amazon_logo"
+      "image_source": "amazon_logo",
+      "telegram_published_at": "2026-12-25T16:39:16+01:00"
     },
     {
       "id": "20261223-B0DLHRSZTY",
@@ -2571,7 +2574,7 @@
       "source_image_url": null,
       "source_published_at": "2026-12-23T14:45:01+01:00",
       "status": "published",
-      "telegram_status": "pending_queue",
+      "telegram_status": "published",
       "telegram_message_id": 38,
       "checked_at": "2026-12-25T08:17:12+01:00",
       "published_at": "2026-12-25T08:17:12+01:00",
@@ -2579,8 +2582,7 @@
       "image": "images/2026-12-25/B0GGTFKV5F.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0GGTFKV5F.jpg",
       "image_source": "amazon_logo",
-      "telegram_published_at": "2026-12-25T11:05:37+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-25T16:39:16+01:00"
     },
     {
       "id": "20261223-B0HH1R23T2",
@@ -2650,14 +2652,15 @@
       "source_image_url": null,
       "source_published_at": "2026-12-23T16:42:57+01:00",
       "status": "published",
-      "telegram_status": "pending_queue",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 203,
       "checked_at": "2026-12-25T08:17:17+01:00",
       "published_at": "2026-12-25T08:17:17+01:00",
       "expires_at": "2026-12-26T08:17:17+01:00",
       "image": "images/2026-12-25/B0FLCNKG41.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0FLCNKG41.jpg",
-      "image_source": "amazon_logo"
+      "image_source": "amazon_logo",
+      "telegram_published_at": "2026-12-25T16:39:16+01:00"
     },
     {
       "id": "20261223-B00E3WTWPU",

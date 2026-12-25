@@ -4,7 +4,7 @@
     {
       "id": "20261224-B0FL7YV2LY",
       "asin": "B0FL7YV2LY",
-      "title": "In offerta a 1170,00€",
+      "title": "HP HyperX OMEN Gaming Laptop 2K 165Hz RTX 5060",
       "category": "Altro",
       "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
       "price_new": 1170.0,
@@ -22,7 +22,8 @@
       "expires_at": "2026-12-26T02:17:51+01:00",
       "image": "images/2026-12-25/B0FL7YV2LY.png",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0FL7YV2LY.png",
-      "telegram_published_at": "2026-12-25T02:17:52+01:00"
+      "telegram_published_at": "2026-12-25T02:17:52+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261224-B00006J4FE",
@@ -50,7 +51,7 @@
     {
       "id": "20261224-B0CF2RT4HZ",
       "asin": "B0CF2RT4HZ",
-      "title": "In offerta a 11,94€",
+      "title": "BotteBuona Vino Merlot 6x750ml",
       "category": "Altro",
       "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
       "price_new": 11.94,
@@ -68,7 +69,8 @@
       "expires_at": "2026-12-26T02:17:51+01:00",
       "image": "images/2026-12-25/B0CF2RT4HZ.png",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0CF2RT4HZ.png",
-      "telegram_published_at": "2026-12-25T02:17:52+01:00"
+      "telegram_published_at": "2026-12-25T02:17:52+01:00",
+      "telegram_dirty": true
     }
   ]
 }

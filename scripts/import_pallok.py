@@ -15,7 +15,8 @@ TAG = os.environ.get("AMAZON_TAG", "orizzontiscon-21")
 CHANNEL = os.environ.get("TELEGRAM_CHANNEL", "@orizzontisconti")
 SOURCE_URL = os.environ.get("SOURCE_URL", "https://t.me/s/pallok")
 RAW_BASE = "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main"
-MAX_NEW = int(os.environ.get("MAX_NEW_PER_RUN", "6"))
+MAX_NEW = int(os.environ.get("MAX_NEW_PER_RUN", "40"))
+MAX_TELEGRAM = int(os.environ.get("MAX_TELEGRAM_PER_RUN", "10"))
 UA = {"User-Agent": "Mozilla/5.0 (compatible; OrizzontiSconti/2.0)"}
 
 # ---------- util ----------
@@ -129,7 +130,8 @@ def parse_messages(page_html):
 
 # ---------- estrazione offerte ----------
 BAD_MARKERS = ("prezzo aumentato", "offerta scaduta", "scaduta", "terminata",
-               "non disponibile", "esaurita", "prezzo tornato")
+               "non disponibile", "esaurita", "prezzo tornato", "🔞", "durex",
+               "preservativ", "lubrificante", "sex toy")
 CODE_RE = re.compile(r"(?:codice|code|coupon)\s*(?:sconto\s*)?[:\-]?\s*([A-Z0-9]{5,20})\b")
 PRICE_RE = re.compile(r"(\d{1,3}(?:\.\d{3})*,\d{2}|\d+,\d{2})\s*€")
 
@@ -174,12 +176,19 @@ def extract_prices(segment):
     return new, old
 
 def segments_for_message(msg):
-    """Divide un post multi-prodotto: ogni link chiude il segmento che lo precede."""
+    """Divide un post multi-prodotto: solo i link Amazon chiudono un segmento.
+
+    Pallok inserisce anche link su emoji/immagini prima del prezzo: quelli non
+    devono separare il titolo del prodotto dal suo prezzo e link affiliato.
+    """
     text = msg["text"]
     out, pos = [], 0
     for m in re.finditer(r"\[\[LINK(\d+)\]\]", text):
-        seg = text[pos:m.start()].strip()
-        out.append((seg, msg["links"][int(m.group(1))]))
+        link = msg["links"][int(m.group(1))]
+        if not is_amazon_link(link):
+            continue
+        seg = re.sub(r"\[\[LINK\d+\]\]", "", text[pos:m.start()]).strip()
+        out.append((seg, link))
         pos = m.end()
     return out
 
@@ -189,7 +198,7 @@ def title_from_segment(segment):
     for cand in bold + lines:
         t = clean_title(cand)
         low = t.lower()
-        if len(t) >= 4 and not any(k in low for k in ("minimo storico","prezzo precedente","invece di","nuovi ribassi","disclaimer","attiva le notifiche")):
+        if len(t) >= 4 and "€" not in t and not any(k in low for k in ("minimo storico","prezzo precedente","invece di","in offerta a","nuovi ribassi","disclaimer","attiva le notifiche")):
             return t
     return ""
 
@@ -308,6 +317,37 @@ def make_card(offer, dest):
     img.save(dest, "PNG", optimize=True)
     return dest
 
+def download_amazon_image(offer, root, now):
+    """Scarica la foto prodotto Amazon per ASIN; fallback card generata."""
+    asin = offer["asin"]
+    rel = f"images/{now.date().isoformat()}/{asin}.jpg"
+    dest = root/rel
+    urls = [
+        f"https://images-na.ssl-images-amazon.com/images/P/{asin}.01.LZZZZZZZ.jpg",
+        f"https://images-na.ssl-images-amazon.com/images/P/{asin}.01._SCLZZZZZZZ_.jpg",
+        f"https://m.media-amazon.com/images/P/{asin}.01.LZZZZZZZ.jpg",
+    ]
+    for url in urls:
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                data = resp.read()
+            if len(data) < 5000 or not data.startswith(b"\xff\xd8"):
+                continue
+            from PIL import Image
+            import io
+            img = Image.open(io.BytesIO(data)); img.verify()
+            if img.size[0] < 200 or img.size[1] < 200:
+                continue
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(data)
+            return rel
+        except Exception:
+            continue
+    rel = f"images/{now.date().isoformat()}/{asin}.png"
+    make_card(offer, root/rel)
+    return rel
+
 # ---------- Telegram ----------
 def telegram_call(token, method, fields, file_field=None, file_path=None):
     url = f"https://api.telegram.org/bot{token}/{method}"
@@ -346,11 +386,42 @@ def publish_telegram(token, offer, image_path):
     if not res.get("ok"): raise RuntimeError(str(res.get("description", "Telegram error")))
     return res["result"]["message_id"]
 
+def edit_telegram(token, offer, image_path):
+    keyboard = {"inline_keyboard": [[{"text": "Vedi l'offerta su Amazon", "url": offer["amazon_url"]}]]}
+    media = {"type": "photo", "media": "attach://photo",
+             "caption": telegram_caption(offer), "parse_mode": "HTML"}
+    res = telegram_call(token, "editMessageMedia",
+                        {"chat_id": CHANNEL, "message_id": offer["telegram_message_id"],
+                         "media": json.dumps(media), "reply_markup": json.dumps(keyboard)},
+                        "photo", image_path)
+    if not res.get("ok"): raise RuntimeError(str(res.get("description", "Telegram error")))
+    return offer["telegram_message_id"]
+
 # ---------- fasi ----------
-def fetch_source():
-    req = urllib.request.Request(SOURCE_URL, headers=UA)
+def fetch_url(url):
+    req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=30) as resp:
         return resp.read().decode("utf-8", "replace")
+
+def fetch_source(now=None):
+    """Legge le pagine preview Pallok indietro fino a coprire 48 ore."""
+    now = now or now_rome()
+    cutoff = now - timedelta(hours=48)
+    pages, url = [], SOURCE_URL
+    for _ in range(12):
+        page = fetch_url(url)
+        pages.append(page)
+        msgs = parse_messages(page)
+        if not msgs:
+            break
+        oldest = min(msgs, key=lambda m: m["datetime"])
+        if oldest["datetime"] < cutoff:
+            break
+        mid = oldest["id"].split("/")[-1]
+        if not mid.isdigit():
+            break
+        url = f"{SOURCE_URL}?before={mid}"
+    return "\n".join(pages)
 
 def phase_prepare(root=ROOT, page_html=None, now=None, resolver=resolve_link):
     state = load_json(root/"data/state.json", {"paused": False, "seen": []})
@@ -361,7 +432,7 @@ def phase_prepare(root=ROOT, page_html=None, now=None, resolver=resolve_link):
         state["last_run_at"] = iso(now_rome()); state["last_summary"] = summary
         save_json(root/"data/state.json", state); return summary
     now = now or now_rome()
-    found, skipped = candidates_from_html(page_html if page_html is not None else fetch_source(), now, resolver)
+    found, skipped = candidates_from_html(page_html if page_html is not None else fetch_source(now), now, resolver)
     seen = set(state.get("seen", []))
     active_asins = {o["asin"] for o in offers if o.get("status") == "published"}
     added = 0
@@ -374,12 +445,21 @@ def phase_prepare(root=ROOT, page_html=None, now=None, resolver=resolve_link):
         seen.add(key); active_asins.add(cand["asin"])
         cand["checked_at"] = iso(now_rome()); cand["published_at"] = cand["checked_at"]
         cand["expires_at"] = iso(now_rome() + timedelta(hours=24))
-        rel = f"images/{now.date().isoformat()}/{cand['asin']}.png"
-        make_card(cand, root/rel)
+        rel = download_amazon_image(cand, root, now)
         cand["image"] = rel; cand["image_url"] = f"{RAW_BASE}/{rel}"
         offers.append(cand); added += 1
     summary["new"] = added; summary["skipped"] += len(skipped)
     state["seen"] = sorted(seen)[-5000:]
+    for offer in offers:
+        if offer.get("status") == "published":
+            try:
+                rel = download_amazon_image(offer, root, now)
+                if rel != offer.get("image"):
+                    offer["image"] = rel; offer["image_url"] = f"{RAW_BASE}/{rel}"
+                    if offer.get("telegram_message_id"):
+                        offer["telegram_dirty"] = True
+            except Exception:
+                pass
     state["last_run_at"] = iso(now_rome()); state["last_summary"] = summary
     save_json(root/"data/offers.json", {"updated_at": iso(now_rome()), "offers": offers})
     save_json(root/"data/state.json", state)
@@ -389,7 +469,7 @@ def phase_publish(root=ROOT, token=None):
     token = token if token is not None else os.environ.get("TELEGRAM_BOT_TOKEN", "")
     data = load_json(root/"data/offers.json", {"offers": []})
     offers = data.get("offers", [])
-    summary = {"published": 0, "deleted_expired": 0, "telegram_missing": not bool(token), "errors": 0}
+    summary = {"published": 0, "deleted_expired": 0, "telegram_missing": not bool(token), "errors": 0, "queued": 0}
     now = now_rome()
     for offer in offers:
         expired = offer.get("expires_at") and datetime.fromisoformat(offer["expires_at"]) <= now
@@ -404,12 +484,22 @@ def phase_publish(root=ROOT, token=None):
                     summary["errors"] += 1
             offer["telegram_status"] = "deleted" if offer.get("telegram_message_id") else "expired"
             continue
-        if offer.get("status") != "published" or offer.get("telegram_status") == "published":
+        if offer.get("status") != "published":
+            continue
+        if offer.get("telegram_status") == "published" and not offer.get("telegram_dirty"):
             continue
         if not token:
             offer["telegram_status"] = "pending_no_token"; continue
+        if summary["published"] >= MAX_TELEGRAM:
+            if offer.get("telegram_status") != "published":
+                offer["telegram_status"] = "pending_queue"
+            summary["queued"] += 1; continue
         try:
-            offer["telegram_message_id"] = publish_telegram(token, offer, root/offer["image"])
+            if offer.get("telegram_dirty") and offer.get("telegram_message_id"):
+                edit_telegram(token, offer, root/offer["image"])
+                offer.pop("telegram_dirty", None)
+            else:
+                offer["telegram_message_id"] = publish_telegram(token, offer, root/offer["image"])
             offer["telegram_status"] = "published"; offer["telegram_published_at"] = iso(now)
             summary["published"] += 1
         except Exception as exc:  # mai loggare il token

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:18:56+01:00",
+  "updated_at": "2026-12-25T16:18:58+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -151,7 +151,7 @@
       "telegram_published_at": "2026-12-25T02:21:51+01:00",
       "image_source": "amazon_logo",
       "telegram_dirty": true,
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_error": "HTTP Error 400: Bad Request {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: message to edit not found\"}",
       "logo_small": true
     },
     {
@@ -515,7 +515,7 @@
       "telegram_published_at": "2026-12-25T02:46:47+01:00",
       "image_source": "amazon_logo",
       "telegram_dirty": true,
-      "telegram_error": "HTTP Error 400: Bad Request {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: message to edit not found\"}",
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
       "logo_small": true
     },
     {

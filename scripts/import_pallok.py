@@ -146,7 +146,7 @@ def clean_title(raw):
     t = re.sub(r"\*\*|~~", "", raw)
     t = re.sub(r"^[^\wÀ-ÿ]+", "", t).strip(" -–—:👉")
     t = re.sub(r"\s+", " ", t)
-    return strip_emoji(t)[:140]
+    return t[:140]
 
 def guess_category(text):
     t = text.lower()
@@ -493,8 +493,6 @@ def phase_prepare(root=ROOT, page_html=None, now=None, resolver=resolve_link):
             continue
         cand["image"] = rel; cand["image_url"] = f"{RAW_BASE}/{rel}"
         offers.append(cand); added += 1
-    for offer in offers:
-        if offer.get("title"): offer["title"] = strip_emoji(offer["title"])
     fresh = {c["asin"]: c for c in found}
     for offer in offers:
         c = fresh.get(offer.get("asin"))

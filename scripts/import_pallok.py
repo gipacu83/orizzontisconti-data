@@ -271,7 +271,7 @@ def candidates_from_html(page_html, now, resolver=resolve_link):
                 "coupon_page": "coupon" in low,
                 "amazon_url": build_amazon_url(asin, keep),
                 "source_message_id": msg["id"],
-                "source_image_url": None if multi_product else msg.get("photo"),
+                "source_image_url": None,
                 "source_published_at": iso(msg["datetime"]),
                 "status": "published", "telegram_status": "pending",
                 "telegram_message_id": None,
@@ -356,9 +356,7 @@ def download_amazon_image(offer, root, now):
         f"https://images-na.ssl-images-amazon.com/images/P/{asin}.01._SCLZZZZZZZ_.jpg",
         f"https://m.media-amazon.com/images/P/{asin}.01._AC_SL1200_.jpg",
     ]
-    # 3) foto del post sorgente
-    if offer.get("source_image_url"):
-        urls.append(offer["source_image_url"])
+    # Solo foto prodotto Amazon: mai foto del canale sorgente (logo Pallok).
     from PIL import Image
     import io
     best = None
@@ -512,6 +510,10 @@ def phase_prepare(root=ROOT, page_html=None, now=None, resolver=resolve_link):
             except Exception:
                 rel = None
             if rel:
+                if offer.get("image_source") != "amazon":
+                    offer["image_source"] = "amazon"
+                    if offer.get("telegram_message_id"):
+                        offer["telegram_dirty"] = True
                 if rel != offer.get("image"):
                     offer["image"] = rel; offer["image_url"] = f"{RAW_BASE}/{rel}"
                     if offer.get("telegram_message_id"):

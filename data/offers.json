@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:16:08+01:00",
+  "updated_at": "2026-12-25T13:16:10+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -1204,7 +1204,7 @@
       "source_image_url": null,
       "source_published_at": "2026-12-24T08:24:32+01:00",
       "status": "published",
-      "telegram_status": "error",
+      "telegram_status": "published",
       "telegram_message_id": 45,
       "checked_at": "2026-12-25T02:46:04+01:00",
       "published_at": "2026-12-25T02:46:04+01:00",
@@ -1212,9 +1212,8 @@
       "image": "images/2026-12-25/B0DJ2PMVFZ.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0DJ2PMVFZ.jpg",
       "image_source": "amazon_logo",
-      "telegram_published_at": "2026-12-25T12:18:37+01:00",
+      "telegram_published_at": "2026-12-25T13:16:10+01:00",
       "logo_small": true,
-      "telegram_dirty": true,
       "telegram_error": "HTTP Error 400: Bad Request {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message\"}"
     },
     {
@@ -1544,15 +1543,16 @@
       "source_image_url": null,
       "source_published_at": "2026-12-23T15:28:35+01:00",
       "status": "published",
-      "telegram_status": "pending_queue",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 58,
       "checked_at": "2026-12-25T02:46:08+01:00",
       "published_at": "2026-12-25T02:46:08+01:00",
       "expires_at": "2026-12-30T02:46:08+01:00",
       "image": "images/2026-12-25/B0GQVH5YZT.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0GQVH5YZT.jpg",
       "image_source": "amazon_logo",
-      "logo_small": true
+      "logo_small": true,
+      "telegram_published_at": "2026-12-25T13:16:10+01:00"
     },
     {
       "id": "20261223-B008IFXQFU",
@@ -1569,15 +1569,16 @@
       "source_image_url": null,
       "source_published_at": "2026-12-23T16:05:49+01:00",
       "status": "published",
-      "telegram_status": "pending_queue",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 59,
       "checked_at": "2026-12-25T02:46:08+01:00",
       "published_at": "2026-12-25T02:46:08+01:00",
       "expires_at": "2026-12-30T02:46:08+01:00",
       "image": "images/2026-12-25/B008IFXQFU.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B008IFXQFU.jpg",
       "image_source": "amazon_logo",
-      "logo_small": true
+      "logo_small": true,
+      "telegram_published_at": "2026-12-25T13:16:10+01:00"
     },
     {
       "id": "20261223-B0HP13MS1Q",
@@ -1594,15 +1595,16 @@
       "source_image_url": null,
       "source_published_at": "2026-12-23T16:05:49+01:00",
       "status": "published",
-      "telegram_status": "pending_queue",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 60,
       "checked_at": "2026-12-25T02:46:08+01:00",
       "published_at": "2026-12-25T02:46:08+01:00",
       "expires_at": "2026-12-30T02:46:08+01:00",
       "image": "images/2026-12-25/B0HP13MS1Q.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0HP13MS1Q.jpg",
       "image_source": "amazon_logo",
-      "logo_small": true
+      "logo_small": true,
+      "telegram_published_at": "2026-12-25T13:16:10+01:00"
     },
     {
       "id": "20261223-B0BXH28CND",
@@ -1619,15 +1621,16 @@
       "source_image_url": null,
       "source_published_at": "2026-12-23T16:05:49+01:00",
       "status": "published",
-      "telegram_status": "pending_queue",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 61,
       "checked_at": "2026-12-25T02:46:09+01:00",
       "published_at": "2026-12-25T02:46:09+01:00",
       "expires_at": "2026-12-30T02:46:09+01:00",
       "image": "images/2026-12-25/B0BXH28CND.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0BXH28CND.jpg",
       "image_source": "amazon_logo",
-      "logo_small": true
+      "logo_small": true,
+      "telegram_published_at": "2026-12-25T13:16:10+01:00"
     },
     {
       "id": "20261223-B0FDWFQ4S8",

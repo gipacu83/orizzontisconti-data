@@ -125,7 +125,11 @@ def parse_messages(page_html):
             dt = datetime.fromisoformat(times[0].attrs["datetime"].replace("Z", "+00:00"))
         except ValueError:
             continue
-        msgs.append({"id": post_id, "datetime": dt, "text": text, "links": links})
+        photo = None
+        for n in node.find_all(lambda x: has_class(x, "tgme_widget_message_photo_wrap")):
+            m = re.search(r"background-image:url\('([^']+)'\)", n.attrs.get("style") or "")
+            if m: photo = html.unescape(m.group(1)); break
+        msgs.append({"id": post_id, "datetime": dt, "text": text, "links": links, "photo": photo})
     return msgs
 
 # ---------- estrazione offerte ----------
@@ -260,7 +264,7 @@ def candidates_from_html(page_html, now, resolver=resolve_link):
                 "price_new": new, "price_old": old, "discount": discount,
                 "coupon_page": "coupon" in low,
                 "amazon_url": build_amazon_url(asin, keep),
-                "source_message_id": msg["id"],
+                "source_message_id": msg["id"], "source_image_url": msg.get("photo"),
                 "source_published_at": iso(msg["datetime"]),
                 "status": "published", "telegram_status": "pending",
                 "telegram_message_id": None,
@@ -322,21 +326,26 @@ def download_amazon_image(offer, root, now):
     rel = f"images/{now.date().isoformat()}/{asin}.jpg"
     dest = root/rel
     urls = [
+        f"https://images-na.ssl-images-amazon.com/images/P/{asin}.01._AC_SL1200_.jpg",
         f"https://images-na.ssl-images-amazon.com/images/P/{asin}.01.LZZZZZZZ.jpg",
         f"https://images-na.ssl-images-amazon.com/images/P/{asin}.01._SCLZZZZZZZ_.jpg",
+        f"https://images-na.ssl-images-amazon.com/images/P/{asin}.01._AC_UL1500_.jpg",
+        f"https://m.media-amazon.com/images/P/{asin}.01._AC_SL1200_.jpg",
         f"https://m.media-amazon.com/images/P/{asin}.01.LZZZZZZZ.jpg",
     ]
+    if offer.get("source_image_url"):
+        urls.append(offer["source_image_url"])
     for url in urls:
         try:
             req = urllib.request.Request(url, headers=UA)
             with urllib.request.urlopen(req, timeout=20) as resp:
                 data = resp.read()
-            if len(data) < 5000 or not data.startswith(b"\xff\xd8"):
+            if len(data) < 2000 or not (data.startswith(b"\xff\xd8") or data.startswith(b"\x89PNG")):
                 continue
             from PIL import Image
             import io
             img = Image.open(io.BytesIO(data)); img.verify()
-            if img.size[0] < 200 or img.size[1] < 200:
+            if img.size[0] < 100 or img.size[1] < 100:
                 continue
             dest.parent.mkdir(parents=True, exist_ok=True)
             dest.write_bytes(data)
@@ -447,6 +456,14 @@ def phase_prepare(root=ROOT, page_html=None, now=None, resolver=resolve_link):
         rel = download_amazon_image(cand, root, now)
         cand["image"] = rel; cand["image_url"] = f"{RAW_BASE}/{rel}"
         offers.append(cand); added += 1
+    fresh = {c["asin"]: c for c in found}
+    for offer in offers:
+        c = fresh.get(offer.get("asin"))
+        if c:
+            if c.get("source_image_url"): offer["source_image_url"] = c["source_image_url"]
+            if offer.get("title", "").lower().startswith(("in offerta", "altri ribassi", "ribassi", "2 pezzi")) and c.get("title"):
+                offer["title"] = c["title"]
+                if offer.get("telegram_message_id"): offer["telegram_dirty"] = True
     summary["new"] = added; summary["skipped"] += len(skipped)
     state["seen"] = sorted(seen)[-5000:]
     for offer in offers:

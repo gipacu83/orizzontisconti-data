@@ -544,8 +544,12 @@ def phase_prepare(root=ROOT, page_html=None, now=None, resolver=resolve_link):
                     offer["image"] = rel; offer["image_url"] = f"{RAW_BASE}/{rel}"
                     if offer.get("telegram_message_id"):
                         offer["telegram_dirty"] = True
+            elif offer.get("image_source") == "amazon_logo" and str(offer.get("image", "")).endswith(".jpg") and (root / offer["image"]).exists():
+                pass  # già prima foto Amazon con logo OrizzontiSconti
             elif str(offer.get("image", "")).endswith(".jpg") and (root / offer["image"]).exists():
-                pass  # foto vera già presente nel repo
+                # immagine vecchia non verificata (possibile logo Pallok): nascondi finché Amazon non la sostituisce
+                offer["status"] = "hidden_no_image"
+                summary["hidden_no_image"] = summary.get("hidden_no_image", 0) + 1
             else:
                 offer["status"] = "hidden_no_image"
                 summary["hidden_no_image"] = summary.get("hidden_no_image", 0) + 1

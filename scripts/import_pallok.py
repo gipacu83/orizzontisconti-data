@@ -16,7 +16,7 @@ CHANNEL = os.environ.get("TELEGRAM_CHANNEL", "@orizzontisconti")
 SOURCE_URLS = [u.strip() for u in os.environ.get("SOURCE_URLS", "https://t.me/s/pallok,https://t.me/s/ultimaofferta").split(",") if u.strip()]
 RAW_BASE = "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main"
 MAX_NEW = int(os.environ.get("MAX_NEW_PER_RUN", "40"))
-MAX_TELEGRAM = int(os.environ.get("MAX_TELEGRAM_PER_RUN", "10"))
+MAX_TELEGRAM = int(os.environ.get("MAX_TELEGRAM_PER_RUN", "2"))
 UA = {"User-Agent": "Mozilla/5.0 (compatible; OrizzontiSconti/2.0)"}
 
 # ---------- util ----------

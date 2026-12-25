@@ -1,0 +1,105 @@
+name: OrizzontiSconti recupero nascosti
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Serializza le run: quella in corso non viene mai cancellata.
+# Nota: GitHub tiene al massimo una run in attesa per gruppo di concurrency;
+# eventuali altre run in coda vengono cancellate (non quella in esecuzione).
+concurrency:
+  group: orizzontisconti-hourly
+  cancel-in-progress: false
+
+jobs:
+  recover-hidden:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          # Le run in coda partirebbero dallo SHA del dispatch, cioe' da una
+          # main vecchia rispetto a dati/immagini gia' pubblicati dal run
+          # precedente: prendi la punta attuale di main all'avvio del job.
+          ref: main
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installa Pillow
+        run: pip install --quiet "Pillow>=10,<12"
+
+      - name: Configura git
+        run: |
+          git config user.name "OrizzontiSconti Bot"
+          git config user.email "actions@github.com"
+
+      - name: Recupera nascosti e pubblica su Telegram
+        id: hidden
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python scripts/import_pallok.py --phase hidden
+
+      - name: Commit dati, immagini e stato
+        if: always()
+        run: |
+          git add data images
+          if git diff --cached --quiet; then
+            echo "Nessun dato nuovo da committare."
+          else
+            git commit -m "Recupero nascosti OrizzontiSconti $(date -u +%F' '%H:%M' UTC')"
+            # Push con retry. Se il rebase su origin/main va in conflitto su
+            # data/offers.json, data/state.json o images/*, tieni la versione di questo run
+            # e continua il rebase. Direzione verificata: in "git pull --rebase
+            # origin main" il commit locale viene riapplicato sopra origin/main,
+            # quindi --theirs e' il commit del run e --ours sarebbe origin/main.
+            push_con_retry() {
+              for attempt in 1 2 3 4 5; do
+                if git pull --rebase origin main; then
+                  git push && return 0
+                else
+                  while [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; do
+                    conflitti="$(git diff --name-only --diff-filter=U)"
+                    if [ -n "$conflitti" ]; then
+                      for file in $conflitti; do
+                        case "$file" in
+                          data/offers.json|data/state.json|images/*)
+                            if git checkout --theirs -- "$file" 2>/dev/null; then
+                              git add -- "$file"
+                            else
+                              # Il commit del run eliminava il file: --theirs non
+                              # ha una versione da tenere, quindi rimuovilo.
+                              git rm -f --ignore-unmatch -- "$file" >/dev/null
+                            fi
+                            ;;
+                          *)
+                            echo "::error::Conflitto rebase non gestito su $file"
+                            break 2
+                            ;;
+                        esac
+                      done
+                    fi
+                    if GIT_EDITOR=true git rebase --continue; then
+                      break
+                    fi
+                  done
+                  if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
+                    git rebase --abort || true
+                    echo "::error::Rebase non completato, riprovo da capo."
+                  else
+                    git push && return 0
+                  fi
+                fi
+                echo "Push non riuscito (tentativo $attempt/5), riprovo tra 10s..."
+                sleep 10
+              done
+              return 1
+            }
+            push_con_retry
+          fi

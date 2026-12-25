@@ -286,7 +286,7 @@ def candidates_from_html(page_html, now, resolver=resolve_link):
                 "coupon_page": "coupon" in low,
                 "amazon_url": build_amazon_url(asin, keep),
                 "source_message_id": msg["id"],
-                "source_image_url": (msg.get("photo") if msg["id"].startswith("ultimaofferta/") and not multi_product else None),
+                "source_image_url": None,
                 "source_published_at": iso(msg["datetime"]),
                 "status": "published", "telegram_status": "pending",
                 "telegram_message_id": None,
@@ -348,8 +348,6 @@ def download_amazon_image(offer, root, now):
     rel = f"images/{now.date().isoformat()}/{asin}.jpg"
     dest = root / rel
     urls = []
-    if str(offer.get("source_message_id","")).startswith("ultimaofferta/") and offer.get("source_image_url"):
-        urls.append(offer["source_image_url"])  # immagine UltimaOfferta senza loro logo, poi logo OrizzontiSconti
     # 1) ID immagine dalla pagina prodotto Amazon -> versione SL1500
     for host in ("www.amazon.it", "www.amazon.de", "www.amazon.fr", "www.amazon.es"):
         try:
@@ -362,7 +360,7 @@ def download_amazon_image(offer, root, now):
             hires = re.findall(r'"hiRes":"(https://m\.media-amazon\.com/images/I/[^"]+\.jpg)"', page)
             if hires:
                 urls.append(hires[0])  # prima immagine prodotto della pagina Amazon
-            if len(urls) > (1 if offer.get("source_image_url") else 0):
+            if urls:
                 break
         except Exception:
             continue
@@ -527,6 +525,9 @@ def phase_prepare(root=ROOT, page_html=None, now=None, resolver=resolve_link):
     summary["new"] = added; summary["skipped"] += len(skipped)
     state["seen"] = sorted(seen)[-5000:]
     for offer in offers:
+        if str(offer.get("source_message_id","")).startswith("ultimaofferta/") and offer.get("source_image_url"):
+            offer["source_image_url"] = None; offer["image_source"] = None
+            if offer.get("telegram_message_id"): offer["telegram_dirty"] = True
         if offer.get("status") in ("published", "hidden_no_image"):
             try:
                 rel = download_amazon_image(offer, root, now)

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:41:29+01:00",
+  "updated_at": "2026-12-25T12:48:26+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -1375,7 +1375,8 @@
       "expires_at": "2026-12-30T02:46:05+01:00",
       "image": "images/2026-12-25/B0CX4Z1FN4.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0CX4Z1FN4.jpg",
-      "image_source": "amazon_logo"
+      "image_source": "amazon_logo",
+      "logo_small": true
     },
     {
       "id": "20261224-B0CYNBHJKL",
@@ -1999,7 +2000,8 @@
       "expires_at": "2026-12-26T02:46:22+01:00",
       "image": "images/2026-12-25/B0HCVJFDM2.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0HCVJFDM2.jpg",
-      "image_source": "amazon_logo"
+      "image_source": "amazon_logo",
+      "logo_small": true
     },
     {
       "id": "20261223-B0D8VXH73F",
@@ -2073,7 +2075,8 @@
       "expires_at": "2026-12-30T02:46:23+01:00",
       "image": "images/2026-12-25/B0094FR3LG.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0094FR3LG.jpg",
-      "image_source": "amazon_logo"
+      "image_source": "amazon_logo",
+      "logo_small": true
     },
     {
       "id": "20261223-B098FBQ8W9",
@@ -2195,7 +2198,8 @@
       "expires_at": "2026-12-30T08:16:44+01:00",
       "image": "images/2026-12-25/B0FKG6TDRR.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0FKG6TDRR.jpg",
-      "image_source": "amazon_logo"
+      "image_source": "amazon_logo",
+      "logo_small": true
     },
     {
       "id": "20261224-B0GT8GLWZH",
@@ -2317,7 +2321,8 @@
       "expires_at": "2026-12-26T08:16:53+01:00",
       "image": "images/2026-12-25/B0F437BB9P.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0F437BB9P.jpg",
-      "image_source": "amazon_logo"
+      "image_source": "amazon_logo",
+      "logo_small": true
     },
     {
       "id": "20261223-B0CWJ6DX65",
@@ -3115,6 +3120,31 @@
       "expires_at": "2026-12-30T12:29:27+01:00",
       "image": "images/2026-12-25/B0GDLNJ7MR.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0GDLNJ7MR.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261225-B0H2FJ8GQR",
+      "asin": "B0H2FJ8GQR",
+      "title": "Haier K85 Google TV LED 43'' 4K",
+      "category": "Tecnologia",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 217.54,
+      "price_old": 229.0,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H2FJ8GQR?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83840",
+      "source_image_url": null,
+      "source_published_at": "2026-12-25T10:07:49+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-25T12:46:44+01:00",
+      "published_at": "2026-12-25T12:46:44+01:00",
+      "expires_at": "2026-12-30T12:46:44+01:00",
+      "image": "images/2026-12-25/B0H2FJ8GQR.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0H2FJ8GQR.jpg",
       "image_source": "amazon_logo",
       "logo_small": true
     }

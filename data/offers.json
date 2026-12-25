@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:38:08+01:00",
+  "updated_at": "2026-12-25T15:41:03+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -515,7 +515,7 @@
       "telegram_published_at": "2026-12-25T02:46:47+01:00",
       "image_source": "amazon_logo",
       "telegram_dirty": true,
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_error": "HTTP Error 400: Bad Request {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: message to edit not found\"}",
       "logo_small": true
     },
     {
@@ -3272,16 +3272,40 @@
       "source_image_url": null,
       "source_published_at": "2026-12-25T15:32:51+01:00",
       "status": "published",
-      "telegram_status": "published",
-      "telegram_message_id": 182,
+      "telegram_status": "pending",
+      "telegram_message_id": null,
       "checked_at": "2026-12-25T15:36:00+01:00",
       "published_at": "2026-12-25T15:36:00+01:00",
       "expires_at": "2026-12-30T15:36:00+01:00",
       "image": "images/2026-12-25/B0FBH27WGW.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0FBH27WGW.jpg",
       "image_source": "amazon_logo",
-      "logo_small": true,
-      "telegram_published_at": "2026-12-25T15:38:08+01:00"
+      "logo_small": true
+    },
+    {
+      "id": "20261225-B0FBH34TNZ",
+      "asin": "B0FBH34TNZ",
+      "title": "Samsung Galaxy Watch8 44mm",
+      "category": "Tecnologia",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 208.04,
+      "price_old": 219.0,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FBH34TNZ?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83844",
+      "source_image_url": null,
+      "source_published_at": "2026-12-25T15:32:51+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-25T15:39:21+01:00",
+      "published_at": "2026-12-25T15:39:21+01:00",
+      "expires_at": "2026-12-30T15:39:21+01:00",
+      "image": "images/2026-12-25/B0FBH34TNZ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0FBH34TNZ.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

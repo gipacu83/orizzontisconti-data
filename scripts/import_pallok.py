@@ -612,22 +612,6 @@ def phase_publish(root=ROOT, token=None):
             if offer.get("telegram_status") != "published":
                 offer["telegram_status"] = "pending_queue"
             summary["queued"] += 1; continue
-        group = [o for o in offers if o.get("source_message_id") == offer.get("source_message_id")
-                 and o.get("status") == "published" and o.get("telegram_status") != "published"
-                 and not o.get("telegram_message_id")]
-        if len(group) > 1 and not offer.get("telegram_dirty"):
-            try:
-                mid = publish_telegram_group(token, group, root)
-                for o in group:
-                    o["telegram_message_id"] = mid
-                    o["telegram_status"] = "published"; o["telegram_published_at"] = iso(now)
-                summary["published"] += 1
-            except Exception as exc:
-                for o in group:
-                    o["telegram_status"] = "error"
-                    o["telegram_error"] = re.sub(r"bot[0-9]+:[A-Za-z0-9_-]+", "bot***", str(exc))[:300]
-                summary["errors"] += 1
-            continue
         try:
             if offer.get("telegram_dirty") and offer.get("telegram_message_id"):
                 edit_telegram(token, offer, root/offer["image"])

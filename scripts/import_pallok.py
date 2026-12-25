@@ -476,15 +476,17 @@ def phase_prepare(root=ROOT, page_html=None, now=None, resolver=resolve_link):
     now = now or now_rome()
     found, skipped = candidates_from_html(page_html if page_html is not None else fetch_source(now), now, resolver)
     seen = set(state.get("seen", []))
-    active_asins = {o["asin"] for o in offers if o.get("status") == "published"}
+    active_asins = {o["asin"] for o in offers}  # mai duplicati, nemmeno scaduti/nascosti
+    seen_titles = {re.sub(r"[^a-z0-9]", "", (o.get("title") or "").lower()) + "|" + str(o.get("price_new")) for o in offers}
     added = 0
     for cand in found:
         key = f"{cand['source_message_id']}|{cand['asin']}"
-        if key in seen or cand["asin"] in active_asins:
+        title_key = re.sub(r"[^a-z0-9]", "", (cand.get("title") or "").lower()) + "|" + str(cand.get("price_new"))
+        if key in seen or cand["asin"] in active_asins or title_key in seen_titles:
             summary["skipped"] += 1; continue
         if added >= MAX_NEW:
             summary["skipped"] += 1; continue  # resta per il prossimo controllo
-        seen.add(key); active_asins.add(cand["asin"])
+        seen.add(key); active_asins.add(cand["asin"]); seen_titles.add(title_key)
         cand["checked_at"] = iso(now_rome()); cand["published_at"] = cand["checked_at"]
         cand["expires_at"] = iso(now_rome() + timedelta(hours=24))
         rel = download_amazon_image(cand, root, now)

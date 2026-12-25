@@ -544,7 +544,7 @@ def phase_publish(root=ROOT, token=None):
             offer["status"] = "hidden_votes"
             if token and offer.get("telegram_message_id"):
                 try:
-                    telegram_call(token, "deleteMessage", {"chat_id": CHANNEL, "message_id": offer["telegram_message_id"]})
+                    pass  # Telegram: post lasciati sempre
                     summary["deleted_expired"] += 1
                 except Exception:
                     summary["errors"] += 1
@@ -553,7 +553,7 @@ def phase_publish(root=ROOT, token=None):
         if offer.get("status") == "hidden_no_image" and offer.get("telegram_message_id") and offer.get("telegram_status") != "deleted":
             if token:
                 try:
-                    telegram_call(token, "deleteMessage", {"chat_id": CHANNEL, "message_id": offer["telegram_message_id"]})
+                    pass  # Telegram: post lasciati sempre
                     summary["deleted_expired"] += 1
                 except Exception:
                     summary["errors"] += 1
@@ -564,8 +564,7 @@ def phase_publish(root=ROOT, token=None):
             offer["status"] = "expired"
             if token and offer.get("telegram_message_id"):
                 try:
-                    telegram_call(token, "deleteMessage",
-                                  {"chat_id": CHANNEL, "message_id": offer["telegram_message_id"]})
+                    pass  # Telegram: post lasciati sempre
                     summary["deleted_expired"] += 1
                 except Exception:
                     summary["errors"] += 1

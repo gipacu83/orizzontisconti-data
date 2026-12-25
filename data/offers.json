@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:48:26+01:00",
+  "updated_at": "2026-12-25T12:48:29+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -164,16 +164,15 @@
       "source_message_id": "pallok/83818",
       "source_published_at": "2026-12-24T08:24:32+01:00",
       "status": "published",
-      "telegram_status": "error",
+      "telegram_status": "published",
       "telegram_message_id": 8,
       "checked_at": "2026-12-25T02:21:40+01:00",
       "published_at": "2026-12-25T02:21:40+01:00",
       "expires_at": "2026-12-30T02:21:40+01:00",
       "image": "images/2026-12-25/B0B485L3KM.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0B485L3KM.jpg",
-      "telegram_published_at": "2026-12-25T09:13:15+01:00",
+      "telegram_published_at": "2026-12-25T12:48:29+01:00",
       "image_source": "amazon_logo",
-      "telegram_dirty": true,
       "telegram_error": "HTTP Error 400: Bad Request {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message\"}",
       "logo_small": true
     },
@@ -819,7 +818,7 @@
       "source_message_id": "pallok/83797",
       "source_published_at": "2026-12-23T09:44:30+01:00",
       "status": "published",
-      "telegram_status": "error",
+      "telegram_status": "published",
       "telegram_message_id": 33,
       "checked_at": "2026-12-25T02:21:45+01:00",
       "published_at": "2026-12-25T02:21:45+01:00",
@@ -827,11 +826,10 @@
       "image": "images/2026-12-25/B08X5CK7DK.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B08X5CK7DK.jpg",
       "source_image_url": "https://cdn4.telesco.pe/file/l0HjHmhO4IarK40c-eTgwlL8tHXUPOwYn7Yu3Bm2ibmRElKhaOsqcjz-ZgfFLEWb0kGsbhrVmYUL-4uL_YzqY4XHhHIhj9cixgmC45zvK-DXE5xqQ51XbsNwhnQ7Qv74u8bq1IBZD5wjqcWxiIX8k6HX0oq_-n3Y04YQDJPolaf12Ssw2ktAWlcdoiU3NZrGTAVfm9rwJX1W-uBETU7L8L44EIPYYSkY-y1GUzHrtm7Hbc4eXGJ7Fe4UcvrKDehgXjs3TY15KY04nnPJDCCTugACdvx1Caz9KPP1Nj7TnuDqK0SGfhqHitbp73KILOEvgAwM2407sLT6L2LczjXj4A.jpg",
-      "telegram_published_at": "2026-12-25T12:10:15+01:00",
+      "telegram_published_at": "2026-12-25T12:48:29+01:00",
       "image_source": "amazon_logo",
       "telegram_error": "HTTP Error 400: Bad Request {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message\"}",
-      "logo_small": true,
-      "telegram_dirty": true
+      "logo_small": true
     },
     {
       "id": "20261223-B01LWSCK7Z",
@@ -959,9 +957,8 @@
       "image": "images/2026-12-25/B08BR64J1J.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B08BR64J1J.jpg",
       "image_source": "amazon_logo",
-      "telegram_published_at": "2026-12-25T12:13:01+01:00",
-      "logo_small": true,
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-25T12:48:29+01:00",
+      "logo_small": true
     },
     {
       "id": "20261223-B09WCMMRY4",
@@ -985,9 +982,8 @@
       "image": "images/2026-12-25/B09WCMMRY4.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B09WCMMRY4.jpg",
       "image_source": "amazon_logo",
-      "telegram_published_at": "2026-12-25T12:04:00+01:00",
-      "logo_small": true,
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-25T12:48:29+01:00",
+      "logo_small": true
     },
     {
       "id": "20261223-B003AOAEVS",
@@ -1035,9 +1031,8 @@
       "image": "images/2026-12-25/B0D8V48KWK.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0D8V48KWK.jpg",
       "image_source": "amazon_logo",
-      "telegram_published_at": "2026-12-25T12:10:15+01:00",
-      "logo_small": true,
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-25T12:48:29+01:00",
+      "logo_small": true
     },
     {
       "id": "20261223-B07814LVQK",
@@ -3138,7 +3133,7 @@
       "source_image_url": null,
       "source_published_at": "2026-12-25T10:07:49+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-25T12:46:44+01:00",
       "published_at": "2026-12-25T12:46:44+01:00",

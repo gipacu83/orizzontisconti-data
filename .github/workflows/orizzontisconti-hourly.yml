@@ -21,6 +21,11 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          # Le run in coda partirebbero dallo SHA del dispatch, cioe' da una
+          # main vecchia rispetto a dati/immagini gia' pubblicati dal run
+          # precedente: prendi la punta attuale di main all'avvio del job.
+          ref: main
 
       - name: Python
         uses: actions/setup-python@v5
@@ -46,7 +51,7 @@ jobs:
           else
             git commit -m "Offerte OrizzontiSconti $(date -u +%F' '%H:%M' UTC')"
             # Push con retry. Se il rebase su origin/main va in conflitto su
-            # data/offers.json o data/state.json, tieni la versione di questo run
+            # data/offers.json, data/state.json o images/*, tieni la versione di questo run
             # e continua il rebase. Direzione verificata: in "git pull --rebase
             # origin main" il commit locale viene riapplicato sopra origin/main,
             # quindi --theirs e' il commit del run e --ours sarebbe origin/main.
@@ -60,8 +65,14 @@ jobs:
                     if [ -n "$conflitti" ]; then
                       for file in $conflitti; do
                         case "$file" in
-                          data/offers.json|data/state.json)
-                            git checkout --theirs -- "$file" && git add "$file" || break 2
+                          data/offers.json|data/state.json|images/*)
+                            if git checkout --theirs -- "$file" 2>/dev/null; then
+                    git add -- "$file"
+                  else
+                    # Il commit del run eliminava il file: --theirs non
+                    # ha una versione da tenere, quindi rimuovilo.
+                    git rm -f --ignore-unmatch -- "$file" >/dev/null
+                  fi
                             ;;
                           *)
                             echo "::error::Conflitto rebase non gestito su $file"
@@ -119,8 +130,14 @@ jobs:
                     if [ -n "$conflitti" ]; then
                       for file in $conflitti; do
                         case "$file" in
-                          data/offers.json|data/state.json)
-                            git checkout --theirs -- "$file" && git add "$file" || break 2
+                          data/offers.json|data/state.json|images/*)
+                            if git checkout --theirs -- "$file" 2>/dev/null; then
+                    git add -- "$file"
+                  else
+                    # Il commit del run eliminava il file: --theirs non
+                    # ha una versione da tenere, quindi rimuovilo.
+                    git rm -f --ignore-unmatch -- "$file" >/dev/null
+                  fi
                             ;;
                           *)
                             echo "::error::Conflitto rebase non gestito su $file"

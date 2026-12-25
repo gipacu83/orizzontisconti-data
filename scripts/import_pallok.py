@@ -236,7 +236,7 @@ def resolve_link(url, opener=None):
         with (opener or urllib.request.urlopen)(req, timeout=20) as resp:
             final = resp.geturl()
     except Exception:
-        return None, {}, url
+        final = url
     asin, keep = extract_asin(final)
     if asin: return asin, keep, final
     # link.amazon a volte non redirige ai bot: fallback amzlinks

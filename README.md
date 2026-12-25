@@ -9,7 +9,7 @@ Repository pubblico di dati, immagini e automazione per
 Il workflow **OrizzontiSconti ogni ora** (`.github/workflows/orizzontisconti-hourly.yml`,
 schedule al minuto :07 UTC + avvio manuale):
 
-1. controlla il canale pubblico `@pallok`, solo post pubblicati **oggi** (Europe/Rome);
+1. controlla il canale pubblico `@pallok`, solo post pubblicati nelle **ultime 48 ore** (Europe/Rome);
 2. scarta offerte scadute/prezzo aumentato, duplicati, link non Amazon e codici riservati;
 3. risolve l'ASIN e converte il link con tag `orizzontiscon-21`;
 4. genera una card immagine brandizzata OrizzontiSconti (1200×630, nessuna immagine copiata);

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""OrizzontiSconti: importa @pallok (solo oggi, Europe/Rome), genera card,
+"""OrizzontiSconti: importa @pallok (ultime 48 ore, Europe/Rome), genera card,
 salva dati/immagini nel repo e pubblica su Telegram. Nessun segreto nei file:
 il token arriva solo dalla variabile d'ambiente TELEGRAM_BOT_TOKEN."""
 import argparse, hashlib, html, json, os, re, sys, textwrap, unicodedata
@@ -224,11 +224,11 @@ def resolve_link(url, opener=None):
     asin, keep = extract_asin(final)
     return asin, keep, final
 
-def candidates_from_html(page_html, today, resolver=resolve_link):
+def candidates_from_html(page_html, now, resolver=resolve_link):
     found, skipped = [], []
     for msg in parse_messages(page_html):
-        if msg["datetime"].astimezone(ROME).date() != today:
-            skipped.append((msg["id"], "non di oggi")); continue
+        if msg["datetime"] < now - timedelta(hours=48) or msg["datetime"] > now + timedelta(minutes=5):
+            skipped.append((msg["id"], "oltre 48 ore")); continue
         for segment, link in segments_for_message(msg):
             low = segment.lower()
             if not is_amazon_link(link):
@@ -248,7 +248,7 @@ def candidates_from_html(page_html, today, resolver=resolve_link):
             found.append({
                 "id": f"{msg['datetime'].astimezone(ROME):%Y%m%d}-{asin}",
                 "asin": asin, "title": title, "category": guess_category(segment),
-                "description": "Offerta segnalata oggi e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+                "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
                 "price_new": new, "price_old": old, "discount": discount,
                 "coupon_page": "coupon" in low,
                 "amazon_url": build_amazon_url(asin, keep),
@@ -352,7 +352,7 @@ def fetch_source():
     with urllib.request.urlopen(req, timeout=30) as resp:
         return resp.read().decode("utf-8", "replace")
 
-def phase_prepare(root=ROOT, page_html=None, today=None, resolver=resolve_link):
+def phase_prepare(root=ROOT, page_html=None, now=None, resolver=resolve_link):
     state = load_json(root/"data/state.json", {"paused": False, "seen": []})
     data = load_json(root/"data/offers.json", {"offers": []})
     offers = data.get("offers", [])
@@ -360,8 +360,8 @@ def phase_prepare(root=ROOT, page_html=None, today=None, resolver=resolve_link):
     if state.get("paused"):
         state["last_run_at"] = iso(now_rome()); state["last_summary"] = summary
         save_json(root/"data/state.json", state); return summary
-    today = today or now_rome().date()
-    found, skipped = candidates_from_html(page_html if page_html is not None else fetch_source(), today, resolver)
+    now = now or now_rome()
+    found, skipped = candidates_from_html(page_html if page_html is not None else fetch_source(), now, resolver)
     seen = set(state.get("seen", []))
     active_asins = {o["asin"] for o in offers if o.get("status") == "published"}
     added = 0
@@ -374,7 +374,7 @@ def phase_prepare(root=ROOT, page_html=None, today=None, resolver=resolve_link):
         seen.add(key); active_asins.add(cand["asin"])
         cand["checked_at"] = iso(now_rome()); cand["published_at"] = cand["checked_at"]
         cand["expires_at"] = iso(now_rome() + timedelta(hours=24))
-        rel = f"images/{today.isoformat()}/{cand['asin']}.png"
+        rel = f"images/{now.date().isoformat()}/{cand['asin']}.png"
         make_card(cand, root/rel)
         cand["image"] = rel; cand["image_url"] = f"{RAW_BASE}/{rel}"
         offers.append(cand); added += 1

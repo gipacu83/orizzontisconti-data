@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:50:35+01:00",
+  "updated_at": "2026-12-26T19:06:04+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4263,7 +4263,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66917",
-      "source_image_url": "https://cdn4.telesco.pe/file/PpBR1XRg6kTRV_AaofWstE56QuGyBcx8FxxKhHZqUN8G_4Vw2PIXv3ZBSrseNmYkEPHZpToCCGx3IcXLhDEzUNN6gTZGrdPZPNjro8Xooo_Y5Tck-iLUJ2M090ELLFiz1998I0Zn1bQYwgjLDdDG4Ku4uckXIP9kxFpLnX2DlqEG0Pg4FaZqjHEJAaxgevwsGoapWAPzy3pJcdj0YdNCfkfVJostyRfK6hT570isseYEQDV5G8L0SSKdZ6nhJr-eVRO8EIIjXknElhrR_E1Z99-YzbGce9HBPYR84OCEVx3Hgm0XpsC_bbeFHrXJWZL5dMKRZxMouXuWJ_IYFIX6Kw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/r7QfTxBnmuX6uyoTZnlaXpaSpwDnBwMSaYXibpBfb9QPMT_zEq7WuIyqCaOsxlu68OK9hXdvPEgNmznUh8sxx1WrBbqi8Qg29Farp7TWcv7Y9UsS8xUeSq9FzpYxFJrQeKFJ7f04vgRlxlW_n21YvOibPiFnOAemRoZ2xLHnPGvpXc1WhjZ76dd0lNnHSiKGU8o0S3zbYeG2afgawGuJkVv8QV6R6IkC2PiT-LtPAfKtDLmAdNWBxssNii6_PhL_F33juvhs1sKaZNLbndItu2PvRb5o_xGXfCxu5LAIqInfzO-5E5oE_CrjDeBNM5n3AR36xhAbcaQQCtxJa5HbTQ.jpg",
       "source_published_at": "2026-12-25T19:01:35+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -7102,6 +7102,74 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-26T18:50:35+01:00"
+    },
+    {
+      "id": "20261226-66961",
+      "asin": "B0HP9X92V3",
+      "title": "AcclaFit Smartwatch Uomo Donna con Chiamate Bluetooth, Orologio Fitness Rotondo da 1,38\" con 147+ Modalità Sportive, Cardiofrequenzimetro, S",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 AcclaFit Smartwatch Uomo Donna con Chiamate Bluetooth, Orologio Fitness Rotondo da 1,38\" con 147+ Modalità Sportive, Cardiofrequenzimetro, Sonno, IP68 Impermeabile, Compatibile con Android iOS\n💰 A soli 39,99€ invece di 149,99€ (-73%)\n🔎",
+      "price_new": 39.99,
+      "price_old": 149.99,
+      "discount": 73,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HP9X92V3?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0HP9X92V3",
+          "title": "AcclaFit Smartwatch Uomo Donna con Chiamate Bluetooth, Orologio Fitness Rotondo da 1,38\" con 147+ Modalità Sportive, Cardiofrequenzimetro, S",
+          "price_new": 39.99,
+          "price_old": 149.99,
+          "discount": 73,
+          "amazon_url": "https://www.amazon.it/dp/B0HP9X92V3?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66961",
+      "source_image_url": "https://cdn4.telesco.pe/file/c3UREW_n_Qz2vejYI_ug1vyMp1zBi7jQ4L2_LefYDoLXgE3C8-H-VO9wBEGo4Fx71Vki8kvgK42H_xj-DS8aYv0uVW3k0Arlw5oMQsABrK5OkDCSzChKOfznAiREdQGpDFmFJSR4Jop8oq9wN8EQKiOUH2akq1MZ_9orSx8meXjj1fu8EY6yHXxYayD-CvpAL5EsxkcjZlyP2nTP0Jrc61VpaEYxMG-jYHk5r3-mFXFtEpER_JM9tlE6xyzECnOV034ecNgRcXN22is6--bD6gNKeikvaLWOUjRO_eAxy0Z-UYpFHOI70xRn18dfw8nS7vZ1yYEHcuQFRrYjzauc0Q.jpg",
+      "source_published_at": "2026-12-26T18:45:47+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T19:02:22+01:00",
+      "published_at": "2026-12-26T19:02:22+01:00",
+      "expires_at": "2026-12-31T19:02:22+01:00",
+      "image": "images/2026-12-26/B0HP9X92V3.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0HP9X92V3.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261226-66962",
+      "asin": "B0CCJF3ZX4",
+      "title": "JETech Cover in Silicone per iPhone 15, Nero",
+      "category": "Tecnologia",
+      "description": "👀 JETech Cover in Silicone per iPhone 15, Nero\n💰 A soli 11,72€ invece di 12,99€ (-10%)\n🔎  \n⭐ 16730 Recensioni: 4.5 / 5.0\n🚚 Venduto da JE EU Store e spedito da Amazon",
+      "price_new": 11.72,
+      "price_old": 12.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CCJF3ZX4?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0CCJF3ZX4",
+          "title": "JETech Cover in Silicone per iPhone 15, Nero",
+          "price_new": 11.72,
+          "price_old": 12.99,
+          "discount": 10,
+          "amazon_url": "https://www.amazon.it/dp/B0CCJF3ZX4?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66962",
+      "source_image_url": "https://cdn4.telesco.pe/file/KT3JwN62JjNMjj_MITBPjcxkBc-U1gAqLXX_MGSdT3FCjsToNcNezupWfA4pg7A3mmq3DXeywtT4B3BDgOyeDjVfogcSs4b71DMspxD9Vml1euGRqL-C3VaLjgF-E0m3-AngwZBNxhURcBccVI9q_JF8C4ueGi6ZI0vL5zBhtgrdFFAx_dITBVGmMY2LXSWyb5J1gUvSxHb6S2GjdUE2keaT7Wx-6oYbtanHarCuh8VTDY8pX44cWeS8j4l60_uytsAdYjFm4m6v2mYrUMekMOXfsES7z2K6ioHmdSSr-4hlk9TAjLJZvBUlFpYepb0T0VQquukiiyY0Vpo-BrQ95w.jpg",
+      "source_published_at": "2026-12-26T19:01:10+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T19:02:22+01:00",
+      "published_at": "2026-12-26T19:02:22+01:00",
+      "expires_at": "2026-12-31T19:02:22+01:00",
+      "image": "images/2026-12-26/B0CCJF3ZX4.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0CCJF3ZX4.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

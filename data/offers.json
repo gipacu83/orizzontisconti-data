@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:51:06+01:00",
+  "updated_at": "2026-12-26T13:06:39+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4718,7 +4718,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66895",
-      "source_image_url": "https://cdn4.telesco.pe/file/S9bFm7DObT9CrlYLuxbWOi0pRsC6fgIbQKXedF1trTUSx9r4LdDx9VE_SRXHJfRlfe3GdWO8BXWm7wLGvSJWHMF4v6cihfcItGLZjUC5Qhh59B1We7cxZ53TZtK7wYgGmSvn_WIZA3jxI-Yd2bphKGXtDXvO1uwwEY-jDn7HuADuUrEIjnL-1EVk9MlFRK0innPYOinBZr3L9CR8oFfaAsz_-s5qk3p0-UsdytoiqSv42kW7kCbfqlD3UTdV-n0PZ2j7AC-OAzZtumOOzKS-d4YjQxM3HcS5we3VJyS3RXp89XPJV9iLMpvX9xkZVxFuu57TZECM0ENbgZJrYB2l5w.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Mrp3KtenEmN6j8kr6eiFeGD_ETjzQTqbtsh1phes6h41zEl_BwFcAijVwSxszcNXoqbkf5ZTBiRyuHhLZyfLrDmEY6_D8_Zi-8VOfYZnsyGtHbhgDvIbo7sIDLqgaMzgwWdpWO7RR2HN1inerOvCSZsbWnOLAoZCm6PrRH57YU72XN2JHxay2UER0KW6z9Jt2c8y-aDkqCNK2p4En74eRsRrniophQKdZ_WTeN_Fkihbn9_-6eXhGxDY1S8BLsyhM7OsL_l0qeyVRIiznk9NxgQXkW3soYA1CfzvaPtN-tCb8zE5mhMZ41qC-YqFAbV8hufKYYO0rDtCRiPs4Z_ZAg.jpg",
       "source_published_at": "2026-12-25T13:07:34+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6167,6 +6167,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0BS9SK1JS.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T12:51:06+01:00"
+    },
+    {
+      "id": "20261226-B0BJTKYLCB",
+      "asin": "B0BJTKYLCB",
+      "title": "Resident Evil 4 PlayStation 5",
+      "category": "Tecnologia",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 19.99,
+      "price_old": 26.03,
+      "discount": 23,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BJTKYLCB?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83855",
+      "source_image_url": null,
+      "source_published_at": "2026-12-26T12:47:29+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T13:02:31+01:00",
+      "published_at": "2026-12-26T13:02:31+01:00",
+      "expires_at": "2026-12-31T13:02:31+01:00",
+      "image": "images/2026-12-26/B0BJTKYLCB.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0BJTKYLCB.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261226-66938",
+      "asin": "B08LV4R9XL",
+      "title": "Misxi [2 Pezzi] Trasparente Cover Con Vetro Temperato per Apple Watch SE3/SE2/SE/Serie 6/Serie 5/Serie 4 40mm, Custodia Rigida Protezione To",
+      "category": "Casa e cucina",
+      "description": "👀 Misxi [2 Pezzi] Trasparente Cover Con Vetro Temperato per Apple Watch SE3/SE2/SE/Serie 6/Serie 5/Serie 4 40mm, Custodia Rigida Protezione Totale Ultra Sottile HD Clear Pellicola Protettiva Per iWatch\n💰 A soli 9,92€ invece di 10,99€ (-10%)\n🔎  \n⭐ 40094 Recensioni: 4.4 / 5.0\n🚚 Venduto da Misxi IT Store e spedito da Amazon",
+      "price_new": 9.92,
+      "price_old": 10.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B08LV4R9XL?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B08LV4R9XL",
+          "title": "Misxi [2 Pezzi] Trasparente Cover Con Vetro Temperato per Apple Watch SE3/SE2/SE/Serie 6/Serie 5/Serie 4 40mm, Custodia Rigida Protezione To",
+          "price_new": 9.92,
+          "price_old": 10.99,
+          "discount": 10,
+          "amazon_url": "https://www.amazon.it/dp/B08LV4R9XL?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66938",
+      "source_image_url": "https://cdn4.telesco.pe/file/ZvgB78D3ekSj1PbyvrsjWKiKeAZzJa1t3QTYycQufiFRHnkB27GS39KiF3UZ-MVQjFqed7yR__DrD0hKffCbVin-I1G0xz0GQewz4WCD3ILPnx51-a5RQaC-NEc9XuwunVoZS9RbngE6u8x0sXn2Rbl3n5FA1vgh8HFrjmCA74xVs9QWqOUW8Smo0n0MrFgeMoRgb1-PQFcxMcqr7KbRJT5K_ByohwvmqLodh2Jny-bNv6VA5u8Ia08a3E0y2ECmBqRIHJReXDuJNQiXMkEbH0TejOj46-2-30nV0xikfl5sN8KABCNYW4JFPkEvrXVDixHbDnInCRsALzBihjPEuw.jpg",
+      "source_published_at": "2026-12-26T12:51:48+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T13:02:37+01:00",
+      "published_at": "2026-12-26T13:02:37+01:00",
+      "expires_at": "2026-12-31T13:02:37+01:00",
+      "image": "images/2026-12-26/B08LV4R9XL.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B08LV4R9XL.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

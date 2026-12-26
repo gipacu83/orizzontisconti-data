@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T08:34:03+01:00",
+  "updated_at": "2026-12-26T08:49:12+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -3843,7 +3843,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66879",
-      "source_image_url": "https://cdn4.telesco.pe/file/FXUbslDUcImXWK5BdNp941dDhBVty75zaloYWiD5TYf8bS3evynm7mGb20uJ8ZwtB0arPpVdQrvJ0nXPZfgjOx2ZQBFJ0Ujp7pWVYCf53HbWGJikqr5tpTbbpO_JEVA7FXCOcaXpSkZvI5NNrjI1rULGx9qtH8MUZfFF7CdhjOmnor1XkyYS1yigxybi_ILg-VxeMPQjDXp8cID__jctC5vZAvHfWnpV9xYPbHQiZ33HBUvuq032r0_OkbPCNuLxnbKGlDNdqYHUbrnlnifqm-oxXRiVLgf12PxwYrx9KqBAzOS59jNwJXN9mM7cC52SUc2lXXD3Tp0gFfcbazvURg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/EaW3nUXSat9Y2mZnsHFKUKDs9YFaJ0pLKEIncskbPVMA08wiYJLKM9AQYgTJP1dJNCzgq1TzIONypBRg5l3D1AqE4a2iLv9Y7y_D4smVoWu1_iVv03YdT2arO8vdZbMXta0MTxlz14vFBlgt1g4345NYiVPVXBbySuzRNchCafWNLXGEIathd7ttwUii7sajXlU_YhXac1FhJXcMwB_T8tNLmpZQfJR50ZE6n5seH30VWotTm6CC9OIg5qs2ocpkGE3VMR0eEI_TsAmpQ8SsdpFm1TLhBDiOkJtxUvkgXvQwtl35R2yzqSL1xO2YziXicYyPYedJ9KXgARU975r2aA.jpg",
       "source_published_at": "2026-12-25T09:01:10+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -5356,6 +5356,31 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-26T08:34:03+01:00"
+    },
+    {
+      "id": "20261226-B0DPW9RRP8",
+      "asin": "B0DPW9RRP8",
+      "title": "Inslogic Pre-dried PLA Pro 4x1KG",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 7.75,
+      "price_old": 51.29,
+      "discount": 85,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DPW9RRP8?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83850",
+      "source_image_url": null,
+      "source_published_at": "2026-12-26T08:31:51+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T08:46:42+01:00",
+      "published_at": "2026-12-26T08:46:42+01:00",
+      "expires_at": "2026-12-31T08:46:42+01:00",
+      "image": "images/2026-12-26/B0DPW9RRP8.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0DPW9RRP8.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

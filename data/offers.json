@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:37:01+01:00",
+  "updated_at": "2026-12-26T17:50:02+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4193,7 +4193,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66913",
-      "source_image_url": "https://cdn4.telesco.pe/file/G_3j8KRJaeHgCW7PJZlnOUDYpLqrvXHjdu5xkSmFnzyAsqBvNTgQ9mtMujiqYMZ3QFW777adjjP8bFc631gdDzUNurDrtJuNlyp463o4XS6F8nqkB5uOIvBTaU0YUeApKizuXqNh4RN4LXgPXBQVXeUmZSsl7lZQjicK7siSiZruZ4TFcR_mVrDFWgBf2zp5NuQafDjF0RyznMPJ1LLnc9vhgbhtxOOLC6Mc4xqZb3wlRsqIt507kIO146QyA6vYyxdpaC6AexuPwiLIVugmeaUoN7XQyj_YjAuBjkn3eugjjkQRwHhZIOgAG_KO2DsfBb0z3SMdHnRwjBOa3q4d4A.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/UwamRsaeKsSEZN2TtFvwGjij7kymBGtVHQJwcdcTnzdui7WJIG-6j40CQLL7oaQXQP-nFGXulr6pccHcKF7LW2NDt-YS7mFLrTIBmQsrStuxsc_CXEOWwtu4a-cQ1NNb65LGlcQVWvI_q0hspMQ85INbxWlGOWght5rlG18UfiPYe_vuVcX_zd4Al-NH_XovBVPcAMy3O3tUtTXJQ3T_RmYx64oJy5Bz3Kz2hjvEs35tQsRwSLV6me8Q1DsOfQkImLAhHnUidRkkpm2o16CmcgmBqb8eSNzW9EyELIDlM4Ke5q_YAifHwck4t5ZQxK7rkC8K-rlKfFBg9qPYQGUlXA.jpg",
       "source_published_at": "2026-12-25T18:00:00+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6936,6 +6936,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0D9LKJX4Z.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T17:37:01+01:00"
+    },
+    {
+      "id": "20261226-66957",
+      "asin": "B0GVDPCV2S",
+      "title": "Spunta la casella Coupon nella pagina!",
+      "category": "Casa e cucina",
+      "description": "👀 Morpilot Batteria per Dyson V10 SV12, 8000mAh Batteria di Ricambio Compatibile con Dyson Cyclone V10 Animal, Absolute, Motorhead, Fluffy, Total Clean, Aspirapolvere\n💰 A soli 51,99€ invece di 54,99€ (-5%)\n🎟️ Spunta la casella Coupon nella pagina!\n🔎  \n⭐ 20254 Recensioni: 4.4 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 51.99,
+      "price_old": 54.99,
+      "discount": 5,
+      "coupon_page": true,
+      "amazon_url": "https://www.amazon.it/dp/B0GVDPCV2S?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GVDPCV2S",
+          "title": "Spunta la casella Coupon nella pagina!",
+          "price_new": 51.99,
+          "price_old": 54.99,
+          "discount": 5,
+          "amazon_url": "https://www.amazon.it/dp/B0GVDPCV2S?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66957",
+      "source_image_url": "https://cdn4.telesco.pe/file/hR0syFHnrPik3IfddqYHM9xu7KpEHLiIpLs2q00DHfnQSEPlCN3QvUm5VjU1lK87n2DoeZaFLGjhyoGgEs7sJgjgiB5E71Z8Q1O7dRWxjrS94dZ8VfswMUfxS_MBFIPru_TKwygYqurHrOscI5d_DlhG-3OOxS5gsWzNTS8q6gbU9CqIfrayJQsWDCeOjDYBDyUGc7gT1Ui2miqlXntgy8c2pLgxHL2tFcHMsNUGfNtItAFTgjh-Q-jSl4Fe4U21oIDAxkJunqX3JJlOAmHNDDihYTSbJAfqCXp0LpwFyMyvk6yl6M2A8BAQ6-2u46-ITqYXu4Yt21EWBok3S5YFRg.jpg",
+      "source_published_at": "2026-12-26T17:44:13+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T17:46:40+01:00",
+      "published_at": "2026-12-26T17:46:40+01:00",
+      "expires_at": "2026-12-31T17:46:40+01:00",
+      "image": "images/2026-12-26/B0GVDPCV2S.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0GVDPCV2S.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

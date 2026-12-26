@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:06:14+01:00",
+  "updated_at": "2026-12-26T10:12:54+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -3633,7 +3633,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66884",
-      "source_image_url": "https://cdn4.telesco.pe/file/r0ODvxmnGFM5HBiDGtZSmyAokyTbjkGIofgTZQQoS4kB2UZF7b0AEh1recj2kKH2MZADsHNiizSWIaxMvo8Z-uoQE7032Icm1F8poQOdEKoqN8_yRXlDbWHCvZt5zQQRLGXdtVEhMazu2DdHQPDGSYabTkCa6EK3u4w_E2w9-H5RFv3dWWckcUtMbHEen8cNWaNANqH3nPCHAzZX_1EI2pW7HEOpIlYpE5a-65X2Xy_MOYtf7-OW7w8kEREbDmMutBF87Ccf9mWvd2Srj4XFnpGK0UyN9f9nDcJYC78YK-j9_hClAuxi4WkDTPVsQ708FQUmXYqcDsTZDQckhPnckw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/S2REdMHM0qCobJqRrTB-_2CCtzDG-9n1Rmn2HcPoo69stXglbF_bkiStz5nK3S9CrchsXAuZimeK11yxJxgwan0G7IWrn3nshU-OUwl9jzzHWl9-L-GY2b7tv2cdsG5SeSvZBpyrxpM-ogtPgXAdcE4qg-pxsrUIJsnv1NYjTrYuY-UFJl-cwo-lWoay05x8Hq0TJ9xBoBergxXbgrp17DEg3twC-HbURiz43sWZUBN8OSIwzWCW-I2o8kWKuwGLn3k2fQbit5FDa5d3zriPSCkwGwUQVlu0yr6l8FVNxB62OI86qVWKJ5VMG30H815ykqXT-279wdl3wlA9ssxY7w.jpg",
       "source_published_at": "2026-12-25T10:18:12+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -5652,6 +5652,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0GYMXTG8D.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T10:06:14+01:00"
+    },
+    {
+      "id": "20261226-66927",
+      "asin": "B0GVQMQY3W",
+      "title": "Acer Scheda di memoria Micro SDXC MSC100 da 64 GB, UHS-I U3/V30, fino a 100 MB/s in lettura, 30 MB/s in scrittura, per NS Gaming/GoPro/Dash ",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 Acer Scheda di memoria Micro SDXC MSC100 da 64 GB, UHS-I U3/V30, fino a 100 MB/s in lettura, 30 MB/s in scrittura, per NS Gaming/GoPro/Dash Cam/Action Camera\n💰 A soli 14,24€ invece di 19,99€ (-29%)\n🔎",
+      "price_new": 14.24,
+      "price_old": 19.99,
+      "discount": 29,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GVQMQY3W?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GVQMQY3W",
+          "title": "Acer Scheda di memoria Micro SDXC MSC100 da 64 GB, UHS-I U3/V30, fino a 100 MB/s in lettura, 30 MB/s in scrittura, per NS Gaming/GoPro/Dash ",
+          "price_new": 14.24,
+          "price_old": 19.99,
+          "discount": 29,
+          "amazon_url": "https://www.amazon.it/dp/B0GVQMQY3W?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66927",
+      "source_image_url": "https://cdn4.telesco.pe/file/CvEIv9UgYpgOMB5SsDUlcSdbD1jfCoM8uQnrhGOVMV5YdKjqu9xVUA4eUjdFDzdWsfR1nnlN0Ae9oP89uvxz87nF661vQfFEJDaWhIjqcd0qnRyRbba_KKUMEUogQYS2Xu5_a6lG78ccmne-t46CE94yv7afJRAaJelWhFcRJwYBN_vwnJBge00FO23tSfZ-DCL3JxM6iuq0Ua2T9tuPJyf8vLv3AYMP4tlAaXGeCm1TCaq2YZLiChmnfC3budfxHkLQn1A4uy78sIhkeZn75g-gKnmGkAKN1zY6tiXuJ1eepRVOctKVi2kgMomGgjD4JDaNMYhZ5yuuQVhmBm9vFA.jpg",
+      "source_published_at": "2026-12-26T10:02:33+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T10:08:50+01:00",
+      "published_at": "2026-12-26T10:08:50+01:00",
+      "expires_at": "2026-12-31T10:08:50+01:00",
+      "image": "images/2026-12-26/B0GVQMQY3W.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0GVQMQY3W.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

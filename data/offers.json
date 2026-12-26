@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T02:04:41+01:00",
+  "updated_at": "2026-12-26T02:04:44+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -1054,9 +1054,8 @@
       "image": "images/2026-12-26/B0DKJP6JZ9.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0DKJP6JZ9.jpg",
       "image_source": "amazon_logo",
-      "telegram_published_at": "2026-12-25T12:53:48+01:00",
-      "logo_small": true,
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-26T02:04:44+01:00",
+      "logo_small": true
     },
     {
       "id": "20261223-B0GD2H94SF",
@@ -1080,10 +1079,9 @@
       "image": "images/2026-12-26/B0GD2H94SF.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0GD2H94SF.jpg",
       "image_source": "amazon_logo",
-      "telegram_published_at": "2026-12-25T12:53:48+01:00",
+      "telegram_published_at": "2026-12-26T02:04:44+01:00",
       "telegram_error": "<urlopen error [Errno 101] Network is unreachable>",
-      "logo_small": true,
-      "telegram_dirty": true
+      "logo_small": true
     },
     {
       "id": "20261224-B0BT551L6J",
@@ -1108,9 +1106,8 @@
       "image": "images/2026-12-26/B0BT551L6J.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0BT551L6J.jpg",
       "image_source": "amazon_logo",
-      "telegram_published_at": "2026-12-25T12:53:48+01:00",
-      "logo_small": true,
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-26T02:04:44+01:00",
+      "logo_small": true
     },
     {
       "id": "20261224-B0DHXG3VFP",
@@ -1135,9 +1132,8 @@
       "image": "images/2026-12-26/B0DHXG3VFP.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0DHXG3VFP.jpg",
       "image_source": "amazon_logo",
-      "telegram_published_at": "2026-12-25T12:58:54+01:00",
-      "logo_small": true,
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-26T02:04:44+01:00",
+      "logo_small": true
     },
     {
       "id": "20261224-B0GGBQMR8W",
@@ -1162,9 +1158,8 @@
       "image": "images/2026-12-26/B0GGBQMR8W.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0GGBQMR8W.jpg",
       "image_source": "amazon_logo",
-      "telegram_published_at": "2026-12-25T12:58:54+01:00",
-      "logo_small": true,
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-26T02:04:44+01:00",
+      "logo_small": true
     },
     {
       "id": "20261224-B0DJ2PMVFZ",

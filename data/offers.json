@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:36:50+01:00",
+  "updated_at": "2026-12-26T11:50:32+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4578,7 +4578,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66890",
-      "source_image_url": "https://cdn4.telesco.pe/file/jAbNkfuccJoz8UTmdpnfvTwRoWPHKEuYCjpzzcIhMRX4An-i5hFLmq1YmrzcXJ8p40tlJ3sBUjvPHhe-MVfAezV1YXoduUbQVF5paf7P1i-S4giBNudTWbwkLGbOxWXgRlquT-0GgMb_GVDP2CbGMPzW5OmRgc66H4BdUr2xBLGD_9CiE-xPqjyaI0AQ3pHW4Hc4A5EqFywBPeQ5I-Ckhr_2ZZ5LnsI-5YEyVw7Q_kauHRz5aj7AObeBKmECjkUPxdkG19fZdWLekKjn3qyQDIo1IvzNaKaPRzQW_WjNN5ybGGxQdDeEGIitD7f-p8vG4KbJTV4f-biobpHLKh4g1g.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/tvj3_tbjE21tvF2XmarGVczWQ5MoNF8dxQbv4yY0YHEDvAoUAt4ROXCeNAzd8tQngkm4Scu0gPRSNO_mK-bS1SN-Xx2uDjAmk38_x7b5jhjMoTM5-1VQmNJn7hEczXd9o565Nn3K8ksDS-UVffiheoh6offPUTgyvEix6jwkq5GMBiSvHm16m8zElAP87M0INHtwnJU9NTsOsgLnr8Vb-aWLakgpt7ZLCD5lZJeEOZLQFDwdZJ5zjj3pe4hurcrG4gxHj3PzIUMfZFqvqpdFxIJMkcqShJujGIYmpOZtqLwTWediamQiMPmfPfN82kCT2bAJqM9Amw-X6kICCR3NRQ.jpg",
       "source_published_at": "2026-12-25T11:50:35+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -5966,6 +5966,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0DKFGDSY9.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T11:36:50+01:00"
+    },
+    {
+      "id": "20261226-B0H3W95CLP",
+      "asin": "B0H3W95CLP",
+      "title": "Da 2 a 6 giocatori, Da 8 anni in su",
+      "category": "Casa e cucina",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 17.99,
+      "price_old": 29.99,
+      "discount": 40,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H3W95CLP?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83854",
+      "source_image_url": null,
+      "source_published_at": "2026-12-26T11:42:59+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T11:46:54+01:00",
+      "published_at": "2026-12-26T11:46:54+01:00",
+      "expires_at": "2026-12-31T11:46:54+01:00",
+      "image": "images/2026-12-26/B0H3W95CLP.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0H3W95CLP.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261226-66933",
+      "asin": "B0GKVLMX57",
+      "title": "Gillette Lamette Mach 3, 20 Cartucce per Rasoio Barba Uomo, Multicolore",
+      "category": "Casa e cucina",
+      "description": "👀 Gillette Lamette Mach 3, 20 Cartucce per Rasoio Barba Uomo, Multicolore\n💰 A soli 32,99€ invece di 79,99€ (-59%)\n🔎  \n⭐ 174 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 32.99,
+      "price_old": 79.99,
+      "discount": 59,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GKVLMX57?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GKVLMX57",
+          "title": "Gillette Lamette Mach 3, 20 Cartucce per Rasoio Barba Uomo, Multicolore",
+          "price_new": 32.99,
+          "price_old": 79.99,
+          "discount": 59,
+          "amazon_url": "https://www.amazon.it/dp/B0GKVLMX57?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66933",
+      "source_image_url": "https://cdn4.telesco.pe/file/m1Fd9D__Urc7UKHPfd5B_VBXaWB3vYBnfF1QBx7LbcfHJ0TfM8KvpwwLq7RknM0vu-yoysElmEOd3Nm2TsVovjKOHJXuASvoifEpNq3fo0OfUYbujp4APJRD0t8k1rR5MnnlXkI_4PMhchTt1acNch1d0gzNvjdlI9cbf1XRJsO9aRTsS6Fe3Ivifc0MkwVa-S3j7NnrZlFG3Gk9ImJY7nhk7arHfgt9HyKtN-XVXJS5VjL9kGeAF5XcUr_dw60pvS0u67Tffg6Nt_NI9gYpKHiUZzTYd40DnhFB3NxDTof2FBv5sz-hbvmkihRw3PtPB9alSAxOxFPjLlSBP3omSQ.jpg",
+      "source_published_at": "2026-12-26T11:34:54+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T11:46:57+01:00",
+      "published_at": "2026-12-26T11:46:57+01:00",
+      "expires_at": "2026-12-31T11:46:57+01:00",
+      "image": "images/2026-12-26/B0GKVLMX57.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0GKVLMX57.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

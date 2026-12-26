@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T13:06:41+01:00",
+  "updated_at": "2026-12-26T13:19:09+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4718,7 +4718,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66895",
-      "source_image_url": "https://cdn4.telesco.pe/file/Mrp3KtenEmN6j8kr6eiFeGD_ETjzQTqbtsh1phes6h41zEl_BwFcAijVwSxszcNXoqbkf5ZTBiRyuHhLZyfLrDmEY6_D8_Zi-8VOfYZnsyGtHbhgDvIbo7sIDLqgaMzgwWdpWO7RR2HN1inerOvCSZsbWnOLAoZCm6PrRH57YU72XN2JHxay2UER0KW6z9Jt2c8y-aDkqCNK2p4En74eRsRrniophQKdZ_WTeN_Fkihbn9_-6eXhGxDY1S8BLsyhM7OsL_l0qeyVRIiznk9NxgQXkW3soYA1CfzvaPtN-tCb8zE5mhMZ41qC-YqFAbV8hufKYYO0rDtCRiPs4Z_ZAg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/QA7QsMub4xRV_kpUqCPT7ex1_26gO8t6V456F1o-IhUZ6Fh256DM_0RSN4zQP2xB3FnPE-cHUFuBiDObMKgjFQYvSP5PD_A1Uz09Rvh0Em7Kc46DY-JpOc_yzV43tcow3tDr7L8c_8IljTM540gzhZA_bvIxPSWl8Gmo9h5kfeCTh932qQ1kVA4OsPDFaXFLAqydB6ua3gJr_5Qd8hGpjt7qeXuEFlr3qKh-cuLtJbSY-mMem6MhGS50lr7f6932exYoB7LCQkWhePgIDhe2z8_bY_I-0G6_RiqtiJFy4tt3XtKDBYYAHko5dWmqxEnNo0QO0UMmhvyJRGVnOTs3Ag.jpg",
       "source_published_at": "2026-12-25T13:07:34+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6228,6 +6228,31 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B08LV4R9XL.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T13:06:41+01:00"
+    },
+    {
+      "id": "20261226-B0G4N9M273",
+      "asin": "B0G4N9M273",
+      "title": "High on Life 2 Playstation 5",
+      "category": "Tecnologia",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 37.9,
+      "price_old": 45.9,
+      "discount": 17,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0G4N9M273?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83855",
+      "source_image_url": null,
+      "source_published_at": "2026-12-26T12:47:29+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T13:16:50+01:00",
+      "published_at": "2026-12-26T13:16:50+01:00",
+      "expires_at": "2026-12-31T13:16:50+01:00",
+      "image": "images/2026-12-26/B0G4N9M273.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0G4N9M273.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

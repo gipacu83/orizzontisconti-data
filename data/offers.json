@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T01:19:57+01:00",
+  "updated_at": "2026-12-26T01:20:00+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -668,11 +668,10 @@
       "expires_at": "2026-12-30T02:21:44+01:00",
       "image": "images/2026-12-26/B0HCZSG2JZ.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0HCZSG2JZ.jpg",
-      "telegram_published_at": "2026-12-25T12:36:18+01:00",
+      "telegram_published_at": "2026-12-26T01:20:00+01:00",
       "source_image_url": "https://cdn4.telesco.pe/file/CL9qM7rO2gNIteXA8yDrHHPPANfQOutxT7qAut5gnw_0n7NSH8BNe7uzhTJgVh29KqHCKSlu_rivzHlQ0xewu_9yVhWCGSdQRDCyy55V4mO7z4fTV2ykIGolPjLGvFaR9daVA891Pg3mU43DLjEEGLpm6NYPJ1UGPUmbJtOUrUSeO6P7HYlFYegGYsN9qbPWDf1cNVIBC0gnOEUdyRlWNRz3WC0l7NvtZqIkyqzw7K50GtNeJ4bMOMB8aJImDyeIXx_vrUwrec8tvKPmOwkbf1GkU0XzOnhBAjBMHP16GYIV1ecYf6pFfRj71vp0c-DAMDww_kxXONeQr0WvH-TFiA.jpg",
       "image_source": "amazon_logo",
-      "logo_small": true,
-      "telegram_dirty": true
+      "logo_small": true
     },
     {
       "id": "20261224-B0DNDSP6ML",
@@ -695,12 +694,11 @@
       "expires_at": "2026-12-30T02:21:44+01:00",
       "image": "images/2026-12-26/B0DNDSP6ML.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0DNDSP6ML.jpg",
-      "telegram_published_at": "2026-12-25T12:41:29+01:00",
+      "telegram_published_at": "2026-12-26T01:20:00+01:00",
       "source_image_url": "https://cdn4.telesco.pe/file/rgahZK5ISjkQY36xFQlPEEkPYOc51H9q0H2fTg-RQWxA7EPzRLpGhoBWbQj_jK7O4QmG1MxtozjxkeK75NldqZa-U0KxhFWBUyavsJQkkGOM6JkzMmQCfve9Uf0EvEHocxJg0wAytBlLumZ_hTKSLZZaBayfgtEIlnTMQ7-Hq0JzmOO99imzYiQT_wTeqso6Zmyyr4eLo9W3QhTBPQHC6JRgPigmlvdgAgNmDvvienPjdlCtgJBBX8hyrzbZr9vjU0MrBWRYb8fmPdIwFtBCYvEaNO98lqLvh_cThRf1LeBijL2ICB-_zmtRu0aRgbT9vEbP1dc8yNOvxJpBOpyiNw.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_error": "HTTP Error 400: Bad Request {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message\"}",
-      "telegram_dirty": true
+      "telegram_error": "HTTP Error 400: Bad Request {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message\"}"
     },
     {
       "id": "20261223-B095844DQ6",
@@ -723,10 +721,9 @@
       "expires_at": "2026-12-30T02:21:44+01:00",
       "image": "images/2026-12-26/B095844DQ6.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B095844DQ6.jpg",
-      "telegram_published_at": "2026-12-25T12:36:18+01:00",
+      "telegram_published_at": "2026-12-26T01:20:00+01:00",
       "image_source": "amazon_logo",
-      "logo_small": true,
-      "telegram_dirty": true
+      "logo_small": true
     },
     {
       "id": "20261223-B0GGZSZ16Q",
@@ -749,11 +746,10 @@
       "expires_at": "2026-12-26T02:21:44+01:00",
       "image": "images/2026-12-26/B0GGZSZ16Q.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0GGZSZ16Q.jpg",
-      "telegram_published_at": "2026-12-25T16:38:29+01:00",
+      "telegram_published_at": "2026-12-26T01:20:00+01:00",
       "image_source": "amazon_logo",
       "telegram_error": "HTTP Error 400: Bad Request {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: message to edit not found\"}",
-      "logo_small": true,
-      "telegram_dirty": true
+      "logo_small": true
     },
     {
       "id": "20261223-B0CQRRCRXY",
@@ -777,9 +773,8 @@
       "image": "images/2026-12-26/B0CQRRCRXY.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0CQRRCRXY.jpg",
       "image_source": "amazon_logo",
-      "telegram_published_at": "2026-12-25T12:36:18+01:00",
-      "logo_small": true,
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-26T01:20:00+01:00",
+      "logo_small": true
     },
     {
       "id": "20261223-B08X5CK7DK",

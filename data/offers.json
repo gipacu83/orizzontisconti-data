@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:05:41+01:00",
+  "updated_at": "2026-12-26T17:20:33+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4123,7 +4123,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66911",
-      "source_image_url": "https://cdn4.telesco.pe/file/b4mOegKKUxbiwPmeHKkGsmYkUsyKxLGUodnSHykHSO67cFZVeXd1WVx1-Oc6XTKUqtMMaUnx7gX7czNub0X-OU-tCDpdT7y1Xat2p4Lh5E_1z4nUWc-Jx1lYLGnFPUm0_gb44V8FIeqdlIYyXK1CKjAIjwvKTFCEA-0lZlaH0IStyQX2ZMkQJ-h1d_OejwOzkjOno1AcYRCNOpm89dLT2nSQ4oAywmJrDXqYD_KdA9hOLV7yTVJzfiXMp4VEiqTDkmvLF-QvVywi8YF4v25jXaMw6TKstRXGE23XdzAx8hf4BfBprZMWoEUwOl8DtQ8Vm4HPGTxHbDtnHWqJe3jQTA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/CD8iI-WwFawKot3cs_MdjXQliV0aGcJGyG9mDIQzqR5ri9AOn7njAMFgW6ZAbMzXURBMJfVskUsktwLIiioK4YJKKCVef9qybDA8FdwDMAOhvMbEGd-MHG2cIo-Mcd8RerwVHKiQS2u68Zdl4yPltAFGoar9vOw7StdhU3sgi775V0hrTzR89XvJ5bla3dmvuyC9177VL3leHcGTdqsQhCjIAj00-xmqd8k2XE_jcP-XZniXOZOPn7BbZAzu_8OenQ-DR5KEPG1MPZPyeAILFT799bpEpoxijL-Gz7QY2JueaNEVwB29kvMp1KMHf5Phvym7X_g5Bg4Twv9oJJqymw.jpg",
       "source_published_at": "2026-12-25T17:29:15+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6866,6 +6866,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0HFJY16Z4.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T17:05:41+01:00"
+    },
+    {
+      "id": "20261226-66955",
+      "asin": "B0HPT2ZYW9",
+      "title": "uaue Smartwatch Uomo con GPS, 2.06\" AMOLED Smart Watch, 5ATM Impermeabile",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 uaue Smartwatch Uomo con GPS, 2.06\" AMOLED Smart Watch, 5ATM Impermeabile\n💰 A soli 35,99€ invece di 129,99€ (-72%)\n🔎",
+      "price_new": 35.99,
+      "price_old": 129.99,
+      "discount": 72,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HPT2ZYW9?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0HPT2ZYW9",
+          "title": "uaue Smartwatch Uomo con GPS, 2.06\" AMOLED Smart Watch, 5ATM Impermeabile",
+          "price_new": 35.99,
+          "price_old": 129.99,
+          "discount": 72,
+          "amazon_url": "https://www.amazon.it/dp/B0HPT2ZYW9?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66955",
+      "source_image_url": "https://cdn4.telesco.pe/file/lRuJKogkXiVV7tDdzos_NFY1Ttjlf60qUQhZyQZfB5lQAzWwkJo1e6e6pk9U94l8-N96NUpbkNJNVlv-nNLtDXuilVLpfxqftj9b8kimXLP8iKoD25AfdOD-8dpu8e1Byd1lLVQVHTPDP4Elyolq1LX_xErYgSMlt_X4iT3jOlep_5A4eAEM__0mDR27dcUo9tdya0QEjX3fSJdESUoOeOiG2rfL-qG9GbXAR9sxpLxtiGNlFbx9UHwV6R2fi24lomxCtYIXSqHkhcLuw704-BcTg5kPvVBFBgPw4pZh0-Wf6eJi0mI3LJmmu6OMRrfVKogqn0xqpbgDdswMqwh-QA.jpg",
+      "source_published_at": "2026-12-26T17:13:26+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T17:16:44+01:00",
+      "published_at": "2026-12-26T17:16:44+01:00",
+      "expires_at": "2026-12-31T17:16:44+01:00",
+      "image": "images/2026-12-26/B0HPT2ZYW9.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0HPT2ZYW9.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:35:45+01:00",
+  "updated_at": "2026-12-26T15:50:06+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4018,7 +4018,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66905",
-      "source_image_url": "https://cdn4.telesco.pe/file/aRbujkzea27HQhDgI-kPlY6I5XMX-PjqY4C4GXrQAly8Yd7tM4sJa3Cbaw7ah_Pz5IEqzR9TesftAL5Cukc7BO4wALESuFDMJvsbzKS9osit2Tpr7zgs3MDb8G7aOPxJuvNz_nXtm-npLaRLbmp4Vly3pH-qXiybs1nOTp5aSkGHLWM_60ZWeCaa1kjtpHxzO7Ir7ZDVaNN_wfr1P28MaMFQVoOtXGf3bThfK5Xa7Z0VHzyAtxyA3TP8tj7xzbGnID9_RdSWvCMa41nrSpRvgfqd0nyeSCX3P8WtTpprrbsYNnTeb5jueYITwnedqdlvWQm8L7wqXV7yVxoeJL3J5Q.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/fUwsU24ut2GeTaZiyPgzNRapFn1a2496P8QRkUMjQMih049_7hW7e785Qes1yFVIIZxYdbqEXRCSi0olhmgmm0C-Y6H8lv_s3pYIkMR7vg1pSCW5mUqFkTeGKPd8PYmsyZpQom80kaOUySuSNY4KgP0_kAUiy_w3VWmFjoFBokwRtKUXRIkbtkKAhSVn0J3-ieC9nAsREWtQNYt_IIG1w4AnfVV2cQNrloE9FTIUhW7hphFmBmdJYb9p3tvy5CC-F-esD2Y33RqzuUrxGe6Wg3TFH0gTowon4lsCKyuqtrnJL5u5_qrJNfWSj1eVWNH6i_Xu8IFzRj0flbx5ID7voQ.jpg",
       "source_published_at": "2026-12-25T15:56:53+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6656,6 +6656,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0D25XGLMB.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T15:35:45+01:00"
+    },
+    {
+      "id": "20261226-66949",
+      "asin": "B085N925JR",
+      "title": "CukkiCakes 100 sac à Poche Professionali USA e Getta (Dimensioni: 30/40/47/53cm) - 100% Riciclabile – Spessore Extra (0.08mm)…",
+      "category": "Casa e cucina",
+      "description": "👀 CukkiCakes 100 sac à Poche Professionali USA e Getta (Dimensioni: 30/40/47/53cm) - 100% Riciclabile – Spessore Extra (0.08mm)…\n💰 A soli 8,61€ invece di 11,99€ (-28%)\n🔎  \n⭐ 4582 Recensioni: 4.5 / 5.0\n🚚 Venduto da Gylmo Store e spedito da Amazon",
+      "price_new": 8.61,
+      "price_old": 11.99,
+      "discount": 28,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B085N925JR?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B085N925JR",
+          "title": "CukkiCakes 100 sac à Poche Professionali USA e Getta (Dimensioni: 30/40/47/53cm) - 100% Riciclabile – Spessore Extra (0.08mm)…",
+          "price_new": 8.61,
+          "price_old": 11.99,
+          "discount": 28,
+          "amazon_url": "https://www.amazon.it/dp/B085N925JR?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66949",
+      "source_image_url": "https://cdn4.telesco.pe/file/dZvvv9LzdaeFnukIUpdQ_Ba7oBJdqz-DHCxVqTp3z5LZ7ib-HppbdWhn6dwCaGSqJzjyZrtYfmmqc9jNvZvfKh4k0xQBSseXMjgNgEui0QhzmxuUSAGq1GUxICtMVzRDC2sBD4qKT6_KY8kkfy-t3W5DJ1qoGW98s8k3h_IeVjgx0XZnSdHtqkmHUwEZ46-7jacYEK02xInS23B7WkHbUd25Z-E0qq0Yhjd06aJBYsfGqHIC49aXcr0Idrm5mIq5ZD9DpOuUntHI8dszTZEYKcyz_9goPrBvyutCMXUcpfHPiZNaAb96SOuMQcNf6MBe4kW3Q1zk7HuiwgTe_PCQ_Q.jpg",
+      "source_published_at": "2026-12-26T15:41:07+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T15:46:38+01:00",
+      "published_at": "2026-12-26T15:46:38+01:00",
+      "expires_at": "2026-12-31T15:46:38+01:00",
+      "image": "images/2026-12-26/B085N925JR.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B085N925JR.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

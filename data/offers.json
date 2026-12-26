@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:05:37+01:00",
+  "updated_at": "2026-12-26T14:22:08+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -3738,7 +3738,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66899",
-      "source_image_url": "https://cdn4.telesco.pe/file/psk36Mwd2PDPLYtoUNfGwGEBo_duCXIpJusfOWrykXDE_cCAlsjALDTdaQ0rsvkSTmz79RY4V0vRL-BRtVubWR2lJqWg95YUrx4lvRnLyYVUsaDyKTJOEyQljfVArx_WS-mpMj3tomEKAk5oR7W1QmhcpZdOpMl2-5uFGSuM-Mk-gMVZ76QyONF8mNqHvob4BHUd3UjDphRuJc9wyv-rt9CdbmCQWfpf4nt9FocrC9i6ZInKStoVUl__Na-9sRL5-gVgTZQhfcXv1YJ02Go4tXMu25y4btV5395iYM8eZvJjc38Ij5tprlcnwxnAyXU2FlXDssGmbnRdlUX1YYyEXQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/VvX7DcR_klIzfTQtocehUHSLNQ8CfbN0qktjL3TpV0_avnxNAfoXnnt9T_-uOVqisO8meghGx20BktK4kqUl5TA1d2dCCl6fykokxeYVFV1BbYvXAPfR2HKs2zB46x997SnOpkkmM8z8bknobJPe3Oaq0AjHKMYhwQvA-Ws1VomnSOv_WWsjtS3oHeL3Bh-gSSHm1KA0421Fz16wJBS1r9Di2ThBo9ckiqgl_y9P4lv7-1xTQfRHZp4vcJdZT7shyNKtbOATQCtWBqfVwOfryaqs_nzAeLmrCspzqey9RtB884BVNPHlctnM4DnZ2_BK1iahWQyA5yo92dsDrfmgRg.jpg",
       "source_published_at": "2026-12-25T14:24:30+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6420,6 +6420,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0DTHX778F.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T14:05:37+01:00"
+    },
+    {
+      "id": "20261226-B0HQHW7FCL",
+      "asin": "B0HQHW7FCL",
+      "title": "Tapis Roulant Elettrico Pieghevole 10 km/h",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 129.99,
+      "price_old": 406.21,
+      "discount": 68,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HQHW7FCL?tag=orizzontiscon-21",
+      "source_message_id": "ultimaofferta/60324",
+      "source_image_url": null,
+      "source_published_at": "2026-12-26T13:40:30+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T14:17:05+01:00",
+      "published_at": "2026-12-26T14:17:05+01:00",
+      "expires_at": "2026-12-31T14:17:05+01:00",
+      "image": "images/2026-12-26/B0HQHW7FCL.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0HQHW7FCL.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261226-66943",
+      "asin": "B0HK87PDH7",
+      "title": "Lexar EQ790 SSD, M.2 2280 PCIe Gen4 NVMe SSD, EQ790 500GB",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 Lexar EQ790 SSD, M.2 2280 PCIe Gen4 NVMe SSD, EQ790 500GB\n💰 A soli 79,99€ invece di 99,99€ (-20%)\n🔎",
+      "price_new": 79.99,
+      "price_old": 99.99,
+      "discount": 20,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HK87PDH7?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0HK87PDH7",
+          "title": "Lexar EQ790 SSD, M.2 2280 PCIe Gen4 NVMe SSD, EQ790 500GB",
+          "price_new": 79.99,
+          "price_old": 99.99,
+          "discount": 20,
+          "amazon_url": "https://www.amazon.it/dp/B0HK87PDH7?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66943",
+      "source_image_url": "https://cdn4.telesco.pe/file/enp9Cm3Pc0dI5NhEIMbUNdN42HIy_x6gzPuNluX1UrY20OzY42ZVFp1vAXZwfmIbQJNVMUoNgEi_rJQSQq406UfnU9K6AFhnjskxZYBw2tSjNerpJ51Jg9nrna1TmSuR05CwyEbVUYMBMarjPm3_8716PFQ6vZ9Oxs9UM2ptROQyPi6O0MOT-ypSKNdB741ltlT02S1NfT4cmj0krP9Q1T8eOskfbyLk3PzdZ24_QQjzLSylVTFBORZzz7zIoKR6BDujER7g6puBX6RsE-Uwv4dDxwzEosflLCtFMMltLtJa99gxUDZCF5aH0eZInAKSTsEfnxb4f5EftobkSa9k5A.jpg",
+      "source_published_at": "2026-12-26T14:08:47+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T14:17:06+01:00",
+      "published_at": "2026-12-26T14:17:06+01:00",
+      "expires_at": "2026-12-31T14:17:06+01:00",
+      "image": "images/2026-12-26/B0HK87PDH7.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0HK87PDH7.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

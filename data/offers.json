@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T08:20:29+01:00",
+  "updated_at": "2026-12-26T08:34:01+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -5330,6 +5330,31 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-26T08:07:19+01:00"
+    },
+    {
+      "id": "20261226-B0FC71M24D",
+      "asin": "B0FC71M24D",
+      "title": "Levi's XX Chino Pantaloncini Uomo",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 24.5,
+      "price_old": 41.94,
+      "discount": 42,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FC71M24D?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83849",
+      "source_image_url": null,
+      "source_published_at": "2026-12-26T07:52:33+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T08:31:49+01:00",
+      "published_at": "2026-12-26T08:31:49+01:00",
+      "expires_at": "2026-12-31T08:31:49+01:00",
+      "image": "images/2026-12-26/B0FC71M24D.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0FC71M24D.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

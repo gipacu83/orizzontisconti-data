@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:50:05+01:00",
+  "updated_at": "2026-12-26T18:08:16+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -3563,7 +3563,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66914",
-      "source_image_url": "https://cdn4.telesco.pe/file/gnXMoS4hC1eMSAjDVN-IK0ZgITFRyl_MF3focAO6RGWj2G2J9mcdkjlMYasrJEvEX4tYHWgMPIriXvPUoB3uGx-4ePIkB2FQU7FqXul29YWf0liPKsuOdu8SYuBurIRkftypCXyWR1GUOjpHU7v24Bd8SfJV0SKRYaXYky0-j7bsN9Z3UtsP4rrRub-vp4AsScFdkkZaJMFYyk-hYt0F7jXcX9oynQg5wEeSrm_NqkscAydz2EtOlBX9Cf2_O9y6lezZTUwj5OClAkDVMR_EoEcBr-LAVDX6kr3vwoXF3NQ4KK6ge-ShJB-EKanTHVfMiI7_hy1kmiT6jJpcuQnl9A.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/gQOke4cYEexdKjNDSsksc2vKcRZBl4UuzaLiO8rXdtax1fCxoJm27YivN3FabK3ZpvF14S86jCHD8uPUGdiAGQMpGVdZApoool6Z91V9ppQikwdzYKtFKj6XSFsvdVTVck6FOwbxgQgCPRBlltTba2F6TF6T79hJxH9J5gdqG7gD3rZ-Nlsk0eTJWXPHXS1XIsRKFgZa7oJLowTC9nRt1P2lli9Fkm4bxNJI1V-QCezsLY8GAe1JokxGLSBynPWEVpUvkKNgOmaZGtMdzmo6tYTxnF59qIY_WQ8PyWfwosxMHrCBrGxAY2XVlkye9PJi-FdS51SLd4HGmuw-i-iY2A.jpg",
       "source_published_at": "2026-12-25T18:15:57+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6971,6 +6971,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0GVDPCV2S.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T17:50:05+01:00"
+    },
+    {
+      "id": "20261226-66958",
+      "asin": "B07ZQTXV1W",
+      "title": "Italpak Buste (Sacchetti) Trasparenti per Alimenti Fondo Quadro, 10+6x32",
+      "category": "Casa e cucina",
+      "description": "👀 Italpak Buste (Sacchetti) Trasparenti per Alimenti Fondo Quadro, 10+6x32\n💰 A soli 11,90€ invece di 15,02€ (-21%)\n🔎  \n⭐ 848 Recensioni: 4.7 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 11.9,
+      "price_old": 15.02,
+      "discount": 21,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B07ZQTXV1W?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B07ZQTXV1W",
+          "title": "Italpak Buste (Sacchetti) Trasparenti per Alimenti Fondo Quadro, 10+6x32",
+          "price_new": 11.9,
+          "price_old": 15.02,
+          "discount": 21,
+          "amazon_url": "https://www.amazon.it/dp/B07ZQTXV1W?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66958",
+      "source_image_url": "https://cdn4.telesco.pe/file/FPw6wDutD3bP74bVYyBe9FrT74qGNp-wmx3HxqSe20z316z6EMMuuTew2I5meJZtiVTTFlNFususNONN4G2VFJuSw01U9yYO9oO0MTCwiW5-ZGMIhyHt6ReHIe8aI9Yf9HuJ9SxeKOK5LhWPZYT-30EtThFgVQP3l7kfC1QaF9zYuN1rzVKoPqZh3B6TpogB_ofwOrazM-NZlv_KpxF3VyvLU83TXW0gfTBaZkLfLJ5URflL0Mcd1r5eCGjE3UcO1Kwy7lS57hjbR8whPvAhViWrXM8QL7nKcpko2RcZxUZosgq03b5Crm0yzJ02duNcuojGK6xE5HVbMLMtnPz3kg.jpg",
+      "source_published_at": "2026-12-26T17:59:37+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T18:02:55+01:00",
+      "published_at": "2026-12-26T18:02:55+01:00",
+      "expires_at": "2026-12-31T18:02:55+01:00",
+      "image": "images/2026-12-26/B07ZQTXV1W.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B07ZQTXV1W.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

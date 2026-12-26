@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:21:46+01:00",
+  "updated_at": "2026-12-26T15:35:43+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -3983,7 +3983,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66904",
-      "source_image_url": "https://cdn4.telesco.pe/file/h_ZzD7Uwp9aHumF2CGtYuMAsgKwVHqN6XsRIW04p_t0bbeanzCts44wWkKmFxZFIQTBt_8o731_05YWcDO7PCBwnDTzjOWmcI-9cqWvZL1Q_yxzWLEEsCahSNRN2QxW7Y-Rqz0ltIWb_JWNfunbK3Fevx076eULsOMP5KJOK00MCXn-a70Dr-Fs3Za6LGuRl_XpqYdGRZrOe-fwgXJHTqd3RgvojgfsJ7LJJSHVMiIsCnaKOLJh_W-QnCTKTs7GSjGHGh48Ca2Ib5fUwmISgenYTGusRyvQ6SkCxYcweLOisq-NBwJp1oYzfKCAbxWBYET3v_-h2Zl40kpel3Dvtog.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Z4u9HGraK72B6oHh9mg4b1e-4Xlu8O7tPChKlMjT2JKvamwkX2Hl7-VBNkYtbDBnw9WgIVUFYTqnsQ-v_jvLjQCFrCINbnSGQm9MXSR-Pn06137btaHgunNgHnl6uuerHE4NY6eP5OxxGxap8ce22eIoJh23X0fH0S3N9a7WD4oX_mrKprjuC20Uy0c83tI6voV2u9m794LWylTeQrMb2Pj1Tzf1ryX8TPAT_3F7v4kCR3pzBFo_VlrNys9C909DLxoWpagb9ueSnD94nLMNw4FUuQvIH6vn1AnMD8FDV1peiSG849IKIdjHxPkbBLRMK4XwX2au9MGQmg96eRcc6w.jpg",
       "source_published_at": "2026-12-25T15:41:28+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6621,6 +6621,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0G2CWC3C3.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T15:21:46+01:00"
+    },
+    {
+      "id": "20261226-66948",
+      "asin": "B0D25XGLMB",
+      "title": "SWEET VIEW 2 in 1 Spruzzatore Olio e Dosatore Olio, 470ml Spruzzino Olio Per Friggitrice Aria, Bottiglia di olio d'oliva in vetro per cucina",
+      "category": "Casa e cucina",
+      "description": "👀 SWEET VIEW 2 in 1 Spruzzatore Olio e Dosatore Olio, 470ml Spruzzino Olio Per Friggitrice Aria, Bottiglia di olio d'oliva in vetro per cucina, insalata e barbecue (Bianco)\n💰 A soli 10,82€ invece di 13,99€ (-23%)\n🔎  \n⭐ 18936 Recensioni: 4.5 / 5.0\n🚚 Venduto da SWEET VIEW - EU e spedito da Amazon",
+      "price_new": 10.82,
+      "price_old": 13.99,
+      "discount": 23,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0D25XGLMB?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0D25XGLMB",
+          "title": "SWEET VIEW 2 in 1 Spruzzatore Olio e Dosatore Olio, 470ml Spruzzino Olio Per Friggitrice Aria, Bottiglia di olio d'oliva in vetro per cucina",
+          "price_new": 10.82,
+          "price_old": 13.99,
+          "discount": 23,
+          "amazon_url": "https://www.amazon.it/dp/B0D25XGLMB?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66948",
+      "source_image_url": "https://cdn4.telesco.pe/file/YtPPpzf4tKdipm9jbAAkuaiku6buzEkcamKc4z6aqB3uVgWIelSoqXlu8RhfaKwXa-p9rEZuwFwr4XszOGfWxzNy07FwDM7hJWxhiUnC454mcZ6HHYWa5zeGuPCUwmENQs2VwI7bLn8xLZhNTW9DwGFmjgnFJhhS5pbVvpxwJ_UzTqdInpYIIZtSsHKOfbVhjukHa-W11wcWI2_ijDCMSjTfSZKUEPPg9QTLr-dwEQTykXFszUpAF0vE1GoxkLsv2QY59Yh9TIrbogEUyXFP9mXphjMM8NFN0DYlAEOi0cXj7EpJHV3SgSS-7T1KOzORJDydv56OU3rx70Cvj3sdjQ.jpg",
+      "source_published_at": "2026-12-26T15:25:43+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T15:32:02+01:00",
+      "published_at": "2026-12-26T15:32:02+01:00",
+      "expires_at": "2026-12-31T15:32:02+01:00",
+      "image": "images/2026-12-26/B0D25XGLMB.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0D25XGLMB.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

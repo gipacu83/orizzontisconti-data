@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T09:50:36+01:00",
+  "updated_at": "2026-12-26T10:06:12+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4438,7 +4438,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66883",
-      "source_image_url": "https://cdn4.telesco.pe/file/DOyOTvvE58aQQBAWL2wAMSqNvIxCzlgYaw09d5DnblOjtbinds47Zshazakr15eMheHYFRGi2871i6c1hrecvZdx8uEr8uNmTxXnPX9kJzCiCGLdfES5D5cS0EWQJEhcjXj9CiUQY3VZlKC8i7h0DYiFMYUhQaWp-OW77uNPTL3NkMkpG6jFhHM8l2onjBlqlfeKk35zi8ocEzPi4b5W8ghxI5yMVMvm0HOFdROC14cjzRqkYoR_2s5zqI65q0t7eC8-TDKXk5qT7cEGrkf9z_r8WW8IyrnRXkXl20vyX5O65znpbchrt8vnIb0w_7LLF5EbRHTtjXC6zD3_e6cpRg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/KayUdIq_H6b390hXt9Ik5wJuxS0_pHIAizCH1rPiAPG1qeIy2cojmSKQYtmo21TjPOed8pPFBNmVZPbVUY5i3jN64DRLhxkbqtYPQAsyDTPaH-b_x7qo324i0pSmNFB3AjrX8f_u1frvX2BCafck6W1X-pVouXJlUX3EUoBvW8q875-NO0IP1XAX3gZ7xnA3SLlLPRCClQ5QVm97E_jwnsZweiEZx2a4D_vp-Y26DBsshYHqebi08RBTByWLzGzPPmKhxCpGYpLB5e2XXhmxkh_1uHxP2QffBoUXa8MVHQs6fjloi2l8XzWm-gvnFGEUvyKSehPYcMM_U2jwqtqjHQ.jpg",
       "source_published_at": "2026-12-25T10:02:47+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -5617,6 +5617,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B091MFYXKN.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T09:50:36+01:00"
+    },
+    {
+      "id": "20261226-66926",
+      "asin": "B0GYMXTG8D",
+      "title": "GRIFEMA Porta Cellulare Auto Magnetico Compatibile con MagSafe, 2 in 1",
+      "category": "Auto e fai da te",
+      "description": "📉 MINIMO STORICO 📉\n👀 GRIFEMA Porta Cellulare Auto Magnetico Compatibile con MagSafe, 2 in 1\n💰 A soli 9,02€ invece di 10,99€ (-18%)\n🔎",
+      "price_new": 9.02,
+      "price_old": 10.99,
+      "discount": 18,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GYMXTG8D?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GYMXTG8D",
+          "title": "GRIFEMA Porta Cellulare Auto Magnetico Compatibile con MagSafe, 2 in 1",
+          "price_new": 9.02,
+          "price_old": 10.99,
+          "discount": 18,
+          "amazon_url": "https://www.amazon.it/dp/B0GYMXTG8D?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66926",
+      "source_image_url": "https://cdn4.telesco.pe/file/ooyu4WoIK46F_1Z_hnPKQYWpsHv20_np6Ua-3o4g2uMJ7C4U5c21WFjquBPWPNZIfHIDC50XwSTAQm6kqZkynh7YIJg_X6Bt8h6-RsLUrCHHWdOOvQPsrvFciOlpvMPBhY43BD4CCJLHO8aWs46FhXWUm75615gP8yNfnAUO64FtbcZBviopSnJclcEAzk5w9udESNJEC4qPAOZlA1WEQ0vqNFYnKSnwqJo8G8ERvN5tf1k8zKzCjqAx90VAldCgf3Pw2XPaHUfG-I_VaZRibsdwWcg3W9_yNeXmGubKFH1hu-A-__5M9eiEfu2EBAgzDZ_pblYdfkC1cHV3NX36Dg.jpg",
+      "source_published_at": "2026-12-26T09:47:10+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T10:02:48+01:00",
+      "published_at": "2026-12-26T10:02:48+01:00",
+      "expires_at": "2026-12-31T10:02:48+01:00",
+      "image": "images/2026-12-26/B0GYMXTG8D.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0GYMXTG8D.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:22:10+01:00",
+  "updated_at": "2026-12-26T14:36:32+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4858,7 +4858,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66900",
-      "source_image_url": "https://cdn4.telesco.pe/file/dr53qoeOJnnNvQ05Xl1kOo_TNolSi_k6311dWO8Ww9zxH-iqHYYNvXwXItyyyZgTBo4G5QiMzRDyqCycOLeqSCh8tr0zyC1lorWuaQ5G6KypxriJGLOZ58RgPj7xM5H9R9_RtAXZWOOfzImDA61FIkXOp7pjFHBWVHT7Op5WOQX1ZE2hvX3H7GMceDxt9wusFyMJGxjLd6KOh-UT_67xFRNbpt6rUF9iZo0EcqNOkuEcqhTNNcPzwFWfgJhxo8eq9_5Fe8sE5pwNqsTOjZRv_ycYuAl4DHzHzWve0WBrGLfQGCGOtF9RL9yGJQXRomMTG9Ep8T9AwlijUOVCzklRoA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/djCurUzrp-uLh_VakSoCNxX7WMeHVRiYCZ7N0nla15WUSsQ_iKu1mkfbsVbFehtV0i2RJl4D3tMK5IcxPMfAI602PEwH06lERHuYqcQpPETjJTBg4OangEynQWZsLJDA_VqJfHXz5nlRZcrFQYgq_lU4md3LftC4H7FHbnTHWiQV46Fs33tL_r7yJTn6a2cyLGDkA9bMvUvd8d9CLMkgXrqQw_ptG1iDv4xhNIvC6wgWtboGd4VOb3_Q2NLQNZPqWFQ7xnvAjxjI4lHFlgYhe2rEWnqQCqoCLCetvoiqXdyUqmYP9rfM7zXtZQ0y9MlQqRKZz3CKDPY546IVDKFVlA.jpg",
       "source_published_at": "2026-12-25T14:39:54+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6481,6 +6481,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0HK87PDH7.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T14:22:10+01:00"
+    },
+    {
+      "id": "20261226-66944",
+      "asin": "B0FHVGQWBP",
+      "title": "JETech Cover Magnetica per iPhone 17, Trasparente",
+      "category": "Tecnologia",
+      "description": "👀 JETech Cover Magnetica per iPhone 17, Trasparente\n💰 A soli 11,39€ invece di 11,99€ (-5%)\n🔎  \n⭐ 11461 Recensioni: 4.6 / 5.0\n🚚 Venduto da JE EU Store e spedito da Amazon",
+      "price_new": 11.39,
+      "price_old": 11.99,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FHVGQWBP?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FHVGQWBP",
+          "title": "JETech Cover Magnetica per iPhone 17, Trasparente",
+          "price_new": 11.39,
+          "price_old": 11.99,
+          "discount": 5,
+          "amazon_url": "https://www.amazon.it/dp/B0FHVGQWBP?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66944",
+      "source_image_url": "https://cdn4.telesco.pe/file/sl-hmRunzvtWSxvZh8fTnMgEl4MKjsKsgLKav6W473kp9L-bWlO-V4PzRwmY6Fi-ha8_a8Mph9epPN5s3uWy3ZcNp-VcTHJ2ZjF3NUEesKjYHszI-i8S5WM9jlkSxL09jaCCeNcNcveJFGLkyNNqmWP35BtYOR5zMnMB7lyOtCaj5KBfoLCSu6YiyhFo58PUgAqZT_x-3UU_Ah5BihzVrY9in2Vk9FiXTBRfb0VRbO9rC7_jZNiMDgP1TP-kxIBAkqju90VELWL1LFQME-CjWCWV5_bP8x0onHEHQwLvOhEC-sdEGhIk5J2PrO1Wi84LdtKTHwrcQeG1GbSJMRqBDw.jpg",
+      "source_published_at": "2026-12-26T14:24:10+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T14:32:18+01:00",
+      "published_at": "2026-12-26T14:32:18+01:00",
+      "expires_at": "2026-12-31T14:32:18+01:00",
+      "image": "images/2026-12-26/B0FHVGQWBP.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0FHVGQWBP.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

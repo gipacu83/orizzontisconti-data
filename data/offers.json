@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:07:14+01:00",
+  "updated_at": "2026-12-26T15:21:44+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -3948,7 +3948,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66903",
-      "source_image_url": "https://cdn4.telesco.pe/file/VelVn0jcFbS1KJMecKb0CYo1jADvioyCi84aSmr_TfCEFAForcyFtu5DKYbNBjgT3nUis1VUZBwzLJiarQfGogJwaFrTxbvnUKy1coalhidScNQNiQ1lDjoxIm8F_m7VUXRegA3EXts2p-Fz8GeFQJeH4QdwudRWKDngt0R2i7AqZOHhur9zE-xgFpaJx6YbhEbVMA7coZpqRX0Rns6gJlI6gg1fG2cSEUAZqengIL4MjxvqkQCZd45EZBoSQVPrDHLTvtULC91uoZl1BMtbaJ4S7W7DF7w672bpYwXFHqKlmVtpNB-Pf8VmWBRReK__q8qPm7MA_32HO6A5ECc-0g.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Z0kBUDKrqgACM4qxvEp1XfjhYGCnRaGzMF0_18FPVqEaelCJ25fHnccGmKaHey0U20779zFpe4xKLuSkXyGxmnCR-4PUQXh3uwz9nEYsovWcqQ9v3PKjULymrmSRfUFgMYRNiy_pX5DwuoZotHPO-kkLbJ_1O4NC7rjUknm8zJ466GPetdSylNQhi7oJDPKZv--uBle2hOKh1IB4KkbcqcMZXRiJrPa3mWrbTE9LpesZh0pY4w_gyzCtHXflmoawoO4DI-CJsvxB07n-BsLMJ5eBc0j5hg5vLBDFAYGRndI_cWpBzzcrZrU36ja6OTe4uthGc3wS55Md062Y3mQxVA.jpg",
       "source_published_at": "2026-12-25T15:26:05+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6586,6 +6586,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0H98B9VWK.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T15:07:14+01:00"
+    },
+    {
+      "id": "20261226-66947",
+      "asin": "B0G2CWC3C3",
+      "title": "Arnica per Cavalli Uso Umano Suprema 500 ml Arnica Gel Forte 98% Crema Recupero Muscoli Sportiva con Vitamina E, Menta e Lavanda, Made in It",
+      "category": "Casa e cucina",
+      "description": "👀 Arnica per Cavalli Uso Umano Suprema 500 ml Arnica Gel Forte 98% Crema Recupero Muscoli Sportiva con Vitamina E, Menta e Lavanda, Made in Italy\n💰 A soli 13,24€ invece di 18,90€ (-30%)\n🔎  \n⭐ 2044 Recensioni: 4.5 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 13.24,
+      "price_old": 18.9,
+      "discount": 30,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0G2CWC3C3?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0G2CWC3C3",
+          "title": "Arnica per Cavalli Uso Umano Suprema 500 ml Arnica Gel Forte 98% Crema Recupero Muscoli Sportiva con Vitamina E, Menta e Lavanda, Made in It",
+          "price_new": 13.24,
+          "price_old": 18.9,
+          "discount": 30,
+          "amazon_url": "https://www.amazon.it/dp/B0G2CWC3C3?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66947",
+      "source_image_url": "https://cdn4.telesco.pe/file/HuOsAC6KxzGQsC2qrol91EoQl4lM1UGTAEmRFMgTYsArY__E3IWbhfxOUG5sD64Nfv02DiirihNtzQ5lADZOnC_J2GVwjHoiZMjYKaRNGN9N_SRYrT9bTELhDXy8nqQzPhKYYR5foInHQiQGLeiKLPSEsb_3C9juOMd0UvrZsMhLE3Jw0G6j-D_4idHp6hDem81Snti47wy8Z1ZXtX6f4eAh7Rm8PTAm54GPJVbV66ed54TFuHO2FOtMYEtmNaklDQYN2_BfGBxoQnbGdV1tU5AldWHYD8Fs0r5ZvCdeew3yWUXUXWahw88kgZlAWdO4p2EjfxYNSzgTrEulMz-nLQ.jpg",
+      "source_published_at": "2026-12-26T15:10:20+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T15:17:04+01:00",
+      "published_at": "2026-12-26T15:17:04+01:00",
+      "expires_at": "2026-12-31T15:17:04+01:00",
+      "image": "images/2026-12-26/B0G2CWC3C3.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0G2CWC3C3.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

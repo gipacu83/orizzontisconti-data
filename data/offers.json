@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:50:20+01:00",
+  "updated_at": "2026-12-26T16:50:23+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -6822,14 +6822,15 @@
       "source_image_url": "https://cdn4.telesco.pe/file/AOx0b4Jl2w2NbI7t7vDF1wpCeH3Iy4fRFYHFz5lXUa-Vn_nY-OSoIAOkAMGJzgqgqT2T2VaDSbDrzkBku-0OrO14yVn5Z2K7iHpvDxReCr3t0fPaZ2ZYhuWp8hBahxzEo45xLXGPTnlb7dL-QhNNgSLTg7uaScodvBF--X6dAlPCpiWrfaWm4Tticta3xPYaP5FbAsJJxpkA7AxsEGkLxJFiQeuRTVh6ycgXeferIVr8D398YHhj3pTUY1_FCxxke5VwgRfep8xrRMGUK2t2y-UiQILhAgcf0b_4xTsHexlgEXvwGScWGMKu54_BkYdfoVY_UVTVpq1VA6SuaXY3Fg.jpg",
       "source_published_at": "2026-12-26T16:42:38+01:00",
       "status": "published",
-      "telegram_status": "pending",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 318,
       "checked_at": "2026-12-26T16:47:01+01:00",
       "published_at": "2026-12-26T16:47:01+01:00",
       "expires_at": "2026-12-31T16:47:01+01:00",
       "image": "images/2026-12-26/B0FS5RR476.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0FS5RR476.jpg",
-      "image_source": "channel_logo"
+      "image_source": "channel_logo",
+      "telegram_published_at": "2026-12-26T16:50:23+01:00"
     }
   ]
 }

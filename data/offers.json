@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:50:23+01:00",
+  "updated_at": "2026-12-26T17:05:38+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -3528,7 +3528,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66910",
-      "source_image_url": "https://cdn4.telesco.pe/file/NpXAJWffNoPXFvZM3JSJZIfLUwrNRw7RV6urrATj6L3xnVIgMInwBNSFplftKQmnvWGzw10CpJB_EWeaNi8ABxiXXXsBQzl0f4IGOBQ9kd4rONeVgfaavJJ69-_4-hPFSJT63hOIg-vFxfvRL2-cMhtF3rEZkTlql3eR37sHNfxVkGuJLCnOvvvHmieY0xNhr7uhnKwkggNTFKZg10bFRnY2uxoxG_d4nDpsF_EIrg_6DP4iV-1D5Wocv1YSND4PPSPb0FNb-nqee4oLqFMj_NkVdu0l9rGqkgzd12b9yKL03exBCfic1zFu_6P4ZQOnOSkdA9Mka3QJApOuVMvX0g.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/ZhdoVjebJ9n6P2bhu8P7G3-etyvfPW_-9zQ9nxAIx1weglsb5LCE4svRgFs0_BMd1zlKb3vgZnlxtTObHw1DcPV3z2Pgg1Ed2z1eVpQYF3hX0t15NWdzVHKReqxPirOWTH8rkP4I6ZX94I6FM0QyW7fhbA7bYVz2-OIDCAQurt8NB2p3Ajw5D9TYgHib9mFUw9Mp_Kmnn-flq-HjT7Z3K2lE4A4OnLnq11yWB-jL8IKn52ddV_ruszBUKHaiwLeaLGvU_yAdT1GjHNMOV7sC3VK6vuCVd0bqv7sQoQeG_Ouzv2ZW2l9YwaYfrwvwh7I0bKaU7ksybi9YAvnO8zfmaQ.jpg",
       "source_published_at": "2026-12-25T17:13:51+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6831,6 +6831,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0FS5RR476.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T16:50:23+01:00"
+    },
+    {
+      "id": "20261226-66954",
+      "asin": "B0HFJY16Z4",
+      "title": "Raplink Sacchetti Sottovuoto Vestiti con Pompa Elettrica, contenenti 20 Sacchetti Sottovuoto (5 * 100x80cm, 5 * 74x54cm, 5 * 64x47cm, 5 * 54",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 Raplink Sacchetti Sottovuoto Vestiti con Pompa Elettrica, contenenti 20 Sacchetti Sottovuoto (5 * 100x80cm, 5 * 74x54cm, 5 * 64x47cm, 5 * 54x40cm), Ldeali per viaggi, Traslochi e Conservazione\n💰 A soli 29,44€ invece di 38,99€ (-24%)\n🔎",
+      "price_new": 29.44,
+      "price_old": 38.99,
+      "discount": 24,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HFJY16Z4?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0HFJY16Z4",
+          "title": "Raplink Sacchetti Sottovuoto Vestiti con Pompa Elettrica, contenenti 20 Sacchetti Sottovuoto (5 * 100x80cm, 5 * 74x54cm, 5 * 64x47cm, 5 * 54",
+          "price_new": 29.44,
+          "price_old": 38.99,
+          "discount": 24,
+          "amazon_url": "https://www.amazon.it/dp/B0HFJY16Z4?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66954",
+      "source_image_url": "https://cdn4.telesco.pe/file/BveCxBaL2Qg8ehF4gKHJU6DVCevvkQGu-RcULLDjDqR2q7sFoVy8060LwOpWGaLZmjPSCZBlFjEMjfWT5VZbjrCJUv9JvAyQw-uothnfDszZo4-vADEk3N7VBsJveqavoKe7nYffryZ5pVDiUWADoebEfvWM1VGLabF_BEFM-vQZKgIsaxLhIc_0xVzm3FTuQHfgU7ptSxC12ILNW6_54pQmL3Dfhvjs8bjSz-iSOoPkVKKEy8hwypxkrGyJqiPJZa0iAW73vBNaYAF4hlbmPKlTcD1zwOepdOCHumb5JmUTT1P_fEXMnDfoDjxMspqjeIH7CA2zEeqfdgLPuG0mQA.jpg",
+      "source_published_at": "2026-12-26T16:58:02+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T17:02:17+01:00",
+      "published_at": "2026-12-26T17:02:17+01:00",
+      "expires_at": "2026-12-31T17:02:17+01:00",
+      "image": "images/2026-12-26/B0HFJY16Z4.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0HFJY16Z4.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

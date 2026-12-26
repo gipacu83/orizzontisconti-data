@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T13:06:39+01:00",
+  "updated_at": "2026-12-26T13:06:41+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -6183,15 +6183,16 @@
       "source_image_url": null,
       "source_published_at": "2026-12-26T12:47:29+01:00",
       "status": "published",
-      "telegram_status": "pending",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 299,
       "checked_at": "2026-12-26T13:02:31+01:00",
       "published_at": "2026-12-26T13:02:31+01:00",
       "expires_at": "2026-12-31T13:02:31+01:00",
       "image": "images/2026-12-26/B0BJTKYLCB.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0BJTKYLCB.jpg",
       "image_source": "amazon_logo",
-      "logo_small": true
+      "logo_small": true,
+      "telegram_published_at": "2026-12-26T13:06:41+01:00"
     },
     {
       "id": "20261226-66938",
@@ -6218,14 +6219,15 @@
       "source_image_url": "https://cdn4.telesco.pe/file/ZvgB78D3ekSj1PbyvrsjWKiKeAZzJa1t3QTYycQufiFRHnkB27GS39KiF3UZ-MVQjFqed7yR__DrD0hKffCbVin-I1G0xz0GQewz4WCD3ILPnx51-a5RQaC-NEc9XuwunVoZS9RbngE6u8x0sXn2Rbl3n5FA1vgh8HFrjmCA74xVs9QWqOUW8Smo0n0MrFgeMoRgb1-PQFcxMcqr7KbRJT5K_ByohwvmqLodh2Jny-bNv6VA5u8Ia08a3E0y2ECmBqRIHJReXDuJNQiXMkEbH0TejOj46-2-30nV0xikfl5sN8KABCNYW4JFPkEvrXVDixHbDnInCRsALzBihjPEuw.jpg",
       "source_published_at": "2026-12-26T12:51:48+01:00",
       "status": "published",
-      "telegram_status": "pending",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 300,
       "checked_at": "2026-12-26T13:02:37+01:00",
       "published_at": "2026-12-26T13:02:37+01:00",
       "expires_at": "2026-12-31T13:02:37+01:00",
       "image": "images/2026-12-26/B08LV4R9XL.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B08LV4R9XL.jpg",
-      "image_source": "channel_logo"
+      "image_source": "channel_logo",
+      "telegram_published_at": "2026-12-26T13:06:41+01:00"
     }
   ]
 }

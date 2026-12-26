@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:37:07+01:00",
+  "updated_at": "2026-12-26T10:51:45+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4508,7 +4508,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66886",
-      "source_image_url": "https://cdn4.telesco.pe/file/pHaO7xG4HtaMooAGJg7mFu-y0v3EbxhSCEReiI-79U_UF6P9S77zcIfZXJ1g3R_gVycohlVcxrqBHaRjV0GUtqKaHDv-vreG8RkeLfWZIpa9pf3RfRQkMJSIE-F8Xj6ud2r31wxtXUEtoJGLHcjMRq_L96z71DMMb5zrwQwS741JBzdfZpH8Q2wGe_IU1rAe-w0nJ16N8K-ahykHDDv4JaCbV3hFCvRiTt1YTRNydTkVRJjU_fGUsd173a_OGq9VEAM4yIJGrENtLSQbi3yngt5P6Yz-0-snLdWKd5_0D5gt1SvmXxkrVhUK84MMlda7X9SbrQKl7OQrWq7uKNh6Iw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/A5HM9HiJSQvQ7WrIQglfPH-bb54KMfg_TuRcsh91LpZlHinIgxmUT00E1Smfy68LcBoUmLLgOSvNw3M0cV2q6EOahRm9zaBZoXfYTx8l1g-CLIVmu3SKweoiEZjLgiXFgb3O2ogNmUBMblymYAjXRdcf4ZGSGx7Aw0XB_gyNx5S95YgvbQ57ag6bBiXfxF8ryUQK7EveOS2WPe4aecAal47gbsVyAjCUX0KElX1-KsJTqQ1ExO74lerMlnOdln493mOh61w2NM_cj8__nOzt11xF5Up3hDEjPh4Q0ubu71xONooinPwaH86rN0SiwlB7z_oDrY7gVG5LmkbXIs47lA.jpg",
       "source_published_at": "2026-12-25T10:48:58+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -5774,6 +5774,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0DMW32V6B.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T10:37:07+01:00"
+    },
+    {
+      "id": "20261226-66929",
+      "asin": "B06WV9WVCN",
+      "title": "Finish Curalavastoviglie Additivo Lavastoviglie, 2 x 250 ml, Limone",
+      "category": "Casa e cucina",
+      "description": "👀 Finish Curalavastoviglie Additivo Lavastoviglie, 2 x 250 ml, Limone\n💰 A soli 5,40€ invece di 7,49€ (-28%)\n🔎  \n⭐ 1767 Recensioni: 4.8 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 5.4,
+      "price_old": 7.49,
+      "discount": 28,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B06WV9WVCN?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B06WV9WVCN",
+          "title": "Finish Curalavastoviglie Additivo Lavastoviglie, 2 x 250 ml, Limone",
+          "price_new": 5.4,
+          "price_old": 7.49,
+          "discount": 28,
+          "amazon_url": "https://www.amazon.it/dp/B06WV9WVCN?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66929",
+      "source_image_url": "https://cdn4.telesco.pe/file/PCu4-eEGQBlpDx-SVLDnuuH6yLSAXHHaAKNpIaFg53hEZo8A11TV1xWYWL-AyhdQa-PsY7XfHAhJU-m_TnXmSANkJGKlPfhGY9Cbpv-76LKPxuJHuzzbPElAI4F_F4oJ_dZ3Rv1G9xnM9YnJ0zJnYuAUq7JPZz7TRmCOKir2x5JJ2B292sI3fGt012BXjvihzuHBanUbdYN8eAwGiKdtobpXFfahOoGt_EJmAMih4mCekhhc318HBjUHyxNu18kHgrzNCSGm1ekj6HLN_ilRmlJ-93b0UTqnToDGc44lUboMcTxDMz7AYfl5HPuStAlaLk2NQx-yVFDGhYCiPN9xGQ.jpg",
+      "source_published_at": "2026-12-26T10:33:19+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T10:47:20+01:00",
+      "published_at": "2026-12-26T10:47:20+01:00",
+      "expires_at": "2026-12-31T10:47:20+01:00",
+      "image": "images/2026-12-26/B06WV9WVCN.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B06WV9WVCN.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

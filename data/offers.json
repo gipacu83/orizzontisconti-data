@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:37:22+01:00",
+  "updated_at": "2026-12-26T19:51:03+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -7207,6 +7207,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B00HP1Q2TK.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T19:37:22+01:00"
+    },
+    {
+      "id": "20261226-66964",
+      "asin": "B0H5VX5XBC",
+      "title": "28 Strisce Sbiancanti Denti Viola | Kit Sbiancante Professionale con Tecnologia Correttiva Viola |Sbiancamento Denti Sicuro per Rapido a Cas",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 28 Strisce Sbiancanti Denti Viola | Kit Sbiancante Professionale con Tecnologia Correttiva Viola |Sbiancamento Denti Sicuro per Rapido a Casa | Rimuovere Macchie da Caffè, Vino, Fumo\n💰 A soli 17,09€ invece di 19,99€ (-15%)\n🔎",
+      "price_new": 17.09,
+      "price_old": 19.99,
+      "discount": 15,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H5VX5XBC?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0H5VX5XBC",
+          "title": "28 Strisce Sbiancanti Denti Viola | Kit Sbiancante Professionale con Tecnologia Correttiva Viola |Sbiancamento Denti Sicuro per Rapido a Cas",
+          "price_new": 17.09,
+          "price_old": 19.99,
+          "discount": 15,
+          "amazon_url": "https://www.amazon.it/dp/B0H5VX5XBC?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66964",
+      "source_image_url": "https://cdn4.telesco.pe/file/l1tt9uV-BufBpcLdbMVJSf5e7vX0UujemqB34iSdE1fRRxt3ehz0i6glXN5CADGnxRmsNng2anLBSx1jYlayI5xZK44aHmoHIKR1r6TV3WJdSQXVpyXOpmNs4YMYkHRE5CfXBpvmSXuH40wDWhXgyPjFPyckf4PKo5w2Gk3AHVrb2sqIUeSvhsshsRg_yD71I8CuTj8dWXLk21Gk2hXG8Z0E3LTaTOD1Eh6fzHIsP8et-y2O5ANo78OFSznqJzZ1oWox-x-_Jau5xp57vgmlPAZEl36IAp553yV0k0ERzPSQzHpRB3ff2aD-jr2OVBUOIe_BB4E92J69ihx1AzSFEA.jpg",
+      "source_published_at": "2026-12-26T19:31:56+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T19:46:55+01:00",
+      "published_at": "2026-12-26T19:46:55+01:00",
+      "expires_at": "2026-12-31T19:46:55+01:00",
+      "image": "images/2026-12-26/B0H5VX5XBC.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0H5VX5XBC.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

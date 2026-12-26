@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:50:08+01:00",
+  "updated_at": "2026-12-26T16:07:40+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4053,7 +4053,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66906",
-      "source_image_url": "https://cdn4.telesco.pe/file/pfMv12LEzkAaqLJtCa6OsL4-7IGa8PDHwP6UJaeyOf6SiVKMmTSeqzX_17e6lOe0mG5D5zNQfUUrqLmK1CKTYCO9aqW_oRybuzsMgcVbrbim0vfynULP3HUvSgFK7Sk8uzshAjC_LGwaOQmnlCe--433EVLFcceshIuUfVl5YndiFPv6SCtvRAuF--vs4Aw0oMxphWw8ZlMtUQuXXjECfYbWyWkKvy_Yc-VZ3wibSFkuGhLdm2iENAyZJNNSOtNtNugDIF4KGdh1BjD8UsL2nZexwe_nNaAz4-Ycc3EUrhnJlnd8_YZ6cxWutSz-j7Yy-cV9FXH5tlU5gF57eN2f0Q.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/a-F6MrSIUSIfjV3vaD571_oBSOpeKWC9nUmWgc12-lf_5srlu5iq0XNCQVm_TvlUYIJgYxjyruPW8c7i04lhbCvo79lTHSRd0iugLr1JdkxJQ39Tv8B97ZXhScEVPHCaYnKnxQluNDL63M_YFtuIPKA3Eq4GSvgSfrcCnusulgfL7ZTIClVZaWiMmWh22OJXmUCsjr_IHLGJZpqVoe6m8RK62Kr0-zDdDqfESDByMt1yobE-1MfrKrn3g0_3OLB8NoaSqNz013qYxI33Rh8bOfpy8TfZpbEg_Wh7Gn_tGUwzBofHOIsvsvn2T11zLqHkf-tNA1OxnysGRzwMz27MWg.jpg",
       "source_published_at": "2026-12-25T16:12:17+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6691,6 +6691,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B085N925JR.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T15:50:08+01:00"
+    },
+    {
+      "id": "20261226-66950",
+      "asin": "B09F3P3DQD",
+      "title": "Percentuale Richiesta: 3%",
+      "category": "Tecnologia",
+      "description": "⚡️ OFFERTA LAMPO ⚡️\n👀 NEW'C Pellicola Vetro per iPhone 14/13/13 Pro, in Vetro Temperato\n💰 A soli 6,55€ invece di 7,89€ (-17%)\n⚡ Percentuale Richiesta: 3%\n🔎  \n⭐ 334913 Recensioni: 4.4 / 5.0\n🚚 Venduto da NetStone e spedito da Amazon",
+      "price_new": 6.55,
+      "price_old": 7.89,
+      "discount": 17,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B09F3P3DQD?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B09F3P3DQD",
+          "title": "Percentuale Richiesta: 3%",
+          "price_new": 6.55,
+          "price_old": 7.89,
+          "discount": 17,
+          "amazon_url": "https://www.amazon.it/dp/B09F3P3DQD?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66950",
+      "source_image_url": "https://cdn4.telesco.pe/file/hkgUi0Ew-W0GRrS5ItcoPHq7M0FSrkBxZy7MYmOcB5x4vo5TuToayvUJRClifJogHTv-NF4C1KF-ddGUNwjan5ymZFxd-R5liTfFSYk8oBZqma1grW5E0nezcsQeOIP572vjte8_TbHArcCPPh94waGX9ZEwlGkqtliB42dvaoS2HmvFVxHmx2jrZrYOawCO-SHBHp40lglCXfKgT26xroFutMT90Yn9Laf5OYoflY1WBGH1rjkDTak1HD8rtlNe9gphaeAsTYSk5QtmDZnsPvGy60NK_E10SVJ5bG2jpjKv0VSwFG7lcCbiaeh_0Q9jOLGGcIfGdAfPnuP7Q5MvQg.jpg",
+      "source_published_at": "2026-12-26T15:56:31+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T16:02:51+01:00",
+      "published_at": "2026-12-26T16:02:51+01:00",
+      "expires_at": "2026-12-31T16:02:51+01:00",
+      "image": "images/2026-12-26/B09F3P3DQD.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B09F3P3DQD.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

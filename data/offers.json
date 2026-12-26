@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:07:44+01:00",
+  "updated_at": "2026-12-26T16:23:00+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4088,7 +4088,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66907",
-      "source_image_url": "https://cdn4.telesco.pe/file/evPn7Pgz45yF3Uhkxl8d9FNR0Fl6CvVSVqzrULji1mTXltMTdX4vHf1KPwURr_TXMr3wPAS1U-LT2ghayL_yuWTWxIlp61qow2Jhxy0hNCz55y3rGbCkZMQ5V-dpVtb1qovtuEjx4vS9y3Pup-UgcJ79zQy3O_nHr3wAoPG9HUkZzCNy5tk8xpEFmjzMsaDtAESk6jg21OQ8IBwChSIesgejm0zyp8JufBrvxtJXaPSprZJ3XdTYmSrp7XzAOPL_7S8GS_NbzbGUAyfu400q1oWO1J2mZZ88gC7Ji7STYOzhmSUB909rLPUn-nFq3PcCO3kq767TvUVUnUyg7rZoqA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/eTxM6tbkUuE9uxIeIkIg-ScMRm4T9aOOyzSn34oOOg6hxkFw-5Em8iQXjtLAcg6PhcwmNo3aQArt-iTC3gbKrpptkc7idU576wvVDG2W1bNHsT7eYUQaugkiypTZOPQHt6bAE3aUttEyRz6BiqLIQh28dIMROW3Ms5mQWV67O5uR4a5KITniL0N3aR9EH96LTuWBk6r1D8iyKlDDsXIE80hX897awz89zFz8w2mb_VEQKlr4siAJ43d5-AzGrmS8P9bp9iO88ydE3HhUIzHxYT0YLw9oBApVk8y72bEaW1QSw1LoZH-MEmI0FVmcOvjG3Nwl4E6olUkUw51lRZoJXQ.jpg",
       "source_published_at": "2026-12-25T16:27:40+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6726,6 +6726,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B09F3P3DQD.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T16:07:44+01:00"
+    },
+    {
+      "id": "20261226-66951",
+      "asin": "B0DK1ZTVZQ",
+      "title": "Enterolactis Bevibile, confezione da 36 flaconcini 10 ml, gusto fragola: fermenti lattici, probiotici, supporto all'equilibrio della flora i",
+      "category": "Casa e cucina",
+      "description": "👀 Enterolactis Bevibile, confezione da 36 flaconcini 10 ml, gusto fragola: fermenti lattici, probiotici, supporto all'equilibrio della flora intestinale, anche in gravidanza e allattamento\n💰 A soli 26,67€ invece di 33,00€ (-19%)\n🔎  \n⭐ 96 Recensioni: 4.5 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 26.67,
+      "price_old": 33.0,
+      "discount": 19,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DK1ZTVZQ?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DK1ZTVZQ",
+          "title": "Enterolactis Bevibile, confezione da 36 flaconcini 10 ml, gusto fragola: fermenti lattici, probiotici, supporto all'equilibrio della flora i",
+          "price_new": 26.67,
+          "price_old": 33.0,
+          "discount": 19,
+          "amazon_url": "https://www.amazon.it/dp/B0DK1ZTVZQ?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66951",
+      "source_image_url": "https://cdn4.telesco.pe/file/aBd1cmHSJPJrZPP0MDQcPQyohJATaLNs9_dfBYxyfHEDmw1WHqFw21D3M4Km926CjW8QhtKSFJazAcxCOkLg5kMydFEwQf0NKnGd5CKQjwE_TP1WIzPqaNKMjz4aQxrg5c0s5dL1DoTb7uqzXIrl2WMIGB85nkEk2ON1OP6vaglJ5UdLCNySXpTgO985iwPDDVW7jIZZD6HhgF1t2QzvwXSP1_ynHMpMnqDdGDCZhaXWuq63k58fmklewny6riJ0vCSkDXn21quGFhUq3NZjlfVlHOZ482tmpsjsBbX8JaFvfRKY9U7mhON4QtkgbhrrmmXD9l7VV3mRIYcvD2aOXw.jpg",
+      "source_published_at": "2026-12-26T16:11:52+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T16:17:29+01:00",
+      "published_at": "2026-12-26T16:17:29+01:00",
+      "expires_at": "2026-12-31T16:17:29+01:00",
+      "image": "images/2026-12-26/B0DK1ZTVZQ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0DK1ZTVZQ.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

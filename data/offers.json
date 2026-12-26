@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:21:33+01:00",
+  "updated_at": "2026-12-26T18:37:33+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -3598,7 +3598,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66915",
-      "source_image_url": "https://cdn4.telesco.pe/file/hZJcug6O400JKyhp0O_7EoCG0j8fYrc3lGESsrYpPui-zBu7NxE_RUEqZQzbot5UJvL6ngBmsznf9XtcB-h_JWz0gvIuVHhFK9mN-fC4IG2fKHY143nKZGyQoE3vfBIhjac82LOvPCCuvQUt10Iv_gtB5o8mdK5So6pT8645Aeu9bXMfChYlOIg857k4sJFKsL-XPPVdaoNOahGyOaFuqGx39kDy57y7Lei2zylz5iKuTENlfYR0PxqyD6CHyMUO1rL0WfHgMwEFa9lmv_cr7-1Nislja5mGxAGLm-afJfWcBUOy5zYBsbSS840L-xDUU65T5xo0t9Q_11bD0cVH2w.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/RAyQ0XEegx6NyExCsymvrC6ePcc9avvmuBbeEbPcVDlOLP7GvEEOWMn5i_x313k9Cwe0IaoWVL6CckyolSR4iwvn-MvkkoNC_gKviERFq960hmrd4KBmG1vdAUtWxhhxwi6xF_dBNRKxSzH6Q3RpKH1JKaGOOw5JnUjJMidXvE0_HerO5mMChWiCtUfoaqHhYVSwwv8gDAbhoJ5aivVopw4Og3feMhsnU74GtOZKpdZ6ncxys4LVmP9M3Z2JBWIfHA_mVNvwyjpMcML19O16_83PnKTJZyBs8N3oQXAFSWtPXNXFtG9dbfhyKkmjGPi5AdsD9DzytDPU2bG1O4xWOw.jpg",
       "source_published_at": "2026-12-25T18:30:49+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -7041,6 +7041,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0BZGZ3HSH.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T18:21:33+01:00"
+    },
+    {
+      "id": "20261226-66960",
+      "asin": "B0FG2W52HX",
+      "title": "Blukar Torcia LED Ricaricabile, Torcia Potente con 2 Temperature di Colore",
+      "category": "Casa e cucina",
+      "description": "👀 Blukar Torcia LED Ricaricabile, Torcia Potente con 2 Temperature di Colore\n💰 A soli 12,81€ invece di 13,99€ (-8%)\n🔎  \n⭐ 2031 Recensioni: 4.7 / 5.0\n🚚 Venduto da Flying-Store e spedito da Amazon",
+      "price_new": 12.81,
+      "price_old": 13.99,
+      "discount": 8,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FG2W52HX?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FG2W52HX",
+          "title": "Blukar Torcia LED Ricaricabile, Torcia Potente con 2 Temperature di Colore",
+          "price_new": 12.81,
+          "price_old": 13.99,
+          "discount": 8,
+          "amazon_url": "https://www.amazon.it/dp/B0FG2W52HX?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66960",
+      "source_image_url": "https://cdn4.telesco.pe/file/Az8MDgQA8kVl5mHueFfJ1t5i2xxGgzwtxPtonRx2zkbYeINi26jGYHZW9Ji3vEm7jbrO7Ux81Nm32TAzHfe3iNrUSX8iAa1WygwNnn3wjWgSJOP2Z1nTbk_t7vjs2UTGIXLQc5jBreFA4Hav7yB6RgoRSdpo1prRN7EaXTQlmD4xWKCym9OOJ_2s8AoIh8tyfh2rG-s6JygWrFA043uyfiSJrnGtZ0Z_WV_ykPbNBfP5iIMj2POhvlnZ_Kw1AY1EcwvvF8LCRRwshKLQDHBlfemuga-cxsqSpNaj684w_qD_cbypIdu3hcdQe23VIAwqeTc7CZ1BGU6OXtX2nPPwvA.jpg",
+      "source_published_at": "2026-12-26T18:30:23+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T18:32:29+01:00",
+      "published_at": "2026-12-26T18:32:29+01:00",
+      "expires_at": "2026-12-31T18:32:29+01:00",
+      "image": "images/2026-12-26/B0FG2W52HX.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0FG2W52HX.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

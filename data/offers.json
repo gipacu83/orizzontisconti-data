@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:37:35+01:00",
+  "updated_at": "2026-12-26T18:50:32+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4228,7 +4228,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66916",
-      "source_image_url": "https://cdn4.telesco.pe/file/fF6nuV7Lz46D49HyO4H6So0B2R_4bgITwLHjewVFA4H9Mp8K88tzj4g4LXq2h90RKqTWHs9VoxPd734ssSyyVFo9HBEn8Gxwkgk4sX_hReSzyHWeglWcdXvWwzJcJHURA_EcCaZimzfJLcnterUi0SUAG1jNbURcDB5i__f6Bha1TirR1Hu6h9BApyTAvIdfVVsU8mj3BuAYMGTn85hOXMllwTpjWMW2Bmi9uRLQjsoBMD-JQfMFDdJINcNJp5V9CSPpuBC2wK9JX-tffXIW2vSr2AdrGdXcacRM3_ff60F0umb3ogKZRQW2eLhh6b-9GgeCdQpR12nKieqnH2Q5lA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/XELCZkRP48Dnr38PDx_j30-N23w1jB2VAVaKjrLVDN1ZZc7wFKufG4rC6rjcQj416HWjE1B3nWu71nXcHFE_r2tIkCpgsaJx3VW6r33SVxk5y2TINXP9yYZL3eY6iabONkIoFyJgpEDhY7nP61psSYyMIqKfaDQ1Y294_YKKIDw0v8BurW59f4-BJD2U6M0zAgK2jSub5_5DuOnV5yW7uM5O409vnVK1auJHLgHctdqH2-phwgiQ3175smN6ea3YNy_eXol3w07_ERv6KN6rkdl4y5N-GJRaKIU7auKZzUOB8Ijsm9Us2Bn9QrqySGCwvyEqL3zQhq22JCl5GVZ2cw.jpg",
       "source_published_at": "2026-12-25T18:46:12+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -7076,6 +7076,31 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0FG2W52HX.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T18:37:35+01:00"
+    },
+    {
+      "id": "20261226-B0BPJGW7R3",
+      "asin": "B0BPJGW7R3",
+      "title": "Eastpak BUDDY Borsa a Tracolla",
+      "category": "Moda",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 13.95,
+      "price_old": 20.23,
+      "discount": 31,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BPJGW7R3?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83858",
+      "source_image_url": null,
+      "source_published_at": "2026-12-26T18:40:15+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T18:46:41+01:00",
+      "published_at": "2026-12-26T18:46:41+01:00",
+      "expires_at": "2026-12-31T18:46:41+01:00",
+      "image": "images/2026-12-26/B0BPJGW7R3.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0BPJGW7R3.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

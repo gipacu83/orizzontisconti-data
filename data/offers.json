@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:23:02+01:00",
+  "updated_at": "2026-12-26T16:37:22+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -3458,7 +3458,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66908",
-      "source_image_url": "https://cdn4.telesco.pe/file/VFLLfRUuh9zBNNh0qhKja2qii5PxDnJtKNlE5066t7lduBvpaTu5sUSSX0bDIZQG7QOJMy36Pz13tLIeUVqQirkLv3TGuXksZlNC2lJaPk08sv4wyaXDEnW4QuMKyS0qDxbSLT8Tqsk0LGD8erEZcaa9OX39HJGH91t_2IdKFh64OL-tiaYk6gUkrmM6KUSnX1Z0H0yW88sKSXFw3FBAK9ydo-gPC2RlZhRUjSumi3AL7mk0IxVctrjur7VXHOjmWSTHxxjbakAS8FjCGGiK6QeBv_3ywYnTl6Vxh8jz4XGK3t3g2fmy8vHDSiCi7TupngsVJ--yctkYu9NKwGj9KA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Mmbfd-XaVxFZNCkaY3xfh1mOjTO4vTWGp5sqBGl1ndk43nlo9vIml2T9bdTN2WiBUYXm0BoBQ5tjGUfvVcSGYz5YkPj2l0g4S0nijJT50IUOZbFv9KXY2PMo6D65YyxH-D8mhUO06ApPP0pzqO5VWFYSTFq1STIJODmhFgzPYWJg3we5n5pA10JT_2F4XWAtUDXsTll3az5yfagKvGH3-WJ-AtHD4Ul0wRLxmis8OvAPR4zc82oS5WhGiGrtVkDZhW8Sgh2e5k6K32t-OBiwF2uu02F_KOLTU9JScmka8bwZ2z3qwhvE5t2c1pc4jUEqqGOQLKyeimaJIFkHRxqPsA.jpg",
       "source_published_at": "2026-12-25T16:43:04+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6761,6 +6761,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0DK1ZTVZQ.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T16:23:02+01:00"
+    },
+    {
+      "id": "20261226-66952",
+      "asin": "B0H9LSSTT8",
+      "title": "Gritin Gen 2 Luce LED Sottopensile Cucina 32.3CM/2PZ-5 Colori&6 Luminosità",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 Gritin Gen 2 Luce LED Sottopensile Cucina 32.3CM/2PZ-5 Colori&6 Luminosità\n💰 A soli 18,86€ invece di 24,99€ (-25%)\n🔎",
+      "price_new": 18.86,
+      "price_old": 24.99,
+      "discount": 25,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H9LSSTT8?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0H9LSSTT8",
+          "title": "Gritin Gen 2 Luce LED Sottopensile Cucina 32.3CM/2PZ-5 Colori&6 Luminosità",
+          "price_new": 18.86,
+          "price_old": 24.99,
+          "discount": 25,
+          "amazon_url": "https://www.amazon.it/dp/B0H9LSSTT8?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66952",
+      "source_image_url": "https://cdn4.telesco.pe/file/RlEN5b9WIIEMolxN6AbEqcNUJQLxsZCpg2w-mQ2Mv2IsZQv78WOFYTprie2vh5ruNkN5lbt4bGokhit60WzOOTRA7Jx8SO1Iw6b1iylpCfxwLf-Ht0c-YpYWc_By-ku830GnsIxRAnyhwfvplvOtjZzeDO0cKkzsfzbHofIQuBJPKMwZ4FSfEvt_9IQnI_gj0VLpxJljtTP1uGfT-RNvxHkKbGMyGSbfcen_lJFrV0JIkUMvfQMEJ_Q8mxSjE5xXEjifNTEAqq9Qr6qpObgTEsz-6vgQGn_-hEkDPMkpHNFEhnA29k1r7H0i1OuD38ELhXv-2ETEM1PLvcBAL5T4RQ.jpg",
+      "source_published_at": "2026-12-26T16:27:15+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T16:32:25+01:00",
+      "published_at": "2026-12-26T16:32:25+01:00",
+      "expires_at": "2026-12-31T16:32:25+01:00",
+      "image": "images/2026-12-26/B0H9LSSTT8.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0H9LSSTT8.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:05:35+01:00",
+  "updated_at": "2026-12-26T12:20:02+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4648,7 +4648,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66892",
-      "source_image_url": "https://cdn4.telesco.pe/file/HNZPck_UfYfT7Jh8PGuMQ2H2kX3mXfCncyZ_S5Z_TSygdMjA_yhkUnyi9F1E58fNNNgonB8R1EsEUoC5_-dSO86EmFq9m-L61r5qYgemSsZ7zxasvH4i-pccAvBkljhEYz-h5q9JTGGooXFzU8Cnu4K5QRGDhh_HrUL_9_87Q8U9otGy0wlV03RU7neOCFMRxE2vRKLpASR-vmCNa5-vSx9zGTtTzdNWVhRZbM0AcZPL1Wz8TO8Z7lk_9jfcb9euUt8frtemgU_Z11BkqLJksyc_0dC-p-z-f2HEbAhuzvBpRnA6xsxtnKawhtGuSgUqRrttEtWT2eZQD0ldwJNCng.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Jisxi_mnwB6ITMDEtqnBK7CwadP7NC_MrOpbl6duTyME1Co2PkEUBo1Y78Qy8_50AXLU-c1JQihIrbd0zvT99JCe95PFZMaduVtIVlN4XY7urvDWQ2t1FYyyfglcwmLMML9kNngzPzMmhQp4FC28_rU6Eflu9aLVNSa6hHmO3L8UwN3ZTuHDXw8fpq7XbxSV9oSWsxx6KQ6WYMKOtH3z7Txj4mU8pWlYoKua4J4ZR4-51XBzc-i2b5ajfXI-CSjKUKTW4GJCiUIbMxiuzidPQyzISLK4gkUbg9nB73Hyx0le03VKRqfpZeqVsi9D33PSOLbQG7jo7y3VKlTYiI5N4Q.jpg",
       "source_published_at": "2026-12-25T12:21:22+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6062,6 +6062,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0CK1F4Y1R.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T12:05:35+01:00"
+    },
+    {
+      "id": "20261226-66935",
+      "asin": "B0BGY3TNWS",
+      "title": "Finish Quantum Pastiglie Lavastoviglie Brillantezza Infinita, 120 Caps",
+      "category": "Casa e cucina",
+      "description": "👀 Finish Quantum Pastiglie Lavastoviglie Brillantezza Infinita, 120 Caps\n💰 A soli 20,99€ invece di 27,99€ (-25%)\n🔎  \n⭐ 4007 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 20.99,
+      "price_old": 27.99,
+      "discount": 25,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BGY3TNWS?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0BGY3TNWS",
+          "title": "Finish Quantum Pastiglie Lavastoviglie Brillantezza Infinita, 120 Caps",
+          "price_new": 20.99,
+          "price_old": 27.99,
+          "discount": 25,
+          "amazon_url": "https://www.amazon.it/dp/B0BGY3TNWS?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66935",
+      "source_image_url": "https://cdn4.telesco.pe/file/WsuAdbqtrAFm2FHPGBwdCkuXnysvXCtaiRQ0G1Vz7iWGF5HsyfwuzPe8oeCsB8-XoC-PHOVkJBLUug8r9pBweBqBoN2ovJruPEizryAXSwthWUIsyH7gVeV-m2I1SQCmaBs8lnj2l02oTKFGBxUIMcqmKLxqp_fsR7hJKOfDi61wEnhNrnGkvUC6WesO2BCs4A4Hfg6Jc6I9sOIM8kTEjOl06zgVkJzCwaXsWVXoODa-E-BBXITODxwSU8RIdwOz1zy9d8fEsLjEQwunNZwnjN7ejC_SA14zl6YqGoB0i7AEcKxTrpFajGbR-bNzbDwypWgjAmqlkkanexz936BCzA.jpg",
+      "source_published_at": "2026-12-26T12:05:39+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T12:16:45+01:00",
+      "published_at": "2026-12-26T12:16:45+01:00",
+      "expires_at": "2026-12-31T12:16:45+01:00",
+      "image": "images/2026-12-26/B0BGY3TNWS.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0BGY3TNWS.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

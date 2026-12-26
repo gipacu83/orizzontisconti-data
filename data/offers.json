@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T09:35:11+01:00",
+  "updated_at": "2026-12-26T09:50:33+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4403,7 +4403,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66882",
-      "source_image_url": "https://cdn4.telesco.pe/file/cECfMOgB7tSZhKuT5TtreXKRDQMvsp6CEqkgH7DhprKCT28Nfpc6vFmdPFp_NhadeH9_HmezTw3MuHci2KVYYPhrFQNLJK85ppwJiU7vIvI77CPcNOF_YA9ewTiaLLdBG4YUGYhzHoHv4rV3QGlTiZ1Hh8rOt69VA9a8wjRpExEgdrCmzvLGnHiqi2SaieLvyasGUdApSOK-b48OE7wpMg2EOoZsAnkAXKczd73Fdg-Ct5ghKry-6llIXsjeV5ooJ3z-LmRpfjk2SHjgBWk33GwrwCG7W-GoAHkWPji3cEh5r3dd4m5HYnfhz3Z6ADJE-VkzHqz_I0TRiQ0YG5MwdA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/vKgAfRmmyUKdIkuLvdqWV1zMs6gZoLyQEr53XcvwVqyL4sa5lml7eakGjDOclRjIeSECXC3nfnZj_bxqqAWNsVjxDxVgqDgnW0pr4NuFsx5AdwNWcV9IZFlTyA1-Gu0w247Qi7mBQUpxqOrzjNiYexdi292J77ptyOkhrjiByVLExMzHUR8s1gknYnlpFkIuNOba8pFFR3nhE696paMZPa5TZ9RaxYMJTIRjyUfwopWUX24JVgPpxPRDfYTWsDNAcVPIemd7H2pYym_fF4XitZJY_X7vnaXC_1sY6pwf7lDLLVj44UitD58jhoIe5SB8PrJyeh4_cV3Nlweh3L3I_Q.jpg",
       "source_published_at": "2026-12-25T09:47:23+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -5582,6 +5582,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0BWNT8WG5.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T09:35:11+01:00"
+    },
+    {
+      "id": "20261226-66925",
+      "asin": "B091MFYXKN",
+      "title": "Lagostina Pratica Casseruola in Acciaio 18/10 con Doppie Maniglie in Silicone, Pentola per Induzione, Gas e Forno fino a 210°, 20 cm",
+      "category": "Casa e cucina",
+      "description": "👀 Lagostina Pratica Casseruola in Acciaio 18/10 con Doppie Maniglie in Silicone, Pentola per Induzione, Gas e Forno fino a 210°, 20 cm\n💰 A soli 22,90€ invece di 41,99€ (-45%)\n🔎  \n⭐ 825 Recensioni: 4.5 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 22.9,
+      "price_old": 41.99,
+      "discount": 45,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B091MFYXKN?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B091MFYXKN",
+          "title": "Lagostina Pratica Casseruola in Acciaio 18/10 con Doppie Maniglie in Silicone, Pentola per Induzione, Gas e Forno fino a 210°, 20 cm",
+          "price_new": 22.9,
+          "price_old": 41.99,
+          "discount": 45,
+          "amazon_url": "https://www.amazon.it/dp/B091MFYXKN?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66925",
+      "source_image_url": "https://cdn4.telesco.pe/file/to-dKkcz3OSCj6QnstdZNH5b58mgeD2r7X1vuWQsG1M5HVU_ZvNEdYTbmlVQOyyDmNRPNFKxwWqVsVeutGxxYp-LzdmW2Ke9aXofLtrlhD0UTjVRLGPLaZp_7R_er9R9CKNHdx2bi-qG1h_Irrmts7qAPghH1ZcS0YYuG1sioU9GoRwSF6XeFjb8LDCbyxW-Mm7KC-UNz4WkliwMiEhmumkr7QTLzkgovpL_3sUkS7yEg9l_10VoFt8ahaFqsSMGSA-8i_ASC2EgeLz5LHcnM5xKPWxyCm2ckFF-a6w83mAFQ1_py890yqCAama0DMj9BhyJynDin67J3GK8uH2Xrg.jpg",
+      "source_published_at": "2026-12-26T09:31:46+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T09:46:55+01:00",
+      "published_at": "2026-12-26T09:46:55+01:00",
+      "expires_at": "2026-12-31T09:46:55+01:00",
+      "image": "images/2026-12-26/B091MFYXKN.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B091MFYXKN.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

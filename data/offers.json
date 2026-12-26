@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:51:47+01:00",
+  "updated_at": "2026-12-26T11:06:12+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -5809,6 +5809,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B06WV9WVCN.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T10:51:47+01:00"
+    },
+    {
+      "id": "20261226-B0HFK84P9B",
+      "asin": "B0HFK84P9B",
+      "title": "OPPO Enco Clip2 Cuffie Open Ear",
+      "category": "Tecnologia",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 82.04,
+      "price_old": 99.99,
+      "discount": 18,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HFK84P9B?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83853",
+      "source_image_url": null,
+      "source_published_at": "2026-12-26T10:54:08+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T11:02:23+01:00",
+      "published_at": "2026-12-26T11:02:23+01:00",
+      "expires_at": "2026-12-31T11:02:23+01:00",
+      "image": "images/2026-12-26/B0HFK84P9B.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0HFK84P9B.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261226-66930",
+      "asin": "B0BPZNG9JQ",
+      "title": "Cecotec Bake&Toast 2600 Bianco 4Pizza Forno elettrico da tavolo a convezione 1500 W, capacità 26 litri, include pietra speciale per pizza, 6",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 Cecotec Bake&Toast 2600 Bianco 4Pizza Forno elettrico da tavolo a convezione 1500 W, capacità 26 litri, include pietra speciale per pizza, 6 funzioni e porta a doppio vetro, bianco\n💰 A soli 60,99€ invece di 74,90€ (-19%)\n🔎",
+      "price_new": 60.99,
+      "price_old": 74.9,
+      "discount": 19,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BPZNG9JQ?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0BPZNG9JQ",
+          "title": "Cecotec Bake&Toast 2600 Bianco 4Pizza Forno elettrico da tavolo a convezione 1500 W, capacità 26 litri, include pietra speciale per pizza, 6",
+          "price_new": 60.99,
+          "price_old": 74.9,
+          "discount": 19,
+          "amazon_url": "https://www.amazon.it/dp/B0BPZNG9JQ?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66930",
+      "source_image_url": "https://cdn4.telesco.pe/file/DLueBIoASISyT3XE_8GXdtjrXhy4g8e06m1NiZhaQOixvjPeNvhUYT9TeGgJ7YvPdpShr6pd4VD-RtCp5guBbVYDgnyLDlRQ0AEK-GstazsurH56Z5MaFtPYEiCjYzSYY9MMnti8uTcslmElUAt2jJrfrDhmW42K4fGJaD1GIpDzI3Pqnm6pcQNYDgVoJBVj7yamvOclbBsTpnGrkKqG8B4EtbCagIlRVCd687IRyd05KH_Czf45jDAEqZo7Z0bARBbhS4U1xjiZEP7AYFqvlT1HN0UnM1pNaJUyYfK8Wt86BayctT-5wiEqehID6Y0rhOFsnBf107tfVwGwl8xJzg.jpg",
+      "source_published_at": "2026-12-26T10:48:42+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T11:02:27+01:00",
+      "published_at": "2026-12-26T11:02:27+01:00",
+      "expires_at": "2026-12-31T11:02:27+01:00",
+      "image": "images/2026-12-26/B0BPZNG9JQ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0BPZNG9JQ.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

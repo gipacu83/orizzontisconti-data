@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:50:35+01:00",
+  "updated_at": "2026-12-26T12:05:32+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4613,7 +4613,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66891",
-      "source_image_url": "https://cdn4.telesco.pe/file/pKzE2AjHFrMVOC3_ptigvXBu5RLeU6Ty5Trk8Pgz7vJOMmrtAnwka_msZo1JshsEI8HLmqjwaICwPkXe2ooJuGgq2hPqoqlBnc3Xd-l9i2CUUurOe0FHS4l_75_1NCZjHbFgV43pIg-TilcksJ5geuNi6gPYZgBJFKPcYdOhsXEkOxZCV6tLb_MpGJ48lj5UvgUNx0bZVaVyvBAVKDXR8DzwtLb1p5we3jmnffNihedDO74FEdTKgFvk-hCgz5p6Ej_PhPUTLzO0OBEEKIyMC8oxJODvBUWouOq2tcnLavOGrmg0WqPrim6buLe6TLIHhXotb7bJleH7z2Vv5-eUhw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/GMduwEJtS9UBL_13Ib0aMbxr6vrbFIT4QVyyCKjysAV0jBgKjheEN7_YwfibFjMD_o9TVjUaq91kWaUb_U9OT428y9vEi1pA109tuopR33Amr2ZZ7gYMpqZHrEi6WIm_MnaMCAMJpCzTm1YEjBgoavRxRTtgMco2pLZZQFAOe3b2eFMpa5lOpO6J70XzILhlKFWS4JU1-Y4WqmOAI6zgdWjBsVSaB1rT8n-zMqrG9o9yTkyx7ZlOeq1dkvkxZk4iBqR73v0Z2ZQXkruiM0bXBp9s8fMjlrmukNlSWzHRSYG0rZH6_PsnALP62r09nBw5u3rPl_RS44QKP7aC6iBYag.jpg",
       "source_published_at": "2026-12-25T12:05:59+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6027,6 +6027,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0GKVLMX57.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T11:50:35+01:00"
+    },
+    {
+      "id": "20261226-66934",
+      "asin": "B0CK1F4Y1R",
+      "title": "PIKOY Proiettore Stelle Soffitto 8 Colori LED e Telecomando Proiettore Soffitto Luce Notturna Bambini Lampada Camera da Letto Lava Lamp Suns",
+      "category": "Casa e cucina",
+      "description": "👀 PIKOY Proiettore Stelle Soffitto 8 Colori LED e Telecomando Proiettore Soffitto Luce Notturna Bambini Lampada Camera da Letto Lava Lamp Sunset Lamp Cameretta Bambino Regalo Festa Della Mamma\n💰 A soli 32,29€ invece di 33,99€ (-5%)\n🔎  \n⭐ 2626 Recensioni: 4.5 / 5.0\n🚚 Venduto da PIKOY. e spedito da Amazon",
+      "price_new": 32.29,
+      "price_old": 33.99,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CK1F4Y1R?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0CK1F4Y1R",
+          "title": "PIKOY Proiettore Stelle Soffitto 8 Colori LED e Telecomando Proiettore Soffitto Luce Notturna Bambini Lampada Camera da Letto Lava Lamp Suns",
+          "price_new": 32.29,
+          "price_old": 33.99,
+          "discount": 5,
+          "amazon_url": "https://www.amazon.it/dp/B0CK1F4Y1R?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66934",
+      "source_image_url": "https://cdn4.telesco.pe/file/elzwELX9acedkKC630WLnpf-SWmpVnMSjNkZue0swXfBHhg-EsPRFDKfr0PZJzW76zWIYNuAISk4Q2rVYyKwi8DHZZR35BgtD3woSclaxRrknCb4F5skBrhD3qLe4dtFu72KzbZ85aIfHqNjJi2tZPwrUQgU-eq_vgwnle_6KboqWOQPjG-PT0ZKuO5SqPFRLTpPNMvDercmr8E78VyR4qyaDOD5eTsDDrOL-4WMeQTs0pfoAuP1ytvYh6pNG3_sJ-6yyq2J3KXTPV6OuwwYs5ddMAiAWnou9MY_ZQ3cpSQ7xoQZUmCa2cQpQCI_SjOD0pbIlLVGmFsnUfRbbllRxw.jpg",
+      "source_published_at": "2026-12-26T11:50:18+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T12:02:17+01:00",
+      "published_at": "2026-12-26T12:02:17+01:00",
+      "expires_at": "2026-12-31T12:02:17+01:00",
+      "image": "images/2026-12-26/B0CK1F4Y1R.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0CK1F4Y1R.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

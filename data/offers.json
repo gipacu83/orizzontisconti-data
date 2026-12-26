@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:37:38+01:00",
+  "updated_at": "2026-12-26T12:51:03+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -3703,7 +3703,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66893",
-      "source_image_url": "https://cdn4.telesco.pe/file/mj64V4eck-BaAupB6_TsNzzM49nvVEDoBcG6_3vLLE-csP2PV4FX5kUk3xxG2kONxNu3gwZkXz1OB_yUJYF_r1b_hGvFeFjaW4yuId_grXcq8Z7JEeLaoYGLTjbl2OcFF81CeFXRxU2s9pV1oVpQ9JQfUCrZYKgfMt-lofb-gqRTIH1k3TuVu7GZZ1Je92PiGh4DxWYdsiJm4bVwLjhhkrxWB0iVO9XKbVKzhh6BI_pe1AaxZyUMRWLEJqE8LQwXDWvjF5Un6URZhHPGARyL4PaIhNHMosub93zdNPAas7V0TvdXuIDizn9VG63cLJ53RwBBuZp3qu5upBJlSNUHlg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/BE3mHYKGzQ4IwMJkgmbLvqv-1zPr1WM__T97dNH30Ok6uBachDxxseNaXz4kYGRZ_rWysoqRB_P0GDengKR8FmK1bswO_X1X2-NNAfj8BLpGFG4w_qfUo4um7mjYymSRrV-AomKw8xkOqYVlTnR-rUCuj5K57x-ljBGhr-fLG-i1hfBlYnp8f4_8r9vDu-Nno8Ipx06XUR1qK5U-NMtHb3jU_KJvs1f6-MCCcWJn90c1A23KT0CGZX2ge-Ze0z_Uld077Kohk3SLcfydKdyiHXxgJT9LHm_lXqchhs86_WuEni0Mx-40PRsPw0oj_WZvT3aJn1qI66TzsST3G-u63w.jpg",
       "source_published_at": "2026-12-25T12:36:47+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -4683,7 +4683,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66894",
-      "source_image_url": "https://cdn4.telesco.pe/file/PhMST9aEY3JrxWlJeLDSDv69zQeK0l-V_FzdBdvU3lwv7LU4_uGysrsd3GPBjzdSXMyQ086vRGAnmiuqSkwwYxf9_S5DKgeHsRLsdPWQ-AfDrUYYdDloa6Toze0SIDFJd5jmWexQgiHXlNv-JrJiBvh33YE3BeTKqweoCZd8ZYhKYhlquovEbDr5iKPb7Np0jfrX45IVAuWLk4lb3X29DgalSrswrOh13-eX5ctCpPWfarx5hsq_wBnzoXSSoi5WeiWiNOpXJTcwSgEB6w5ONWdAKrrxoPQ2Rfcj3yIMRgTWEnpezrywpHE035lqD82LVOHIwvkGK3kUXfebZ7v4-A.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/DcnTBnRg1aMRzGm6dzefD2djtmORDCu6HK222wWvlNub2Ur6RTeKRX-FlE5gaR9g2qgPPgg2Zl9Yei0_hQIMyOB694yelB0DBJSKWyOLTZRCfk4XbUcApI56wA8pjWS4n39Y21XdbUMw-08mLmX8XnNz0l8Tv3zd9hIePeNLS_jq5DvXxPRQa7Jgd4ivPqigAbkMNygVSTOO9dULRgMD6b-_Pvu3y1v2myHSdeqWDWsRTZOlsas5L2is2bxD8HYHH6VDMDGx6oppE5syXY3V7u0P-q_wlUwRRkC_IEo6Ey6XfOwwRCqJZZwd9j2HDnD4ObNrRIBDRdbWq-1xYwFIuQ.jpg",
       "source_published_at": "2026-12-25T12:52:11+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6097,6 +6097,74 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0BGY3TNWS.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T12:20:06+01:00"
+    },
+    {
+      "id": "20261226-66936",
+      "asin": "B0GN2L5K7L",
+      "title": "decqle “Air” Adattatore Universale da Viaggio con 3 USB-C(GaN 45W)＆ 1 USB-A",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 decqle “Air” Adattatore Universale da Viaggio con 3 USB-C(GaN 45W)＆ 1 USB-A\n💰 A soli 25,64€ invece di 29,99€ (-15%)\n🔎",
+      "price_new": 25.64,
+      "price_old": 29.99,
+      "discount": 15,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GN2L5K7L?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GN2L5K7L",
+          "title": "decqle “Air” Adattatore Universale da Viaggio con 3 USB-C(GaN 45W)＆ 1 USB-A",
+          "price_new": 25.64,
+          "price_old": 29.99,
+          "discount": 15,
+          "amazon_url": "https://www.amazon.it/dp/B0GN2L5K7L?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66936",
+      "source_image_url": "https://cdn4.telesco.pe/file/lFHlKafstDgerR-wxlsLazrFEYLm1OjrFQAUgMQuPqI90mvx5yCslsGU73EURlTO3WMeucrcROCMxCo0C1qjOFKLqexslURKdZLVJ5Mruv-u7TE02jQxOvV7qkJI_B5PjAfkjthn6ovTbhJ5x8KHrQBbjyKFjApoUYFjU90wMRtLh9GF_07F9sIRHqKIZRXBGXN6sPJDkTBP_tXsPgA5jlds9Z7J8Y3EQZwvRwA3vagaUMmk0q_R__DLCejeMphk_1gyPXoIziAJIz8KApxTgYLz4Qktq4DwGJf-O5CLRN4RdfZaAg38G6yVaWFuBH3hulQ92UkYHvpB36EJThX6ag.jpg",
+      "source_published_at": "2026-12-26T12:21:04+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T12:47:07+01:00",
+      "published_at": "2026-12-26T12:47:07+01:00",
+      "expires_at": "2026-12-31T12:47:07+01:00",
+      "image": "images/2026-12-26/B0GN2L5K7L.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0GN2L5K7L.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261226-66937",
+      "asin": "B0BS9SK1JS",
+      "title": "Airwick Freshmatic Profumatore per Ambienti, 2 Ricariche Spray Automatico, Fragranza Vanilgia e Thè Bianco, Profumo da 250 ml",
+      "category": "Casa e cucina",
+      "description": "👀 Airwick Freshmatic Profumatore per Ambienti, 2 Ricariche Spray Automatico, Fragranza Vanilgia e Thè Bianco, Profumo da 250 ml\n💰 A soli 4,99€ invece di 7,99€ (-38%)\n🔎  \n⭐ 777 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 4.99,
+      "price_old": 7.99,
+      "discount": 38,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BS9SK1JS?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0BS9SK1JS",
+          "title": "Airwick Freshmatic Profumatore per Ambienti, 2 Ricariche Spray Automatico, Fragranza Vanilgia e Thè Bianco, Profumo da 250 ml",
+          "price_new": 4.99,
+          "price_old": 7.99,
+          "discount": 38,
+          "amazon_url": "https://www.amazon.it/dp/B0BS9SK1JS?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66937",
+      "source_image_url": "https://cdn4.telesco.pe/file/p4rN2RZI8BKUW3KkzPjPy9CSLtOGn0YUuoqJlaj-BKBEmem02hlZIMxlCfFYKyg8ReIUfMPj8sS7Hp4zFcyzCJ5Nnt1OicvCCvQlmsESRpJgTtKz-JilXbqOn4optlbXiP1arBH2nLm4xKCjzyKCH0uDvt-FmhtxEcrRMnYf6fp1s1Wjgf_G50c72c1bEoi9nArWG4gAo7qOmC9-3b4_g89lwz2njStah2liCZj_aB2755B7Wz5qn8xbhXm32BB8HL4V_Xi1rNHW_BubdpnNh5jjUtOpu6OIYAfYhxb3cuKsYjFJ-We52xrB_PjZql--lChZ1miVzolBwGXajXfTwA.jpg",
+      "source_published_at": "2026-12-26T12:36:25+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T12:47:07+01:00",
+      "published_at": "2026-12-26T12:47:07+01:00",
+      "expires_at": "2026-12-31T12:47:07+01:00",
+      "image": "images/2026-12-26/B0BS9SK1JS.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0BS9SK1JS.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

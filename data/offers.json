@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:51:06+01:00",
+  "updated_at": "2026-12-26T20:07:28+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -7242,6 +7242,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0H5VX5XBC.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T19:51:06+01:00"
+    },
+    {
+      "id": "20261226-66965",
+      "asin": "B09KZ62S61",
+      "title": "Ketom Faretti LED Soffitto GU10, Faretto LED Interno Orientabile 2 Luci",
+      "category": "Casa e cucina",
+      "description": "👀 Ketom Faretti LED Soffitto GU10, Faretto LED Interno Orientabile 2 Luci\n💰 A soli 13,96€ invece di 19,99€ (-30%)\n🔎  \n⭐ 1056 Recensioni: 4.6 / 5.0\n🚚 Venduto da Ketom e spedito da Amazon",
+      "price_new": 13.96,
+      "price_old": 19.99,
+      "discount": 30,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B09KZ62S61?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B09KZ62S61",
+          "title": "Ketom Faretti LED Soffitto GU10, Faretto LED Interno Orientabile 2 Luci",
+          "price_new": 13.96,
+          "price_old": 19.99,
+          "discount": 30,
+          "amazon_url": "https://www.amazon.it/dp/B09KZ62S61?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66965",
+      "source_image_url": "https://cdn4.telesco.pe/file/Y6EtI_HZMVz39VDq52IMbDE4r8QZAkFx_sDRPsX2t5-Iav5go1YCqhsFzpuxZSgTFpHQ8Wk3HUViWaNCoAk3huwUHbuY5zwhBUjpLdUOikMRr5kLCQ1dV5kGoxHl2Jbu0_6_E43L8UGI-kl3OtU5D3JjWiqM3qjqa0ZgHXOmLHw5t3Jjf4u-PQMomc7CTZzVvvC8HsC-qNiYVjDCRji8_QGoD35qHC7Zt-2RoPP5sdEwTdLX1ieeXd7FVdNEJ7lS82G_XZVUOvhHXjI8e25FUtRBG1TNz6fv8esPeLVmPwsFAgeLI3Bsmp_tZyhYbBA_U5j5AJ8wnTKQZao6Mw5UCQ.jpg",
+      "source_published_at": "2026-12-26T19:47:19+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T20:02:44+01:00",
+      "published_at": "2026-12-26T20:02:44+01:00",
+      "expires_at": "2026-12-31T20:02:44+01:00",
+      "image": "images/2026-12-26/B09KZ62S61.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B09KZ62S61.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

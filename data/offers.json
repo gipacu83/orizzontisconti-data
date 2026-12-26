@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:51:07+01:00",
+  "updated_at": "2026-12-26T15:07:10+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -3913,7 +3913,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66902",
-      "source_image_url": "https://cdn4.telesco.pe/file/jaDSyEHKZK2kWBEz-VOraYi7fIgG9UJg0e0CVgB69h1j7Jh228sApR91mIqoP23WVl7i-4Iw3LzaCePUPkVNdY4t_E9soMxP_gegDJoQMRXVUUY8kMP6FcvBEydy6UHld2tkCXCD4TKfJLTz-NtMEE_zIvD2LRGnXrrf4pbPMDfVt6F5BgLqaLnLlWbcVLHSAziswAYobmWaIWjrZmGCO85BnTVKOyZ0YW01WZS3AT1rFJvjCH7HZ0-jbq78u1qfCKZT0WPfGlTwKRiDaTiCrhjxOrZ9Jx-ciP4mTrI_ZzaQBnsrBMgkPnNw51xyZ0p6RL96Fg0TgcrShrxkgjwAvw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/cIql0VPAMmryuNND3rMKPKoMkv_RzeD3-zoG8TsnUNTPTdgp5mM8MUalMlDRthUD5UCKe709fMhieAH9CI11fPM8ARXuKaKi7WpHI7GxPjdlqzZ8nDK0hTxo7qOwC4txlgRffPJx8iGAXt0El_z9aERLG6q4TybIg3mgsGKffbUKOJSbkBRF7lriU9RPKrfxKA2XanxJknck_p9qjeNiMPK2NM99x_MeKH9rWLpTpUNFmkKa6w9EJaEY6xXs16R1TtJHps_CuOCK3pkuY_om-yM6uJEMpxeo86LSTpdMjaSKZeS3_kEGnWDmWWVx1IESujTS-7UDYeruZk2n6Zqi3A.jpg",
       "source_published_at": "2026-12-25T15:10:41+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6551,6 +6551,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B00F3IH58Y.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T14:51:07+01:00"
+    },
+    {
+      "id": "20261226-66946",
+      "asin": "B0H98B9VWK",
+      "title": "Luci Albero di Natale, 30M 300 LED Catena Luminosa per Esterno Interno",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 Luci Albero di Natale, 30M 300 LED Catena Luminosa per Esterno Interno\n💰 A soli 14,43€ invece di 22,98€ (-37%)\n🔎",
+      "price_new": 14.43,
+      "price_old": 22.98,
+      "discount": 37,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H98B9VWK?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0H98B9VWK",
+          "title": "Luci Albero di Natale, 30M 300 LED Catena Luminosa per Esterno Interno",
+          "price_new": 14.43,
+          "price_old": 22.98,
+          "discount": 37,
+          "amazon_url": "https://www.amazon.it/dp/B0H98B9VWK?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66946",
+      "source_image_url": "https://cdn4.telesco.pe/file/IFrQnci-GSwuQSMyr9b7gjev6gpyyMbgwzFHZv7VaXP4_mJ6sCPvbTv6-9y4prbRIef-zveCfDHC4At3AS_DZiMccA09Q-VNmfacwTFK8zHqSOQQ0pGhIRVp1EHY9q0PO4T-sR9G_p-6kmJqFx1-bkGUw1KhzkX_cg-qBszvDvq9x3EtGuUWykEC7hAjjf0Q_KNGxI_H959LLq47OZ0T0nyOVtSamZvkROjmtojaoJV0rZk3EaJNDkyE_7UJ4ERh_owZm18ZZla1PEYq9jSb6vwonxkMAuRdLhnq2r430GDRK28xrp-DUyDmiK6ub69AmGknI8bGoHIezUB-aq_CDw.jpg",
+      "source_published_at": "2026-12-26T14:54:57+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T15:02:31+01:00",
+      "published_at": "2026-12-26T15:02:31+01:00",
+      "expires_at": "2026-12-31T15:02:31+01:00",
+      "image": "images/2026-12-26/B0H98B9VWK.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0H98B9VWK.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

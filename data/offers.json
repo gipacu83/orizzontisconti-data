@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T13:36:30+01:00",
+  "updated_at": "2026-12-26T13:51:39+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4788,7 +4788,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66897",
-      "source_image_url": "https://cdn4.telesco.pe/file/PYOTmBH9c05HzcgHLmvsePOV71nSYdZvzLvYXogoNRR7V0V2ELT_Y1RuOeNITQJ4CVI1fW1vUfZ0J8XSchDiUINDhRpAwr2EBHApg6V9A3x0Hyr1zl9sC83BiFdsO2deWx1ygdtX7S1DKdY_KJ7IVMGo3N-Obuq1mJk2i4pWd894u1d-8PFEljSUkVRcqDD5t3-FHAvN_GcAevHChsELUyKdjm7msZZQjuGUpMNHiN8go3DumiP4xeL8Fs2mKI1-eHlzMkHKhTEXijSo7f-Zh-l5ThGEiqxMv7m7scif91fhyH6f9ev19FGJsjxtpctR5B1lfc9TVw9CdZmV34a7wg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/LjhK35cC00XPpzCQnT4kb1hVtiANKQqyW4LU7Fn3y2luvr4fwvCAeNQG_Ph64f8o6XL1gtnZOgNYNtGWUrKPwtr34nB_djrPi6uAdHmOKUUF03xLqtQbiX5OgFrWh3X8HOUqVUFdAypp3AB0DA_vURGygUsxSkMhWeJyoIhWiojbUFudsjcCu-esJorKBC4nKndoUsLJApvCqrXD8OxU9duvDuQZblpxMhXrJq3OiKEhenAzZjdpEAyrwBmD8nxOTOmNYnMD2zppA1zQhO1FHKoEnapWmmSYGdyyNrNY6f3jVPkm1Go6_PiTORpOwNi1GIBcQ7pRZ61_Gpfn66djcA.jpg",
       "source_published_at": "2026-12-25T13:53:45+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6324,6 +6324,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0DHRYN9JP.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T13:36:30+01:00"
+    },
+    {
+      "id": "20261226-B0107S4CFS",
+      "asin": "B0107S4CFS",
+      "title": "Joma - Felpa con mezza zip, Unisex",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 10.49,
+      "price_old": 15.49,
+      "discount": 32,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0107S4CFS?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83856",
+      "source_image_url": null,
+      "source_published_at": "2026-12-26T13:42:09+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T13:47:02+01:00",
+      "published_at": "2026-12-26T13:47:02+01:00",
+      "expires_at": "2026-12-31T13:47:02+01:00",
+      "image": "images/2026-12-26/B0107S4CFS.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0107S4CFS.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261226-66941",
+      "asin": "B0CQ2QTZWM",
+      "title": "Vobafe Cover con Tastiera iPad A16 11 10 Generazione 2025/2022",
+      "category": "Casa e cucina",
+      "description": "👀 Vobafe Cover con Tastiera iPad A16 11 10 Generazione 2025/2022\n💰 A soli 36,09€ invece di 39,99€ (-10%)\n🔎  \n⭐ 6242 Recensioni: 4.6 / 5.0\n🚚 Venduto da WYZ-EU e spedito da Amazon",
+      "price_new": 36.09,
+      "price_old": 39.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CQ2QTZWM?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0CQ2QTZWM",
+          "title": "Vobafe Cover con Tastiera iPad A16 11 10 Generazione 2025/2022",
+          "price_new": 36.09,
+          "price_old": 39.99,
+          "discount": 10,
+          "amazon_url": "https://www.amazon.it/dp/B0CQ2QTZWM?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66941",
+      "source_image_url": "https://cdn4.telesco.pe/file/blFi1nEQSKrxa4DoB0CltgugY7qJFSNuMrLLuZf6-9BKrjsFt7Mdv0Lf_60BGonLTO2JWLUQ7HD_MaUoH2wHtFn4STbKCPyR1FqRLP5STt1tMeF6bzTRKk-pQj2f3QrH2H289BPIZpcsD-Tc0_l134DKyQ3uCvvIVYlwVBGwgcVyrvOHOB0qqFSy9UFuTMobfUTnA8EwvmlVDEqEIVlLsqrt0tI4b1BmvhXTsKXJ-BJtYnXQ730mtacBQ96k0DuWYgIKVUNEM2tH_yoPRTAtbUB6XAdLlwBJRwbbIKmypcuyk0WXCWF2s8L3DwjxKHhYjT4wU-3_0yMlaccAHg60SA.jpg",
+      "source_published_at": "2026-12-26T13:37:59+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T13:47:07+01:00",
+      "published_at": "2026-12-26T13:47:07+01:00",
+      "expires_at": "2026-12-31T13:47:07+01:00",
+      "image": "images/2026-12-26/B0CQ2QTZWM.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0CQ2QTZWM.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

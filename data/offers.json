@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:45:57+01:00",
+  "updated_at": "2026-12-26T16:50:20+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -3493,7 +3493,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66909",
-      "source_image_url": "https://cdn4.telesco.pe/file/v_49zVLxDfntVgmFBBuM-yKlY5ScoRCorP4KS2fgGyWdLLqdp_TjPLjGN0JKJMHRuwUJM1aLK6nUQTiNMoONf9hRrAEaKVlIVWOroIZXJRzHvhcHlj7VqX9eGvOW-xJdtjyoQczBE5laiKxemVJpsZfog8-6rSmeh8c9KDLmcIq1LHwEZfEz0xPlcHYJ-ZmOrcU2OtzBx0MbXvHbmPjG-cj20x83LUvulHZr4H9rn-5lOOphQM3ac58jTiFEyGodbkbjHOKVNKkfjaXOR_6nlLC9TfcHtzHNQNTxXuOK6ueCoLPwLu_5XfNb3iBQ4FhAuRUzgajQQd3F8Frc21cUYQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/iE-Vpg0JqgMrTxiVJhAamVqmjdj2hVNfgp8ikuY5LM7soeZBRm-IQLj6coIjF4StecvZOkPU5AyluvZdg2gEnU3HZZf4cYHAuWYIQRX3W-8br7Kle5EpipFb1k8NVEeGz8SJdXENJTDI9SqEhdPsRh0gKI4rfSvfcXn7uPzyRBqEaPPMRYcAqGajD5Mg-ID0ggojB9vfNrkRU6usvF6ADjq36x8niFCrBBTvVD56MPi41CDqOMSGJh7O5Pusr7p0XxFRBS7kW8ovfuhp7-nkJIhwHp9UxmnsQ_3Nj1UJQwYsEgme7x6ee-9fIHn9hIaVET3evCvHSos5FBRNtksIWw.jpg",
       "source_published_at": "2026-12-25T16:58:27+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6796,6 +6796,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0H9LSSTT8.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T16:37:25+01:00"
+    },
+    {
+      "id": "20261226-66953",
+      "asin": "B0FS5RR476",
+      "title": "X-Sense Rilevatore di fumo e monossido di carbonio WIFI, XP0A-iR, 1 Pezzo",
+      "category": "Casa e cucina",
+      "description": "👀 X-Sense Rilevatore di fumo e monossido di carbonio WIFI, XP0A-iR, 1 Pezzo\n💰 A soli 45,11€ invece di 49,99€ (-10%)\n🔎  \n⭐ 91 Recensioni: 4.5 / 5.0\n🚚 Venduto da Homesentry e spedito da Amazon",
+      "price_new": 45.11,
+      "price_old": 49.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FS5RR476?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FS5RR476",
+          "title": "X-Sense Rilevatore di fumo e monossido di carbonio WIFI, XP0A-iR, 1 Pezzo",
+          "price_new": 45.11,
+          "price_old": 49.99,
+          "discount": 10,
+          "amazon_url": "https://www.amazon.it/dp/B0FS5RR476?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66953",
+      "source_image_url": "https://cdn4.telesco.pe/file/AOx0b4Jl2w2NbI7t7vDF1wpCeH3Iy4fRFYHFz5lXUa-Vn_nY-OSoIAOkAMGJzgqgqT2T2VaDSbDrzkBku-0OrO14yVn5Z2K7iHpvDxReCr3t0fPaZ2ZYhuWp8hBahxzEo45xLXGPTnlb7dL-QhNNgSLTg7uaScodvBF--X6dAlPCpiWrfaWm4Tticta3xPYaP5FbAsJJxpkA7AxsEGkLxJFiQeuRTVh6ycgXeferIVr8D398YHhj3pTUY1_FCxxke5VwgRfep8xrRMGUK2t2y-UiQILhAgcf0b_4xTsHexlgEXvwGScWGMKu54_BkYdfoVY_UVTVpq1VA6SuaXY3Fg.jpg",
+      "source_published_at": "2026-12-26T16:42:38+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T16:47:01+01:00",
+      "published_at": "2026-12-26T16:47:01+01:00",
+      "expires_at": "2026-12-31T16:47:01+01:00",
+      "image": "images/2026-12-26/B0FS5RR476.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0FS5RR476.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

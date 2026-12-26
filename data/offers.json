@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:22:01+01:00",
+  "updated_at": "2026-12-26T11:36:48+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4543,7 +4543,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66889",
-      "source_image_url": "https://cdn4.telesco.pe/file/nZ9KygvyzssFE_I6HBBynPtlx6YQMdI1-eRhN9rvBZHcvZHCWStUYdeRrmJmwS_-JuQS6Yp8xQlN7KwhxsP5Y9PAjotjovES_9-pl72K6w1jYF3bmn-f7_S9QaI3QLBYnzteEf6ol-qNvtXAptqNvpzOoEm4Jrw5bmNSuZVlk8808Yyz7aDIhZg5rdl-9ILPWHz-JnouaC4q4iA8swaknkLz__riVybAxotPmuCrBTQKwkVVg4NYrVMRGfpFN2BoTRpsOnCkLs9bD5fjeuGRFzrm0imsgPE1nPOQ8arxDI1VTrtIWiwBufHtH7rvMY2ilJM_yT8OuOzeXuYaATybwA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/YkIi_ZSxUdKSvzxV01kP4ai-SbJkhUwv-GjjzMtBwVgDYgRoO2sT-ebOg6qahC4_Di9AArW7SYoogoBOUKlSL2SGyzlbvH0LLkurE_RbhsTDljFMC0rW_V4uMfXg6-LAR8RkW9irEv2G-eZlJGecpvuImofk8AP6Qs7APM5_I6Q4stVzDA8o8YxmfpB3mUJhGpwkH1dwIeBBlu9AS8bE2mNQWjPHLYrHDScTC2GmLD8TJ95-Es8mh0niv1z5RzGEGYO0XnoTHfpsEce-4wjUOkFsyVxXy55jYjv2cf7lrGzHw4XhUzx3KTv3LadpSVy27algxG0vEoqjNMJQYdhzvQ.jpg",
       "source_published_at": "2026-12-25T11:35:12+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -5931,6 +5931,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0DZXV6N4T.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T11:22:01+01:00"
+    },
+    {
+      "id": "20261226-66932",
+      "asin": "B0DKFGDSY9",
+      "title": "INIU Caricatore USB C, 30W GaN Caricabatterie Carica Rapida con 1.5m Cavo",
+      "category": "Auto e fai da te",
+      "description": "📉 MINIMO STORICO 📉\n👀 INIU Caricatore USB C, 30W GaN Caricabatterie Carica Rapida con 1.5m Cavo\n💰 A soli 9,49€ invece di 10,99€ (-14%)\n🔎",
+      "price_new": 9.49,
+      "price_old": 10.99,
+      "discount": 14,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DKFGDSY9?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DKFGDSY9",
+          "title": "INIU Caricatore USB C, 30W GaN Caricabatterie Carica Rapida con 1.5m Cavo",
+          "price_new": 9.49,
+          "price_old": 10.99,
+          "discount": 14,
+          "amazon_url": "https://www.amazon.it/dp/B0DKFGDSY9?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66932",
+      "source_image_url": "https://cdn4.telesco.pe/file/pfMnpk-Nu-_O30X9loVQcUG2MNmyHhyaFWX7HURFHqZptVYDQei0sYeIWpip4YvzvoQ-YcJmlMZcGZJvknY5Ph1CWVncGvqzoAZAUtmNqngWGQzveuELq3d2i4o1Q6KRqTBqUZI6iu-cXpApVjwldQs0JWqByw6Z1k5jN-X2BQF_wU1XLkDKRPNqXssQOdpOE2uYStBuThQQmmg9BX3CuYIr_QVtKcPgYaV9T_KsXmoJFMj9Znb-6UT2ByyqTvWmF8m8oqToGP6LG25cRmpADe3jCO6IWFghSr0i9Egj42W1ZogqWB3K_QMgM4PcmxgViWCcQgM_csL_0RQ1IoBXtQ.jpg",
+      "source_published_at": "2026-12-26T11:19:30+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T11:32:18+01:00",
+      "published_at": "2026-12-26T11:32:18+01:00",
+      "expires_at": "2026-12-31T11:32:18+01:00",
+      "image": "images/2026-12-26/B0DKFGDSY9.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0DKFGDSY9.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

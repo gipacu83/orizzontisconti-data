@@ -13,7 +13,7 @@ ROME = ZoneInfo("Europe/Rome")
 ROOT = Path(__file__).resolve().parent.parent
 TAG = os.environ.get("AMAZON_TAG", "orizzontiscon-21")
 CHANNEL = os.environ.get("TELEGRAM_CHANNEL", "@orizzontisconti")
-SOURCE_URLS = [u.strip() for u in os.environ.get("SOURCE_URLS", "https://t.me/s/pallok,https://t.me/s/ultimaofferta").split(",") if u.strip()]
+SOURCE_URLS = [u.strip() for u in os.environ.get("SOURCE_URLS", "https://t.me/s/pallok,https://t.me/s/ultimaofferta,https://t.me/s/salvatore_aranzulla_offerte").split(",") if u.strip()]
 RAW_BASE = "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main"
 MAX_NEW = int(os.environ.get("MAX_NEW_PER_RUN", "40"))
 MAX_TELEGRAM = int(os.environ.get("MAX_TELEGRAM_PER_RUN", "5"))
@@ -261,6 +261,22 @@ def candidates_from_html(page_html, now, resolver=resolve_link):
         if msg["datetime"] < now - timedelta(hours=48) or msg["datetime"] > now + timedelta(minutes=5):
             skipped.append((msg["id"], "oltre 48 ore")); continue
         msg_segments = segments_for_message(msg)
+        if msg["id"].startswith("salvatore_aranzulla_offerte/"):
+            products=[]; seen_asin=set()
+            for segment, link in msg_segments:
+                if any(b in segment.lower() for b in BAD_MARKERS) or "~~" in segment or CODE_RE.search(segment): continue
+                title=title_from_segment(segment); new,oldp=extract_prices(segment)
+                asin,keep,_f=resolver(link)
+                if not asin or asin in seen_asin or not title or new is None: continue
+                seen_asin.add(asin)
+                products.append({"asin":asin,"title":title,"price_new":new,"price_old":oldp,"discount":round((1-new/oldp)*100) if oldp else None,"amazon_url":build_amazon_url(asin,keep)})
+            if not products or not msg.get("photo"):
+                skipped.append((msg["id"],"Aranzulla senza prodotti/foto")); continue
+            desc=re.sub(r"\[\[LINK\d+\]\]","",msg["text"]).replace("**","")
+            desc=re.sub(r"\n{3,}","\n\n",desc).strip()
+            first=products[0]
+            found.append({"id":f"{msg['datetime'].astimezone(ROME):%Y%m%d}-{msg['id'].split('/')[-1]}","asin":first["asin"],"title":first["title"] if len(products)==1 else "Riassunto migliori offerte","category":guess_category(desc),"description":desc,"price_new":first["price_new"],"price_old":first["price_old"],"discount":first["discount"],"coupon_page":"coupon" in desc.lower(),"amazon_url":first["amazon_url"],"products":products,"source_message_id":msg["id"],"source_image_url":msg["photo"],"source_published_at":iso(msg["datetime"]),"status":"published","telegram_status":"pending","telegram_message_id":None})
+            continue
         multi_product = len({link for _seg, link in msg_segments}) > 1
         for segment, link in msg_segments:
             low = segment.lower()
@@ -348,8 +364,10 @@ def download_amazon_image(offer, root, now):
     rel = f"images/{now.date().isoformat()}/{asin}.jpg"
     dest = root / rel
     urls = []
+    if str(offer.get("source_message_id","")).startswith("salvatore_aranzulla_offerte/") and offer.get("source_image_url"):
+        urls.append(offer["source_image_url"])
     # 1) ID immagine dalla pagina prodotto Amazon -> versione SL1500
-    for host in ("www.amazon.it", "www.amazon.de", "www.amazon.fr", "www.amazon.es", "www.amazon.co.uk", "www.amazon.com", "www.amazon.nl", "www.amazon.pl"):
+    for host in (() if urls else ("www.amazon.it", "www.amazon.de", "www.amazon.fr", "www.amazon.es", "www.amazon.co.uk", "www.amazon.com", "www.amazon.nl", "www.amazon.pl")):
         try:
             req = urllib.request.Request(
                 f"https://{host}/dp/{asin}",
@@ -424,6 +442,10 @@ def telegram_call(token, method, fields, file_field=None, file_path=None):
         return json.loads(resp.read().decode("utf-8"))
 
 def telegram_caption(offer):
+    if str(offer.get("source_message_id","")).startswith("salvatore_aranzulla_offerte/"):
+        txt=html.escape(offer.get("description") or offer.get("title") or "")
+        return txt[:900] + "\n\n" + '<a href="https://provasitoora.it/sconti/disclaimer/">Disclaimer</a>'
+
     lines = [f"<b>{html.escape(offer['title'])}</b>", ""]
     price = f"<b>{money(offer['price_new'])}</b>"
     if offer.get("price_old"): price += f" invece di <s>{money(offer['price_old'])}</s>"
@@ -434,7 +456,8 @@ def telegram_caption(offer):
     return "\n".join(lines)
 
 def publish_telegram(token, offer, image_path):
-    keyboard = {"inline_keyboard": [[{"text": "Vedi l'offerta su Amazon", "url": offer["amazon_url"]}]]}
+    prods=offer.get("products") or [{"title":"Vedi l'offerta su Amazon","amazon_url":offer["amazon_url"]}]
+    keyboard = {"inline_keyboard": [[{"text": (p.get("title") or "Vedi su Amazon")[:60], "url": p["amazon_url"]}] for p in prods]}
     res = telegram_call(token, "sendPhoto",
                         {"chat_id": CHANNEL, "caption": telegram_caption(offer),
                          "parse_mode": "HTML", "reply_markup": json.dumps(keyboard)},
@@ -443,7 +466,8 @@ def publish_telegram(token, offer, image_path):
     return res["result"]["message_id"]
 
 def edit_telegram(token, offer, image_path):
-    keyboard = {"inline_keyboard": [[{"text": "Vedi l'offerta su Amazon", "url": offer["amazon_url"]}]]}
+    prods=offer.get("products") or [{"title":"Vedi l'offerta su Amazon","amazon_url":offer["amazon_url"]}]
+    keyboard = {"inline_keyboard": [[{"text": (p.get("title") or "Vedi su Amazon")[:60], "url": p["amazon_url"]}] for p in prods]}
     media = {"type": "photo", "media": "attach://photo",
              "caption": telegram_caption(offer), "parse_mode": "HTML"}
     res = telegram_call(token, "editMessageMedia",
@@ -495,13 +519,13 @@ def phase_prepare(root=ROOT, page_html=None, now=None, resolver=resolve_link):
     now = now or now_rome()
     found, skipped = candidates_from_html(page_html if page_html is not None else fetch_source(now), now, resolver)
     seen = set(state.get("seen", []))
-    active_asins = {o["asin"] for o in offers}  # mai duplicati, nemmeno scaduti/nascosti
+    active_asins = {o["asin"] for o in offers} | {p["asin"] for o in offers for p in o.get("products",[])}  # mai duplicati, nemmeno scaduti/nascosti
     seen_titles = {re.sub(r"[^a-z0-9]", "", (o.get("title") or "").lower()) + "|" + str(o.get("price_new")) for o in offers}
     added = 0
     for cand in found:
         key = f"{cand['source_message_id']}|{cand['asin']}"
         title_key = re.sub(r"[^a-z0-9]", "", (cand.get("title") or "").lower()) + "|" + str(cand.get("price_new"))
-        if key in seen or cand["asin"] in active_asins or title_key in seen_titles:
+        if key in seen or cand["asin"] in active_asins or any(p["asin"] in active_asins for p in cand.get("products",[])) or title_key in seen_titles:
             summary["skipped"] += 1; continue
         if added >= MAX_NEW:
             summary["skipped"] += 1; continue  # resta per il prossimo controllo
@@ -511,8 +535,8 @@ def phase_prepare(root=ROOT, page_html=None, now=None, resolver=resolve_link):
         if not rel:
             summary["skipped_no_image"] = summary.get("skipped_no_image", 0) + 1
             continue
-        cand["image"] = rel; cand["image_url"] = f"{RAW_BASE}/{rel}"; cand["image_source"] = "amazon_logo"
-        seen.add(key); active_asins.add(cand["asin"]); seen_titles.add(title_key)
+        cand["image"] = rel; cand["image_url"] = f"{RAW_BASE}/{rel}"; cand["image_source"] = "channel_logo" if str(cand.get("source_message_id","")).startswith("salvatore_aranzulla_offerte/") else "amazon_logo"
+        seen.add(key); active_asins.add(cand["asin"]); active_asins.update(p["asin"] for p in cand.get("products",[])); seen_titles.add(title_key)
         offers.append(cand); added += 1
     fresh = {c["asin"]: c for c in found}
     for offer in offers:
@@ -538,15 +562,16 @@ def phase_prepare(root=ROOT, page_html=None, now=None, resolver=resolve_link):
                 rel = None
             if rel:
                 offer["status"] = "published"
-                if offer.get("image_source") != "amazon_logo":
-                    offer["image_source"] = "amazon_logo"
+                want_source = "channel_logo" if str(offer.get("source_message_id","")).startswith("salvatore_aranzulla_offerte/") else "amazon_logo"
+                if offer.get("image_source") != want_source:
+                    offer["image_source"] = want_source
                     if offer.get("telegram_message_id"):
                         offer["telegram_dirty"] = True
                 if rel != offer.get("image"):
                     offer["image"] = rel; offer["image_url"] = f"{RAW_BASE}/{rel}"
                     if offer.get("telegram_message_id"):
                         offer["telegram_dirty"] = True
-            elif offer.get("image_source") == "amazon_logo" and str(offer.get("image", "")).endswith(".jpg") and (root / offer["image"]).exists():
+            elif offer.get("image_source") in ("amazon_logo","channel_logo") and str(offer.get("image", "")).endswith(".jpg") and (root / offer["image"]).exists():
                 pass  # già prima foto Amazon con logo OrizzontiSconti
             elif str(offer.get("image", "")).endswith(".jpg") and (root / offer["image"]).exists():
                 # immagine vecchia non verificata (possibile logo Pallok): nascondi finché Amazon non la sostituisce

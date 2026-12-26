@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:19:24+01:00",
+  "updated_at": "2026-12-26T10:37:04+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4473,7 +4473,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66885",
-      "source_image_url": "https://cdn4.telesco.pe/file/nZDLcCLiWcj60RWNepVUzAeD67bLk_WGwefq_scDbrqoyB775qMB6KuB0TdByqu5YRhuCQSaGl9d8Fu4T6FxAO9VyMh7gM9dxtEvefd0OiHENr013VvzvdBH1gNJ3ZFbDWnjTZmCmx8d_I_mAOOR_keU1Rb-FgjziSynN1jMzEm6BuJ6fKhHK3-_H8mr7moNFMvB5Hqhz1lxjNpgPtYD94-du6M6BXWJdwClLCS3Vo0uMQ1AlLgZlwHnHlnexdkcQ8OcgQLzRfZzrgi7Ti2FcwYn8Ae6DYB_cU2eoFCLdJenva7fkAKpiMYZFf4x_JU7irstQ9ykXvkm049FWjcsQQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/lxGu6uGjFtUadyKLz3B9Yn4lgv9uWjwGve5YnYG6aFSmsBLSq-NWSnwaxCgMLXXbfHeWo5R6f7CpvkHfKi7R8ITGbd-SoN_nyE-bLAuAo6M3hirYazWrNnGpcaxgmjAPb5kZfPwnuv6kH4ywP_k6-t6XZrNw-qw36hQU5b5GUYFSquVpPPSrVnk0OQP0ulIyxoEMzCbYg0UicnAZA1fuQ9dRQ6-4SxQh3eqfIS0bDHJeiuKigOmGpuh8axQM1y-jHXhlwhvfL6PqaJc7qbvce59SgdJ4e5S7Im-qPIpe_C86J3d5wVHAR4M-VtQzMGbvaUmGtzdBEI9F3elm5tLLXg.jpg",
       "source_published_at": "2026-12-25T10:33:34+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -5687,6 +5687,90 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0GVQMQY3W.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T10:12:56+01:00"
+    },
+    {
+      "id": "20261226-B0GWPLKC9B",
+      "asin": "B0GWPLKC9B",
+      "title": "Sconto 20% automatico al check-out",
+      "category": "Sport",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 30.39,
+      "price_old": 37.99,
+      "discount": 20,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GWPLKC9B?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83852",
+      "source_image_url": null,
+      "source_published_at": "2026-12-26T10:19:47+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T10:32:33+01:00",
+      "published_at": "2026-12-26T10:32:33+01:00",
+      "expires_at": "2026-12-31T10:32:33+01:00",
+      "image": "images/2026-12-26/B0GWPLKC9B.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0GWPLKC9B.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261226-B0GFCPKFH1",
+      "asin": "B0GFCPKFH1",
+      "title": "Sconto 20% automatico al check-out",
+      "category": "Casa e cucina",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 31.99,
+      "price_old": 39.99,
+      "discount": 20,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GFCPKFH1?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83852",
+      "source_image_url": null,
+      "source_published_at": "2026-12-26T10:19:47+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T10:32:34+01:00",
+      "published_at": "2026-12-26T10:32:34+01:00",
+      "expires_at": "2026-12-31T10:32:34+01:00",
+      "image": "images/2026-12-26/B0GFCPKFH1.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0GFCPKFH1.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261226-66928",
+      "asin": "B0DMW32V6B",
+      "title": "INIU Caricatore USB C 65W, 3-Porte Alimentatore Carica Rapida con 1.5m Cavo",
+      "category": "Casa e cucina",
+      "description": "👀 INIU Caricatore USB C 65W, 3-Porte Alimentatore Carica Rapida con 1.5m Cavo\n💰 A soli 18,92€ invece di 29,99€ (-37%)\n🔎  \n⭐ 547 Recensioni: 4.7 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 18.92,
+      "price_old": 29.99,
+      "discount": 37,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DMW32V6B?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DMW32V6B",
+          "title": "INIU Caricatore USB C 65W, 3-Porte Alimentatore Carica Rapida con 1.5m Cavo",
+          "price_new": 18.92,
+          "price_old": 29.99,
+          "discount": 37,
+          "amazon_url": "https://www.amazon.it/dp/B0DMW32V6B?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66928",
+      "source_image_url": "https://cdn4.telesco.pe/file/c_n7sljcdPWdtUs5zT_EfzfB4xmXOLcGuNJGyY0YBSxjKLsBz3NtKXgYMKSQsZ57z3SOiD_qGeXQXhwp-GIL9rbvbpWaYb19VW_AW6msV2NwOe-9zVpB3_-Eg1D66R-HNGJB6undwWIugj952fLJ1IOTc1tVbrpnPj_fko3Wz5zCnmbjYt3LCWrdxE9RsX8bx8QSOyfpcKdamMmPKAJ3ht83wtIpzPbUVM_OER6T9NYAffqYwNIZdYIdApdcxloHEQ4-qIyOcdgpn2xLqXEjpOcDV17gGSNuykhDZv5uD5KqhxZnyOle_9pm3MegRthqh1t1cA8SW3s0fyLhdTkF0A.jpg",
+      "source_published_at": "2026-12-26T10:17:55+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T10:32:38+01:00",
+      "published_at": "2026-12-26T10:32:38+01:00",
+      "expires_at": "2026-12-31T10:32:38+01:00",
+      "image": "images/2026-12-26/B0DMW32V6B.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0DMW32V6B.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

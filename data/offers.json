@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T01:37:44+01:00",
+  "updated_at": "2026-12-26T01:49:58+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -849,12 +849,13 @@
       "checked_at": "2026-12-25T02:21:45+01:00",
       "published_at": "2026-12-25T02:21:45+01:00",
       "expires_at": "2026-12-30T02:21:45+01:00",
-      "image": "images/2026-12-25/B01N32M3VL.jpg",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B01N32M3VL.jpg",
+      "image": "images/2026-12-26/B01N32M3VL.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B01N32M3VL.jpg",
       "source_image_url": "https://cdn4.telesco.pe/file/ctci6GuH38M5TGTm8r6pMeqBhGAbKNimVoILnX0CSgXAjG7aGfcwZ_AGWmlkSUMNeu3QKSW94WQGD0bIFWlguAxAkqBmNCeyuJEeijfUuHau4FmIbqbpof2HQkYOMfv59Iop4bwv25M5jftkYRnYGj89cs7g6VTBZRxM14hDXvdEFQAN8xqEeNbeyTLryfy2OnahrxPKZBRpTpVGiKIeKZ55icx97W6VF54KfPCRAQO-vW6INqXkAUZePnQ05grI3AjTAouMgix-HC99Tf73N1ARToubD6aja-e6UR-WWkVizjNA3O8IsZQu7jx0uNlQOy8KAHHbGHQHJ1s8fUG30g.jpg",
       "telegram_published_at": "2026-12-25T12:36:18+01:00",
       "image_source": "amazon_logo",
-      "logo_small": true
+      "logo_small": true,
+      "telegram_dirty": true
     },
     {
       "id": "20261223-B0G4M3HMGJ",
@@ -2082,11 +2083,12 @@
       "checked_at": "2026-12-25T02:46:22+01:00",
       "published_at": "2026-12-25T02:46:22+01:00",
       "expires_at": "2026-12-30T02:46:22+01:00",
-      "image": "images/2026-12-25/B0185LHLZM.jpg",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-25/B0185LHLZM.jpg",
+      "image": "images/2026-12-26/B0185LHLZM.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0185LHLZM.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-25T13:48:31+01:00"
+      "telegram_published_at": "2026-12-25T13:48:31+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261223-B0094FR3LG",

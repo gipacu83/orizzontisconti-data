@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:32:23+01:00",
+  "updated_at": "2026-12-26T17:36:58+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4158,7 +4158,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66912",
-      "source_image_url": "https://cdn4.telesco.pe/file/MFbosuQSeil8QvHtgnvoLHAHTlJnGlFN2fiDyfBFTh1_8_qz6qwHhXaqxs1VuxzZ-Nut9Rqwi6KbFSVCX8nA3azKLFQvZoLeLHEYTO8CJ72BKlssjOYnSZtiYELvO8wAoL25_3Xis9WbJED3ppKiIegDZb8dhN6h9mxiAwpSa-m_zEOEE6kZaBIgtoHNHBxH4Xl3x1T8dlym6O9gBRj0qQQYOQGSvt8nUavcJJaZX8QFK2rj3dnnMmGQSpXtTb3J63hKCWGRWdr3YckxGpA3Y3C8-_g6Xtr_cDmAqSN-A_zhg7XBLGl7sNNpyaZ12v_ZFUoZk2uRcOknshTaY7KeSg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/v4996zdt5RAOC6XSrmiBqtEVKGIuzUYTmltbAHi7Bv78f-VJvorAdJ0pi1zS3LfRM0jK652QW572raBp7ROQxqNMk-fhRi9-EfGo6F1M_F10LX8QPW3RjfPfJ76fiqtw8L1xeYC3LqJQDfWr7Ip2jIpRPNf0PnA3pnlLnUuflc-tnD-O5_XIcG4fotlSwFKwOOQ57bKxKRS5rurnmI1mRo9yU28S-s46F6DWSABgtmdsSnRUk4uQo1hYS61GKFl8UYkmqjgXFB7P54eP85AgHjaBFxKUrFtsrOBM0ZpxsjKizg8GA5hFC9RPTYwX9lhMJDE_ClUd-KvQb09sFazXuw.jpg",
       "source_published_at": "2026-12-25T17:44:37+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6901,6 +6901,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0HPT2ZYW9.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T17:20:36+01:00"
+    },
+    {
+      "id": "20261226-66956",
+      "asin": "B0D9LKJX4Z",
+      "title": "JETech Pellicola Protettiva per Google Pixel 10/10 Pro/9/9 Pro, 3 Pezzi",
+      "category": "Casa e cucina",
+      "description": "👀 JETech Pellicola Protettiva per Google Pixel 10/10 Pro/9/9 Pro, 3 Pezzi\n💰 A soli 9,42€ invece di 10,99€ (-14%)\n🔎  \n⭐ 8895 Recensioni: 4.5 / 5.0\n🚚 Venduto da SaiJi-Direct e spedito da Amazon",
+      "price_new": 9.42,
+      "price_old": 10.99,
+      "discount": 14,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0D9LKJX4Z?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0D9LKJX4Z",
+          "title": "JETech Pellicola Protettiva per Google Pixel 10/10 Pro/9/9 Pro, 3 Pezzi",
+          "price_new": 9.42,
+          "price_old": 10.99,
+          "discount": 14,
+          "amazon_url": "https://www.amazon.it/dp/B0D9LKJX4Z?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66956",
+      "source_image_url": "https://cdn4.telesco.pe/file/FH5g4TRpQT2B5n0x0vpecFfthmv1k1QV519sK-yp-uLOVtV_Cl5gAAonmr2c6eaNd4fq08LfPVcth2KeNuW4Un6BX-84_4l1PZUihEMv_0Jqjddx4a8n4tfDbGofSjK-AnSv0vrgTsYhk6a8aa9lx5zOdWBKXJQG7tm3fEb5rr8Fe2eEg4C0CMjDxpdCB8DsJEyu9Zjj_MeST8jDmvQrTUGuztttF6pIXb2IjhmIvIPKz_o8ZpN6xMvSJbwtoeaxWNw8m23qyJToWWdE6xNGzdI3kaCyETKFkuX3zktW-I5Xlkobr7soPvZWHGXhKrv-Cl1HGA23RiplaDW324xCHg.jpg",
+      "source_published_at": "2026-12-26T17:28:49+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T17:32:25+01:00",
+      "published_at": "2026-12-26T17:32:25+01:00",
+      "expires_at": "2026-12-31T17:32:25+01:00",
+      "image": "images/2026-12-26/B0D9LKJX4Z.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0D9LKJX4Z.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

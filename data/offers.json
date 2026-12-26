@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:23:02+01:00",
+  "updated_at": "2026-12-26T19:37:19+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4333,7 +4333,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66919",
-      "source_image_url": "https://cdn4.telesco.pe/file/MYWSvF74RPp5sgafGaN_-0oCEZ9oW-_xbRYZSo7ep6SJAQlyS6MOSnbWBGyaPp4ysWwZGHdieGmgTHZCA-XrtNgjGAsgUS3hWTMVqmrd3tEWpt_Bnn1VKp8hMy09w946afjDh0BY1IzSi5j_26XWosj_YLZLSBW-Zfbz3VMbA4tLuGRrxVnjzULMPcfq4PGB8sC9sKaO1Fk7--gWGtQJHWq3FKNhOzGSSfG3c6RrRc1YBbzLq6nniVFDHfmD5kMwuE1OCuCQj3R-wutL0hQXATLcX_hNwrK0GDZR6BNQqkicVqHivEf19kgt-qXhK4RKB5v5l-q_wgFVYgJSu95Nsw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/U7Mln9nAku-5MQhk88FTuUqhj6Epx7BCOQFsAPiA8k1tsBx5X1L0kBZS9ZaXFCYlxdxzdBSFjyJkZ0R4SC3USjGE8Cf07d3yr7MD9JbxF8VMN5ItfaUyHntKVYACdixF6YsbzWGtLCNrS_aolmsmDcylcUUUY68zpDq4jHRBhoaXM9kaQEU8Mvp5oB3FBmLKOpPcKtkdiPnDqe8JxAvc0bPIRcdesH2eTXEj3GELCBNhLIyDJduhRM7XuabQng96gjwcEdhXQWI838zSsYJb74YsCmajLErWHxvNJ_s5qjsj9PzUumJDT5S02tIi3LgVJuI2f015hzc1UlxKhxd3bQ.jpg",
       "source_published_at": "2026-12-25T19:32:22+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -7172,6 +7172,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0CCJF3ZX4.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T19:06:07+01:00"
+    },
+    {
+      "id": "20261226-66963",
+      "asin": "B00HP1Q2TK",
+      "title": "Moneta Padella Alta Etnea 30 cm - Padella Antiaderente Senza PFAS in Alluminio Forgiato con Rivestimento Effetto Pietra Artech Stone Ultra -",
+      "category": "Casa e cucina",
+      "description": "👀 Moneta Padella Alta Etnea 30 cm - Padella Antiaderente Senza PFAS in Alluminio Forgiato con Rivestimento Effetto Pietra Artech Stone Ultra - Manico Atermico Bakelite - Esclusa Induzione Made in Italy\n💰 A soli 24,17€ invece di 36,66€ (-34%)\n🔎  \n⭐ 5942 Recensioni: 4.4 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 24.17,
+      "price_old": 36.66,
+      "discount": 34,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B00HP1Q2TK?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B00HP1Q2TK",
+          "title": "Moneta Padella Alta Etnea 30 cm - Padella Antiaderente Senza PFAS in Alluminio Forgiato con Rivestimento Effetto Pietra Artech Stone Ultra -",
+          "price_new": 24.17,
+          "price_old": 36.66,
+          "discount": 34,
+          "amazon_url": "https://www.amazon.it/dp/B00HP1Q2TK?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66963",
+      "source_image_url": "https://cdn4.telesco.pe/file/G7SLOuq6ujaFpWYvDirmtfFAG7xGpciSswvn1pfT65Ptxw-1OegxY1wddNPRhsE7NAsFKMCrIM2xYW4WZKxJQQz08EoGHUT5ZkBunCg_5JLUbSl9jjjSHz_Ls5ZCN2DhZ8TNJ6__yZjmdEj0SM1USEEa71QXnywUsH7XlHxvtJk64ai5p0wTZnH3BbBgHPYjeXBPl-v7n_V6Bqa6I0xJPE2acqYEhcSTGdtm_vIYDrAJ1MZGP1cztngl5O-WwQddf5Quo1wQdFvbwYZ7w0CrmBcgBmi5umfyAcnhv9uvJ4sMDg0NrbtkMHEvg6rkIfgXutxkKEE8bQsuiSY3FZe9Fw.jpg",
+      "source_published_at": "2026-12-26T19:16:32+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T19:32:28+01:00",
+      "published_at": "2026-12-26T19:32:28+01:00",
+      "expires_at": "2026-12-31T19:32:28+01:00",
+      "image": "images/2026-12-26/B00HP1Q2TK.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B00HP1Q2TK.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:36:34+01:00",
+  "updated_at": "2026-12-26T14:51:05+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4893,7 +4893,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66901",
-      "source_image_url": "https://cdn4.telesco.pe/file/aPuRALf3JF1k8yYDMHG6tazU-zwTD5N3RMWYasdcbU5a_wuyBtve4ngNotba3jzdIDFWIepZczt5GuMTo1tB7hu_MCovbjKvL9w2ZDy5lRFM_8F1-tvSQjZ820ImIS5ee8DMGv_M7xwUO003_754cqrDTeEwI3vSWddt4iBhxRNCgfkF6MS34Jj96OnIfwI4EAF0gp9zn5U1s4uhKVfStDMUI-Y_tXsjEfILsCtHlIbPpdtJNcwWCIagm4q245DTEZIzOtwKTPeJowZQuu1K7gU1BwmzgwqQGsMuNtS70lXN2CB0rxn3H-VtzWzZ6RNWxSHYFZfuW6Qbq8iEX69crQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/VNuETN-vpxASY-rtQTFi62CraPS4mGxkGTXPxt25_B7uyCVXtx_Pobfe27Eiow5fdjchkMVp67DDjMttAtlK-8rrBPbjGTJG69ni1LbvjcSKp_7_KnPzroUAcDP0gG_xsC_Ck10EbbAhDXB6FoLAdAEfHpX-A10tK3h8eFMugHhzmmDKVi-i2fFr-sn_D0ScJpDrILPV_yqy64bXRK5SV_A0LYXxScOrchcWlCcA8XX04fqGqNWnXl_--9PLTmge3_dULtaCwVRJ71Yen-DijwSHHPLmMgcOVUSkn6j7uqahaR5L7aatCCbC-zfUkmCtWu8mTi2lN1JN1Iezv-pX6g.jpg",
       "source_published_at": "2026-12-25T14:55:17+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -6516,6 +6516,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0FHVGQWBP.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-26T14:36:34+01:00"
+    },
+    {
+      "id": "20261226-66945",
+      "asin": "B00F3IH58Y",
+      "title": "easy@Home 50 Test Ovulazione, Prova App Lettore Digitale Premom Gratis",
+      "category": "Casa e cucina",
+      "description": "👀 easy@Home 50 Test Ovulazione, Prova App Lettore Digitale Premom Gratis\n💰 A soli 16,24€ invece di 18,99€ (-14%)\n🔎  \n⭐ 11034 Recensioni: 4.3 / 5.0\n🚚 Venduto da Easy Healthcare Corporation IT e spedito da Amazon",
+      "price_new": 16.24,
+      "price_old": 18.99,
+      "discount": 14,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B00F3IH58Y?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B00F3IH58Y",
+          "title": "easy@Home 50 Test Ovulazione, Prova App Lettore Digitale Premom Gratis",
+          "price_new": 16.24,
+          "price_old": 18.99,
+          "discount": 14,
+          "amazon_url": "https://www.amazon.it/dp/B00F3IH58Y?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66945",
+      "source_image_url": "https://cdn4.telesco.pe/file/XgAIZo6zLYfYq7uY_rn5a2UtVO4Mc0Mky4NKQ7jz2uCqiw8zch77pk1u-j62EXYcIG1LBUEcpkoYZKOFIe9XzYfcDI6FsSlbfq6Jws4TSo6FXNZ6NRncMn3j-iicH82nF2tQqFCNx0kXKfSlbFSodAJ4krydO3hagbjlq0fP1mJE9RvBeST6g-As8SnAWWT_Kw6Gx7Ehep1aSuqXcllvvGXD4i5XcvRyDYYpaikYKr2f9UEvm1vI4O-WguvcHNwY07fRfeoAbLqNvv2tc-ckKp9Drghk_83ixjy92ihgLy9kfNJlGD6spqojXTsfUXpgijGfm_mJ_I0tnpbe6H1dOA.jpg",
+      "source_published_at": "2026-12-26T14:39:33+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-26T14:46:56+01:00",
+      "published_at": "2026-12-26T14:46:56+01:00",
+      "expires_at": "2026-12-31T14:46:56+01:00",
+      "image": "images/2026-12-26/B00F3IH58Y.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B00F3IH58Y.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T09:50:14+01:00",
+  "updated_at": "2026-12-27T10:08:47+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -5675,7 +5675,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66927",
-      "source_image_url": "https://cdn4.telesco.pe/file/CvEIv9UgYpgOMB5SsDUlcSdbD1jfCoM8uQnrhGOVMV5YdKjqu9xVUA4eUjdFDzdWsfR1nnlN0Ae9oP89uvxz87nF661vQfFEJDaWhIjqcd0qnRyRbba_KKUMEUogQYS2Xu5_a6lG78ccmne-t46CE94yv7afJRAaJelWhFcRJwYBN_vwnJBge00FO23tSfZ-DCL3JxM6iuq0Ua2T9tuPJyf8vLv3AYMP4tlAaXGeCm1TCaq2YZLiChmnfC3budfxHkLQn1A4uy78sIhkeZn75g-gKnmGkAKN1zY6tiXuJ1eepRVOctKVi2kgMomGgjD4JDaNMYhZ5yuuQVhmBm9vFA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Fud65EEXVR45b0H9TxixYRYa_65K3y5Mj7nX5D0mG-HcgIfQ_ja0SI_AqdC-6lZBls13oIbkmgpQ_wXNcQpOT-MSR8euEq__cdTG12FGdBCl93rwlYufqRc_THsDJRkC7LHL8B7vUUGdU6HNepextNXEz3yxL8_T0JGDNO3crEY08kMlIn4jG5FG3xuxtglFOIQDRTWmK0juoG4rLA3wqQS9fqQ4LKHvHt8akrkL77KoBSUy_SvNGKHOJRFOWisOBcluhK45_DQORdztEyYzVYPN-nNHYiQo6EWNme9nZTxexqGYspG0xvMBboHwnbTkp292ZOfGxuSExGOdh681PQ.jpg",
       "source_published_at": "2026-12-26T10:02:33+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -7798,6 +7798,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B091M6F1DT.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T09:50:14+01:00"
+    },
+    {
+      "id": "20261227-66971",
+      "asin": "B0DY7GB8MR",
+      "title": "Sparrow Borraccia Termica con Cannuccia 900ml - Bicchiere Termico Tumbler",
+      "category": "Casa e cucina",
+      "description": "👀 Sparrow Borraccia Termica con Cannuccia 900ml - Bicchiere Termico Tumbler\n💰 A soli 17,08€ invece di 19,95€ (-14%)\n🔎  \n⭐ 1169 Recensioni: 4.5 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 17.08,
+      "price_old": 19.95,
+      "discount": 14,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DY7GB8MR?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DY7GB8MR",
+          "title": "Sparrow Borraccia Termica con Cannuccia 900ml - Bicchiere Termico Tumbler",
+          "price_new": 17.08,
+          "price_old": 19.95,
+          "discount": 14,
+          "amazon_url": "https://www.amazon.it/dp/B0DY7GB8MR?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66971",
+      "source_image_url": "https://cdn4.telesco.pe/file/htqVffCve7skUoq0ZDdoxkLkIK6z95-8xmXeGdALFsROG4FKR0k0r9q_StSAQXVtj-kQJ6uTZNpx5E-5s8MNbCRVFDoB4J69OCVLgRwcZUzy6Tv-eO0iZ774BGFAMIATuGIy95_CyrF8Ynt-t9A1OW9IBb4XSMERguEjbA0MG_UeFTGMK0-a4HwDgPnXDv9Yfys60muYNd8J7UIj6lCpJiUzYVTMs-DHcMEHGwhVdLP-d1b3cnJcVYkvzUIqxQMAD_F47MFpERa5f9VpDLljQoT-z9HQfewh4k_HVinDa2E9IWMixTVLM1CzvhLNfHuqRTLAtTduI_1SFQDWS5B3BA.jpg",
+      "source_published_at": "2026-12-27T09:47:16+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T10:02:35+01:00",
+      "published_at": "2026-12-27T10:02:35+01:00",
+      "expires_at": "2027-01-01T10:02:35+01:00",
+      "image": "images/2026-12-27/B0DY7GB8MR.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0DY7GB8MR.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

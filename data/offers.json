@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:23:49+01:00",
+  "updated_at": "2026-12-27T19:36:32+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -7230,7 +7230,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66964",
-      "source_image_url": "https://cdn4.telesco.pe/file/l1tt9uV-BufBpcLdbMVJSf5e7vX0UujemqB34iSdE1fRRxt3ehz0i6glXN5CADGnxRmsNng2anLBSx1jYlayI5xZK44aHmoHIKR1r6TV3WJdSQXVpyXOpmNs4YMYkHRE5CfXBpvmSXuH40wDWhXgyPjFPyckf4PKo5w2Gk3AHVrb2sqIUeSvhsshsRg_yD71I8CuTj8dWXLk21Gk2hXG8Z0E3LTaTOD1Eh6fzHIsP8et-y2O5ANo78OFSznqJzZ1oWox-x-_Jau5xp57vgmlPAZEl36IAp553yV0k0ERzPSQzHpRB3ff2aD-jr2OVBUOIe_BB4E92J69ihx1AzSFEA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Ys8ycvwwk3tKsvZMpQDhCP7xK3WaJuiu2R2DblhryGRJRjEa61gaSAAlYJqzVFtFvROEeUvFbC9DqRm_s4LofXZVEPI4v1kAJX67Qw1sMwuV70oJ6K9khGSJ5iwXIcx_AXtnZAboxRdwDFnvkkiiHL2H7CbwPSshhl2M1CnSr-wzF2K3AdqN0p8HdiHMhYI8LldEpuyn1pVyfRo-xodDidvho0mskymgv2QK1Xax67PhQzQmHzjfU1YOdJuaJ-zK4ulBRyXCiTOydAy-xI9v8iDildypswsIgc4tN-1ZwVg81CJaK5-E-tbK5k28pCtmc2cTeGX8seO52CBEdbzWeQ.jpg",
       "source_published_at": "2026-12-26T19:31:56+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -9309,6 +9309,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0HGFS9MWQ.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T19:23:49+01:00"
+    },
+    {
+      "id": "20261227-67006",
+      "asin": "B0FW563FR1",
+      "title": "Auralum Soffione Doccia Grande Anticalcare e Alta Pressione - Rotondo 10 Pollici con Ugelli in Silicone Autopulenti - Soffione Doccia Fisso ",
+      "category": "Casa e cucina",
+      "description": "👀 Auralum Soffione Doccia Grande Anticalcare e Alta Pressione - Rotondo 10 Pollici con Ugelli in Silicone Autopulenti - Soffione Doccia Fisso a Pioggia in Acciaio Inox con Girevole a 360° - Cromato\n💰 A soli 23,74€ invece di 32,49€ (-27%)\n🔎  \n⭐ 659 Recensioni: 4.7 / 5.0\n🚚 Venduto da BIGIERD Sp. z o.o. e spedito da Amazon",
+      "price_new": 23.74,
+      "price_old": 32.49,
+      "discount": 27,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FW563FR1?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FW563FR1",
+          "title": "Auralum Soffione Doccia Grande Anticalcare e Alta Pressione - Rotondo 10 Pollici con Ugelli in Silicone Autopulenti - Soffione Doccia Fisso ",
+          "price_new": 23.74,
+          "price_old": 32.49,
+          "discount": 27,
+          "amazon_url": "https://www.amazon.it/dp/B0FW563FR1?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67006",
+      "source_image_url": "https://cdn4.telesco.pe/file/fGYUza3hQQzwHd-8tV923IhUPdfCFFuWKYD17I5LAKjBMPW2faM6cZewBP-wYpSiyY3FgcsoY89ov2w-pOOfEcN5hwIsIk3P8VAG0OndESwWxU1Q-oGngZgk05AXik0FfsUW-YYYjNFI3BEW_rn2qZ_M0RgWrZYBQSK6JeiRC2bZDRG-FWioSz30E-rDZspkMAjSAJA3bmj4FKLMwl-9TYv0iG3ssR1T4xDDjXqvjBuhH3PK1nvzLbgeHgntIufYdiVaV7JSPdgtgply2ZM8pE3LqDETpxXwVB3QCk1HYvHN8-gCrwAuUNrMtctozGP0tl8sqKxDb32lqVV3TRO6_A.jpg",
+      "source_published_at": "2026-12-27T19:16:48+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T19:31:59+01:00",
+      "published_at": "2026-12-27T19:31:59+01:00",
+      "expires_at": "2027-01-01T19:31:59+01:00",
+      "image": "images/2026-12-27/B0FW563FR1.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0FW563FR1.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

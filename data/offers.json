@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:50:52+01:00",
+  "updated_at": "2026-12-27T16:08:17+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -6749,7 +6749,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66951",
-      "source_image_url": "https://cdn4.telesco.pe/file/aBd1cmHSJPJrZPP0MDQcPQyohJATaLNs9_dfBYxyfHEDmw1WHqFw21D3M4Km926CjW8QhtKSFJazAcxCOkLg5kMydFEwQf0NKnGd5CKQjwE_TP1WIzPqaNKMjz4aQxrg5c0s5dL1DoTb7uqzXIrl2WMIGB85nkEk2ON1OP6vaglJ5UdLCNySXpTgO985iwPDDVW7jIZZD6HhgF1t2QzvwXSP1_ynHMpMnqDdGDCZhaXWuq63k58fmklewny6riJ0vCSkDXn21quGFhUq3NZjlfVlHOZ482tmpsjsBbX8JaFvfRKY9U7mhON4QtkgbhrrmmXD9l7VV3mRIYcvD2aOXw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Bfxq3GcDaDRYj-5l4GojGYL-835vNc8wE_3WDSwrMJmXDszIDBNeaZPXQQ7WJWqacgPqj3BRNhC6ETnvyvnh0a-4Oo82Ftx9KJThM3L-U5324EbGLYkXSl6cUlXxbNpnykbtouxEh4xsuADLVdlut8ArYNXZCrD3JCR6IOmYfOTE5w_y_liGidg0-2NHdYGlNBKzYSWouAIagFhASdA-DSJcur6CguxLapyLk-WDYMJCjG-lSDjKRhJskAw0udbGiOB18dfP-3dv6zBiIDrRdu3s15Mqczptd_WQjwc-3Na0Aqe_joSanWMaRPRXB4OX2Zo2sWir65hK-DTG8qNJLA.jpg",
       "source_published_at": "2026-12-26T16:11:52+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -8784,6 +8784,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0B3JRGZLM.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T15:50:52+01:00"
+    },
+    {
+      "id": "20261227-66994",
+      "asin": "B074ZHMWMD",
+      "title": "Orphea Salvalana Foglietti Per Cassetti E Armadi, Protegge Lana E Vestiti Tutta La Stagione, Profumo Di Cedro, 12 Foglietti Emanatori",
+      "category": "Bellezza",
+      "description": "📉 MINIMO STORICO 📉\n👀 Orphea Salvalana Foglietti Per Cassetti E Armadi, Protegge Lana E Vestiti Tutta La Stagione, Profumo Di Cedro, 12 Foglietti Emanatori\n💰 A soli 1,00€ invece di 2,29€ (-56%)\n🔎",
+      "price_new": 1.0,
+      "price_old": 2.29,
+      "discount": 56,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B074ZHMWMD?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B074ZHMWMD",
+          "title": "Orphea Salvalana Foglietti Per Cassetti E Armadi, Protegge Lana E Vestiti Tutta La Stagione, Profumo Di Cedro, 12 Foglietti Emanatori",
+          "price_new": 1.0,
+          "price_old": 2.29,
+          "discount": 56,
+          "amazon_url": "https://www.amazon.it/dp/B074ZHMWMD?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66994",
+      "source_image_url": "https://cdn4.telesco.pe/file/VX0WhI8mwBoZnpC0v-1H4XtmSJucXFPZawcabYkhDoF9YeL4wf6eMBvMiRsAKPeFsQP3-DvjcdG7HcuWK6ydmF_r8sIAi4JLFajQDsbhPxHL8hiA4cXCGL2RSdWVDOK7YgahqE2H3YT7x1bFrHLlCO0a77BmfI_LY_sXYD4-kZ0LkREiGhGL4sOGGLIOiitC-xPCfZYwdFXWhdzdD1dppzpKzNVKXC5ZowiYk1IU5XJXXgInYG8gR5pQyXxv04XIc-DqmZfm0OURzWHKwEzA25gvJj8MvPKxbyl_tDG4AAiI3yZIYbEVBG9rVmC3ViUJCR9EF0XDhd5r9Q2TsuKcWw.jpg",
+      "source_published_at": "2026-12-27T15:56:38+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T16:02:30+01:00",
+      "published_at": "2026-12-27T16:02:30+01:00",
+      "expires_at": "2027-01-01T16:02:30+01:00",
+      "image": "images/2026-12-27/B074ZHMWMD.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B074ZHMWMD.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T14:09:28+01:00",
+  "updated_at": "2026-12-27T14:21:38+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -6504,7 +6504,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66944",
-      "source_image_url": "https://cdn4.telesco.pe/file/sl-hmRunzvtWSxvZh8fTnMgEl4MKjsKsgLKav6W473kp9L-bWlO-V4PzRwmY6Fi-ha8_a8Mph9epPN5s3uWy3ZcNp-VcTHJ2ZjF3NUEesKjYHszI-i8S5WM9jlkSxL09jaCCeNcNcveJFGLkyNNqmWP35BtYOR5zMnMB7lyOtCaj5KBfoLCSu6YiyhFo58PUgAqZT_x-3UU_Ah5BihzVrY9in2Vk9FiXTBRfb0VRbO9rC7_jZNiMDgP1TP-kxIBAkqju90VELWL1LFQME-CjWCWV5_bP8x0onHEHQwLvOhEC-sdEGhIk5J2PrO1Wi84LdtKTHwrcQeG1GbSJMRqBDw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/gILAS1LCcXw8qmdJFDl0vkZA-bPRYtQFDeeCInZ1SHmBU4J5XiT6-K3ZEGwvrQljvcJ_q9BYwCNKkDR53DBt17oSD8VFvZVcEYBhb6LE1YYyJ3ye4VV8alpevRpB1PFCrdqYJGQvawZtdkjdNGIPABNBFZLDuH19uzJvi_tuPSlkINo8tPHzpEUwc0dzZpbmZ69DJXXFgg6WyD9-2uKI5brf1798Vy63Y0K5VkE0TXnYGkNxj2QLtVGF7tWnxaanaaap9kihaRAWGDUeaazCLG4AknKR2g4-ZE_ezyaoQjLILgC2nTFaEqoWjJw-sosf-eSYCwDdhFQIw4qME8_6PQ.jpg",
       "source_published_at": "2026-12-26T14:24:10+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -8531,6 +8531,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0976XSK8Z.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T14:09:28+01:00"
+    },
+    {
+      "id": "20261227-66987",
+      "asin": "B0HJGTRZH3",
+      "title": "45W Caricabatterie Per Samsung Rapido, Caricatore USB C con Cavi USB-C 1M",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 45W Caricabatterie Per Samsung Rapido, Caricatore USB C con Cavi USB-C 1M\n💰 A soli 10,82€ invece di 11,99€ (-10%)\n🔎",
+      "price_new": 10.82,
+      "price_old": 11.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HJGTRZH3?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0HJGTRZH3",
+          "title": "45W Caricabatterie Per Samsung Rapido, Caricatore USB C con Cavi USB-C 1M",
+          "price_new": 10.82,
+          "price_old": 11.99,
+          "discount": 10,
+          "amazon_url": "https://www.amazon.it/dp/B0HJGTRZH3?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66987",
+      "source_image_url": "https://cdn4.telesco.pe/file/iNDy6vOLGE4dd5dGQ6G0bHopPiQwq7vm5vFZQVVyumvTxVhnC82c_cBrQFatdefOEtvTavUfcqxpbQ8Nbd-fWizfw7pqJNEfKx3JUWPrVYY65d8oVjTHtc6SQ8jMmJN54GLPg1efQY1-M5dhlSPhfo8JboHdYuI93c2nWx4FddMs-g3Btd1BQxnGirdbklGv55BpE5uBgX96AVgKIXYm_WKwLu-DrZDOTkKeWAiloDahU0laytnevBuO-leboDXw0Y2in23doqM_KreFAL5onHGRX-P0Xamq-PL5FKlTU_ippdh5_rUQL9vvser2KLsIL_ZDu2posa7Gc4mvySfluA.jpg",
+      "source_published_at": "2026-12-27T14:09:01+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T14:16:54+01:00",
+      "published_at": "2026-12-27T14:16:54+01:00",
+      "expires_at": "2027-01-01T14:16:54+01:00",
+      "image": "images/2026-12-27/B0HJGTRZH3.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0HJGTRZH3.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

@@ -7,10 +7,10 @@
     "errors": 0,
     "queued": 0
   },
-  "last_run_at": "2026-12-27T10:22:32+01:00",
+  "last_run_at": "2026-12-27T10:34:31+01:00",
   "last_summary": {
-    "new": 2,
-    "skipped": 143,
+    "new": 0,
+    "skipped": 145,
     "paused": false
   },
   "paused": false,

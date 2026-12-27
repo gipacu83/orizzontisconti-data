@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T08:52:45+01:00",
+  "updated_at": "2026-12-27T09:08:23+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -5535,7 +5535,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66923",
-      "source_image_url": "https://cdn4.telesco.pe/file/VFGl3eSZpW29aOsF6FEuMWrMBHVJkZGBqx7_UDPkbvoKBk14UsJsekX6S6DP6BD64k5lgjbm72lZDU2TLfVWPCnWFUzIaNhE2cIL5SZkIvX-YhGEc5ic08lxTMmSqnVVc9y9UdJ5rwvmy15osGAO_ZyC_MP5Z_er-JxSCtwJPj2msZNjX0rNqGzKHYGfMMXjMlBOtbjcQJZDbWI44GfHN6Z8iTSsFMjBWqNQMm-szhfduxu0ws06X8n06OF4P1kVHtiMpGr578CRyWGYJ970IOxNCDZnuLRLMOnxWEvE9IgBCOeAKPm5wOF6_ytvP-zhTHqmI-3lAd47IbFeXLzk4A.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Jsq48eIXPSTgsz7k359XPcsUz6JOvFrrRk8MooSeVLG0p4-k8T_xmZuZ6nyrmtfTFSEZfMprSskpDoa4DnZZ8vn90jdzQE0CLa99oFw4I3XZ3KdAwkLCckPWY9AHNpFEySJIQ2mO2ZLdhIrrlu-XuBp23-kMPKs1QJeiMVHo-pbaji0tzUt3Htkec3KxEP6pInbZRqmd_ZeUa0fu6ouENTiwle5cVfGvmRxWRmMGuYR0qKzygU9Ck57nX7qD09lBx5_XDTw08wdLZYAbnqRtsKdR5zRzJ6i8ytWmAChVevWZh3aIlhBj_3wE1hoUTrUZpp0kFucDNoSZjlrNSVUVBw.jpg",
       "source_published_at": "2026-12-26T09:01:01+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -5570,7 +5570,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66924",
-      "source_image_url": "https://cdn4.telesco.pe/file/MrPzpxT_Rcnc6f0MTpXO3K7TpraP7ef90sdudYOkIHskkiVRiD66Qhj9qT7AfwcUe9vJr3I782cWSHf0tHc3wUJNQnAyOkFpw11u-u4GiRqge7-aGLkanPmyjtcLZuiKKCqUqYNO5rznNfoBo-91BAg19xWt-ra6jBI22cICEPMZiA45g_VHRYkYFrzmHuKQ-OH0wBVlq27nMiyvGVgUGrA5ClyisbdgwbY9UzgQX0VPRufcKE7cHmopuOnFyzcrUHI3BDDQfiz262F7s5uFkmCGOCZwxq_qmRqet9WZoPeeSRBaBtGDAy6euRC20XY6QgelAN8T5iyDouiuVAOOWw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/dPCYMoJH2gnTeEmW6ACNBGXxtybt73tSpTFw0WHguSd9Eh-M8t6ETxtSBWNgQ-J5xqYm13BYMTCXMno80dCx9N1g6b_vN-zU6XeaTd3bbagnRPOhHYM-eSZ4gX-bEDBX9OdZkv9umwJ34YiOFz2fGuvyl2CkkBQV3anMKCCSslH_GpYG2nM9vVpNmwx1LTe2ub8DzR8QlwxRdXM6xxSr2GKWwHN0y8iiXjPo1_GCBfLRJEORqZ2bCxXCptYri7tSSYPZTov7Duc0HY7E42I4155FeusT2xaJn5XlhoUJh3wvNVJf-ouQcQp5kLTONw7OVEUBuJAnpMs6zNaj5ko5Gw.jpg",
       "source_published_at": "2026-12-26T09:16:22+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -7580,6 +7580,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B075JL7W3R.jpg",
       "image_source": "amazon_logo",
       "logo_small": true
+    },
+    {
+      "id": "20261227-66968",
+      "asin": "B0F2J6B9ZK",
+      "title": "Oral-B iO 3 Spazzolino Elettrico, 1 Testina, Custodia, Dentifricio, Nero",
+      "category": "Casa e cucina",
+      "description": "👀 Oral-B iO 3 Spazzolino Elettrico, 1 Testina, Custodia, Dentifricio, Nero\n💰 A soli 59,98€ invece di 139,99€ (-57%)\n🔎  \n⭐ 1641 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 59.98,
+      "price_old": 139.99,
+      "discount": 57,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0F2J6B9ZK?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0F2J6B9ZK",
+          "title": "Oral-B iO 3 Spazzolino Elettrico, 1 Testina, Custodia, Dentifricio, Nero",
+          "price_new": 59.98,
+          "price_old": 139.99,
+          "discount": 57,
+          "amazon_url": "https://www.amazon.it/dp/B0F2J6B9ZK?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66968",
+      "source_image_url": "https://cdn4.telesco.pe/file/iKPChkwlIffrYwfImFy-xKdVQWX8j71qSj4aGTXnB4GKcg4vSiXGCboI4ktRRWQwSsH5saTDqAUMgPZmbwD2qnGGwD7dyh2UGrszSCtSgM1H6TDZurbqVyPhMPJXruN86T8NEBxQcNYliPTkvqDe6D4C6WhZ_OgEQz9TbLamIF6Y-eRzUieA4OEtVmxNCgdoobtCRf594ncQcZmJaeO7EjdALPem74emZPdXAwSmpmKtOuR8itrBl8suIZpDgorhhLm89zqrq2zDxFMC3giEjCBDHJuKS90HTpAVmm8Bl9JsMEmggR535s0f9JAgslbp-FyYbsYGRaMEDw6tci1KrQ.jpg",
+      "source_published_at": "2026-12-27T09:01:04+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T09:04:16+01:00",
+      "published_at": "2026-12-27T09:04:16+01:00",
+      "expires_at": "2027-01-01T09:04:16+01:00",
+      "image": "images/2026-12-27/B0F2J6B9ZK.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0F2J6B9ZK.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

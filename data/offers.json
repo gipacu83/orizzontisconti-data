@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:06:34+01:00",
+  "updated_at": "2026-12-27T13:22:07+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -6312,7 +6312,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66940",
-      "source_image_url": "https://cdn4.telesco.pe/file/l_IC7OeUWsA9pUpat1IE8eUlb5ijYkTJ9t3hazYBtPnBRCT9qcaXQpgyr2uMnJ4Qa2pswa3MICZPwRyBqepe668MnTKXXceScByySrDfenm86Sa2P-PgY8EjlWEVNv307ljBR2qd_VIMIxoR5vFJTP6sHA97LXXGheVBhdDGrqWzqkG_F0KhYA_2x86xi293XD15susYXXeH0QCgE9GQt60AH_0urwjaWzGFmEpoo74Mbl5h4e42L9t4OMUmO-QAQn4dcveMJzmt2P8N4Z0Dch997qx4ESo3USb8mY3TiV12mTFjgoZTDdvaReZX7PwH6v7vZ8tt9reT99T-c6y7hw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/SB4rIF-6It9i-0INHW6cwUFsUXD2LiiNgRplCxw3ScHdywUU2JwwtFUJldDH_bSGIKsDrpMIYZDTN5JjjLF3ov7Kl71s8ablgO5vGkrt8lDCcE8ExtVZvfLzhLJraJ98e9mxz8on0RbKTvLxjukAH4lRv8tEr83qqqbc4pUFji8FO9bm0_rLkLLDzcHGTUKDLcn3yBsbi-9lCqwZyQRVm4_wCeZTnhiTtnwByQJ-MR0mdPB797elAxV7Kp9GdcDBCB2yDrGN2WAYHpAqjeQuaPbxJZkY7aOMcygp-nP_mtM_0EIIBTq_NarQgIFNIFW-OeQ1BUZOM7iRJpw8cF1BKA.jpg",
       "source_published_at": "2026-12-26T13:22:35+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -8391,6 +8391,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0HCCC5577.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T13:06:34+01:00"
+    },
+    {
+      "id": "20261227-66983",
+      "asin": "B0CQ2SHSZS",
+      "title": "Vobafe Cover con Tastiera iPad A16 11 10 Generazione 2025/2022",
+      "category": "Casa e cucina",
+      "description": "👀 Vobafe Cover con Tastiera iPad A16 11 10 Generazione 2025/2022\n💰 A soli 26,99€ invece di 29,99€ (-10%)\n🔎  \n⭐ 6256 Recensioni: 4.6 / 5.0\n🚚 Venduto da WYZ-EU e spedito da Amazon",
+      "price_new": 26.99,
+      "price_old": 29.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CQ2SHSZS?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0CQ2SHSZS",
+          "title": "Vobafe Cover con Tastiera iPad A16 11 10 Generazione 2025/2022",
+          "price_new": 26.99,
+          "price_old": 29.99,
+          "discount": 10,
+          "amazon_url": "https://www.amazon.it/dp/B0CQ2SHSZS?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66983",
+      "source_image_url": "https://cdn4.telesco.pe/file/d7Ih9m7XkjUhiG23UiNc-iTQXIhzOrQGJxrpaY970nxQJqkJJIvpaWRz8SuL0rXAjgHHtUUMm5vmFwStTcjBVXVWDGxhGBcAf7l9w4vn604pbpEiwWXc7VQbuKNyeeTzlQbA5SY9IlFS58dymzph8Km6ZUmoARvIU1u4PBuFJXcr72pd7VJEW5LNFo02rEaMsnBmdX1ZMbzvNACuo0MMeVtB7Z4ybn0o7ooSYyWzyYo89-I7ms5izTD1UY1K96vDB3cV2vaDlT6OR5X8QhJHIsVuEs0-Ck9befMUn800PmMq435chYjWljsbpFFQZukDyczqQnOxfJeCVs25kpVixQ.jpg",
+      "source_published_at": "2026-12-27T13:07:29+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T13:16:57+01:00",
+      "published_at": "2026-12-27T13:16:57+01:00",
+      "expires_at": "2027-01-01T13:16:57+01:00",
+      "image": "images/2026-12-27/B0CQ2SHSZS.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0CQ2SHSZS.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

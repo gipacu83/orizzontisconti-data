@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:20:52+01:00",
+  "updated_at": "2026-12-27T11:38:20+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -6015,7 +6015,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66933",
-      "source_image_url": "https://cdn4.telesco.pe/file/m1Fd9D__Urc7UKHPfd5B_VBXaWB3vYBnfF1QBx7LbcfHJ0TfM8KvpwwLq7RknM0vu-yoysElmEOd3Nm2TsVovjKOHJXuASvoifEpNq3fo0OfUYbujp4APJRD0t8k1rR5MnnlXkI_4PMhchTt1acNch1d0gzNvjdlI9cbf1XRJsO9aRTsS6Fe3Ivifc0MkwVa-S3j7NnrZlFG3Gk9ImJY7nhk7arHfgt9HyKtN-XVXJS5VjL9kGeAF5XcUr_dw60pvS0u67Tffg6Nt_NI9gYpKHiUZzTYd40DnhFB3NxDTof2FBv5sz-hbvmkihRw3PtPB9alSAxOxFPjLlSBP3omSQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/p4HRH-rq4ITjrWYa-YLYQhSCnPRUkAH-e7F7LQRJp-XrYacZgLJH-b6gQgu4G2onrE4zJnReazyKjkcCQkJUs8X871ni2tIHJgqI75ZrZlqoZY3OX9aqjYYCZfo_cGsYaU69ujsAZ2ZlFNtOlQgIA0B_jrwEkAdNOIrlOI5iT0H9Skjb3U9tHuNcG0R4OxMWf-3J-xCZ42bR36M_1awq3nBoEPm-VqwbJsstWbj2EuCx8dq0r_26tSrlRCp_g52jESzuFpG80QtKIrgr9u9R8YcZtnBvXMGs85b6EDfNaT9bjNa6pRxWT1I9vOQhl92vMUsv7a4UdRcYjVCwwFMVyA.jpg",
       "source_published_at": "2026-12-26T11:34:54+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -8129,6 +8129,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0CR9W86TH.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T11:20:52+01:00"
+    },
+    {
+      "id": "20261227-66976",
+      "asin": "B0DSWGPHB4",
+      "title": "GXTrust Forta Cuffie PS5 Cablate Licenza Ufficiale PlayStation 5, Rosa",
+      "category": "Tecnologia",
+      "description": "👀 GXTrust Forta Cuffie PS5 Cablate Licenza Ufficiale PlayStation 5, Rosa\n💰 A soli 39,99€ invece di 49,99€ (-20%)\n🔎  \n⭐ 5550 Recensioni: 4.4 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 39.99,
+      "price_old": 49.99,
+      "discount": 20,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DSWGPHB4?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DSWGPHB4",
+          "title": "GXTrust Forta Cuffie PS5 Cablate Licenza Ufficiale PlayStation 5, Rosa",
+          "price_new": 39.99,
+          "price_old": 49.99,
+          "discount": 20,
+          "amazon_url": "https://www.amazon.it/dp/B0DSWGPHB4?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66976",
+      "source_image_url": "https://cdn4.telesco.pe/file/VRui5uVsT9aAq_ChnhZC7ZA9CRGf6CT_aidY4DS2OmBh6QAaMPDaS3zbj3X-ibtlVs4m1CbbNN-Hlvfr4BvehIxWaAfXUTsLiAW65TuEy-GwY3ZWRAFI1dKkv2d2iW7V17lcjdG1ZjjOTBd4NFVPraDfHB2d5BAv9cTbuL0AFOYRVFd3Sp9DIEFhO4mJB8OEd2i26GiQWWU-FbUHM4b2t7b7xfxtTTG0dmI_knj8_Gi_aZqmjvsaceta1vq84OCTWqVnl4Q7cXbp0r3kDTPzoAHKTFx0bp4QHkY21uFvFYQiWZ6y0e5QNjo9e0KuUMbvMmK5bAuVkVjVdeDvxdoZDA.jpg",
+      "source_published_at": "2026-12-27T11:19:39+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T11:32:30+01:00",
+      "published_at": "2026-12-27T11:32:30+01:00",
+      "expires_at": "2027-01-01T11:32:30+01:00",
+      "image": "images/2026-12-27/B0DSWGPHB4.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0DSWGPHB4.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

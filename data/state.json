@@ -7,9 +7,9 @@
     "errors": 0,
     "queued": 14
   },
-  "last_run_at": "2026-12-27T08:22:58+01:00",
+  "last_run_at": "2026-12-27T08:35:51+01:00",
   "last_summary": {
-    "new": 1,
+    "new": 0,
     "skipped": 146,
     "paused": false
   },

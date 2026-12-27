@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T17:24:01+01:00",
+  "updated_at": "2026-12-27T17:39:02+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -6959,7 +6959,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66957",
-      "source_image_url": "https://cdn4.telesco.pe/file/hR0syFHnrPik3IfddqYHM9xu7KpEHLiIpLs2q00DHfnQSEPlCN3QvUm5VjU1lK87n2DoeZaFLGjhyoGgEs7sJgjgiB5E71Z8Q1O7dRWxjrS94dZ8VfswMUfxS_MBFIPru_TKwygYqurHrOscI5d_DlhG-3OOxS5gsWzNTS8q6gbU9CqIfrayJQsWDCeOjDYBDyUGc7gT1Ui2miqlXntgy8c2pLgxHL2tFcHMsNUGfNtItAFTgjh-Q-jSl4Fe4U21oIDAxkJunqX3JJlOAmHNDDihYTSbJAfqCXp0LpwFyMyvk6yl6M2A8BAQ6-2u46-ITqYXu4Yt21EWBok3S5YFRg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/I1H6XGZOU945gfvo4JKBoyPU6wU8fmDN4F_dFTrOZ_PkWrjFajGcIu5SafKVvZvJHpRj2WA6X3gjKCSzFZHUVwbE2a6Lo2R-5R9TdVFtgv9Gtx1QggcPXxV7sECBOa5OVJI4FFA5LAXFK2pQoIFNFc9_kGBddw0VjFu1wkMB-V39_tiu5n4E6_7KlaL5N4Tt4arbijaXAX4GO5S3t6y8ZHkjp1kGHJMCwShR13Nyl8PuY-BvTavLAwTHxiLATv5N7HqyLPsP0zwJ6CUBoWOcSfWWOF8G3UwX93D5ChQIE9sQJr_EZYV96Oz7vTxgbfgm7BcC1snRUMLwN5wLz4rulg.jpg",
       "source_published_at": "2026-12-26T17:44:13+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -9046,6 +9046,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0DCZMTJ34.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T17:24:01+01:00"
+    },
+    {
+      "id": "20261227-67000",
+      "asin": "B0GN2FMJG1",
+      "title": "decqle “Air” Adattatore Universale da Viaggio con 3 USB-C(GaN 70W)＆ 1 USB-A",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 decqle “Air” Adattatore Universale da Viaggio con 3 USB-C(GaN 70W)＆ 1 USB-A\n💰 A soli 34,19€ invece di 39,99€ (-15%)\n🔎",
+      "price_new": 34.19,
+      "price_old": 39.99,
+      "discount": 15,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GN2FMJG1?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GN2FMJG1",
+          "title": "decqle “Air” Adattatore Universale da Viaggio con 3 USB-C(GaN 70W)＆ 1 USB-A",
+          "price_new": 34.19,
+          "price_old": 39.99,
+          "discount": 15,
+          "amazon_url": "https://www.amazon.it/dp/B0GN2FMJG1?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67000",
+      "source_image_url": "https://cdn4.telesco.pe/file/LaZRB_Y0o5yAPQIIZYFEYNad-JlmsdaudKTSZ1mgsuh2hieA8wFAaOPlcyGfQGLM0VeKtQi5bedQzr5V6uLDDB47CARnPx9Q8RiASgv57upEqqJoNKX-EJkyanKNCo_RQGDjsQWWLd01NmskBKHP1fNROpW95Y2ZmVkjMFK8e_rycy6WDW8vwZciFAbOcmMZfFHFaYJZL-g0utqUGeKEXKFsYCZB57s1DR3LwSWd_S_16Rx4QR_XNSyRX1Po7vHKLVEaPs-JyLNqXxwvo9_5S4lBvfa4e4WRwrDOUWVBpuY9-tGR0ec0uqhfE1F7zfkddTfG_IjDMp-pa339Gszujg.jpg",
+      "source_published_at": "2026-12-27T17:29:06+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T17:32:33+01:00",
+      "published_at": "2026-12-27T17:32:33+01:00",
+      "expires_at": "2027-01-01T17:32:33+01:00",
+      "image": "images/2026-12-27/B0GN2FMJG1.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0GN2FMJG1.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

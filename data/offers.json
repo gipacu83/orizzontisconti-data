@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T00:52:31+01:00",
+  "updated_at": "2026-12-27T01:06:05+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -1105,11 +1105,12 @@
       "checked_at": "2026-12-25T02:46:03+01:00",
       "published_at": "2026-12-25T02:46:03+01:00",
       "expires_at": "2026-12-30T02:46:03+01:00",
-      "image": "images/2026-12-26/B0BT551L6J.jpg",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0BT551L6J.jpg",
+      "image": "images/2026-12-27/B0BT551L6J.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0BT551L6J.jpg",
       "image_source": "amazon_logo",
       "telegram_published_at": "2026-12-26T02:04:44+01:00",
-      "logo_small": true
+      "logo_small": true,
+      "telegram_dirty": true
     },
     {
       "id": "20261224-B0DHXG3VFP",
@@ -3094,11 +3095,12 @@
       "checked_at": "2026-12-25T12:08:13+01:00",
       "published_at": "2026-12-25T12:08:13+01:00",
       "expires_at": "2026-12-30T12:08:13+01:00",
-      "image": "images/2026-12-26/B0HPQTFM11.jpg",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0HPQTFM11.jpg",
+      "image": "images/2026-12-27/B0HPQTFM11.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0HPQTFM11.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-26T04:50:53+01:00"
+      "telegram_published_at": "2026-12-26T04:50:53+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261225-B0H26LPQT2",
@@ -6021,11 +6023,12 @@
       "checked_at": "2026-12-26T11:17:06+01:00",
       "published_at": "2026-12-26T11:17:06+01:00",
       "expires_at": "2026-12-31T11:17:06+01:00",
-      "image": "images/2026-12-26/B0C2S2J7JP.jpg",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-26/B0C2S2J7JP.jpg",
+      "image": "images/2026-12-27/B0C2S2J7JP.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0C2S2J7JP.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-26T11:22:01+01:00"
+      "telegram_published_at": "2026-12-26T11:22:01+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261226-66931",
@@ -7475,6 +7478,31 @@
       "logo_small": true,
       "telegram_published_at": "2026-12-26T21:37:36+01:00",
       "telegram_dirty": true
+    },
+    {
+      "id": "20261227-B0H29Z4JMY",
+      "asin": "B0H29Z4JMY",
+      "title": "35 Specialità Assortite",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 12.49,
+      "price_old": 18.49,
+      "discount": 32,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H29Z4JMY?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83860",
+      "source_image_url": null,
+      "source_published_at": "2026-12-27T00:35:45+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T01:02:15+01:00",
+      "published_at": "2026-12-27T01:02:15+01:00",
+      "expires_at": "2027-01-01T01:02:15+01:00",
+      "image": "images/2026-12-27/B0H29Z4JMY.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0H29Z4JMY.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

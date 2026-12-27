@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:09:39+01:00",
+  "updated_at": "2026-12-27T15:23:31+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -6644,7 +6644,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66948",
-      "source_image_url": "https://cdn4.telesco.pe/file/YtPPpzf4tKdipm9jbAAkuaiku6buzEkcamKc4z6aqB3uVgWIelSoqXlu8RhfaKwXa-p9rEZuwFwr4XszOGfWxzNy07FwDM7hJWxhiUnC454mcZ6HHYWa5zeGuPCUwmENQs2VwI7bLn8xLZhNTW9DwGFmjgnFJhhS5pbVvpxwJ_UzTqdInpYIIZtSsHKOfbVhjukHa-W11wcWI2_ijDCMSjTfSZKUEPPg9QTLr-dwEQTykXFszUpAF0vE1GoxkLsv2QY59Yh9TIrbogEUyXFP9mXphjMM8NFN0DYlAEOi0cXj7EpJHV3SgSS-7T1KOzORJDydv56OU3rx70Cvj3sdjQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/g4L-Fu5Lclb-wbeulaA1huruLiSVgpTmeyrpHtPaq9FK1x4GnPWNJaixkKHGs6JLdyOSMDsB3y9VKKb5h883DLuwBbGsGEdXlsJc_-RvR9P-W9GJL4g9hGPNsjl0jPxBJQmSA3r9G1vpE45TpXb7nc_eSNti8hxQE1tVg3fJ6pwD2qlzVr09dGzADz7d992DEokNV4HSlQPK9Bej7ggObHhiZY8TeiwRb-2S424GRd-jmqsndIvu8uvUmzxrtkqUEnVGRjb77zwP6nsYmm_C6y-msoNR810edGCkMk1D9tC8Urc2UWHoJYgyk2bGGuYRRLS5Xx0H2YTr6FvW5k9daw.jpg",
       "source_published_at": "2026-12-26T15:25:43+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -8627,6 +8627,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B09R1S1JXH.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T15:09:39+01:00"
+    },
+    {
+      "id": "20261227-66991",
+      "asin": "B0DHRZ4KHD",
+      "title": "Plafoniera LED Soffitto Quadrata 20W, Lampada da Soffitto LED Moderno 6500K",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 Plafoniera LED Soffitto Quadrata 20W, Lampada da Soffitto LED Moderno 6500K\n💰 A soli 12,46€ invece di 16,98€ (-27%)\n🔎",
+      "price_new": 12.46,
+      "price_old": 16.98,
+      "discount": 27,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DHRZ4KHD?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DHRZ4KHD",
+          "title": "Plafoniera LED Soffitto Quadrata 20W, Lampada da Soffitto LED Moderno 6500K",
+          "price_new": 12.46,
+          "price_old": 16.98,
+          "discount": 27,
+          "amazon_url": "https://www.amazon.it/dp/B0DHRZ4KHD?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66991",
+      "source_image_url": "https://cdn4.telesco.pe/file/FmpwyZBmAHDijN1X1bPD0_DYEoZxb_Y41yYrEmXrMQt-apn14uyRAvtHzALzcF-g38VL6JKeYzLDSVowLcettDvK9hvSWodDGfEa59jQtccxDm2WYZ5kE4ZkUSITHgu3ihI9s8BrZiyM3iUt4SHtXHVHDNMgeDT4MB6o0pSgeKFF2st2W2jKiigGXEU-HniWXwIGjiFIRaAgQLg2V9BI41sckC0_Cob5_ywF33-7RzztbKsml6gHO_npEn1ORM8Yp_Ss_p-8toetKEVv5_yxFzCGgRnkcpor8pCoRrfdGpK8tu0XoTKERlMwMewSLTPVZ5uNa6bMCCZsubQx-ew5kw.jpg",
+      "source_published_at": "2026-12-27T15:10:32+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T15:17:24+01:00",
+      "published_at": "2026-12-27T15:17:24+01:00",
+      "expires_at": "2027-01-01T15:17:24+01:00",
+      "image": "images/2026-12-27/B0DHRZ4KHD.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0DHRZ4KHD.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

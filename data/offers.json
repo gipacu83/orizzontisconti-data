@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:10:26+01:00",
+  "updated_at": "2026-12-27T19:23:47+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -7195,7 +7195,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66963",
-      "source_image_url": "https://cdn4.telesco.pe/file/G7SLOuq6ujaFpWYvDirmtfFAG7xGpciSswvn1pfT65Ptxw-1OegxY1wddNPRhsE7NAsFKMCrIM2xYW4WZKxJQQz08EoGHUT5ZkBunCg_5JLUbSl9jjjSHz_Ls5ZCN2DhZ8TNJ6__yZjmdEj0SM1USEEa71QXnywUsH7XlHxvtJk64ai5p0wTZnH3BbBgHPYjeXBPl-v7n_V6Bqa6I0xJPE2acqYEhcSTGdtm_vIYDrAJ1MZGP1cztngl5O-WwQddf5Quo1wQdFvbwYZ7w0CrmBcgBmi5umfyAcnhv9uvJ4sMDg0NrbtkMHEvg6rkIfgXutxkKEE8bQsuiSY3FZe9Fw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Oscl7h4yAPRgps1ga6cLG0CuhpMsxs266QjOpGvocMwEKI7nVxPQ21P9XOX2TWdUeap-7gF9aclfrTC6vfm8NgqeCi46xmkHPIPyUJk5mYTagMP29d1Q68tz9boSC73ILLIsZdVWk0ICskCH7Xsx_nC9nJjiS7bYKo5nvh7553Zg3Qj098CmxNnwiwCFS_9MrGN2Sq2FGAy_HAW-9dczNppSS5TzD--zVTPBr-Q5acoBAKrE1wZJSA97vgmzsQeEUJhA3radeGyr9jKqDQqfwBms_Lgxk1V7lMyOc1JFxnAz8r11V7L1BWu-uP9sWp_3OQ_TdukyzQW6-RdoSMhrsA.jpg",
       "source_published_at": "2026-12-26T19:16:32+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -9274,6 +9274,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0CCJPWVT8.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T19:10:26+01:00"
+    },
+    {
+      "id": "20261227-67005",
+      "asin": "B0HGFS9MWQ",
+      "title": "MoKo Custodia per 7\" Kindle Paperwhite & Colorsoft Nuovo Modello 2026",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 MoKo Custodia per 7\" Kindle Paperwhite & Colorsoft Nuovo Modello 2026\n💰 A soli 23,74€ invece di 39,99€ (-41%)\n🔎",
+      "price_new": 23.74,
+      "price_old": 39.99,
+      "discount": 41,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HGFS9MWQ?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0HGFS9MWQ",
+          "title": "MoKo Custodia per 7\" Kindle Paperwhite & Colorsoft Nuovo Modello 2026",
+          "price_new": 23.74,
+          "price_old": 39.99,
+          "discount": 41,
+          "amazon_url": "https://www.amazon.it/dp/B0HGFS9MWQ?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67005",
+      "source_image_url": "https://cdn4.telesco.pe/file/WkZcVrNPHvMCT0TI-_MMWOh2FNuITE62DSMmpFkIeOcQMxOgyOc4QVppy4zDanarKXJOjOhIit6PWfS5HdfVCTvqzdL_ktWo0K8dZBdW6hTa6g-n_CfZdZaiDA0z6C9rqAQ0-Ks_Go4PnmRcULxyk77iGsgQiIWlygWDlimy94WVmLgtwI4MnLaeDOjwe5pujF1PHNH0MkIZehai83zgbobk89-uSzrzHI1TBDVThf6v2eLrP3MOvaBE_eoElu3s5AkCJTFYy7YsOzCBrH4RdUYi6iaubCRlF3mCoQSoJxAhJtRn5VIWj4Zeda-utZRSmL880al8Rv9XlQ6el-Yb9g.jpg",
+      "source_published_at": "2026-12-27T19:01:25+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T19:17:16+01:00",
+      "published_at": "2026-12-27T19:17:16+01:00",
+      "expires_at": "2027-01-01T19:17:16+01:00",
+      "image": "images/2026-12-27/B0HGFS9MWQ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0HGFS9MWQ.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

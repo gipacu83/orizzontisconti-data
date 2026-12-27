@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:21:33+01:00",
+  "updated_at": "2026-12-27T18:39:15+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -7064,7 +7064,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66960",
-      "source_image_url": "https://cdn4.telesco.pe/file/Az8MDgQA8kVl5mHueFfJ1t5i2xxGgzwtxPtonRx2zkbYeINi26jGYHZW9Ji3vEm7jbrO7Ux81Nm32TAzHfe3iNrUSX8iAa1WygwNnn3wjWgSJOP2Z1nTbk_t7vjs2UTGIXLQc5jBreFA4Hav7yB6RgoRSdpo1prRN7EaXTQlmD4xWKCym9OOJ_2s8AoIh8tyfh2rG-s6JygWrFA043uyfiSJrnGtZ0Z_WV_ykPbNBfP5iIMj2POhvlnZ_Kw1AY1EcwvvF8LCRRwshKLQDHBlfemuga-cxsqSpNaj684w_qD_cbypIdu3hcdQe23VIAwqeTc7CZ1BGU6OXtX2nPPwvA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/h_l4UMDMPJ3frm3y8VWjRf58tF9WX2orFBwoCJlizmUD41N8Jw1mP3e0D6bUAg8wj8Dgm6QPCAj2UxLsF9iaP7C0DXRLtMsQyjviez_NuBtrgnP7KqRqXlQQMzO5-g-qjFVcOgu__2PkKTOsiBfsC57y78iPyqv-mFBmEacUmWxLJEYfY63K5OyUlVv-gKcC4tPaZShOeyPOkj6AstbhJq2rkq4Pbu0UD7Hx__dF0FFwfzGJoWPFppHPjDYz2TY5Ei-oRn_8hbbLAF961YV7YuzFRZAsRHzgHYEFNwOoACII4H-FR4VK9dq9W6WhLEx8OizgTP_x1jnuBtXpulJKuQ.jpg",
       "source_published_at": "2026-12-26T18:30:23+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -7125,7 +7125,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66961",
-      "source_image_url": "https://cdn4.telesco.pe/file/c3UREW_n_Qz2vejYI_ug1vyMp1zBi7jQ4L2_LefYDoLXgE3C8-H-VO9wBEGo4Fx71Vki8kvgK42H_xj-DS8aYv0uVW3k0Arlw5oMQsABrK5OkDCSzChKOfznAiREdQGpDFmFJSR4Jop8oq9wN8EQKiOUH2akq1MZ_9orSx8meXjj1fu8EY6yHXxYayD-CvpAL5EsxkcjZlyP2nTP0Jrc61VpaEYxMG-jYHk5r3-mFXFtEpER_JM9tlE6xyzECnOV034ecNgRcXN22is6--bD6gNKeikvaLWOUjRO_eAxy0Z-UYpFHOI70xRn18dfw8nS7vZ1yYEHcuQFRrYjzauc0Q.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/coyTIvvIN8HGxJYO51CAretq31xl7ggkpMCka_tBVdhexw1v-Q3oO_0OtkpGqWJhD1KMKC5PAyPC61K4MXHPmmQlmgxUO9rvAAtci5S699SpCl5I9XZgOQngv37IfKy8LblEuUK5V6xmPXLTSpJOd6qp_d7k9oRlGTInJec_otKUKqfJ_Dd_kENrami5Zqkap07uPzXKredS8PnVAHXJVZP_F7jM6WddkPh82bXRejL4itbnskuUyBleZP64GT36keruDT5qvzCWdZcbj3Qrpjpx2VdHqTuWdJWE42koWMITiFPsXZzl4oQ88lFYP4lfLjjuUtRyjFZXu5FoyRoNNw.jpg",
       "source_published_at": "2026-12-26T18:45:47+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -9178,6 +9178,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0DSPPDQFL.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T18:21:33+01:00"
+    },
+    {
+      "id": "20261227-67003",
+      "asin": "B0F9W71RQQ",
+      "title": "Lyiazsoy Aspirapolvere senza fili per auto, potente mini aspirapolvere",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 Lyiazsoy Aspirapolvere senza fili per auto, potente mini aspirapolvere\n💰 A soli 36,09€ invece di 45,99€ (-22%)\n🔎",
+      "price_new": 36.09,
+      "price_old": 45.99,
+      "discount": 22,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0F9W71RQQ?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0F9W71RQQ",
+          "title": "Lyiazsoy Aspirapolvere senza fili per auto, potente mini aspirapolvere",
+          "price_new": 36.09,
+          "price_old": 45.99,
+          "discount": 22,
+          "amazon_url": "https://www.amazon.it/dp/B0F9W71RQQ?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67003",
+      "source_image_url": "https://cdn4.telesco.pe/file/jYwPKhAOcjFXl9nHlsoERAWPUrlW-xhhOiqgZweLDFJAOQewKPQ8OPT40rb0SG0jYCwmggufZhVKTjZCynu1rnVuIWH-_69Jy2JggLV-99SqOccaiHrBUbkXd9_0m_puhilArpZs3pIAuGqqvbfaegy28jDCEcSqyW5KYbEQG4s1NMp4-END3FCkwYhXqjLULUaBGqNH3HkCXj99kUL-uQaJA7LEkd3eRn-iIeQizviipIWlhxZuCm0IkERIAVrqhepp79_OIjY1iZ5RZw2On3POIcNW0hNAkDZIHB8PT3nyS24ZSd5WWKLNzFOA-kPpwnPNAbtIYURmUgMeTDt4lA.jpg",
+      "source_published_at": "2026-12-27T18:30:39+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T18:32:38+01:00",
+      "published_at": "2026-12-27T18:32:38+01:00",
+      "expires_at": "2027-01-01T18:32:38+01:00",
+      "image": "images/2026-12-27/B0F9W71RQQ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0F9W71RQQ.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

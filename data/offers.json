@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T16:08:20+01:00",
+  "updated_at": "2026-12-27T16:23:20+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -6784,7 +6784,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66952",
-      "source_image_url": "https://cdn4.telesco.pe/file/RlEN5b9WIIEMolxN6AbEqcNUJQLxsZCpg2w-mQ2Mv2IsZQv78WOFYTprie2vh5ruNkN5lbt4bGokhit60WzOOTRA7Jx8SO1Iw6b1iylpCfxwLf-Ht0c-YpYWc_By-ku830GnsIxRAnyhwfvplvOtjZzeDO0cKkzsfzbHofIQuBJPKMwZ4FSfEvt_9IQnI_gj0VLpxJljtTP1uGfT-RNvxHkKbGMyGSbfcen_lJFrV0JIkUMvfQMEJ_Q8mxSjE5xXEjifNTEAqq9Qr6qpObgTEsz-6vgQGn_-hEkDPMkpHNFEhnA29k1r7H0i1OuD38ELhXv-2ETEM1PLvcBAL5T4RQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Vm2EYkzK2IRA8ZzkjORiXYmua2WibHWDrwoZOLQdrZigGd1EDOJqb5y5l_cfDLPEePQS1yzmCwPbfjNurGgr6GQ6X5mpzDOZnX3ZnjNEUTfGUcB_HrAHzhJTofdYsxA3Y8rBzkwGMdTX-zdAkBZEiDi8MN-iVsceZBqncD4wJ9ZLJMpKo5b6c4lxHzeZAwoORGXJlO_7NvBjOlCAD-g10ZUtXjeylCFaCGUCJdnbi1ZcXs-5b9UfGwaARJHBITcRwPnuULbJ_o2fZxEpyPgaLIw3tFet8unrNq9CGMLChabYU-5FLwUH44smcsvKO1nVpMB6DpnGrBlUj95fPUOaeA.jpg",
       "source_published_at": "2026-12-26T16:27:15+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -8819,6 +8819,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B074ZHMWMD.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T16:08:20+01:00"
+    },
+    {
+      "id": "20261227-B07FXP5Q88",
+      "asin": "B07FXP5Q88",
+      "title": "IAMS Cibo secco per cani anziani (12kg)",
+      "category": "Animali",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 39.0,
+      "price_old": 46.99,
+      "discount": 17,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B07FXP5Q88?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83870",
+      "source_image_url": null,
+      "source_published_at": "2026-12-27T14:50:12+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T16:17:07+01:00",
+      "published_at": "2026-12-27T16:17:07+01:00",
+      "expires_at": "2027-01-01T16:17:07+01:00",
+      "image": "images/2026-12-27/B07FXP5Q88.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B07FXP5Q88.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261227-66995",
+      "asin": "B0B688KY9Q",
+      "title": "Sparrow Borraccia Termica Bambini 500ml Bottiglia con Cannuccia",
+      "category": "Casa e cucina",
+      "description": "👀 Sparrow Borraccia Termica Bambini 500ml Bottiglia con Cannuccia\n💰 A soli 14,68€ invece di 18,59€ (-21%)\n🔎  \n⭐ 11310 Recensioni: 4.5 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 14.68,
+      "price_old": 18.59,
+      "discount": 21,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0B688KY9Q?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0B688KY9Q",
+          "title": "Sparrow Borraccia Termica Bambini 500ml Bottiglia con Cannuccia",
+          "price_new": 14.68,
+          "price_old": 18.59,
+          "discount": 21,
+          "amazon_url": "https://www.amazon.it/dp/B0B688KY9Q?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66995",
+      "source_image_url": "https://cdn4.telesco.pe/file/HcELcgzxkAJ8TYOIj6YcRP_Z__pUQS-NnYjfjJVU2sukWro04rQ6734xmi42UombmOD_tNuSJ8win5h6OVeqC5k133DqNam-M4c_7lcJcZhsF8tRoz6C2_grK1_1iFLF1B-DUi4z6REdsyRDZLHFvCIA-zVKtc4esUUYp1WYokGbwDko8YQBZUPxd2HlXbbRXvTkinodyAKou_dt7-UhHqTLK-Q_1q628ndhKU7RWQvIfSrPpy2UlIgpAhoeg74-S0rB1nPKmc2LZ-dind0R5S-snhKwmOi_utN9V3X5SSXbXoMGgbT82A_EAEUeiphZfHcMTzvrt5LyN3uMgKE2Hg.jpg",
+      "source_published_at": "2026-12-27T16:12:00+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T16:17:09+01:00",
+      "published_at": "2026-12-27T16:17:09+01:00",
+      "expires_at": "2027-01-01T16:17:09+01:00",
+      "image": "images/2026-12-27/B0B688KY9Q.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0B688KY9Q.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

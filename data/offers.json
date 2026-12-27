@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T10:34:34+01:00",
+  "updated_at": "2026-12-27T10:40:06+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -5858,7 +5858,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66930",
-      "source_image_url": "https://cdn4.telesco.pe/file/DLueBIoASISyT3XE_8GXdtjrXhy4g8e06m1NiZhaQOixvjPeNvhUYT9TeGgJ7YvPdpShr6pd4VD-RtCp5guBbVYDgnyLDlRQ0AEK-GstazsurH56Z5MaFtPYEiCjYzSYY9MMnti8uTcslmElUAt2jJrfrDhmW42K4fGJaD1GIpDzI3Pqnm6pcQNYDgVoJBVj7yamvOclbBsTpnGrkKqG8B4EtbCagIlRVCd687IRyd05KH_Czf45jDAEqZo7Z0bARBbhS4U1xjiZEP7AYFqvlT1HN0UnM1pNaJUyYfK8Wt86BayctT-5wiEqehID6Y0rhOFsnBf107tfVwGwl8xJzg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/G6pxUuKyVJ7YMKnIbgFXSVHCrdip6PiM8WDTrItHHENEBEdvOIsWhSXsd0W4Ni8GWWFpnqPQtJPWKyB9pPYRrHQtWusu0NnD0yk-CitobecfY7xz09l1olE-gv2i23hRujAKYkmB-9v9iC_kw1g-OoAXxBqgk295MuAK7fUmEdMbSdrp8OsrRbrRPjnmc8r49KpHeYaOHL5VND2nNoH0AXYUOItuDFO1wFQ1M5BW0whCeBrCnlSxu2iNwckj5-MiAqi2kb8ON42lwCBKkMmC7BujdbGNRlbE9WpsvW57kU7HgL3AVehpeCxGWoKrSh3r3RyDAMxyYSnu4O03cyyuNw.jpg",
       "source_published_at": "2026-12-26T10:48:42+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -7894,6 +7894,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0GWC5Z8SY.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T10:22:35+01:00"
+    },
+    {
+      "id": "20261227-66973",
+      "asin": "B0DP195241",
+      "title": "Oral-B Testine di Ricambio iO Ultimate Clean, Bianche, 10 Ricambi",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 Oral-B Testine di Ricambio iO Ultimate Clean, Bianche, 10 Ricambi\n💰 A soli 39,99€ invece di 60,97€ (-34%)\n🔎",
+      "price_new": 39.99,
+      "price_old": 60.97,
+      "discount": 34,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DP195241?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DP195241",
+          "title": "Oral-B Testine di Ricambio iO Ultimate Clean, Bianche, 10 Ricambi",
+          "price_new": 39.99,
+          "price_old": 60.97,
+          "discount": 34,
+          "amazon_url": "https://www.amazon.it/dp/B0DP195241?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66973",
+      "source_image_url": "https://cdn4.telesco.pe/file/h-mML_t3gO95hxDOE_eKT5I-rPjLR26MXlh3xzUxcsI_YdrStyHBZ46FuWyga2FKKhptoSQRMQSMRp2sS1kk1MOGbj0zt_DNTfqG4YKZs9V6EmJ89v3-3J1zgg4fzXKMWa0wBmFl9wBEjY3jhSb5kCvUKF6lfiU_sSN-BIVOujI-ISuKtKdCiixa3yzoVFtDUu004Ave2-qijZCrE_EGDEnTclk9DoMdyPCULoSaGWulU58vg3uz6o4rAatLc6V9i1mShzSFZhU8jkTXapfzadtQtCmoCZcUf50AmmdcTU84OgDfvRWzJWLlGE3DGykKhtf65dT7wDkA0gYgCflqkg.jpg",
+      "source_published_at": "2026-12-27T10:33:28+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T10:35:39+01:00",
+      "published_at": "2026-12-27T10:35:39+01:00",
+      "expires_at": "2027-01-01T10:35:39+01:00",
+      "image": "images/2026-12-27/B0DP195241.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0DP195241.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

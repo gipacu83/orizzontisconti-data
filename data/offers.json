@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T09:21:47+01:00",
+  "updated_at": "2026-12-27T09:35:51+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -5605,7 +5605,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66925",
-      "source_image_url": "https://cdn4.telesco.pe/file/to-dKkcz3OSCj6QnstdZNH5b58mgeD2r7X1vuWQsG1M5HVU_ZvNEdYTbmlVQOyyDmNRPNFKxwWqVsVeutGxxYp-LzdmW2Ke9aXofLtrlhD0UTjVRLGPLaZp_7R_er9R9CKNHdx2bi-qG1h_Irrmts7qAPghH1ZcS0YYuG1sioU9GoRwSF6XeFjb8LDCbyxW-Mm7KC-UNz4WkliwMiEhmumkr7QTLzkgovpL_3sUkS7yEg9l_10VoFt8ahaFqsSMGSA-8i_ASC2EgeLz5LHcnM5xKPWxyCm2ckFF-a6w83mAFQ1_py890yqCAama0DMj9BhyJynDin67J3GK8uH2Xrg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/OajahyqkmxoraxjnPe___1fIkjZO9_yGiCmSVzievVtTQZbPXmC0llj3e3wQR2SLhnwH0Z-vvRBZdzA8djycXDmIZl15hIawppi-ZkkhhNkhUxt5-xGXh6hbdKKjzcGtFVOf1OgBEKMAZKQWSH8sX9vgSU8D4FLdU2RTvmFzUndJd1tFFT2__D8ULHrDxP3TYHdzhoFylKa7EvEPeAKu0BukBMKIBQ2xNzuBb6C-qopBmsI5nGvevu_n5TxgE-hT-7ChOPmyaUZkY22QNN6z8Bnp5qjAMEcKRYaXcFienAIxF_ymHuSTG3If8yrbpmW1HxyGP75bI5tSN0ts4sp_OQ.jpg",
       "source_published_at": "2026-12-26T09:31:46+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -7645,6 +7645,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0H34MK9XC.jpg",
       "image_source": "amazon_logo",
       "logo_small": true
+    },
+    {
+      "id": "20261227-B01N0NG4X4",
+      "asin": "B01N0NG4X4",
+      "title": "Intex Materasso Gonfiabile Piazza e Mezza",
+      "category": "Casa e cucina",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 15.49,
+      "price_old": 21.35,
+      "discount": 27,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B01N0NG4X4?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83863",
+      "source_image_url": null,
+      "source_published_at": "2026-12-27T09:10:27+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T09:31:45+01:00",
+      "published_at": "2026-12-27T09:31:45+01:00",
+      "expires_at": "2027-01-01T09:31:45+01:00",
+      "image": "images/2026-12-27/B01N0NG4X4.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B01N0NG4X4.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261227-66969",
+      "asin": "B0H4R8MPBS",
+      "title": "Finish Ultimate Gel, Detersivo per Lavastoviglie, 120 Lavaggi, Limone",
+      "category": "Casa e cucina",
+      "description": "👀 Finish Ultimate Gel, Detersivo per Lavastoviglie, 120 Lavaggi, Limone\n💰 A soli 13,99€ invece di 20,99€ (-33%)\n🔎  \n⭐ 274 Recensioni: 4.7 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 13.99,
+      "price_old": 20.99,
+      "discount": 33,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H4R8MPBS?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0H4R8MPBS",
+          "title": "Finish Ultimate Gel, Detersivo per Lavastoviglie, 120 Lavaggi, Limone",
+          "price_new": 13.99,
+          "price_old": 20.99,
+          "discount": 33,
+          "amazon_url": "https://www.amazon.it/dp/B0H4R8MPBS?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66969",
+      "source_image_url": "https://cdn4.telesco.pe/file/LqmZNQqYQ0oaKJhxyTM0_8ninh0_eLbi3HGQHsT1EhuC6omZDsF7ky9QxC7xcKyr6McZauHV609mZ4-Jyu5Vu_OdgrGRIZK5bfuv2U_tqAAJBmSe51g5mn4j-6Z6nWGNoEXon0ugskiCpVntBgCE7ZXbVRuGC6uBxph9uRybUIjicDOVq50g6lktS6HRDnPS2JgY0dbWKutEeNo3eAYVg8klFaxc1kzEFVQa8nB7lDmNn2QKXzkNHrV0YxgjdyP_CfzwTyhEcvUtf_KenVyaIPpf4Jz5ty8nxPxRpIOQ5ADaHYfYNoNvTkt-QrmCJP870lvjDlDH9XIIVEJdT_q-xw.jpg",
+      "source_published_at": "2026-12-27T09:16:28+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T09:31:48+01:00",
+      "published_at": "2026-12-27T09:31:48+01:00",
+      "expires_at": "2027-01-01T09:31:48+01:00",
+      "image": "images/2026-12-27/B0H4R8MPBS.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0H4R8MPBS.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

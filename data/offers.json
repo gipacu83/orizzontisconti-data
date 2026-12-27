@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:51:13+01:00",
+  "updated_at": "2026-12-27T19:10:24+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -7160,7 +7160,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66962",
-      "source_image_url": "https://cdn4.telesco.pe/file/KT3JwN62JjNMjj_MITBPjcxkBc-U1gAqLXX_MGSdT3FCjsToNcNezupWfA4pg7A3mmq3DXeywtT4B3BDgOyeDjVfogcSs4b71DMspxD9Vml1euGRqL-C3VaLjgF-E0m3-AngwZBNxhURcBccVI9q_JF8C4ueGi6ZI0vL5zBhtgrdFFAx_dITBVGmMY2LXSWyb5J1gUvSxHb6S2GjdUE2keaT7Wx-6oYbtanHarCuh8VTDY8pX44cWeS8j4l60_uytsAdYjFm4m6v2mYrUMekMOXfsES7z2K6ioHmdSSr-4hlk9TAjLJZvBUlFpYepb0T0VQquukiiyY0Vpo-BrQ95w.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/X8Xqd_h4TSJRBD1ruHeh8f5jwxeS2N-KaWdDv1HQMKomvsuNh_YJ7jiwxdd_s4l_ukjVrxLWcdGpr3IvqmSUAxylybRgtOcc3lc9kq0ZoqU3VXEoSVlZYoXJkaY6qyak5XDZlWPp3tis-KJiM9fkaQHLpL5WMCTFA0EjrBOUI-4ktJVM9ugCNNNl0-d__DxHIaooxZlioGGsaH3kxjv1NMPgcLO5ZK6y6nn7wYBFYT5964ze8CrBG2j9mIp9wMygDtOZt-n_TBu3DaZngvWHM6x6AtjifFK5YTeKCJbyJYaAI2bT9cW34dFKdrBB4932L9q0dJggjqnSB2e2CdedMA.jpg",
       "source_published_at": "2026-12-26T19:01:10+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -9213,6 +9213,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0F9W71RQQ.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T18:39:18+01:00"
+    },
+    {
+      "id": "20261227-B074CLHJWR",
+      "asin": "B074CLHJWR",
+      "title": "Marvis Dentifricio Liquirizia e Menta 85 ml",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 4.27,
+      "price_old": 11.6,
+      "discount": 63,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B074CLHJWR?tag=orizzontiscon-21",
+      "source_message_id": "ultimaofferta/60348",
+      "source_image_url": null,
+      "source_published_at": "2026-12-27T18:33:01+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T19:03:08+01:00",
+      "published_at": "2026-12-27T19:03:08+01:00",
+      "expires_at": "2027-01-01T19:03:08+01:00",
+      "image": "images/2026-12-27/B074CLHJWR.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B074CLHJWR.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261227-67004",
+      "asin": "B0CCJPWVT8",
+      "title": "JETech Pellicola Protettiva per iPhone 15, 2+2 Pezzi",
+      "category": "Tecnologia",
+      "description": "👀 JETech Pellicola Protettiva per iPhone 15, 2+2 Pezzi\n💰 A soli 9,92€ invece di 10,99€ (-10%)\n🔎  \n⭐ 61652 Recensioni: 4.5 / 5.0\n🚚 Venduto da JE EU Store e spedito da Amazon",
+      "price_new": 9.92,
+      "price_old": 10.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CCJPWVT8?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0CCJPWVT8",
+          "title": "JETech Pellicola Protettiva per iPhone 15, 2+2 Pezzi",
+          "price_new": 9.92,
+          "price_old": 10.99,
+          "discount": 10,
+          "amazon_url": "https://www.amazon.it/dp/B0CCJPWVT8?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67004",
+      "source_image_url": "https://cdn4.telesco.pe/file/IHBWUd5hHQCx2cYb5enJpKsd6VB6mldxcrTYKoQtEOIpDGudqo9Dkbz1FQU3IucvHVZrPgjZ75czYEddyJ_01pyV6ibuZ1Y4TACaD6Un48FZvxwNMUK-Xmyz8qZvxmqyhwdtpEREe3A3XtExDJ3N22ZOLWNKFID_Xu7CC2omzaDwe4ahGzb6hZjWWukC_0qwjIx8lK4sNF6aUYq542xTncIuQCUqn-AKafOgBuiU-GpaKvlAE2cXIJYBdTWleKkiZJUjmgVA92_5m3RJQP-Larcj8zFPNiMsZ-1GwD3LLJ-HHTihxHfCSbmcFdh9M-5jLLn-He1zjc3RnOjBRVl2dA.jpg",
+      "source_published_at": "2026-12-27T18:46:02+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T19:03:09+01:00",
+      "published_at": "2026-12-27T19:03:09+01:00",
+      "expires_at": "2027-01-01T19:03:09+01:00",
+      "image": "images/2026-12-27/B0CCJPWVT8.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0CCJPWVT8.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

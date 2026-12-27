@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:52:10+01:00",
+  "updated_at": "2026-12-27T14:09:24+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -6469,7 +6469,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66943",
-      "source_image_url": "https://cdn4.telesco.pe/file/enp9Cm3Pc0dI5NhEIMbUNdN42HIy_x6gzPuNluX1UrY20OzY42ZVFp1vAXZwfmIbQJNVMUoNgEi_rJQSQq406UfnU9K6AFhnjskxZYBw2tSjNerpJ51Jg9nrna1TmSuR05CwyEbVUYMBMarjPm3_8716PFQ6vZ9Oxs9UM2ptROQyPi6O0MOT-ypSKNdB741ltlT02S1NfT4cmj0krP9Q1T8eOskfbyLk3PzdZ24_QQjzLSylVTFBORZzz7zIoKR6BDujER7g6puBX6RsE-Uwv4dDxwzEosflLCtFMMltLtJa99gxUDZCF5aH0eZInAKSTsEfnxb4f5EftobkSa9k5A.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/ZVDhCnd_XUDT6NfMUEEoOIHnUgPv1HV83IyBqo2z-S2zYaLVZG7bPpS8Ij5qgipLbj6nRpzgd24i4AQoMqbXabAIPdoBtwEO61O7185j0Caay9TNZJx5Fw52U2GRxEQ8_LeYgwl3iCWcLOARtmo7LoUVr100GgmbdYYU2-tFYLsTI437H0eTdy6eKAQokJPfX8jaH_QHvsLGw0QdEDssS4lCj-EqXKH5H5Hl6XifW0Ex6YkSbekw_PYUrPhcPx5pUMGeWF7CmVds4jznJhFdPY0wztNBS7Xt9Oi5oEbq96y2-TB5tUv_gxcrK6vIQ1qHqxq6foQ8LreFgkHGGKQJqA.jpg",
       "source_published_at": "2026-12-26T14:08:47+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -8496,6 +8496,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0FB3PPN8W.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T13:52:10+01:00"
+    },
+    {
+      "id": "20261227-66986",
+      "asin": "B0976XSK8Z",
+      "title": "Oral-B Testine di Ricambio iO Gentle Care Nere, 4 Testine Rotonde Originali per Spazzolino Elettrico per Gengive Sensibili, Setole angolate ",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 Oral-B Testine di Ricambio iO Gentle Care Nere, 4 Testine Rotonde Originali per Spazzolino Elettrico per Gengive Sensibili, Setole angolate per rimuovere la placca\n💰 A soli 19,99€ invece di 25,46€ (-21%)\n🔎",
+      "price_new": 19.99,
+      "price_old": 25.46,
+      "discount": 21,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0976XSK8Z?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0976XSK8Z",
+          "title": "Oral-B Testine di Ricambio iO Gentle Care Nere, 4 Testine Rotonde Originali per Spazzolino Elettrico per Gengive Sensibili, Setole angolate ",
+          "price_new": 19.99,
+          "price_old": 25.46,
+          "discount": 21,
+          "amazon_url": "https://www.amazon.it/dp/B0976XSK8Z?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66986",
+      "source_image_url": "https://cdn4.telesco.pe/file/Vp9kSYKRSLwxZwlRBfqo_lsk4r4SIC4yLrzBKVeuQ2g8Pd__9GUTlAAsG3Joa9fV9upKoLd9ZfBcPm9dv7WMy5Lt5cffdPiqbgg6uisakr6mXG_c4c175uVyVK-su1TwcgARYrjhFE2o5i4JWEfX0E-QPZOXyjTdHYqSTuMCPxlw_WSAeG2YWClM9W_8CDlrnQbPPfoaNjNciuj-zAf652H9rWKLSmpXTdYrtM7aTFtv5sT6arwj3SIWBZ2TO5uQGXTrTkevV1Evw4eOqQdb2syS2ZE-toX9-k-YW9C3VUuZHm2iGkIRsfTxzufa_bOGgtbKsaMNq9gexmbDFB2iFw.jpg",
+      "source_published_at": "2026-12-27T13:53:38+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T14:02:52+01:00",
+      "published_at": "2026-12-27T14:02:52+01:00",
+      "expires_at": "2027-01-01T14:02:52+01:00",
+      "image": "images/2026-12-27/B0976XSK8Z.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0976XSK8Z.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

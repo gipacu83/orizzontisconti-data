@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:38:24+01:00",
+  "updated_at": "2026-12-27T11:51:28+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -6050,7 +6050,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66934",
-      "source_image_url": "https://cdn4.telesco.pe/file/elzwELX9acedkKC630WLnpf-SWmpVnMSjNkZue0swXfBHhg-EsPRFDKfr0PZJzW76zWIYNuAISk4Q2rVYyKwi8DHZZR35BgtD3woSclaxRrknCb4F5skBrhD3qLe4dtFu72KzbZ85aIfHqNjJi2tZPwrUQgU-eq_vgwnle_6KboqWOQPjG-PT0ZKuO5SqPFRLTpPNMvDercmr8E78VyR4qyaDOD5eTsDDrOL-4WMeQTs0pfoAuP1ytvYh6pNG3_sJ-6yyq2J3KXTPV6OuwwYs5ddMAiAWnou9MY_ZQ3cpSQ7xoQZUmCa2cQpQCI_SjOD0pbIlLVGmFsnUfRbbllRxw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/TyHEU2_7i6UzXVtNx7GXpIkhBtOnzSHQuMRqeZYVaJQP8OjHKiv2XWCPwnoNnMfDf7jb0B2mBjPdgihkpv07_Arv5CdVEpD3xDHvmC1Dab58CCvu83WrzuMnjNWaoOAzcTwWfSnQ3ZbBcSBKyBykbEyhz36TPmHHOYMZx5UUrVbag9rlyMN1JQBu9frFGU65kVGeEenu-vVkg8kD_pPySV0MQ0nnNcwbXvf2asVh67XS1vcr9yqXqlavVPTPGdv5VUkkNyUTocfO1HLlYMGVacKD7zEAGow6gH_nkgMbtRNR29CUoY66cl7DAbammKB62dT01ntwb6a4poJ-ikwSzA.jpg",
       "source_published_at": "2026-12-26T11:50:18+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -8164,6 +8164,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0DSWGPHB4.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T11:38:24+01:00"
+    },
+    {
+      "id": "20261227-66977",
+      "asin": "B0D66VD7Y1",
+      "title": "Airwick Active Fresh Deodorante per Ambienti, Confezione con 1 Diffusore Automatico senza gas, 1 Ricarica alla Fragranza Vaniglia e Caprifog",
+      "category": "Casa e cucina",
+      "description": "👀 Airwick Active Fresh Deodorante per Ambienti, Confezione con 1 Diffusore Automatico senza gas, 1 Ricarica alla Fragranza Vaniglia e Caprifoglio 228ml, 2 Pile AA, Neutralizza Odori 24/7\n💰 A soli 6,99€ invece di 9,99€ (-30%)\n🔎  \n⭐ 956 Recensioni: 4.5 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 6.99,
+      "price_old": 9.99,
+      "discount": 30,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0D66VD7Y1?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0D66VD7Y1",
+          "title": "Airwick Active Fresh Deodorante per Ambienti, Confezione con 1 Diffusore Automatico senza gas, 1 Ricarica alla Fragranza Vaniglia e Caprifog",
+          "price_new": 6.99,
+          "price_old": 9.99,
+          "discount": 30,
+          "amazon_url": "https://www.amazon.it/dp/B0D66VD7Y1?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66977",
+      "source_image_url": "https://cdn4.telesco.pe/file/eTGTW7ZiKwfduIZ5gjoyLu3nIKN0zjmDOEKAmL2YXGzRdb6y1FE84BDlmZnFYMWrGvdle4OIcGZc_BftLEzV4vPBqco7EpQvmzpwNmy0kxUSiVRiXiUhF2S0hQJslM9q-zAc1GBjSbA1oW4HqBVC0dZ00C7GKP4Z-Ck4fJUGPWv2oyPt-fzIeUDhIVBQxt_1ehOb-_9M02Va8mY-21J9M2DaUKzg-QRzaCSl_h50sHqkITDz6eSNCP__C_QcurtAOyZJjgzHoL4F8jN4Y_x1MMbUOGJdZ0oMyCUpg2DvRkAbVzkfh7YbPPVaNhY4bfUsfk_fp1DKT-pHUykdXz105A.jpg",
+      "source_published_at": "2026-12-27T11:35:04+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T11:46:49+01:00",
+      "published_at": "2026-12-27T11:46:49+01:00",
+      "expires_at": "2027-01-01T11:46:49+01:00",
+      "image": "images/2026-12-27/B0D66VD7Y1.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0D66VD7Y1.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

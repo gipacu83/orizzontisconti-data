@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T16:38:20+01:00",
+  "updated_at": "2026-12-27T16:53:13+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -6854,7 +6854,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66954",
-      "source_image_url": "https://cdn4.telesco.pe/file/BveCxBaL2Qg8ehF4gKHJU6DVCevvkQGu-RcULLDjDqR2q7sFoVy8060LwOpWGaLZmjPSCZBlFjEMjfWT5VZbjrCJUv9JvAyQw-uothnfDszZo4-vADEk3N7VBsJveqavoKe7nYffryZ5pVDiUWADoebEfvWM1VGLabF_BEFM-vQZKgIsaxLhIc_0xVzm3FTuQHfgU7ptSxC12ILNW6_54pQmL3Dfhvjs8bjSz-iSOoPkVKKEy8hwypxkrGyJqiPJZa0iAW73vBNaYAF4hlbmPKlTcD1zwOepdOCHumb5JmUTT1P_fEXMnDfoDjxMspqjeIH7CA2zEeqfdgLPuG0mQA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/pL50ScL1Lr474Jp49LbBthyjLBqppQkE_7w3qwdqUQ3wCpBWNUdFh2asJmMwhj0dpmwkhIxMXTLxcHGbOhVb8oWzHtBVOrBndauwPVJ9k1ZH_IOnwoGs0W7HGJMIVC8Ca_LExqDrlJy8uDfn-peRdA_iiL6XTayyN6pRnjJHBVAYs5103siFDHZtidzY-YGiHfE4lY-VogpQQi2JtjS1BKDPHeHV0LRJprUd1tDOqi-dmkLcSMFivbkVLd9u79Utjvf0283oBfXmK02og8IRXlyX17URh-EB00S1tGAqttbC3V2olislRO9h-JD3h2t2rnJ_iQdlQ927hWv6kDWCjQ.jpg",
       "source_published_at": "2026-12-26T16:58:02+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -8915,6 +8915,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0BMLWPDJJ.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T16:38:20+01:00"
+    },
+    {
+      "id": "20261227-66997",
+      "asin": "B0DBLX32M3",
+      "title": "Tagliere in Acciaio Inox, 39 x 28cm - Bifacciale per Carne, Frutta, Verdura",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 Tagliere in Acciaio Inox, 39 x 28cm - Bifacciale per Carne, Frutta, Verdura\n💰 A soli 15,47€ invece di 18,99€ (-19%)\n🔎",
+      "price_new": 15.47,
+      "price_old": 18.99,
+      "discount": 19,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DBLX32M3?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DBLX32M3",
+          "title": "Tagliere in Acciaio Inox, 39 x 28cm - Bifacciale per Carne, Frutta, Verdura",
+          "price_new": 15.47,
+          "price_old": 18.99,
+          "discount": 19,
+          "amazon_url": "https://www.amazon.it/dp/B0DBLX32M3?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66997",
+      "source_image_url": "https://cdn4.telesco.pe/file/rj9iIynqXTbgndfAkZRvzRoKAgj2O_AEMvdO_hTgaSq9ozt3En-bZm6ZrGpc2p8oDCJYgLTSF1AIuTXN1UXt0U_-GZrDJ9YcCcnwkhO81Fw75wJ6DOmfDBOqoiKCasuhRxFQPu4m2RTnfnQ_AyswP7HrWjkbYLoCsapAiRjPrklyvIPfi9K1mz-2n8wLkLaouW5ATVWZD3NS0NOuuZURK0uVVvQH3av3gEGtTHEF0Y0y5apQWMOk52fH4t3HNfZVdHdEr1ce8wEJqGbqZu8yURiQ9OFUm8m4Hc-1qIXYQetDlcNoX31zooBapsEWSNs7L1z4D1BLQWvacEJCdreNkg.jpg",
+      "source_published_at": "2026-12-27T16:42:51+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T16:47:01+01:00",
+      "published_at": "2026-12-27T16:47:01+01:00",
+      "expires_at": "2027-01-01T16:47:01+01:00",
+      "image": "images/2026-12-27/B0DBLX32M3.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0DBLX32M3.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

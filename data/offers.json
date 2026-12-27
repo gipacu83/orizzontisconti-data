@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:36:35+01:00",
+  "updated_at": "2026-12-27T19:54:00+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -7265,7 +7265,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66965",
-      "source_image_url": "https://cdn4.telesco.pe/file/Y6EtI_HZMVz39VDq52IMbDE4r8QZAkFx_sDRPsX2t5-Iav5go1YCqhsFzpuxZSgTFpHQ8Wk3HUViWaNCoAk3huwUHbuY5zwhBUjpLdUOikMRr5kLCQ1dV5kGoxHl2Jbu0_6_E43L8UGI-kl3OtU5D3JjWiqM3qjqa0ZgHXOmLHw5t3Jjf4u-PQMomc7CTZzVvvC8HsC-qNiYVjDCRji8_QGoD35qHC7Zt-2RoPP5sdEwTdLX1ieeXd7FVdNEJ7lS82G_XZVUOvhHXjI8e25FUtRBG1TNz6fv8esPeLVmPwsFAgeLI3Bsmp_tZyhYbBA_U5j5AJ8wnTKQZao6Mw5UCQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/jSU7gl6Do8d5TkG4rb5VUZTPL4G_miixrydPOD_IOS8rdzlOKdY6-IedIhPVQYXbZ5MA3kX5M0_iVQRGGKdtFesxWNE5E4LEEtBO2e9QeL0s1F_5yqRxMaETepsCmhuChppwNlk5kOUa8kC4pFuC7yaHem9_zxTDmxmeEfK4iY101dTZYS3Z5oFPkMDlSRswZrN_WyzTBLv1L9vVDlsDP235vSNCPeiT1uAY2ZiMFMfP_BLK1rdiR8LOfXC8V_EWEmsSY66qi_CyztZyBBxQZjcIOWWcthvALAtiu10l-19tbuaXS1k_9cO0tOLyQCCzYbwOwzBmLOG7-j4ERfhxeQ.jpg",
       "source_published_at": "2026-12-26T19:47:19+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -9344,6 +9344,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0FW563FR1.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T19:36:35+01:00"
+    },
+    {
+      "id": "20261227-67007",
+      "asin": "B0DS273HXQ",
+      "title": "daydayup 4 Pezzi Vetro Temperato Compatibile con Nintendo Switch 2, 4 Pezzi Pellicola Protettiva per Switch 2 Model 2025 -Bubble Free, HD, A",
+      "category": "Casa e cucina",
+      "description": "👀 daydayup 4 Pezzi Vetro Temperato Compatibile con Nintendo Switch 2, 4 Pezzi Pellicola Protettiva per Switch 2 Model 2025 -Bubble Free, HD, Anti-Crack, durezza 9H, Resistente ai Graffi. (7.9\")\n💰 A soli 7,28€ invece di 9,99€ (-27%)\n🔎  \n⭐ 46723 Recensioni: 4.6 / 5.0\n🚚 Venduto da L98 ONLINE SRLS e spedito da Amazon",
+      "price_new": 7.28,
+      "price_old": 9.99,
+      "discount": 27,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DS273HXQ?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DS273HXQ",
+          "title": "daydayup 4 Pezzi Vetro Temperato Compatibile con Nintendo Switch 2, 4 Pezzi Pellicola Protettiva per Switch 2 Model 2025 -Bubble Free, HD, A",
+          "price_new": 7.28,
+          "price_old": 9.99,
+          "discount": 27,
+          "amazon_url": "https://www.amazon.it/dp/B0DS273HXQ?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67007",
+      "source_image_url": "https://cdn4.telesco.pe/file/O2kqRyxZgMw5dJC7n2HMSHGxVHANqeOb0it4HcHyQLT5j504rGGl4ZXlgVkoKbYydWSFtdrG_NYLpQcXFDCaOiotGMAvUN03h7pf_--93qMUMEmkxKvE3ER287YSznJ5mglas0kF8FztE0KlF2vz2FPy0yzDhNadEErwIDEU7Fbfc_Cyj0GU_DWPdckeJ72hrlUMnp3_JqWqhxYGlIHPP7hzIB7LuCTHVvBw-imDo2_yA20DgpVrhGYk7jWnswORLlXngR8oBPgvVjU4t0hfAX5La0GIetEAXcc4U388h9VurGj6ktkHZCca7E2-cS0oTEJrPVW6H-ZGLYrq0rGfJA.jpg",
+      "source_published_at": "2026-12-27T19:32:11+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T19:47:30+01:00",
+      "published_at": "2026-12-27T19:47:30+01:00",
+      "expires_at": "2027-01-01T19:47:30+01:00",
+      "image": "images/2026-12-27/B0DS273HXQ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0DS273HXQ.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

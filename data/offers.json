@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T14:21:41+01:00",
+  "updated_at": "2026-12-27T14:37:50+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -797,7 +797,7 @@
       "expires_at": "2026-12-30T02:21:45+01:00",
       "image": "images/2026-12-27/B08X5CK7DK.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B08X5CK7DK.jpg",
-      "source_image_url": "https://cdn4.telesco.pe/file/l0HjHmhO4IarK40c-eTgwlL8tHXUPOwYn7Yu3Bm2ibmRElKhaOsqcjz-ZgfFLEWb0kGsbhrVmYUL-4uL_YzqY4XHhHIhj9cixgmC45zvK-DXE5xqQ51XbsNwhnQ7Qv74u8bq1IBZD5wjqcWxiIX8k6HX0oq_-n3Y04YQDJPolaf12Ssw2ktAWlcdoiU3NZrGTAVfm9rwJX1W-uBETU7L8L44EIPYYSkY-y1GUzHrtm7Hbc4eXGJ7Fe4UcvrKDehgXjs3TY15KY04nnPJDCCTugACdvx1Caz9KPP1Nj7TnuDqK0SGfhqHitbp73KILOEvgAwM2407sLT6L2LczjXj4A.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Y8-kQ4Hhc4Qjd8p1oYAReSspg1_K4-2x2gabDrTdcTW5yFWBx5p1qZg1uIbUH2KaWNUvr_1h8x_RVBRo4BrpV2l4q7GnONg-LdKwWrpY1_P-mElHP14PLSRzN-KLHJI49BV-NxJvGpQloZcWqfvEaIKXoMeMBUX_40Xc5-PY1XETEeIEDktrIMIlYOxSdp7N1IEHOwpBFDQ48e3J82uL-LoRYMMueKWdg8njZvej1M4kn6CO7dy8ZYoCfOvkCQQZA4_8TLB-VQsjrIcmt-fDkr2NCeTkWFnhoXXfuosFYoNnIwiWbSbs6DcqzISNKzpULSXzBL4fQcKjr3cT8wvRdg.jpg",
       "telegram_published_at": "2026-12-27T00:36:48+01:00",
       "image_source": "amazon_logo",
       "telegram_error": "HTTP Error 400: Bad Request {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message\"}",
@@ -6539,7 +6539,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66945",
-      "source_image_url": "https://cdn4.telesco.pe/file/XgAIZo6zLYfYq7uY_rn5a2UtVO4Mc0Mky4NKQ7jz2uCqiw8zch77pk1u-j62EXYcIG1LBUEcpkoYZKOFIe9XzYfcDI6FsSlbfq6Jws4TSo6FXNZ6NRncMn3j-iicH82nF2tQqFCNx0kXKfSlbFSodAJ4krydO3hagbjlq0fP1mJE9RvBeST6g-As8SnAWWT_Kw6Gx7Ehep1aSuqXcllvvGXD4i5XcvRyDYYpaikYKr2f9UEvm1vI4O-WguvcHNwY07fRfeoAbLqNvv2tc-ckKp9Drghk_83ixjy92ihgLy9kfNJlGD6spqojXTsfUXpgijGfm_mJ_I0tnpbe6H1dOA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/BIIVqQOSXI1eNTm1TEjJK-aqxWNAf6nawBlePQLpOJVRDBZYQWKH4SnmJ8cPvpbI_eMQ9laDCHtjLIa0vUyj0lZ-Yd8UKt_VZyGjdIqcV9pze6vunheHEOlvcO-DuaLVe_RcKAENOF4puwf8wVNYuKfiMFGDPtuhOqv0xrFBAjp5mP6eehb4dS66L5CRINEmLFrfidMKEf5wMY6VDnmwiG8cz2qQOKwBbnDdqL_TD8z8BBhU79lNP_zxo626NfV5pfXeY4qkTUB6G6slxSqSArvFEvpq9m88rs_ddJLkj-Dyl_Nnj2SVPDZDnPMTmHk5pQ9Hm_HpurJeYooSja1oSA.jpg",
       "source_published_at": "2026-12-26T14:39:33+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -8566,6 +8566,31 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0HJGTRZH3.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T14:21:41+01:00"
+    },
+    {
+      "id": "20261227-B0H26TKHL5",
+      "asin": "B0H26TKHL5",
+      "title": "Xiaomi TV FX Mini LED 65'' 4K",
+      "category": "Tecnologia",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 532.04,
+      "price_old": 575.1,
+      "discount": 7,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H26TKHL5?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83869",
+      "source_image_url": null,
+      "source_published_at": "2026-12-27T13:30:47+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T14:32:18+01:00",
+      "published_at": "2026-12-27T14:32:18+01:00",
+      "expires_at": "2027-01-01T14:32:18+01:00",
+      "image": "images/2026-12-27/B0H26TKHL5.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0H26TKHL5.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

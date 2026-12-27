@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T02:37:50+01:00",
+  "updated_at": "2026-12-27T02:37:53+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -2366,8 +2366,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0CWJ6DX65.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-26T03:44:57+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-27T02:37:53+01:00"
     },
     {
       "id": "20261223-B0CQBWLSY4",
@@ -2393,8 +2392,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0CQBWLSY4.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-26T03:44:57+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-27T02:37:53+01:00"
     },
     {
       "id": "20261223-B0FZW7VT6J",
@@ -2446,8 +2444,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0H7F58FGT.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-26T03:44:57+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-27T02:37:53+01:00"
     },
     {
       "id": "20261223-B07N2261R6",
@@ -2473,8 +2470,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B07N2261R6.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-26T03:44:57+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-27T02:37:53+01:00"
     },
     {
       "id": "20261223-B07CZL72D5",
@@ -2499,10 +2495,9 @@
       "image": "images/2026-12-27/B07CZL72D5.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B07CZL72D5.jpg",
       "image_source": "amazon_logo",
-      "telegram_published_at": "2026-12-26T03:51:19+01:00",
+      "telegram_published_at": "2026-12-27T02:37:53+01:00",
       "logo_small": true,
-      "telegram_error": "HTTP Error 400: Bad Request {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message\"}",
-      "telegram_dirty": true
+      "telegram_error": "HTTP Error 400: Bad Request {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message\"}"
     },
     {
       "id": "20261223-B009K1RRGK",

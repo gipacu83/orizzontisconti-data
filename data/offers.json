@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:37:46+01:00",
+  "updated_at": "2026-12-27T15:50:49+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -6714,7 +6714,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66950",
-      "source_image_url": "https://cdn4.telesco.pe/file/hkgUi0Ew-W0GRrS5ItcoPHq7M0FSrkBxZy7MYmOcB5x4vo5TuToayvUJRClifJogHTv-NF4C1KF-ddGUNwjan5ymZFxd-R5liTfFSYk8oBZqma1grW5E0nezcsQeOIP572vjte8_TbHArcCPPh94waGX9ZEwlGkqtliB42dvaoS2HmvFVxHmx2jrZrYOawCO-SHBHp40lglCXfKgT26xroFutMT90Yn9Laf5OYoflY1WBGH1rjkDTak1HD8rtlNe9gphaeAsTYSk5QtmDZnsPvGy60NK_E10SVJ5bG2jpjKv0VSwFG7lcCbiaeh_0Q9jOLGGcIfGdAfPnuP7Q5MvQg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/eL5lYrKCNxterNlZ9AIs6rINy2MVAX7jN_GFmqbm-TntoNmGcHZiVd9g0560gp0h0rTi3x6yTYtfWq_RsueP3-5TOb_cWNL8oQjRfb6eVKFiJyo8H5hsvBu61XqpMBe01s_cJluVwFKNgQVP_Udrs3RiM1wSaeiKQ2oR--ncI9GEjCe-djOG3jH5LyMAV9q1coCskFl0soSTU9EYPgaL_fVPWbhSEl-21uo3pCUwSZgClHyLdoqyfzP-Vi512dPQRkGCHeScreTJs8HUln9S710oqKcsT_SooGluFZdNf7mpHYG6GcKwaHz_M0qbrqrDorAQlWmM3wwTnBcVz3KZog.jpg",
       "source_published_at": "2026-12-26T15:56:31+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -8723,6 +8723,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0FM68YXC9.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T15:37:46+01:00"
+    },
+    {
+      "id": "20261227-B0B7NV73PJ",
+      "asin": "B0B7NV73PJ",
+      "title": "SanDisk 256GB Ultra microSDXC",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 24.65,
+      "price_old": 55.38,
+      "discount": 55,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0B7NV73PJ?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83871",
+      "source_image_url": null,
+      "source_published_at": "2026-12-27T15:42:39+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T15:46:33+01:00",
+      "published_at": "2026-12-27T15:46:33+01:00",
+      "expires_at": "2027-01-01T15:46:33+01:00",
+      "image": "images/2026-12-27/B0B7NV73PJ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0B7NV73PJ.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261227-66993",
+      "asin": "B0B3JRGZLM",
+      "title": "Percentuale Richiesta: 4%",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 NEW'C Pellicola Vetro per Xiaomi Redmi Note 11 4G/11S 4G, Vetro Temperato\n💰 A soli 7,50€ invece di 7,89€ (-5%)\n⚡ Percentuale Richiesta: 4%\n🔎",
+      "price_new": 7.5,
+      "price_old": 7.89,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0B3JRGZLM?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0B3JRGZLM",
+          "title": "Percentuale Richiesta: 4%",
+          "price_new": 7.5,
+          "price_old": 7.89,
+          "discount": 5,
+          "amazon_url": "https://www.amazon.it/dp/B0B3JRGZLM?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66993",
+      "source_image_url": "https://cdn4.telesco.pe/file/F6T6krypZh5S0-JpDXGk9vA12stIwbXuHAkwRFEHXkoDNS16Vaz_muVVxKqOTOaehXPD6hWJadC2RBfwheJkH1Y6R83M3o8Gz2I-dsT7WYQAd9v5T6p4qj1lwHWwGPzwpJtY3Sca0PyrYwji5Kux3BX_69g7BFE3nAHL-0yUJMYSRn5KXf_qp_UW-uNJ-5ezlSdByz2RAkWvd7XpBbj2X5HWjeAmg4GS7hArxdJJDCdF4FQoRYbkLRANfAL_gBhAfZ_eAWFSz4BvuE6C7gGRtrPacrnddfimVf6zfriiDtZx_NK7J365EfOwnDk03USKkrtuzM2SaJqi2fv1jvT22A.jpg",
+      "source_published_at": "2026-12-27T15:41:17+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T15:46:36+01:00",
+      "published_at": "2026-12-27T15:46:36+01:00",
+      "expires_at": "2027-01-01T15:46:36+01:00",
+      "image": "images/2026-12-27/B0B3JRGZLM.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0B3JRGZLM.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

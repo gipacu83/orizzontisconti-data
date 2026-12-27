@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T10:08:50+01:00",
+  "updated_at": "2026-12-27T10:22:32+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -5762,7 +5762,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66928",
-      "source_image_url": "https://cdn4.telesco.pe/file/c_n7sljcdPWdtUs5zT_EfzfB4xmXOLcGuNJGyY0YBSxjKLsBz3NtKXgYMKSQsZ57z3SOiD_qGeXQXhwp-GIL9rbvbpWaYb19VW_AW6msV2NwOe-9zVpB3_-Eg1D66R-HNGJB6undwWIugj952fLJ1IOTc1tVbrpnPj_fko3Wz5zCnmbjYt3LCWrdxE9RsX8bx8QSOyfpcKdamMmPKAJ3ht83wtIpzPbUVM_OER6T9NYAffqYwNIZdYIdApdcxloHEQ4-qIyOcdgpn2xLqXEjpOcDV17gGSNuykhDZv5uD5KqhxZnyOle_9pm3MegRthqh1t1cA8SW3s0fyLhdTkF0A.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/oNaofCBy-ylSgBKxd-6jteLJItAuaB9LP2_cWSOAp-Gdjj7luWL3YUZeCZMRNBDYHinzk1z6jorkGNaOSJZuyB1cnUarGbbFaQ0FLPdnmxOLmASpI-HSadeQBMdmseWh-UC92vo0gAl6hOKaqAnb5WVUGV88e-ylkmT8z3yLF9nBSMCQU_s5UekzZOLz5rM28c3MulYNmbfEEAzL0jdCUw_vBQQln12wAZM10_gQFFhpYxayF7HCVA-PTJI1k035dOtWFwOgf_X3jnAgzTALy93mebbUSQGDjKsq1X5U44z2Ci_fwXBdrwwxvWB7OdI8Dvoat1hKecBU7BCJf902rQ.jpg",
       "source_published_at": "2026-12-26T10:17:55+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -7833,6 +7833,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0DY7GB8MR.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T10:08:50+01:00"
+    },
+    {
+      "id": "20261227-B0GXLBFLQP",
+      "asin": "B0GXLBFLQP",
+      "title": "Applica coupon 10% in pagina",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 234.9,
+      "price_old": 338.9,
+      "discount": 31,
+      "coupon_page": true,
+      "amazon_url": "https://www.amazon.it/dp/B0GXLBFLQP?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83865",
+      "source_image_url": null,
+      "source_published_at": "2026-12-27T10:02:54+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T10:17:07+01:00",
+      "published_at": "2026-12-27T10:17:07+01:00",
+      "expires_at": "2027-01-01T10:17:07+01:00",
+      "image": "images/2026-12-27/B0GXLBFLQP.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0GXLBFLQP.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261227-66972",
+      "asin": "B0GWC5Z8SY",
+      "title": "Lefant M210 PRO OMNI Robot Aspirapolvere Lavapavimenti Rullo 20.000Pa",
+      "category": "Casa e cucina",
+      "description": "👀 Lefant M210 PRO OMNI Robot Aspirapolvere Lavapavimenti Rullo 20.000Pa\n💰 A soli 219,99€ invece di 499,99€ (-56%)\n🔎  \n⭐ 10608 Recensioni: 4.3 / 5.0\n🚚 Venduto da Lefant Robotics e spedito da Amazon",
+      "price_new": 219.99,
+      "price_old": 499.99,
+      "discount": 56,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GWC5Z8SY?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GWC5Z8SY",
+          "title": "Lefant M210 PRO OMNI Robot Aspirapolvere Lavapavimenti Rullo 20.000Pa",
+          "price_new": 219.99,
+          "price_old": 499.99,
+          "discount": 56,
+          "amazon_url": "https://www.amazon.it/dp/B0GWC5Z8SY?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66972",
+      "source_image_url": "https://cdn4.telesco.pe/file/QHuupHG8ecSs_-7TJbh_yd0Jt70GZoY9wlW9tf_D0GUgIBRO9bpd8juhPBuk8zb2r4_b-AmZ22mNrIOgApqavHADA6seAWhKa6dRn0NpLqNPJHJOqP4imysmY_L3N7idly81NM2UF0upv2bQqM0pdDQVLE1YUIdFmnxguimVEKAiJBYbYgSQB9pRR91Todlvk2psn5oOJQ7sqROLjFmUxYiSuI5dhuCQVvuXyk98LFU7fLWVlYmD1RuTeB2hc7Tkt4Ye6u7zX5tBDiIVcU2zhckK42-YaLtFMpo3CzuzdvCM7DnTi2AK1rK4pWOzsfkP-uoYG2pZaZCGNqJpBr6Tyg.jpg",
+      "source_published_at": "2026-12-27T10:02:39+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T10:17:10+01:00",
+      "published_at": "2026-12-27T10:17:10+01:00",
+      "expires_at": "2027-01-01T10:17:10+01:00",
+      "image": "images/2026-12-27/B0GWC5Z8SY.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0GWC5Z8SY.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

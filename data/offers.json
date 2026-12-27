@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T17:44:43+01:00",
+  "updated_at": "2026-12-27T17:50:53+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -6994,7 +6994,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66958",
-      "source_image_url": "https://cdn4.telesco.pe/file/FPw6wDutD3bP74bVYyBe9FrT74qGNp-wmx3HxqSe20z316z6EMMuuTew2I5meJZtiVTTFlNFususNONN4G2VFJuSw01U9yYO9oO0MTCwiW5-ZGMIhyHt6ReHIe8aI9Yf9HuJ9SxeKOK5LhWPZYT-30EtThFgVQP3l7kfC1QaF9zYuN1rzVKoPqZh3B6TpogB_ofwOrazM-NZlv_KpxF3VyvLU83TXW0gfTBaZkLfLJ5URflL0Mcd1r5eCGjE3UcO1Kwy7lS57hjbR8whPvAhViWrXM8QL7nKcpko2RcZxUZosgq03b5Crm0yzJ02duNcuojGK6xE5HVbMLMtnPz3kg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/VxQ3g-SLu0HQ7P5RY_dQ3lifZuIqgJkiIzSHq50kJF0NE5XUuKVgupD1XbV05tNJBU0VJ_wCNhgrn6p28iqqLFq9R90eQI7PYZBmtGA8AzSprERP5GRTmyiJFSVjYWJOwCpJRvckBZdZzPI7mG1ldiiQgGpKIjMRHDQchG8dLgAd9t0sMqKEKE2ECeUlGXWFiefNe7NgRA_Y9HA0UR0YbFakOuucrrdTKDqTpPiCVcWxIdm2tZiEgINJp8ogorkoPXJexr573R9mO-sZ2vaBDUS_VyePL2vA9OMsmdIegooZfsBrKaZYBqjJpBMaaV_OpTM77k66gWXfC17yNIh6Hg.jpg",
       "source_published_at": "2026-12-26T17:59:37+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -9082,6 +9082,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0GN2FMJG1.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T17:39:05+01:00"
+    },
+    {
+      "id": "20261227-67001",
+      "asin": "B0BPXSNYCZ",
+      "title": "Görbach Colonna Doccia Acciaio Inox senza Miscelatore, Colonna Doccia idromassaggio con Asta Doccia Regolabili e Mensola, Set Doccia a Piogg",
+      "category": "Casa e cucina",
+      "description": "👀 Görbach Colonna Doccia Acciaio Inox senza Miscelatore, Colonna Doccia idromassaggio con Asta Doccia Regolabili e Mensola, Set Doccia a Pioggia con Soffione 35×25 cm Nero\n💰 A soli 94,93€ invece di 100,34€ (-5%)\n🔎  \n⭐ 4157 Recensioni: 4.5 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 94.93,
+      "price_old": 100.34,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BPXSNYCZ?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0BPXSNYCZ",
+          "title": "Görbach Colonna Doccia Acciaio Inox senza Miscelatore, Colonna Doccia idromassaggio con Asta Doccia Regolabili e Mensola, Set Doccia a Piogg",
+          "price_new": 94.93,
+          "price_old": 100.34,
+          "discount": 5,
+          "amazon_url": "https://www.amazon.it/dp/B0BPXSNYCZ?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67001",
+      "source_image_url": "https://cdn4.telesco.pe/file/VuNcXsk-UbdEjA2_Kno6uDt2OXqh0o_Ts2PpboymFkPbSQ0M20S40luqqbXZXxkd1cN_WuXmq-009FIOwB14Tdz9rWMQ3t8r8hBvIpzLS3B2N_KHx5vnbvQeFB7mz13d6xQoRoOF5DG7vTfobFu0A_UiCAQrnlrIM2mo6Qh_j2KNgKOgxOsvXzqEiRa2yIOKMJwUHDOgfcoEghoypyxfGCzyJFkCM0-gVtkPXtRixXtSiR9tDqutJDTsJiZalqLyTS8dwHS8DN7PHJEMbc9n9S29po7iVNutsoS7gtrQJ7CWB-kXpBt1MSs77dgDfYwiyfetpEb7JzkgefzYublkXg.jpg",
+      "source_published_at": "2026-12-27T17:44:29+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T17:46:41+01:00",
+      "published_at": "2026-12-27T17:46:41+01:00",
+      "expires_at": "2027-01-01T17:46:41+01:00",
+      "image": "images/2026-12-27/B0BPXSNYCZ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0BPXSNYCZ.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

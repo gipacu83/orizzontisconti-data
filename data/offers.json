@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:54:04+01:00",
+  "updated_at": "2026-12-27T20:07:29+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -9379,6 +9379,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0DS273HXQ.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T19:54:04+01:00"
+    },
+    {
+      "id": "20261227-67008",
+      "asin": "B0GLYN3NSF",
+      "title": "Caricatore USB C, 70W Caricabatterie Rapido & Cavo per MacBook Neo Air Pro",
+      "category": "Casa e cucina",
+      "description": "👀 Caricatore USB C, 70W Caricabatterie Rapido & Cavo per MacBook Neo Air Pro\n💰 A soli 22,55€ invece di 26,99€ (-16%)\n🔎  \n⭐ 228 Recensioni: 4.6 / 5.0\n🚚 Venduto da USINFLY-EU e spedito da Amazon",
+      "price_new": 22.55,
+      "price_old": 26.99,
+      "discount": 16,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GLYN3NSF?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GLYN3NSF",
+          "title": "Caricatore USB C, 70W Caricabatterie Rapido & Cavo per MacBook Neo Air Pro",
+          "price_new": 22.55,
+          "price_old": 26.99,
+          "discount": 16,
+          "amazon_url": "https://www.amazon.it/dp/B0GLYN3NSF?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67008",
+      "source_image_url": "https://cdn4.telesco.pe/file/XyWKKc2lOilb8_ygoBFfCW75rNR6uMjEMdLglzpzozuWWsIa4W2xsGyg4z5cVJW5-OqW5aPaReBdEAh0YvkjV33AsRhBD0eGIAA6_rLZzNK2AzsRbaoO7K2ozfj2LOtvH_dVXW_0l4g7O5DEklJlX0DZTxKhUMTyIIezug15dCXDz_gX_1jZNBAU1VYCLQPM_1Vw0FdHReJOCW2L-PgbfTYQokpAK1A5X_7NXP_eYShdMXcGip9AvL5F5xzYEV4z1FOnThGcLb-h7eNO5QfsNo3xu2ocL6YTX5PlAMSwoOHRMCEp11rQtNdnrVhrUy02r1qzWTbWkKbAGMJZghOkgQ.jpg",
+      "source_published_at": "2026-12-27T19:47:33+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T20:02:27+01:00",
+      "published_at": "2026-12-27T20:02:27+01:00",
+      "expires_at": "2027-01-01T20:02:27+01:00",
+      "image": "images/2026-12-27/B0GLYN3NSF.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0GLYN3NSF.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

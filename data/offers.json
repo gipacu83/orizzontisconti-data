@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T16:28:44+01:00",
+  "updated_at": "2026-12-27T16:38:16+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -6819,7 +6819,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66953",
-      "source_image_url": "https://cdn4.telesco.pe/file/AOx0b4Jl2w2NbI7t7vDF1wpCeH3Iy4fRFYHFz5lXUa-Vn_nY-OSoIAOkAMGJzgqgqT2T2VaDSbDrzkBku-0OrO14yVn5Z2K7iHpvDxReCr3t0fPaZ2ZYhuWp8hBahxzEo45xLXGPTnlb7dL-QhNNgSLTg7uaScodvBF--X6dAlPCpiWrfaWm4Tticta3xPYaP5FbAsJJxpkA7AxsEGkLxJFiQeuRTVh6ycgXeferIVr8D398YHhj3pTUY1_FCxxke5VwgRfep8xrRMGUK2t2y-UiQILhAgcf0b_4xTsHexlgEXvwGScWGMKu54_BkYdfoVY_UVTVpq1VA6SuaXY3Fg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/rJdmNeQ4R5hHG04UmPAwoWO6pqlN2ZpY7HZmnfn68z33uX9NLOhZPWP6xA2MFXA-hWkKPlrqkKLXvDirY-kA67-IxQqk01OwqhLVZqI3zuHMxgZbaZE4EfDtMgCg0oaE5ZTC114qDwj1vmmO8orwKxACxhxQzwhBn2Efmcf_rJd3CBMXTcReSESrO70BbqSTy1d2qAbW8YwPcY2VsXW4k88m64GYdmoOAjSZbTM2VpvBz0layLaBEuTyZXXGqfnn5llGCWy1QNeuWjQU2PjqorjoeowKXyK4yg3iDM5DdXH_iElhB7hhmk6jfpGWDQ8vNzXVymAVEbq_3jgSO5rrBA.jpg",
       "source_published_at": "2026-12-26T16:42:38+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -8880,6 +8880,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0B688KY9Q.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T16:23:22+01:00"
+    },
+    {
+      "id": "20261227-66996",
+      "asin": "B0BMLWPDJJ",
+      "title": "Oust 3 in 1 Disinfettante Spray Superfici e Tessuti, Open Air, 3 x 400ml",
+      "category": "Casa e cucina",
+      "description": "👀 Oust 3 in 1 Disinfettante Spray Superfici e Tessuti, Open Air, 3 x 400ml\n💰 A soli 9,87€ invece di 14,99€ (-34%)\n🔎  \n⭐ 2909 Recensioni: 4.7 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 9.87,
+      "price_old": 14.99,
+      "discount": 34,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BMLWPDJJ?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0BMLWPDJJ",
+          "title": "Oust 3 in 1 Disinfettante Spray Superfici e Tessuti, Open Air, 3 x 400ml",
+          "price_new": 9.87,
+          "price_old": 14.99,
+          "discount": 34,
+          "amazon_url": "https://www.amazon.it/dp/B0BMLWPDJJ?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66996",
+      "source_image_url": "https://cdn4.telesco.pe/file/CIc5lmNN6ymii1T-9FGzoQzzjBXHq171l79F4z1feIZX7_yjyxDeoE4QU-Xy8WSUaNMaNMu01fQThU7HP6tPyZ4ZQssDEc3AMhuwLPXsgMzpZiDTcuNB5M6UQFMFrkOWpmL8Jylr_YqMfPyjSIr6L9laAr7ZzPQE5xO0oVN72NRbkpwwZgkmJ5I2Bcp9EqF8Pa4RAo8If65AAs0G3PTNqx0L8ajEWLVnc1Ty_O9vYJG0zRpvtUomF1jzk8kJMSToUhEmVnLsIL7wi7PS3GsmufMjPpGTrHkp_h1qSNFAsBiaVSwr9La8FDF_xap1yk0tm7COOdovberqY87-Sts72A.jpg",
+      "source_published_at": "2026-12-27T16:27:21+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T16:32:24+01:00",
+      "published_at": "2026-12-27T16:32:24+01:00",
+      "expires_at": "2027-01-01T16:32:24+01:00",
+      "image": "images/2026-12-27/B0BMLWPDJJ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0BMLWPDJJ.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:23:34+01:00",
+  "updated_at": "2026-12-27T15:37:42+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -6679,7 +6679,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66949",
-      "source_image_url": "https://cdn4.telesco.pe/file/dZvvv9LzdaeFnukIUpdQ_Ba7oBJdqz-DHCxVqTp3z5LZ7ib-HppbdWhn6dwCaGSqJzjyZrtYfmmqc9jNvZvfKh4k0xQBSseXMjgNgEui0QhzmxuUSAGq1GUxICtMVzRDC2sBD4qKT6_KY8kkfy-t3W5DJ1qoGW98s8k3h_IeVjgx0XZnSdHtqkmHUwEZ46-7jacYEK02xInS23B7WkHbUd25Z-E0qq0Yhjd06aJBYsfGqHIC49aXcr0Idrm5mIq5ZD9DpOuUntHI8dszTZEYKcyz_9goPrBvyutCMXUcpfHPiZNaAb96SOuMQcNf6MBe4kW3Q1zk7HuiwgTe_PCQ_Q.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/iSZ_7Opbo94Gy_tB8OYVu5RAbwl8xenJ0JjH47QFKZ4LH3t-VW8iYBDXeY_WEDs5yqjx0jPKct98BmzhZddLqyIRxbXSGQoWmJHCkQmc9KUGQ2gbEJdq4TFxhZ0YVSRGK4fBh1lWhYmNJzDvpYKEh_j0rDJb23iYgIYef02G13UyiPfiMiXCk3XRj8hJm6EZP_bXur4MEwybK4NDpR7ez68S-p1iZUqMe4lC27VtjQdLlgEtMpu4vIlNoPHz7H1n73qk5E5BntBn71W4gFLgwoo0VJqO_07TRoe8hhoNQ53MLA5iACli2kV8Ss3YsRncJPp7r4DsxoBR-qiEh8E4Qg.jpg",
       "source_published_at": "2026-12-26T15:41:07+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -8662,6 +8662,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0DHRZ4KHD.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T15:23:34+01:00"
+    },
+    {
+      "id": "20261227-B07FXMQ41C",
+      "asin": "B07FXMQ41C",
+      "title": "IAMS Indoor Cibo secco per gatti (10kg)",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 41.09,
+      "price_old": 55.0,
+      "discount": 25,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B07FXMQ41C?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83870",
+      "source_image_url": null,
+      "source_published_at": "2026-12-27T14:50:12+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T15:32:19+01:00",
+      "published_at": "2026-12-27T15:32:19+01:00",
+      "expires_at": "2027-01-01T15:32:19+01:00",
+      "image": "images/2026-12-27/B07FXMQ41C.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B07FXMQ41C.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261227-66992",
+      "asin": "B0FM68YXC9",
+      "title": "Oral-B iO 6 Spazzolino Elettrico, 2 Testine di Ricambio, Astuccio, Nero",
+      "category": "Casa e cucina",
+      "description": "👀 Oral-B iO 6 Spazzolino Elettrico, 2 Testine di Ricambio, Astuccio, Nero\n💰 A soli 119,99€ invece di 249,99€ (-52%)\n🔎  \n⭐ 239 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 119.99,
+      "price_old": 249.99,
+      "discount": 52,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FM68YXC9?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FM68YXC9",
+          "title": "Oral-B iO 6 Spazzolino Elettrico, 2 Testine di Ricambio, Astuccio, Nero",
+          "price_new": 119.99,
+          "price_old": 249.99,
+          "discount": 52,
+          "amazon_url": "https://www.amazon.it/dp/B0FM68YXC9?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66992",
+      "source_image_url": "https://cdn4.telesco.pe/file/OF-hR1IvOJn-aJQZKS9HEoRWLCBHQX6NDpbS3tiiFbj-vJ-2aTfWtWVZipIe05NfAtS6dbwvFjhGzgwiXusYKpOA1MRv2ACVM8eLnSJzf9KNGIIHTranYOxifSuoMZzLxKWqA4zETkpWEIeX0ij9bZ_MoWyfqJIMgDXiZXsOu-xMx3CZarotHJx5-VgsBmRmco8z1X5ow00u7ARsFMDDo0SHFWObyCvXxqitx48qtKUsAW_vBa1_gSzRdX7-ZjJJaVhIkS2kBjsjQwKMG638k-RTN68L2hwIRFQi2ANGUFFnbzJ7wdTaLq4i96RHCzY9z-xq9KABSRnk6wSDvQTieA.jpg",
+      "source_published_at": "2026-12-27T15:25:53+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T15:32:20+01:00",
+      "published_at": "2026-12-27T15:32:20+01:00",
+      "expires_at": "2027-01-01T15:32:20+01:00",
+      "image": "images/2026-12-27/B0FM68YXC9.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0FM68YXC9.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

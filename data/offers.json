@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T10:51:44+01:00",
+  "updated_at": "2026-12-27T11:06:15+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -5919,7 +5919,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66931",
-      "source_image_url": "https://cdn4.telesco.pe/file/OptaS1tJe6C8OOvpunNyf5vE40XFE85rDEPkLc_xPckvO0kSr3VkC82jKm0MZRvTnZgH5PWmf55iq_-l1qqSVYobkmygRkJfgaBxqSmKZDtQGHgXpXPbqu_lUV7dRG4sHoEAYC1TNkHZF8V-BCLqHhdRQdIFbSrU9WGNTZznDSInhZ_0BSymfbfig0YKKXiByZt8WkvkphT7PRORpwtfkIqlk-GXJGOBVQ7Pt3LBFqsKcQyx0Xm4Ly4W7iHAAjA259h7fzMTdD_GOmjST8gpOMq88Ink8Te6BXApeH3KdtVDs4Jw6F_ZoILCVakWJDzn3rpsz7JrkjMMAd-NTZEDhQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/S-q2usAWspQ1czKAS-wGIPGb6n7F_xnaHnk5AMTSQ2fyFvJiqSw2i_r6bN0mtqBu6zSCyZHXMHOmK7gScdUz1Y_jF_E9w1csnniGob8NnnZ_IdaFHbQJPRme0QYhYUBsiHRpWsAJtMfkWjHS_I56aSsAs5smIh7Y8q4QMpgKo9jnULfH-EtcAZcn4WuHedqx4Eu2q72uqpM0vXdEW_SzU9J10ie4s27EDn8YM-Nr2zzvRSQrLDmzlNKPkCpY2sW_AkkBFGhgdU4WbfwpuuLkB1-lph1VdvIMPaHRLPfvvtOiK_KbFEDYGEv0V5uYGKwEEWG0ECg9xJJ_rTv_pZ4PBw.jpg",
       "source_published_at": "2026-12-26T11:04:06+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -7929,6 +7929,90 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0DP195241.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T10:40:09+01:00"
+    },
+    {
+      "id": "20261227-B0C1ZZM6QX",
+      "asin": "B0C1ZZM6QX",
+      "title": "THE NORTH FACE Scarpe Donna (36.5)",
+      "category": "Moda",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 64.44,
+      "price_old": 98.22,
+      "discount": 34,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0C1ZZM6QX?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83866",
+      "source_image_url": null,
+      "source_published_at": "2026-12-27T10:50:26+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T11:02:11+01:00",
+      "published_at": "2026-12-27T11:02:11+01:00",
+      "expires_at": "2027-01-01T11:02:11+01:00",
+      "image": "images/2026-12-27/B0C1ZZM6QX.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0C1ZZM6QX.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261227-B0FGKF5RRK",
+      "asin": "B0FGKF5RRK",
+      "title": "BOSS Eau de Parfum For Him, 30ml",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 32.14,
+      "price_old": 48.0,
+      "discount": 33,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FGKF5RRK?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83866",
+      "source_image_url": null,
+      "source_published_at": "2026-12-27T10:50:26+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T11:02:14+01:00",
+      "published_at": "2026-12-27T11:02:14+01:00",
+      "expires_at": "2027-01-01T11:02:14+01:00",
+      "image": "images/2026-12-27/B0FGKF5RRK.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0FGKF5RRK.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261227-66974",
+      "asin": "B0H4RHYNJ5",
+      "title": "Finish Ultimate Gel, Detersivo per Lavastoviglie, 120 Lavaggi, Fresh",
+      "category": "Casa e cucina",
+      "description": "👀 Finish Ultimate Gel, Detersivo per Lavastoviglie, 120 Lavaggi, Fresh\n💰 A soli 13,98€ invece di 17,96€ (-22%)\n🔎  \n⭐ 260 Recensioni: 4.7 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 13.98,
+      "price_old": 17.96,
+      "discount": 22,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H4RHYNJ5?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0H4RHYNJ5",
+          "title": "Finish Ultimate Gel, Detersivo per Lavastoviglie, 120 Lavaggi, Fresh",
+          "price_new": 13.98,
+          "price_old": 17.96,
+          "discount": 22,
+          "amazon_url": "https://www.amazon.it/dp/B0H4RHYNJ5?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66974",
+      "source_image_url": "https://cdn4.telesco.pe/file/LepWL2En8eoJhkZHhjimNBdGNfpSAZOjs5Xm5wHCeJA51UiSLUjROR6x8hv59PmCc_9TWWnLZ8gNTBCudIuUhkwrHxFwYfNtSXV4ejWSagyLG6yO2wlxoSfN0MQupldKHoFW2POpgSU8i29MAyNiZPK7pindpoyEzh47GYdxNNUim2ZEI4Dq0Wr4SpQQdL6hAe_H1u7mw4xqeNIHTXhva_AaG9JDXIp5Gc_FVszRYrZC9sKRfXICrH2JZxZcxaSecDFahaiDk0P1e42Y9GSQsFV0jqGJrZ5kkub2PH9BIxbn_crTkAD_aElwtWhn0dgkl8WO9R5skmhOXWqYoO1w4g.jpg",
+      "source_published_at": "2026-12-27T10:48:51+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T11:02:16+01:00",
+      "published_at": "2026-12-27T11:02:16+01:00",
+      "expires_at": "2027-01-01T11:02:16+01:00",
+      "image": "images/2026-12-27/B0H4RHYNJ5.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0H4RHYNJ5.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

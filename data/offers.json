@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:35:50+01:00",
+  "updated_at": "2026-12-27T12:50:55+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -6216,7 +6216,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66938",
-      "source_image_url": "https://cdn4.telesco.pe/file/ZvgB78D3ekSj1PbyvrsjWKiKeAZzJa1t3QTYycQufiFRHnkB27GS39KiF3UZ-MVQjFqed7yR__DrD0hKffCbVin-I1G0xz0GQewz4WCD3ILPnx51-a5RQaC-NEc9XuwunVoZS9RbngE6u8x0sXn2Rbl3n5FA1vgh8HFrjmCA74xVs9QWqOUW8Smo0n0MrFgeMoRgb1-PQFcxMcqr7KbRJT5K_ByohwvmqLodh2Jny-bNv6VA5u8Ia08a3E0y2ECmBqRIHJReXDuJNQiXMkEbH0TejOj46-2-30nV0xikfl5sN8KABCNYW4JFPkEvrXVDixHbDnInCRsALzBihjPEuw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/c-X7ZYxXAEOOo1VGHG5AWH-Lq19S7nq3_wnNlUzgf7FX9mEQSx_R81C7CigpuXWLnS1h3EYvFbCtcq29jqM2TeD4Sh3zgOmbfOXQc5czWT2OwxPqH93IPQbcTA6ByMBznxyqo2q9KiWHP6VUUAb3cdXxvS5whL3mOHeZuRQEejyI9g6Pk907yZlVMEQXzHSmejO-u_v_D_Gql-VIUx5Ycua43DhlE1HCKXnuYtstCj4N2cis15ehKxkhPYQDwAatoWA0Dg2FMzGFunHsUnHvQHwj4iJSvJQtXDv37VHn-eR5k2MmpO3_vRnURxlNC2WdkE7pES7RI3b4Kj-uNfaApg.jpg",
       "source_published_at": "2026-12-26T12:51:48+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -8295,6 +8295,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0G346KJGS.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T12:35:50+01:00"
+    },
+    {
+      "id": "20261227-B0H8TCYJ3V",
+      "asin": "B0H8TCYJ3V",
+      "title": "THUN - Collana con rose e perle verdi",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 28.95,
+      "price_old": 44.9,
+      "discount": 36,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H8TCYJ3V?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83866",
+      "source_image_url": null,
+      "source_published_at": "2026-12-27T10:50:26+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T12:46:35+01:00",
+      "published_at": "2026-12-27T12:46:35+01:00",
+      "expires_at": "2027-01-01T12:46:35+01:00",
+      "image": "images/2026-12-27/B0H8TCYJ3V.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0H8TCYJ3V.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261227-66981",
+      "asin": "B0FDKVVR98",
+      "title": "TOCOL Cover per iPhone 17 Pro, Compatibile con MagSafe, Blu",
+      "category": "Tecnologia",
+      "description": "👀 TOCOL Cover per iPhone 17 Pro, Compatibile con MagSafe, Blu\n💰 A soli 8,99€ invece di 11,99€ (-25%)\n🔎  \n⭐ 76989 Recensioni: 4.6 / 5.0\n🚚 Venduto da HATOSHI-EU e spedito da Amazon",
+      "price_new": 8.99,
+      "price_old": 11.99,
+      "discount": 25,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FDKVVR98?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FDKVVR98",
+          "title": "TOCOL Cover per iPhone 17 Pro, Compatibile con MagSafe, Blu",
+          "price_new": 8.99,
+          "price_old": 11.99,
+          "discount": 25,
+          "amazon_url": "https://www.amazon.it/dp/B0FDKVVR98?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66981",
+      "source_image_url": "https://cdn4.telesco.pe/file/LbsuQJvYRO2J7uRJ5xVJr8GPkEd8vTEz4UxdZOIX0_ETErIc0SCofG_o_hniJLRyUxlbpJkTi2UOzILR5UYiYR-bG4d6k_FzjEfTd2EPUHH5dFXRzejEJzkQHOsCjrqx8osxQwom6od1pu-MHbIYV_iEqKNgIQTdw7XmNd8C2M0bbeCrWFptGP_WCocIQqTuo4bALCyVKnPiMwCdkdVpMBsFIeNejxKJSoKlYRWSs7cQ8O1700hbOH7gWNMDgHIPjhng5oLqATZrOCQjLvdJ_fP95ykPJqDU20D3HQOrqychjVHHRfhoIonT7tAScACFr6uc7g0IZS5OS_xzn4bchA.jpg",
+      "source_published_at": "2026-12-27T12:36:41+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T12:46:36+01:00",
+      "published_at": "2026-12-27T12:46:36+01:00",
+      "expires_at": "2027-01-01T12:46:36+01:00",
+      "image": "images/2026-12-27/B0FDKVVR98.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0FDKVVR98.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

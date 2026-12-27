@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:50:58+01:00",
+  "updated_at": "2026-12-27T13:06:31+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -6277,7 +6277,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66939",
-      "source_image_url": "https://cdn4.telesco.pe/file/PWU4lNL_i1m1xNjOzpacQmTuLB6b4Q2vf-cSqR6qzMiHlymRoh30EACssq2gkMbcimJyknTy3bZD1DTCUXoJMir7mD5Tj1ifZMbHfJjomxIKXKc8ocJ4hywNhU_m4Ywg_lPd-0s89v4zBFlqPflnpLAb4BkDvm1HGG8ZHhyrl_shmdoAUM3Wd87RtRRHm95xUJHM8Hh7hcC583hJhWniFCmK-aZgk9IS-7tSq7UWSk_goZ0RMB9T3FDJ0cF5RmF2ovIUSYc2mlOgr556wUOKNr9PyAkz3MR2KmzKNtFTFCz3106xC38dkpGYb2Z1BEbF7QcWi_E8hTdx2s6KSB0diA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/tNuBIVr46eUDu4gk5CoAmpc1DGmZUwPLlMNbxnxvaz1BB6uMGy3ilKWLzrTvcBrHJ8rQFSk6-qwzZ43vKMLqZit5aCLSWYZNWLd9rN-7Z3WCOPbEf5eiGFiujyRARoRf11Rx2vAvtjxAstX9sAhoK1lGuR9yjvUTILOn3ZIlcozFt4uh9jrF_aLxd_vlhaHjcai4wVLlSbAte8FK3cKaNodFZoyOfg7FVsD7aZyzODf5OhCPG9-W2s1Ro_vRv0ha76iwQL56MdIiuVjXWnxRERln-cZPPv4dHo7dsb0cAcDrO3W2q13pcePIJtFLXl1pcJQaYUCAGlZ__sQGP_ZTMQ.jpg",
       "source_published_at": "2026-12-26T13:07:12+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -8356,6 +8356,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0FDKVVR98.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T12:50:58+01:00"
+    },
+    {
+      "id": "20261227-66982",
+      "asin": "B0HCCC5577",
+      "title": "leegoal Catena luminosa ricaricabile con telecomando, 5 m/50 LED(3Pz)",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 leegoal Catena luminosa ricaricabile con telecomando, 5 m/50 LED(3Pz)\n💰 A soli 16,14€ invece di 19,99€ (-19%)\n🔎",
+      "price_new": 16.14,
+      "price_old": 19.99,
+      "discount": 19,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HCCC5577?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0HCCC5577",
+          "title": "leegoal Catena luminosa ricaricabile con telecomando, 5 m/50 LED(3Pz)",
+          "price_new": 16.14,
+          "price_old": 19.99,
+          "discount": 19,
+          "amazon_url": "https://www.amazon.it/dp/B0HCCC5577?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/66982",
+      "source_image_url": "https://cdn4.telesco.pe/file/Eng7HtAVgYPjI5VdyZd8u8ZywMGd2TmKK6irKDVCQCsGmNXIBKEmr82pypb4x-jd2gZIRQydvRZLYmV1uZGsqusgeuU7XQbsV85F_UJguZT0AzzLXKh8r_VpyHZOl6hmvJYbVSLSCLi6fVvOcIfY86KEqo2mN12GTssyyTmHr5FzspWiumQENYoSJu8n59JTUyxkVbxbVGHLLTyLwQ-nP7kGFD-5M6UCvbiGUMO_mvYLIeXpp0CRJwyAHjmheqsWR0qUpCmPnwLLtW0R374RLVJwrb8Hth_RtIA7mk69baw_4ztd2ZadfChkk56rq2XmBLFKjDB3P1XI-ynwnsfGBQ.jpg",
+      "source_published_at": "2026-12-27T12:52:05+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T13:02:17+01:00",
+      "published_at": "2026-12-27T13:02:17+01:00",
+      "expires_at": "2027-01-01T13:02:17+01:00",
+      "image": "images/2026-12-27/B0HCCC5577.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0HCCC5577.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

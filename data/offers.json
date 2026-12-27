@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:06:53+01:00",
+  "updated_at": "2026-12-27T18:21:30+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -9143,6 +9143,40 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-27T18:06:53+01:00"
+    },
+    {
+      "id": "20261227-67002",
+      "asin": "B0DSPPDQFL",
+      "title": "Flintronic Nastro Autoadesivo in Schiuma, Tipo E, 10M-9*4mm (Marrone)",
+      "category": "Casa e cucina",
+      "description": "👀 Flintronic Nastro Autoadesivo in Schiuma, Tipo E, 10M-9*4mm (Marrone)\n💰 A soli 8,99€ invece di 9,99€ (-10%)\n🔎  \n⭐ 2247 Recensioni: 4.2 / 5.0\n🚚 Venduto da XJYEU e spedito da Amazon",
+      "price_new": 8.99,
+      "price_old": 9.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DSPPDQFL?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DSPPDQFL",
+          "title": "Flintronic Nastro Autoadesivo in Schiuma, Tipo E, 10M-9*4mm (Marrone)",
+          "price_new": 8.99,
+          "price_old": 9.99,
+          "discount": 10,
+          "amazon_url": "https://www.amazon.it/dp/B0DSPPDQFL?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67002",
+      "source_image_url": "https://cdn4.telesco.pe/file/Zm-OxoPooh9pViWMMQ1G4XESXJt8NaEiEFNl1r42VQPN-woY_sV1gCaBoriXNiMHBmpMC2b59RVxUJwf8CpfuNchOC964XTtLjNs4cS28FfDFOwGVgIUCyO_BVcdsHLj2UY9tl8OVxL0pEvqxtSUvZf4bjhWVkcIy1GklzGtTCIZG3G8yIEzhwNRMS3---psGp6iqbSqIbq1KEcrt8f0K9uTCZo8AUmygPZK2-GG8nS-fg8GaiWDcvDWHycqi2znUHr6lWxxAB2Nu3oLSZE0sXT5nMzZ2wl8Ti0i9C4leXImRolEUorHyGWNg9Or8fVYg7kqdH65_tat2L-1_AWAkw.jpg",
+      "source_published_at": "2026-12-27T18:15:16+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T18:16:44+01:00",
+      "published_at": "2026-12-27T18:16:44+01:00",
+      "expires_at": "2027-01-01T18:16:44+01:00",
+      "image": "images/2026-12-27/B0DSPPDQFL.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0DSPPDQFL.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

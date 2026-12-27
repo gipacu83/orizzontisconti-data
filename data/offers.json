@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T17:50:56+01:00",
+  "updated_at": "2026-12-27T18:06:50+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -7029,7 +7029,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66959",
-      "source_image_url": "https://cdn4.telesco.pe/file/FvwCUvC8fyL2388rQS5fl_ulz-wm6oFOlJhDgVH2JtN2Sk0CKMDgdP_SluhIq5sZa8R7N435VsEJX3L7gldy3ZVDg5DMUkaD9Gg9mw9XyxsR6Dq27_xT0j6__Mh_K4YeYzWPTGOqPaDO1htJXDoyKxyvDYQcgpwY_1uk_sywInfieqtC5cVw24_k3nPXibAZ_W7obuHYBcSUek-F2jHBC3V8tV8kEWrh3nQr4O4oKi2JJCu6Nu6e6iYM18TI6JiFbyhtAInOLIvq-TfrGe4AEPobUuZ8wUfq91X54t83VPtCwzOpjVLZCzUpbvqeeLktXkN3ROF7E8XItX3Rib4hsA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/lZlkccDhobDx9ryb9PjSas3KdkY0o4jBSHepgXMgqIpiyj_oPtc18iPkKxv3UzqxmHKN0mFANxhuiWOMaWOeczf_Ji5a8HFM6mSb7wCYiv21MIsqvaZEavBzCLf31ptRcm08xZYHpwtggOO_-VtFfqdiRtWFn0BRUZas2HpHdNUQnODQ6tcgoFeVUrZlMEfYeBoLuUWo6UJToKLIwojByDXAdlMToj9W7whNcoZuwoZ0cPMngOMh6UmQZWcV-DAUR9lrfPK1e4T9Pp2X4yQoNHnTwPd9r6qDtiKI_9rLRxaUi0DGHjyrf7XdOFk8XOjv7XJkxlsHQ7cotBEikPcjeg.jpg",
       "source_published_at": "2026-12-26T18:15:00+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -9117,6 +9117,31 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0BPXSNYCZ.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-27T17:50:56+01:00"
+    },
+    {
+      "id": "20261227-B0CHMN5BJS",
+      "asin": "B0CHMN5BJS",
+      "title": "Wet & Dry, tecnologia SkinProtect",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 38.36,
+      "price_old": 47.36,
+      "discount": 19,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CHMN5BJS?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83873",
+      "source_image_url": null,
+      "source_published_at": "2026-12-27T17:47:24+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-27T18:02:08+01:00",
+      "published_at": "2026-12-27T18:02:08+01:00",
+      "expires_at": "2027-01-01T18:02:08+01:00",
+      "image": "images/2026-12-27/B0CHMN5BJS.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0CHMN5BJS.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

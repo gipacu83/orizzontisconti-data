@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:22:41+01:00",
+  "updated_at": "2026-12-28T14:38:53+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -11059,6 +11059,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0FLDM7CGL.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-28T14:22:41+01:00"
+    },
+    {
+      "id": "20261228-67032",
+      "asin": "B08W5FNKVF",
+      "title": "PRECISION1 lenti a contatto giornaliere | 90 pz | -02.25 dpt",
+      "category": "Casa e cucina",
+      "description": "👀 PRECISION1 lenti a contatto giornaliere | 90 pz | -02.25 dpt\n💰 A soli 46,59€ invece di 49,00€ (-5%)\n🔎  \n⭐ 30 Recensioni: 4.7 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 46.59,
+      "price_old": 49.0,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B08W5FNKVF?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B08W5FNKVF",
+          "title": "PRECISION1 lenti a contatto giornaliere | 90 pz | -02.25 dpt",
+          "price_new": 46.59,
+          "price_old": 49.0,
+          "discount": 5,
+          "amazon_url": "https://www.amazon.it/dp/B08W5FNKVF?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67032",
+      "source_image_url": "https://cdn4.telesco.pe/file/f27vW-NYYIA3qxcUoDDblzuh9EDd0AkUSPRJnoTxV4_bylipL8oTfiCr8LKoLZPtSj0B2TRQem_BJs_KHJ4g_cJxjrCS77UVIu8CadzLRvccxsOpzDcJ4il7QzU55-bB69klqcuLPbJaUPboMsR4ZkqO7_ePQjXXvctqIIrNiSxr2TBHRpoaLk5dhxoswpsJRQ3eGIVZJCltopuOnK7Uen41D3k8z5G3rxYHCtR4TXYvuT4h1Z1a0Mej4CgDDyNDJEYQUisauYb1uuGhssrrBjxWAQ9MANBZLqZ7kzuCbuTZRG1SOUGWUA_xySnerQJzvt1JxxEMp590eWLqHoVGhA.jpg",
+      "source_published_at": "2026-12-28T14:24:20+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T14:32:33+01:00",
+      "published_at": "2026-12-28T14:32:33+01:00",
+      "expires_at": "2027-01-02T14:32:33+01:00",
+      "image": "images/2026-12-28/B08W5FNKVF.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B08W5FNKVF.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

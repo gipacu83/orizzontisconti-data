@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T09:02:41+01:00",
+  "updated_at": "2026-12-28T09:08:40+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -7699,7 +7699,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66969",
-      "source_image_url": "https://cdn4.telesco.pe/file/LqmZNQqYQ0oaKJhxyTM0_8ninh0_eLbi3HGQHsT1EhuC6omZDsF7ky9QxC7xcKyr6McZauHV609mZ4-Jyu5Vu_OdgrGRIZK5bfuv2U_tqAAJBmSe51g5mn4j-6Z6nWGNoEXon0ugskiCpVntBgCE7ZXbVRuGC6uBxph9uRybUIjicDOVq50g6lktS6HRDnPS2JgY0dbWKutEeNo3eAYVg8klFaxc1kzEFVQa8nB7lDmNn2QKXzkNHrV0YxgjdyP_CfzwTyhEcvUtf_KenVyaIPpf4Jz5ty8nxPxRpIOQ5ADaHYfYNoNvTkt-QrmCJP870lvjDlDH9XIIVEJdT_q-xw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/OWcbJR2YS8eJ9XSNHOIIHQn6PkoS8J5Mt72g3sBdkhVZHGhr-oPwejwGuHMTTWmHvtE0INXFfFGAAXrmF8HSqokY72PN97nu1NUAgmGawQAqx-wmv0N0NYptq2PUdiwNgGL3xp4Fof19kM9R4I7HtGWRQLgCwuVcdLI3t2kjt4CT2izYH6AJVl1u9Dfu5VYcvqMVg3Bu55ZBLo2TLZztM1TILrHKiry7xhvnrVPeSwGiNvt8A7inB91pC4pYVIZyKTgU56gffYazkU2oZaa4DkgB4F0y2v687Ikk-7h0Kbq87rUDSrLeGQG1j5rjINQ2jbNHXjIdNeGvGHmzSyu-zg.jpg",
       "source_published_at": "2026-12-27T09:16:28+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -9678,6 +9678,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0199CATB4.jpg",
       "image_source": "amazon_logo",
       "logo_small": true
+    },
+    {
+      "id": "20261228-67011",
+      "asin": "B0F8QSLQLK",
+      "title": "Tineco Floor ONE i5 Stretch Lavapavimenti, 22.000Pa Potente aspirazione",
+      "category": "Casa e cucina",
+      "description": "👀 Tineco Floor ONE i5 Stretch Lavapavimenti, 22.000Pa Potente aspirazione\n💰 A soli 144,00€ invece di 299,00€ (-52%)\n🔎  \n⭐ 1097 Recensioni: 4.4 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 144.0,
+      "price_old": 299.0,
+      "discount": 52,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0F8QSLQLK?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0F8QSLQLK",
+          "title": "Tineco Floor ONE i5 Stretch Lavapavimenti, 22.000Pa Potente aspirazione",
+          "price_new": 144.0,
+          "price_old": 299.0,
+          "discount": 52,
+          "amazon_url": "https://www.amazon.it/dp/B0F8QSLQLK?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67011",
+      "source_image_url": "https://cdn4.telesco.pe/file/ddCZpbTEZA8s8_Mh0gfsI6aPxk7MLrGGCiFuii-RoXgMHeyLQ1lDaPpLJG4SwUHMHxCvdsaFpbg4-t-G_Pqq70zQbnZucHhu_1l6NKCIZbAuavXwSj-d4-YLRvlO3NjPhMfdAK5tdHiYTiibh0zt8eBzUFn3Tibh9DmD_GXr8luRBVMTkVZ1C-XrH3iLY9fTfGmPKd8rGh5NdlfxzMq9qgyspYt7zalQ0rqHd2wtPXAQeOt4qhNJ2CelYGFiBinUBMnCYZcirveUARjB8gDebsAfKquiLT_aWfD2gqSmWJmaBeg7G6spRprXRdOTpI5eo4t0OaBccYqCdo2ya-uS3Q.jpg",
+      "source_published_at": "2026-12-28T09:01:09+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T09:04:02+01:00",
+      "published_at": "2026-12-28T09:04:02+01:00",
+      "expires_at": "2027-01-02T09:04:02+01:00",
+      "image": "images/2026-12-28/B0F8QSLQLK.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0F8QSLQLK.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

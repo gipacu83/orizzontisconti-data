@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:09:47+01:00",
+  "updated_at": "2026-12-28T19:27:11+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -11958,6 +11958,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B016KMI6KW.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-28T18:41:46+01:00"
+    },
+    {
+      "id": "20261228-67050",
+      "asin": "B0FJL75S3F",
+      "title": "JETech Pellicola Protettiva Privacy per iPhone 17, 2 Pezzi",
+      "category": "Tecnologia",
+      "description": "👀 JETech Pellicola Protettiva Privacy per iPhone 17, 2 Pezzi\n💰 A soli 10,82€ invece di 11,99€ (-10%)\n🔎  \n⭐ 113413 Recensioni: 4.3 / 5.0\n🚚 Venduto da JE EU Store e spedito da Amazon",
+      "price_new": 10.82,
+      "price_old": 11.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FJL75S3F?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FJL75S3F",
+          "title": "JETech Pellicola Protettiva Privacy per iPhone 17, 2 Pezzi",
+          "price_new": 10.82,
+          "price_old": 11.99,
+          "discount": 10,
+          "amazon_url": "https://www.amazon.it/dp/B0FJL75S3F?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67050",
+      "source_image_url": "https://cdn4.telesco.pe/file/bJ_X4YONFFzaM54nauKMw_GX5Vc4ENEcZGNDxsIT0jQ4OMKekP4zTv0bDoVOkGEbn5lBy3Z7GyKRNm62HWnYUuFCoLvg7oCwGp0rRmjh5vy5DH91RQSqmV2-P3YHmGQ4PuWYtmlPeBr9gfilUrSEfDNbbaDliloTjlSt8nWYo2zGZZYWqQeMualJ9QB5tm-oZ_lg1Il2jNMtCVT0ZiQoGi-HZ6rpBYwOg6PvXf_JKLLwuPbO_PttQrYe9ab87LmaeN7NhqCISwZ25HTMP1ltCvQQsPI6PQTKbAhNhI5-1M0lDjepfP2KJZbyQPwC8g7-09Hjp7oJbfFfIpoxILNVKg.jpg",
+      "source_published_at": "2026-12-28T19:01:19+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T19:18:11+01:00",
+      "published_at": "2026-12-28T19:18:11+01:00",
+      "expires_at": "2027-01-02T19:18:11+01:00",
+      "image": "images/2026-12-28/B0FJL75S3F.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0FJL75S3F.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

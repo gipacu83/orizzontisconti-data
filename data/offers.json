@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:22:39+01:00",
+  "updated_at": "2026-12-28T16:40:50+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -8938,7 +8938,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66997",
-      "source_image_url": "https://cdn4.telesco.pe/file/rj9iIynqXTbgndfAkZRvzRoKAgj2O_AEMvdO_hTgaSq9ozt3En-bZm6ZrGpc2p8oDCJYgLTSF1AIuTXN1UXt0U_-GZrDJ9YcCcnwkhO81Fw75wJ6DOmfDBOqoiKCasuhRxFQPu4m2RTnfnQ_AyswP7HrWjkbYLoCsapAiRjPrklyvIPfi9K1mz-2n8wLkLaouW5ATVWZD3NS0NOuuZURK0uVVvQH3av3gEGtTHEF0Y0y5apQWMOk52fH4t3HNfZVdHdEr1ce8wEJqGbqZu8yURiQ9OFUm8m4Hc-1qIXYQetDlcNoX31zooBapsEWSNs7L1z4D1BLQWvacEJCdreNkg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/eRZn73tHY0Jf501n5w4WGTG8uAzfJs0N5_DLplHiwuQ3eYFxIiOmKiuig_jFyub7kEkadY8Hgymd8N9BS014R8-Zi0QFB6o7iqcRsKeNdx0rY9Elh_OKrpLASZb8f9hVyEEORbRp9IxCGAxJA9z_1cWGj8g_ak1SZx8k7YDJeO2IKqRVWnfEWwRrCAiDgX1Gb6AXmp7Jjy_au_eX0ZSAKafV4KJUWtx7BJGYrCkZzJ7BadRFNPLT7oXvlRaFwbYOVj_UxynG_RHV498mze2sl6zOM252rX19sYUfdQUUiyn68kJkRCDzCQFPfQZyt05LfRoMUAI7Yo88K4b-UrcJ6Q.jpg",
       "source_published_at": "2026-12-27T16:42:51+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -11408,6 +11408,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0BXDVMLGM.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-28T16:22:39+01:00"
+    },
+    {
+      "id": "20261228-67040",
+      "asin": "B0FB3TDSCW",
+      "title": "Luce Armadio LED, Armadio Led con Sensore di Movimento, Sottopensile Cucina",
+      "category": "Casa e cucina",
+      "description": "👀 Luce Armadio LED, Armadio Led con Sensore di Movimento, Sottopensile Cucina\n💰 A soli 14,69€ invece di 16,13€ (-9%)\n🔎  \n⭐ 608 Recensioni: 4.5 / 5.0\n🚚 Venduto da METISINNO SINGLE MEMBER PC e spedito da Amazon",
+      "price_new": 14.69,
+      "price_old": 16.13,
+      "discount": 9,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FB3TDSCW?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FB3TDSCW",
+          "title": "Luce Armadio LED, Armadio Led con Sensore di Movimento, Sottopensile Cucina",
+          "price_new": 14.69,
+          "price_old": 16.13,
+          "discount": 9,
+          "amazon_url": "https://www.amazon.it/dp/B0FB3TDSCW?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67040",
+      "source_image_url": "https://cdn4.telesco.pe/file/QPp5phHvi5EFoBID6nU1LdOIt8I4nAepBiYUYmu4sX6hws5Xtj1ZMbWeCY3qg3Zn2FeQ9l9ZGfmU3OhcuLYlIVi7gILyMBV--H8YIsHpeiZ1I2hjGyoCWkFuP2G9fr52HZvbF0EPPEMi1y7qLDqZJztIu6TIAUNa_MTbr3dZ6td8cfdqB4ufRa2xCnNqItUt2QaEyz3rISu0aO0V_uPeFdW9CULHMTv4jxXcHVUxrnIhH9wndnkI299pV38C6mf3x0NFvVlShiWH0WFulmi5TukTIycEyvI7ojCtMEW_2a_9pbn9nmhpW2uLIcVjeBPGJJvha13wzbdrtI5C5a_I5Q.jpg",
+      "source_published_at": "2026-12-28T16:27:23+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T16:32:58+01:00",
+      "published_at": "2026-12-28T16:32:58+01:00",
+      "expires_at": "2027-01-02T16:32:58+01:00",
+      "image": "images/2026-12-28/B0FB3TDSCW.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0FB3TDSCW.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

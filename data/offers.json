@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:54:03+01:00",
+  "updated_at": "2026-12-28T11:54:07+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -10143,15 +10143,16 @@
       "source_image_url": null,
       "source_published_at": "2026-12-28T10:47:33+01:00",
       "status": "published",
-      "telegram_status": "pending_queue",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 426,
       "checked_at": "2026-12-28T11:02:33+01:00",
       "published_at": "2026-12-28T11:02:33+01:00",
       "expires_at": "2027-01-02T11:02:33+01:00",
       "image": "images/2026-12-28/B0HBCGS7BX.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0HBCGS7BX.jpg",
       "image_source": "amazon_logo",
-      "logo_small": true
+      "logo_small": true,
+      "telegram_published_at": "2026-12-28T11:54:07+01:00"
     },
     {
       "id": "20261228-67018",
@@ -10178,14 +10179,15 @@
       "source_image_url": "https://cdn4.telesco.pe/file/KKOc_Kj_pADhCvfJ2n0lLzn_zQ8JD6rYM1FYu27uLu5TCKxcvh6SEnjfejAMc6QyDBOrA7gceN-uoeoCwQVNjAX1dcaPu0zEXTB7zyVj96eK8l07i9BPEigRdbm8zAG_0zJ5-A1K9CODnW7sXTKJ3Uy2UlnHtWgkAUqvW3kxl7thSy848bHYrNYv2MUp_uW7msxLJvqGlJx_R_vVIeqVUEIe5eBGC74Smf58yxZjnK-eP8rAE8QTYDnPu055NeiepKs-vxIsPkisRccTv0c2QkTOIrWbNNrIakmBAllbijH6RFeCQoBuSWzHR8RDeAbSUeZLOO4ul7WNrA9mFJDqDg.jpg",
       "source_published_at": "2026-12-28T10:48:54+01:00",
       "status": "published",
-      "telegram_status": "pending_queue",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 427,
       "checked_at": "2026-12-28T11:02:36+01:00",
       "published_at": "2026-12-28T11:02:36+01:00",
       "expires_at": "2027-01-02T11:02:36+01:00",
       "image": "images/2026-12-28/B07W6HCFYX.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B07W6HCFYX.jpg",
-      "image_source": "channel_logo"
+      "image_source": "channel_logo",
+      "telegram_published_at": "2026-12-28T11:54:07+01:00"
     },
     {
       "id": "20261228-67019",
@@ -10212,14 +10214,15 @@
       "source_image_url": "https://cdn4.telesco.pe/file/n0559dAc5ARQOkZ6z6nr3ckWH0Bdt5FrQPB1NW6PdSsltEhAWPU2HyKj4HFJXoMjVqMzRxyQIE852vmQQHmkuCrIlNgRAxYNrq_f0ZKdLaBR57zuThJ_RQHip7SEMwoGGTXcybhq928ODTNuTv6_BhEUmhsDoHyuiaB96-Eah6_ApGr3QOv4E91QADQ9rlCqdX7E7xcM8d8ELrqaKf9HbAWSZBaOKqqJ9-h8hI-9a5i2Hh5Nj4H7Jyh2vWlIg2PRETjuvmKPefPHrnycwuQvtHSxEgwyvqKxMu4dubp6Uvw4ShFk_CsWNGxPKVA81XfjDFnLcu1priP0GD2wem3S0w.jpg",
       "source_published_at": "2026-12-28T11:04:16+01:00",
       "status": "published",
-      "telegram_status": "pending_queue",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 428,
       "checked_at": "2026-12-28T11:17:11+01:00",
       "published_at": "2026-12-28T11:17:11+01:00",
       "expires_at": "2027-01-02T11:17:11+01:00",
       "image": "images/2026-12-28/B0DKPC7QFH.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0DKPC7QFH.jpg",
-      "image_source": "channel_logo"
+      "image_source": "channel_logo",
+      "telegram_published_at": "2026-12-28T11:54:07+01:00"
     },
     {
       "id": "20261228-B0DYVTSQ3D",
@@ -10236,15 +10239,16 @@
       "source_image_url": null,
       "source_published_at": "2026-12-28T10:47:33+01:00",
       "status": "published",
-      "telegram_status": "pending_queue",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 429,
       "checked_at": "2026-12-28T11:32:11+01:00",
       "published_at": "2026-12-28T11:32:11+01:00",
       "expires_at": "2027-01-02T11:32:11+01:00",
       "image": "images/2026-12-28/B0DYVTSQ3D.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0DYVTSQ3D.jpg",
       "image_source": "amazon_logo",
-      "logo_small": true
+      "logo_small": true,
+      "telegram_published_at": "2026-12-28T11:54:07+01:00"
     },
     {
       "id": "20261228-67020",
@@ -10271,14 +10275,15 @@
       "source_image_url": "https://cdn4.telesco.pe/file/XuKojEcqfCYLJmUxG1cTRS57_XqsY0RQT9q-fC70zw2JCpvkudpiRwMC-aaIQaNScoajGq0h4PnhOAGOPypgDrgLqOp_ihb-1XRBiaRz5wVWWtHRl4cuBHcjfI2WZ8fBNu7rZAtdQuW5kzHQMKjBzF_Six5ujSUvnxfB7PoCcgRYv7da016mrxkREyLDoSGpQv6WpVvVjIl_SuloqoBtVoaYrYIaqSgAWUJ9Ggqx2n26tZ2jsAARD83KPnZ2CTlKoJJW1s05mpzqK856veXyPk25A4QhpHmmTkFjkXFgE7BgVQXKLo0OJPIN5F5VF26lF6GKSOWj9b_1thodRD1AaQ.jpg",
       "source_published_at": "2026-12-28T11:19:41+01:00",
       "status": "published",
-      "telegram_status": "pending_queue",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 430,
       "checked_at": "2026-12-28T11:32:13+01:00",
       "published_at": "2026-12-28T11:32:13+01:00",
       "expires_at": "2027-01-02T11:32:13+01:00",
       "image": "images/2026-12-28/B0G7TMHWV6.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0G7TMHWV6.jpg",
-      "image_source": "channel_logo"
+      "image_source": "channel_logo",
+      "telegram_published_at": "2026-12-28T11:54:07+01:00"
     },
     {
       "id": "20261228-B07VSYJT1G",
@@ -10295,7 +10300,7 @@
       "source_image_url": null,
       "source_published_at": "2026-12-28T11:32:58+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-28T11:47:11+01:00",
       "published_at": "2026-12-28T11:47:11+01:00",
@@ -10320,7 +10325,7 @@
       "source_image_url": null,
       "source_published_at": "2026-12-28T11:32:58+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-28T11:47:16+01:00",
       "published_at": "2026-12-28T11:47:16+01:00",
@@ -10355,7 +10360,7 @@
       "source_image_url": "https://cdn4.telesco.pe/file/NDl-OnOG0lrTsWh7Qo0sCretriwsiUGUXpUhmkJ6Bq-8gxsD6KeB0aASgxmMro8qE3F8nuyp72rXP98KphtwNPEyIWkpN-kCTeQ90dw7VYr0xQPjCVDG-UKcYibgdYa8MbH9ZwRg4KdF-A4e2ptYsAS42xiYLZLZlQARPvLqhpfpfBUZiAZ1b8ILFzO_7cr9VJAtg5ZHBeZaww3ZuptWykAmywTBAwVEHtgeuaiJsxxPpXU3O8flLRgVPd--ilBfGM0CRXQuJzH1h88CSLfGOAQY4wS4Ve3Zke8HXUXWX2Gpbetsw3QeCGzHWAc921i4-mO9sQBD0F7G7MFkXsum7w.jpg",
       "source_published_at": "2026-12-28T11:35:05+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-28T11:47:17+01:00",
       "published_at": "2026-12-28T11:47:17+01:00",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:37:22+01:00",
+  "updated_at": "2026-12-28T12:55:02+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -8379,7 +8379,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66982",
-      "source_image_url": "https://cdn4.telesco.pe/file/Eng7HtAVgYPjI5VdyZd8u8ZywMGd2TmKK6irKDVCQCsGmNXIBKEmr82pypb4x-jd2gZIRQydvRZLYmV1uZGsqusgeuU7XQbsV85F_UJguZT0AzzLXKh8r_VpyHZOl6hmvJYbVSLSCLi6fVvOcIfY86KEqo2mN12GTssyyTmHr5FzspWiumQENYoSJu8n59JTUyxkVbxbVGHLLTyLwQ-nP7kGFD-5M6UCvbiGUMO_mvYLIeXpp0CRJwyAHjmheqsWR0qUpCmPnwLLtW0R374RLVJwrb8Hth_RtIA7mk69baw_4ztd2ZadfChkk56rq2XmBLFKjDB3P1XI-ynwnsfGBQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Kwht6IRRDRl2zEZBVpfjzM23DeIGJeAHpTg_kz4YCLy4AJq8q9sP4AprzQpexeoiOW3PKAvx3hhvY6L7Iblg8SYnAi3067j0SC9XvQIOy_A2mmAyPgUUvRoJtri_Nd2C1DBRYK3R4oAmbnQVto_IaW9pgoFcb5WECSdrCGM3-twrsNowJggvzwOjIdzvawsgx0yY7Ym6WgiwouFUzXdSq3BuDfX_Bz9rYSwo9T4-aUvPQWRIqMawS_y0KEmu-yNtAttn7Ak97y_AKQGDUehwzs774aXpYKRttMfq4aNr0_DLT4xlPPJcnmlkpr8P6ruoW3KGy3tnvJZpoN3qTAQP3Q.jpg",
       "source_published_at": "2026-12-27T12:52:05+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -10632,6 +10632,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B07W4DGC27.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-28T12:37:22+01:00"
+    },
+    {
+      "id": "20261228-67025",
+      "asin": "B0BHT4PTX2",
+      "title": "Meliconi Easytel 2+, Telecomando Universale 2 in 1, Telecomando Compatibile con Samsung, LG e Sony e Altri Brand, Sostituisce Telecomandi pe",
+      "category": "Tecnologia",
+      "description": "👀 Meliconi Easytel 2+, Telecomando Universale 2 in 1, Telecomando Compatibile con Samsung, LG e Sony e Altri Brand, Sostituisce Telecomandi per 2 Dispositivi, TV, Decoder Digitale e Satellitare\n💰 A soli 10,30€ invece di 13,29€ (-23%)\n🔎  \n⭐ 504 Recensioni: 4.4 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 10.3,
+      "price_old": 13.29,
+      "discount": 22,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BHT4PTX2?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0BHT4PTX2",
+          "title": "Meliconi Easytel 2+, Telecomando Universale 2 in 1, Telecomando Compatibile con Samsung, LG e Sony e Altri Brand, Sostituisce Telecomandi pe",
+          "price_new": 10.3,
+          "price_old": 13.29,
+          "discount": 22,
+          "amazon_url": "https://www.amazon.it/dp/B0BHT4PTX2?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67025",
+      "source_image_url": "https://cdn4.telesco.pe/file/TjeCUduXBSfizBIXB3RA_FwJGEIaRaqVIheMu2IK7toL0fROC35NE12TPIUTfNaNNF9nEPfpDYeFtnn1XvCBNaJXSRI2m69paSREpae5-ZxIbLzE0uAsRebbbUAOC0ZHSpiWDnMZ9L-WOBOcYvJseIbEYlZtLD4jQ20aq5d3fQG3mMg2YbQ-QFoOrScd7I9itPGnh_RVVCMQP6r-YkcPzPVLe-OJ8-uwXbfEhanOPOtGo7YK89i3uxiUfcz63UAlY14_OO2P3pNOqNV30gTXko44dwrHK7jG4Y3NcVDWcGSPspe9dD1PDHJvQI6COprFXIFi1hbxN9pgfjuabgVDCw.jpg",
+      "source_published_at": "2026-12-28T12:36:39+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T12:47:37+01:00",
+      "published_at": "2026-12-28T12:47:37+01:00",
+      "expires_at": "2027-01-02T12:47:37+01:00",
+      "image": "images/2026-12-28/B0BHT4PTX2.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0BHT4PTX2.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

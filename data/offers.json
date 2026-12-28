@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:52:40+01:00",
+  "updated_at": "2026-12-28T17:08:08+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -9035,7 +9035,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66999",
-      "source_image_url": "https://cdn4.telesco.pe/file/NZbHVvEVYuRtdCnWLXi7SzEMslfl6OUd7A6xPGzVCNurmAt8dJbdRyXp9LUdipDky3N7pFhE6_4ucJSWTN-fTFiAIR8vxzud7kc1ILbJz3Rz-1VSK8Gp0CYnNorZKOZT8eA-nu6xpSEOIMpS9EgKGeSNBeUKFrjFe2f_GMKNQqfIAH5hAQxbEgqmYsP3z17HcF66U_QYkSmUKVUJn98IP9LqxNsUriNeRUmtZLmTCNbsqkTm92n25lk18p_CvRioej_Bk3te2IRZkrDmyAntgv597oIkNp9Aad0XQfXg4AnZZagZP5qs-BV3aFmxT-zangM_Iamx2QJIcBfLuFlp3A.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/flH0kulh1USRW5k3DaT_L7Ba3E1bdeW7ACW6dQZ3As-e-3s8956Oi5LNnsIhhdpM2wmFgZzpCrdKDjflSVk_yfpOWOGXvT2dSnm35xCe640uiwEp48aoGRza4GUm6ZCuzQg-BKlqkDYyRl4WIkvHUeTQgAvzwfU4M5PwiA_53mUrXhRSL4_5CvfF22dUbYLdWazhWiHKlHFEbysun1S-HSImFjwaVvpSahqCwkqOih9uAKtU4oPXK02ZFaXhfRb54giDsTdA3j8-Y8e5COoWIx1t0FuTX7y8aiPP_PsiAd5praB7GhACHEX4CTYE_sF2oYe0SPb4PcA2-DtyhYDUZQ.jpg",
       "source_published_at": "2026-12-27T17:13:42+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -11504,6 +11504,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B08JCGMG1M.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-28T16:52:40+01:00"
+    },
+    {
+      "id": "20261228-B07K7NXRQL",
+      "asin": "B07K7NXRQL",
+      "title": "DANACOL Plus + Colesterolo, 30 Stick",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 11.13,
+      "price_old": 12.49,
+      "discount": 11,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B07K7NXRQL?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83889",
+      "source_image_url": null,
+      "source_published_at": "2026-12-28T16:34:30+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T17:02:32+01:00",
+      "published_at": "2026-12-28T17:02:32+01:00",
+      "expires_at": "2027-01-02T17:02:32+01:00",
+      "image": "images/2026-12-28/B07K7NXRQL.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B07K7NXRQL.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261228-67042",
+      "asin": "B0C1Z137KK",
+      "title": "RunStar Bilancia pesapersone e percentuale grasso, Bilancia smart digitale e precisa con ampio display, Analizzatore di 13 dati di composizi",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 RunStar Bilancia pesapersone e percentuale grasso, Bilancia smart digitale e precisa con ampio display, Analizzatore di 13 dati di composizione corporea, Sync App\n💰 A soli 24,22€ invece di 42,99€ (-44%)\n🔎",
+      "price_new": 24.22,
+      "price_old": 42.99,
+      "discount": 44,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0C1Z137KK?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0C1Z137KK",
+          "title": "RunStar Bilancia pesapersone e percentuale grasso, Bilancia smart digitale e precisa con ampio display, Analizzatore di 13 dati di composizi",
+          "price_new": 24.22,
+          "price_old": 42.99,
+          "discount": 44,
+          "amazon_url": "https://www.amazon.it/dp/B0C1Z137KK?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67042",
+      "source_image_url": "https://cdn4.telesco.pe/file/U-apESKTsCYkJSK_xrpRGo_zXHNPNsFISe8KqgF8NbXVxXOvaVxzSsuQgktoYyDfulEqMAF4jEW0gcqqqj6erufx0jMQ02YW825ha-u_x6Ycl9O6gzpsNo7oGh0n6GdBYhxvhvemgd7vaMMRFb2Fhz948pw8zDkyGHELcw9o5b0bcfQOyyCwNSqldbE6Fg7gbVW0h-VqdHzZBoCuEtGpmSOcfR9H30DYYnqjuC9rq59hdNdLJIb-p-TgNuVcpQjX4b1nBkm722xOkccm5gwroECi8oQ3mT5J7FKosEbFzClA2B2FQ7UGMhhHaKNDgLLlqCJObaqb3sTQRM5ju5cBdw.jpg",
+      "source_published_at": "2026-12-28T16:58:08+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T17:02:35+01:00",
+      "published_at": "2026-12-28T17:02:35+01:00",
+      "expires_at": "2027-01-02T17:02:35+01:00",
+      "image": "images/2026-12-28/B0C1Z137KK.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0C1Z137KK.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T18:23:55+01:00",
+  "updated_at": "2026-12-28T18:41:40+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -9262,7 +9262,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67004",
-      "source_image_url": "https://cdn4.telesco.pe/file/IHBWUd5hHQCx2cYb5enJpKsd6VB6mldxcrTYKoQtEOIpDGudqo9Dkbz1FQU3IucvHVZrPgjZ75czYEddyJ_01pyV6ibuZ1Y4TACaD6Un48FZvxwNMUK-Xmyz8qZvxmqyhwdtpEREe3A3XtExDJ3N22ZOLWNKFID_Xu7CC2omzaDwe4ahGzb6hZjWWukC_0qwjIx8lK4sNF6aUYq542xTncIuQCUqn-AKafOgBuiU-GpaKvlAE2cXIJYBdTWleKkiZJUjmgVA92_5m3RJQP-Larcj8zFPNiMsZ-1GwD3LLJ-HHTihxHfCSbmcFdh9M-5jLLn-He1zjc3RnOjBRVl2dA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/HbiGwAnQxy0Ie1aEBW39Sw12hldokdX24V-cCSKdF8nrzxhE1mKzNelb7wdhj8P32njq4eVd7FuMcyS7l2TcdKkU1y4o6WHSnSdthherE7HYV9gChhZ6XEs-PpfC0nszPmPzTZSVDJ5eaPSDJE6MH22zuB8O9jdmWBiGPLqlruzzoDW4PQFXBFOVbB4CxXbEqF9-KGpqzieowrTEpj2gszAVLVKDDcxWTQ-kGA_4NA5FN40enZLKSNdLEGdAfNwyZZlJIqZFl8_4wNVYtlNYA0bdA-TCGUqWYRGJtbTX-gNV3eVj7BfjVpk6oYPOjERFm9XVACqUje9sH3k03L0DNA.jpg",
       "source_published_at": "2026-12-27T18:46:02+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -11897,6 +11897,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B09NBF9PTK.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-28T18:23:55+01:00"
+    },
+    {
+      "id": "20261228-B0FKNK6H9Q",
+      "asin": "B0FKNK6H9Q",
+      "title": "Splendid - 50 Caffè in Cialde ESE",
+      "category": "Casa e cucina",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 7.99,
+      "price_old": 9.99,
+      "discount": 20,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FKNK6H9Q?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83891",
+      "source_image_url": null,
+      "source_published_at": "2026-12-28T17:45:24+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T18:33:05+01:00",
+      "published_at": "2026-12-28T18:33:05+01:00",
+      "expires_at": "2027-01-02T18:33:05+01:00",
+      "image": "images/2026-12-28/B0FKNK6H9Q.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0FKNK6H9Q.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261228-67048",
+      "asin": "B016KMI6KW",
+      "title": "Candure Pinzette Sopracciglia Professionali - Punta in Acciaio Inossidabile Pinzetta per Sopracciglia per Rimozione Punti neri per Uomini e ",
+      "category": "Casa e cucina",
+      "description": "👀 Candure Pinzette Sopracciglia Professionali - Punta in Acciaio Inossidabile Pinzetta per Sopracciglia per Rimozione Punti neri per Uomini e Donne - Set di 4 Pezzi\n💰 A soli 7,17€ invece di 9,99€ (-28%)\n🔎  \n⭐ 17645 Recensioni: 4.3 / 5.0\n🚚 Venduto da Fairdealshop e spedito da Amazon",
+      "price_new": 7.17,
+      "price_old": 9.99,
+      "discount": 28,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B016KMI6KW?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B016KMI6KW",
+          "title": "Candure Pinzette Sopracciglia Professionali - Punta in Acciaio Inossidabile Pinzetta per Sopracciglia per Rimozione Punti neri per Uomini e ",
+          "price_new": 7.17,
+          "price_old": 9.99,
+          "discount": 28,
+          "amazon_url": "https://www.amazon.it/dp/B016KMI6KW?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67048",
+      "source_image_url": "https://cdn4.telesco.pe/file/upceO2Lj1SBA_ncaBCKhqfp5jI_I39L0PYmMJ5M0kyVuTTBigw-Z2b49q7qFtYF2QsbMwn6BToYtCM1Ln_Y1bMGJRS1Zj6pFofUSBPd5C30EY-HhEUe_zf9Vw66OXc83zWwbVs3fp0Y51USnAwWTLBl4axxoSXKcSlZWoHOC2NYxNBGlAsWxnfBpX6l8KiW3YYs-K5Oc4QucPqkPApMuEyH2aygJMw9mMaeVeiget-2G1ML6wMK5q8aoY9SAfSslJ2lxm__-iABF9j5OnYKlD2qGmjYJumcjoPSrdv55Io-PsgfdAE9sZfnVjNY0kgbzeIr1iXr5dPnUZRhLcLHG5A.jpg",
+      "source_published_at": "2026-12-28T18:30:30+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T18:33:06+01:00",
+      "published_at": "2026-12-28T18:33:06+01:00",
+      "expires_at": "2027-01-02T18:33:06+01:00",
+      "image": "images/2026-12-28/B016KMI6KW.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B016KMI6KW.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

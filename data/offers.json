@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:40:55+01:00",
+  "updated_at": "2026-12-28T16:52:37+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -8999,7 +8999,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66998",
-      "source_image_url": "https://cdn4.telesco.pe/file/hNRmRDfphR6_JLlfkmpW-lCcfP1RM9BLiApcFwbNwK5qMxXsisyOerGfU0A-q5163t7dgF9UA3mPTQZTzbWWGiguYu_UY9aaNNtgc8iI6jm3A6otO6Kxjrv9O4aQEiUaM3HN9YKYHUcMDrugr0k1idxs6WWzUO0PUVFUwVWFZgHMTDUCg4X1O6PRmHp3NtklKN-WI2nzakqMbyfTycWy9L2pXJSXHLsOYmgSXnFnne5r2hdyBqYeSnxsQzJQMjIvvX_A902mVe4bIGQkYQ88S-oiFj3zS8JUOtve2KDBHk6AjVl4X0f4G4pdHk_XP7MYgvrdcG1eeuZuS7N6I_GpkQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/t1XRvcMB3bE2-fWea8l7inSNN9tfR_lndwagmePXt89DbdVq2Pl-TOWSiZjItCfDBE872dw2qO8hgZfNHaSBcyu3vK7raRqbXUApNq8iKeOFX0i_bFimo1NNp8nAAVFPg3yeua9w6UEb3xVYyqauoeejWONd5czeh-Qw4nETMNWk-AszpDjqR1AdIOTIWYKgmeAEbDvnlrNxwTLi-ZDmvtwAnC16WQPpzsib93kHxFtaUsom6PnF9T9ThmJMpgIgLhQgsQVXe5tLAhOyMYFdzTTN91c12t-A35ixQWKeF2kEpPpxl9XdsBKk_NqzhIsyLabIDxt-oN2kt0M-fuDr2g.jpg",
       "source_published_at": "2026-12-27T16:58:15+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -11443,6 +11443,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0FB3TDSCW.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-28T16:40:55+01:00"
+    },
+    {
+      "id": "20261228-B08XR89K6J",
+      "asin": "B08XR89K6J",
+      "title": "Wilkinson Sword - Hydro5 Skin Kit",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 9.68,
+      "price_old": 14.99,
+      "discount": 35,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B08XR89K6J?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83889",
+      "source_image_url": null,
+      "source_published_at": "2026-12-28T16:34:30+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T16:47:05+01:00",
+      "published_at": "2026-12-28T16:47:05+01:00",
+      "expires_at": "2027-01-02T16:47:05+01:00",
+      "image": "images/2026-12-28/B08XR89K6J.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B08XR89K6J.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261228-67041",
+      "asin": "B08JCGMG1M",
+      "title": "Green Cell AGM 6V 7,2h VRLA Batteria al Piombo per Casse e Bilance",
+      "category": "Casa e cucina",
+      "description": "👀 Green Cell AGM 6V 7,2h VRLA Batteria al Piombo per Casse e Bilance\n💰 A soli 18,50€ invece di 25,83€ (-28%)\n🔎  \n⭐ 1636 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 18.5,
+      "price_old": 25.83,
+      "discount": 28,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B08JCGMG1M?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B08JCGMG1M",
+          "title": "Green Cell AGM 6V 7,2h VRLA Batteria al Piombo per Casse e Bilance",
+          "price_new": 18.5,
+          "price_old": 25.83,
+          "discount": 28,
+          "amazon_url": "https://www.amazon.it/dp/B08JCGMG1M?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67041",
+      "source_image_url": "https://cdn4.telesco.pe/file/ZfPlFvj_1ohiQq8XicikIon9Y-gHo4gFDpiqrjAldsfZPEmD_R4i54q1aKaXvHaV-ZMje2FDDvyHlUl9HqDRsGPOKdPQCjiXli_Dv56PLaKF8IheRnKsocMkmEFKC8B90RoSnW97KGiHoW9pMQuXoGjCNpKLbaL6zQluvf_Y5ZQ3uBrVsW6Ldjfs-t82s-x1NxoIlQcR95YOGhkcVsCvjktH1FQwQyZurKjVn94soc9eqFGo0mwLDDR1XZEtnnmk4KoZXW7vNc2x1TesQarM93B9RU4mtJZm1d-UNSH_WDDwiI1KOGAxNzoDwO8rN5OEV3ImkcEEErsq_rFvpXRGOQ.jpg",
+      "source_published_at": "2026-12-28T16:42:45+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T16:47:09+01:00",
+      "published_at": "2026-12-28T16:47:09+01:00",
+      "expires_at": "2027-01-02T16:47:09+01:00",
+      "image": "images/2026-12-28/B08JCGMG1M.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B08JCGMG1M.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

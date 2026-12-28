@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:52:22+01:00",
+  "updated_at": "2026-12-28T16:11:04+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -8868,7 +8868,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66995",
-      "source_image_url": "https://cdn4.telesco.pe/file/HcELcgzxkAJ8TYOIj6YcRP_Z__pUQS-NnYjfjJVU2sukWro04rQ6734xmi42UombmOD_tNuSJ8win5h6OVeqC5k133DqNam-M4c_7lcJcZhsF8tRoz6C2_grK1_1iFLF1B-DUi4z6REdsyRDZLHFvCIA-zVKtc4esUUYp1WYokGbwDko8YQBZUPxd2HlXbbRXvTkinodyAKou_dt7-UhHqTLK-Q_1q628ndhKU7RWQvIfSrPpy2UlIgpAhoeg74-S0rB1nPKmc2LZ-dind0R5S-snhKwmOi_utN9V3X5SSXbXoMGgbT82A_EAEUeiphZfHcMTzvrt5LyN3uMgKE2Hg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Xz97s5kHg4u-sMA5dtft_NR8FYfSugFCEP9UIoMSbHm3kSEcrvjY_k2JKS9EI_LyY25UjY02TA6HScJh7QHIadcpt0Fa3HdU0CUTDdVA2amWlQ5rWNQMcCp_xcfDQd1g6U4X5HnRyD2AhPjWyJ1GYA5Wzoq3XlqGAPWi71DEx2XV8B0TA9WGRDlYYfWGgOWB2gUJianl4iUo9YdVC6bsEDYxNYl7PKZQxsJcMufRpqpDrAgwJgLIJa8Bo8eG57Egdi82eMrVcUU3k88Ml19NvG5kDzen33FYjrpG-1qTT6BEUxNOUiwrs3kCZ5b0evZBGQeMjNiJo0qj_BR2pPsKMw.jpg",
       "source_published_at": "2026-12-27T16:12:00+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -11286,6 +11286,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0C1GTGKQJ.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-28T15:52:22+01:00"
+    },
+    {
+      "id": "20261228-B0HBRGY8YL",
+      "asin": "B0HBRGY8YL",
+      "title": "1400 Giri, Classe A-30%, Slim",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 315.88,
+      "price_old": 369.0,
+      "discount": 14,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HBRGY8YL?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83888",
+      "source_image_url": null,
+      "source_published_at": "2026-12-28T15:48:26+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T16:03:08+01:00",
+      "published_at": "2026-12-28T16:03:08+01:00",
+      "expires_at": "2027-01-02T16:03:08+01:00",
+      "image": "images/2026-12-28/B0HBRGY8YL.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0HBRGY8YL.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261228-67038",
+      "asin": "B0GGXYW9KN",
+      "title": "iVoler Cover Magnetica per Samsung Galaxy A37 5G con 2 Pezzi Pellicola Vetro Temperato, [Antiurto di Grado Militare] Custodia Traslucida Opa",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 iVoler Cover Magnetica per Samsung Galaxy A37 5G con 2 Pezzi Pellicola Vetro Temperato, [Antiurto di Grado Militare] Custodia Traslucida Opaca Sottile Anti-Impronte MagSafe Case, Opaca Nero\n💰 A soli 10,04€ invece di 12,99€ (-23%)\n🔎",
+      "price_new": 10.04,
+      "price_old": 12.99,
+      "discount": 23,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GGXYW9KN?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GGXYW9KN",
+          "title": "iVoler Cover Magnetica per Samsung Galaxy A37 5G con 2 Pezzi Pellicola Vetro Temperato, [Antiurto di Grado Militare] Custodia Traslucida Opa",
+          "price_new": 10.04,
+          "price_old": 12.99,
+          "discount": 23,
+          "amazon_url": "https://www.amazon.it/dp/B0GGXYW9KN?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67038",
+      "source_image_url": "https://cdn4.telesco.pe/file/vDRgo6RL8mLGk-6Y5w2m7_qE7t15z8QDL-BY6UH-f0mJ9JcitKIN65z4TRvKWJveQByuoBzvWE1JYxB1I9emtSVjzaGM1ovErPhhg4eSa2o0If6WnYhIwxe2sOIabDZvFiVBzpLk0uMVFphAXGyGpys4anG_z9Ya4_RsKkoxT3xPAGUGOFG2g6eEeLnQF60Ot3i35_bzacxMqL4VfZmWOxglHQMZVn0K8E8KscPdmWeVMB-LEqcFqSOwdCKOPyE6QGm-OMwEoWrZP2XJsfksidD5DBcKDXTPrPg0vfosTcJlX81AlOKheZzCacgwYZuyd3EA5kr0E9IgO_XH3UVgQA.jpg",
+      "source_published_at": "2026-12-28T15:56:37+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T16:03:11+01:00",
+      "published_at": "2026-12-28T16:03:11+01:00",
+      "expires_at": "2027-01-02T16:03:11+01:00",
+      "image": "images/2026-12-28/B0GGXYW9KN.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0GGXYW9KN.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

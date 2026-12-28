@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:38:36+01:00",
+  "updated_at": "2026-12-28T15:52:19+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -11251,6 +11251,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B074M9DZ4N.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-28T15:38:36+01:00"
+    },
+    {
+      "id": "20261228-67037",
+      "asin": "B0C1GTGKQJ",
+      "title": "SONOFF MINI R4 4PCS WiFi Smart Switch 2-Way, Interruttore intelligente DIY, modalità relè staccabile, WiFi 2.4G, controllo APP, Funziona con",
+      "category": "Casa e cucina",
+      "description": "👀 SONOFF MINI R4 4PCS WiFi Smart Switch 2-Way, Interruttore intelligente DIY, modalità relè staccabile, WiFi 2.4G, controllo APP, Funziona con Alexa, Google Home Assistant, controllo remoto eWeLink\n💰 A soli 34,50€ invece di 40,90€ (-16%)\n🔎  \n⭐ 3679 Recensioni: 4.7 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 34.5,
+      "price_old": 40.9,
+      "discount": 16,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0C1GTGKQJ?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0C1GTGKQJ",
+          "title": "SONOFF MINI R4 4PCS WiFi Smart Switch 2-Way, Interruttore intelligente DIY, modalità relè staccabile, WiFi 2.4G, controllo APP, Funziona con",
+          "price_new": 34.5,
+          "price_old": 40.9,
+          "discount": 16,
+          "amazon_url": "https://www.amazon.it/dp/B0C1GTGKQJ?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67037",
+      "source_image_url": "https://cdn4.telesco.pe/file/hQxLTO64FG4qNT86wYVv1FZKOYL0FvMVr8tfm_sYcN427s-8XyLhwat2_JzWRpo6uPRg4eNnvBOZdNW0s9Y3XXYAzvEupafrT05gmVJ526V0SlSroGLXsH5tetQxLaiqDqEKWh91-mbUKmjF9BLoTDz49D5cPixlr5-0ruvr-aMFLvtz15wUXdBaWOkbkNjDX8Xj5DU-vsuSSNAvH4yNS4hWHpIsiM8MQRsNRsrE23zLVP1Bqce-oT445C5Y5wlaZ9BSN79n1FeirS-Axjr4yZpP_d0gKe7ln3UqMyoy8kkLYAYRHdDyBERzwkI6dGakAB2pl6uXyAIWDSBUTQsk6g.jpg",
+      "source_published_at": "2026-12-28T15:41:15+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T15:47:00+01:00",
+      "published_at": "2026-12-28T15:47:00+01:00",
+      "expires_at": "2027-01-02T15:47:00+01:00",
+      "image": "images/2026-12-28/B0C1GTGKQJ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0C1GTGKQJ.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

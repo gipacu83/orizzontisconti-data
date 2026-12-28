@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:38:51+01:00",
+  "updated_at": "2026-12-28T13:53:25+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -8519,7 +8519,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66986",
-      "source_image_url": "https://cdn4.telesco.pe/file/Vp9kSYKRSLwxZwlRBfqo_lsk4r4SIC4yLrzBKVeuQ2g8Pd__9GUTlAAsG3Joa9fV9upKoLd9ZfBcPm9dv7WMy5Lt5cffdPiqbgg6uisakr6mXG_c4c175uVyVK-su1TwcgARYrjhFE2o5i4JWEfX0E-QPZOXyjTdHYqSTuMCPxlw_WSAeG2YWClM9W_8CDlrnQbPPfoaNjNciuj-zAf652H9rWKLSmpXTdYrtM7aTFtv5sT6arwj3SIWBZ2TO5uQGXTrTkevV1Evw4eOqQdb2syS2ZE-toX9-k-YW9C3VUuZHm2iGkIRsfTxzufa_bOGgtbKsaMNq9gexmbDFB2iFw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/iKzCgvCGk6ZW8er6g6Tughk7BTXMQD-8R9qrZd0VCAxogKclLmupFyiuhRBtYvLWqeC-P4whpCS1S_Ab2oLQAp3EOf7K4tkIW0O4dsQMFNMlHUzcYZlGRsCv4u-TJJy5Tm-0CJf4bESaiCmEXuHWFudvsvCVuNE6PjQetP6urvf9L89joYl26KRPb-qJEXCrPB-9R5tZBRCvakQ9LVUsV-UFPSHVBLaVwOHnc77V2h01A94K_MaN8FLcE_Q6RRZ0L3V7o4Wy2v0GITrAfNBcYFxjVPPPfv7-vXa72_LPUH2FvuWHXZ3WrXvvxM8KecBe0d_X2vv9Pc1dk8uW8uREhA.jpg",
       "source_published_at": "2026-12-27T13:53:38+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -10902,6 +10902,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0D54R221Z.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-28T13:38:51+01:00"
+    },
+    {
+      "id": "20261228-67029",
+      "asin": "B0D6NBYJLV",
+      "title": "DRAGON BALL: Sparking! ZERO PS5",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 DRAGON BALL: Sparking! ZERO PS5\n💰 A soli 19,99€ invece di 26,59€ (-25%)\n🔎",
+      "price_new": 19.99,
+      "price_old": 26.59,
+      "discount": 25,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0D6NBYJLV?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0D6NBYJLV",
+          "title": "DRAGON BALL: Sparking! ZERO PS5",
+          "price_new": 19.99,
+          "price_old": 26.59,
+          "discount": 25,
+          "amazon_url": "https://www.amazon.it/dp/B0D6NBYJLV?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67029",
+      "source_image_url": "https://cdn4.telesco.pe/file/bIA7EXMaOjXVa4WCt5S0PCmIsBZZnf8HEuVlUz1OTvaII0ZeAyPQvtBcRb1Ra0pIbZCMpNDQCoKjsuAKHFvLG0B0xsv6-pVoHh3wewz_Emnwd1JDczEEm_v4RyogedyX8oN-fBO1G4tJjcWCx3eO8nb07jE0dz-uAhxv_z_K0GPes6WXVFcVbuKjScJF8ostaW1HeryGcWVexFCQFIomq2MW5i_07EJcoqpgN30oUKl-yqsDP_FCG5ISbJubTGKCYJ422q4HPMCPf5rBpCYWp-fi05o2_I7ceBcMotosVaqo_vietaxENPIm80rfnWkqKgqKnylI0bdR7KibUiic6w.jpg",
+      "source_published_at": "2026-12-28T13:38:09+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T13:47:12+01:00",
+      "published_at": "2026-12-28T13:47:12+01:00",
+      "expires_at": "2027-01-02T13:47:12+01:00",
+      "image": "images/2026-12-28/B0D6NBYJLV.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0D6NBYJLV.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

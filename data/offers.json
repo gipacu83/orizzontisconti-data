@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T18:41:40+01:00",
+  "updated_at": "2026-12-28T18:41:46+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -11913,15 +11913,16 @@
       "source_image_url": null,
       "source_published_at": "2026-12-28T17:45:24+01:00",
       "status": "published",
-      "telegram_status": "pending",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 484,
       "checked_at": "2026-12-28T18:33:05+01:00",
       "published_at": "2026-12-28T18:33:05+01:00",
       "expires_at": "2027-01-02T18:33:05+01:00",
       "image": "images/2026-12-28/B0FKNK6H9Q.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0FKNK6H9Q.jpg",
       "image_source": "amazon_logo",
-      "logo_small": true
+      "logo_small": true,
+      "telegram_published_at": "2026-12-28T18:41:46+01:00"
     },
     {
       "id": "20261228-67048",
@@ -11948,14 +11949,15 @@
       "source_image_url": "https://cdn4.telesco.pe/file/upceO2Lj1SBA_ncaBCKhqfp5jI_I39L0PYmMJ5M0kyVuTTBigw-Z2b49q7qFtYF2QsbMwn6BToYtCM1Ln_Y1bMGJRS1Zj6pFofUSBPd5C30EY-HhEUe_zf9Vw66OXc83zWwbVs3fp0Y51USnAwWTLBl4axxoSXKcSlZWoHOC2NYxNBGlAsWxnfBpX6l8KiW3YYs-K5Oc4QucPqkPApMuEyH2aygJMw9mMaeVeiget-2G1ML6wMK5q8aoY9SAfSslJ2lxm__-iABF9j5OnYKlD2qGmjYJumcjoPSrdv55Io-PsgfdAE9sZfnVjNY0kgbzeIr1iXr5dPnUZRhLcLHG5A.jpg",
       "source_published_at": "2026-12-28T18:30:30+01:00",
       "status": "published",
-      "telegram_status": "pending",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 485,
       "checked_at": "2026-12-28T18:33:06+01:00",
       "published_at": "2026-12-28T18:33:06+01:00",
       "expires_at": "2027-01-02T18:33:06+01:00",
       "image": "images/2026-12-28/B016KMI6KW.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B016KMI6KW.jpg",
-      "image_source": "channel_logo"
+      "image_source": "channel_logo",
+      "telegram_published_at": "2026-12-28T18:41:46+01:00"
     }
   ]
 }

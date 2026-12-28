@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T01:09:04+01:00",
+  "updated_at": "2026-12-28T01:21:17+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -6552,11 +6552,12 @@
       "checked_at": "2026-12-26T14:17:05+01:00",
       "published_at": "2026-12-26T14:17:05+01:00",
       "expires_at": "2026-12-31T14:17:05+01:00",
-      "image": "images/2026-12-27/B0HQHW7FCL.jpg",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-27/B0HQHW7FCL.jpg",
+      "image": "images/2026-12-28/B0HQHW7FCL.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0HQHW7FCL.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-27T08:05:39+01:00"
+      "telegram_published_at": "2026-12-27T08:05:39+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261226-66943",

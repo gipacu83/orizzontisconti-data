@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:07:41+01:00",
+  "updated_at": "2026-12-28T08:07:45+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -7536,8 +7536,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0DG34BZHX.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-27T09:35:54+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-28T08:07:45+01:00"
     },
     {
       "id": "20261227-B08KD265C4",
@@ -7563,8 +7562,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B08KD265C4.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-27T09:35:54+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-28T08:07:45+01:00"
     },
     {
       "id": "20261227-B075JL7W3R",
@@ -7590,8 +7588,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B075JL7W3R.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-27T09:35:54+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-28T08:07:45+01:00"
     },
     {
       "id": "20261227-66968",
@@ -7626,8 +7623,7 @@
       "image": "images/2026-12-28/B0F2J6B9ZK.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0F2J6B9ZK.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-27T09:35:54+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-28T08:07:45+01:00"
     },
     {
       "id": "20261227-B0H34MK9XC",
@@ -7653,8 +7649,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0H34MK9XC.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-27T09:35:54+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-28T08:07:45+01:00"
     },
     {
       "id": "20261227-B01N0NG4X4",
@@ -9544,7 +9539,7 @@
       "source_image_url": null,
       "source_published_at": "2026-12-28T07:51:54+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-28T08:02:35+01:00",
       "published_at": "2026-12-28T08:02:35+01:00",

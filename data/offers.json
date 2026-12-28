@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:09:16+01:00",
+  "updated_at": "2026-12-28T12:23:04+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -8212,7 +8212,7 @@
       "coupon_page": false,
       "amazon_url": "https://www.amazon.it/dp/B0CH9VFGM6?tag=orizzontiscon-21",
       "source_message_id": "pallok/83868",
-      "source_image_url": "https://cdn4.telesco.pe/file/TyOMiSeD3HQYLp0CPCNjRmscXX9kIZZSh5VeNcmE12lhDNVNt6qQ1SYm6YrgeOpELwWTJ8HwKXsZJgcM95nrOD1qyCxvf90-FUf80rqjU4WoDLIAdMmdFgRgq2uffY_uKW6KRkKHCMMyFpLzAgl2oRYGe1Tudo5rgkUFDw5tq4ujiDo6FhQXiyXWcH7dBJp2qQNSZQZn9PE9tu_OoEz-tmQ3HKZ3Hpb4ENn49Go4xKGZXNYdV2x_tYoSwFfvfy33ax-EWF4nOtiu6KKCOzEJes9d_N_YRkaaCRUeLm3afCwR-_A-WHcvbXK7UiHtmpIE6k3SLAVCTRJ4x-BzAYAX0g.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/QlchsAGI4FO5cFdKz6BT_yIHOwgyBSMp9JxbKPwgCiXpNmLZtvYZ7grxpS_3qqOczFH74J_cSmu9WuLN8Hv5TSG2F_5SasIPfSRFV0sAx8bfMoBfD0l6GcScEg9pJdrdJIKCwVyhdaXJ9jhCDOY57El4hAKm0p6Zea5CPAEraZ0JRcDPNRRaJGDrADYB8zkXkoHX77KKEHBEQH-PEaXd3048jpm8y-sD9zMTzsSFh-usC0D0Za1uedSnBfzBBsl55mq-XIEv_vw3ocuBpL8UryzR4ZS8DVTHg_JRvgg2HnHomxBOsESwXjAVMgFb6BIjN1TJEkVzabpyGXuQmEzSWw.jpg",
       "source_published_at": "2026-12-27T11:56:43+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -10456,6 +10456,65 @@
       "expires_at": "2027-01-02T12:02:35+01:00",
       "image": "images/2026-12-28/B0GJTRLJPR.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0GJTRLJPR.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261228-B09MJ1KXG8",
+      "asin": "B09MJ1KXG8",
+      "title": "Mellin Omogeneizzati, Mix 12x80g",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 13.51,
+      "price_old": 18.34,
+      "discount": 26,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B09MJ1KXG8?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83882",
+      "source_image_url": null,
+      "source_published_at": "2026-12-28T11:32:58+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T12:17:05+01:00",
+      "published_at": "2026-12-28T12:17:05+01:00",
+      "expires_at": "2027-01-02T12:17:05+01:00",
+      "image": "images/2026-12-28/B09MJ1KXG8.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B09MJ1KXG8.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261228-67023",
+      "asin": "B0GDWBVZCZ",
+      "title": "Caricatore USB C, Presa USB C 20W Ricarica Rapido, Spina Tipo C Alimentatore PD Adattatore da Muro Caricabatterie Veloce per iPhone 17 16 15",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 Caricatore USB C, Presa USB C 20W Ricarica Rapido, Spina Tipo C Alimentatore PD Adattatore da Muro Caricabatterie Veloce per iPhone 17 16 15 14, Type C Caricabatterie per Samsung Galaxy S23 S24 S22\n💰 A soli 6,60€ invece di 8,99€ (-27%)\n🔎",
+      "price_new": 6.6,
+      "price_old": 8.99,
+      "discount": 27,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GDWBVZCZ?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GDWBVZCZ",
+          "title": "Caricatore USB C, Presa USB C 20W Ricarica Rapido, Spina Tipo C Alimentatore PD Adattatore da Muro Caricabatterie Veloce per iPhone 17 16 15",
+          "price_new": 6.6,
+          "price_old": 8.99,
+          "discount": 27,
+          "amazon_url": "https://www.amazon.it/dp/B0GDWBVZCZ?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67023",
+      "source_image_url": "https://cdn4.telesco.pe/file/FubSQ8DEG7-ZoKqXwf_tE97YElpVVIIbuXwN_3w5eo8M4lcFs_i1de4XpWkGHBHVItWFfLTpK4wwUxvaHefRsGPuXTWgShygqGDVfDmXJNk0T-2zDdVhh1hbWgQu7_cFRNX9Hqd-8hx2z5c4lfQOMBna2LeRkFzwBYHybQrknBZzaoSx3aR5U6LbZ-EcgqWa8wdZJ153RZMGJkGQbqQnolBUpVC8FoECp2vwiTQbBQwMfEB0K5FtIaXShX8RIqDz-8LBAT1RAVoevlaJ1zKzkOZ7q7Q_jDG07moRau0bYPxkHzuYdHzCNE-83vlTvC3fDZHN5cXt-t2qBGXUOt4oNw.jpg",
+      "source_published_at": "2026-12-28T12:05:53+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T12:17:07+01:00",
+      "published_at": "2026-12-28T12:17:07+01:00",
+      "expires_at": "2027-01-02T12:17:07+01:00",
+      "image": "images/2026-12-28/B0GDWBVZCZ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0GDWBVZCZ.jpg",
       "image_source": "channel_logo"
     }
   ]

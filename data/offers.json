@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:07:40+01:00",
+  "updated_at": "2026-12-28T15:24:55+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -8711,7 +8711,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66992",
-      "source_image_url": "https://cdn4.telesco.pe/file/OF-hR1IvOJn-aJQZKS9HEoRWLCBHQX6NDpbS3tiiFbj-vJ-2aTfWtWVZipIe05NfAtS6dbwvFjhGzgwiXusYKpOA1MRv2ACVM8eLnSJzf9KNGIIHTranYOxifSuoMZzLxKWqA4zETkpWEIeX0ij9bZ_MoWyfqJIMgDXiZXsOu-xMx3CZarotHJx5-VgsBmRmco8z1X5ow00u7ARsFMDDo0SHFWObyCvXxqitx48qtKUsAW_vBa1_gSzRdX7-ZjJJaVhIkS2kBjsjQwKMG638k-RTN68L2hwIRFQi2ANGUFFnbzJ7wdTaLq4i96RHCzY9z-xq9KABSRnk6wSDvQTieA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/ecZa3nKD4psapLvxRJbsQy3WMUFd3qsFc8qN1oQ6xHnGYkjT8Be313Bnu1ZNAOT6FOw9n46Iy0_wmfHTyCL1h5L_WGvHtiBiMCwnHjQS9LKGyNWxauGJTPpTqZ14LEl-Hr35_4xbxCvP7PNl9YE6CmilmKFRVtscsW_C9afmw4l0RO0C6G2v1a152rLzN1Ekoyie3URBHLfPgdtrH8l-Rb9U-xNsEcImkLZf4sWcH2NnpOoDVvD1ZbPGRFmG-WdbLgRgNbzCbLlYLX42BH8m9-DjqQWhb1CyW2Wrbh6fH4m0Rt8tz0x5ZmHMhaG3mZgQ6Any7h-yfRhC-Grmu1Io3w.jpg",
       "source_published_at": "2026-12-27T15:25:53+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -11129,6 +11129,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0BJZ5CCZF.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-28T14:55:25+01:00"
+    },
+    {
+      "id": "20261228-B0F448XPL3",
+      "asin": "B0F448XPL3",
+      "title": "Vegavero BCAA 2:1:1 450g Mango",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 18.09,
+      "price_old": 25.99,
+      "discount": 30,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0F448XPL3?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83887",
+      "source_image_url": null,
+      "source_published_at": "2026-12-28T15:05:27+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T15:17:40+01:00",
+      "published_at": "2026-12-28T15:17:40+01:00",
+      "expires_at": "2027-01-02T15:17:40+01:00",
+      "image": "images/2026-12-28/B0F448XPL3.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0F448XPL3.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261228-67035",
+      "asin": "B087DJZ5TK",
+      "title": "HP 3YM60AE Originali, Multicolore, Normal",
+      "category": "Casa e cucina",
+      "description": "👀 HP 3YM60AE Originali, Multicolore, Normal\n💰 A soli 10,99€ invece di 12,99€ (-15%)\n🔎  \n⭐ 11060 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 10.99,
+      "price_old": 12.99,
+      "discount": 15,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B087DJZ5TK?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B087DJZ5TK",
+          "title": "HP 3YM60AE Originali, Multicolore, Normal",
+          "price_new": 10.99,
+          "price_old": 12.99,
+          "discount": 15,
+          "amazon_url": "https://www.amazon.it/dp/B087DJZ5TK?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67035",
+      "source_image_url": "https://cdn4.telesco.pe/file/tLXOz-ATVOeVeFjaBKp7y11v3iYkLEPoK_9y_GwTeG9UJ75DyPfIrUBAkU3BOk9_Ukq74iiBYANUFgeAsy1oRNeY0rlAjKbid5ZIKkwmz_hhy-mdBdBNSlS4EveeuEaR71t7spdx7X8m8An3EoX-kH_ZtD5RjNgtBsRBhwFhvCkMg0e9ekSjfs2d1oo9khKBUjJSh6fchGs5TxwpCTlvJhE-51kAl6yPAfcFvzofbvouLOsTcsSODy5G5xxvu4eXALoWXfToe8XyvZNOBYKMOD76a0kahAXWDUlR8kZOfR8ezt8VDs3VzAJxvEo5urOeA01F8X5Mdza33yLkf5Nw_A.jpg",
+      "source_published_at": "2026-12-28T15:10:29+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T15:17:44+01:00",
+      "published_at": "2026-12-28T15:17:44+01:00",
+      "expires_at": "2027-01-02T15:17:44+01:00",
+      "image": "images/2026-12-28/B087DJZ5TK.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B087DJZ5TK.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

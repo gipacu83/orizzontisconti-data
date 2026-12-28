@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T07:51:09+01:00",
+  "updated_at": "2026-12-28T08:07:41+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -9528,6 +9528,31 @@
       "logo_small": true,
       "telegram_published_at": "2026-12-27T20:36:36+01:00",
       "telegram_dirty": true
+    },
+    {
+      "id": "20261228-B0D62XSMDN",
+      "asin": "B0D62XSMDN",
+      "title": "Soia",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 5.4,
+      "price_old": 12.93,
+      "discount": 58,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0D62XSMDN?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83875",
+      "source_image_url": null,
+      "source_published_at": "2026-12-28T07:51:54+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T08:02:35+01:00",
+      "published_at": "2026-12-28T08:02:35+01:00",
+      "expires_at": "2027-01-02T08:02:35+01:00",
+      "image": "images/2026-12-28/B0D62XSMDN.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0D62XSMDN.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

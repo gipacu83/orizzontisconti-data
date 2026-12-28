@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T17:45:36+01:00",
+  "updated_at": "2026-12-28T17:56:15+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -11688,6 +11688,90 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0FJQP2WFN.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-28T17:45:36+01:00"
+    },
+    {
+      "id": "20261228-B0F543DWRJ",
+      "asin": "B0F543DWRJ",
+      "title": "adidas Unisex - Calze a tre quarti",
+      "category": "Moda",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 6.99,
+      "price_old": 9.9,
+      "discount": 29,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0F543DWRJ?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83890",
+      "source_image_url": null,
+      "source_published_at": "2026-12-28T17:06:20+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T17:47:51+01:00",
+      "published_at": "2026-12-28T17:47:51+01:00",
+      "expires_at": "2027-01-02T17:47:51+01:00",
+      "image": "images/2026-12-28/B0F543DWRJ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0F543DWRJ.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261228-B00X4F3LSG",
+      "asin": "B00X4F3LSG",
+      "title": "Caffè Vergnano 1882 - Macinato 500g",
+      "category": "Casa e cucina",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 6.99,
+      "price_old": 8.89,
+      "discount": 21,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B00X4F3LSG?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83891",
+      "source_image_url": null,
+      "source_published_at": "2026-12-28T17:45:24+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T17:47:52+01:00",
+      "published_at": "2026-12-28T17:47:52+01:00",
+      "expires_at": "2027-01-02T17:47:52+01:00",
+      "image": "images/2026-12-28/B00X4F3LSG.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B00X4F3LSG.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261228-67045",
+      "asin": "B0BQ7GCJBT",
+      "title": "Arnica Gel Forte 550 ml Arnica per Cavalli Uso Umano 98% Ideale per Massaggi Locali Crema Recupero Muscoli Sportiva con Vitamina E, Menta e ",
+      "category": "Casa e cucina",
+      "description": "👀 Arnica Gel Forte 550 ml Arnica per Cavalli Uso Umano 98% Ideale per Massaggi Locali Crema Recupero Muscoli Sportiva con Vitamina E, Menta e Lavanda, Made in Italy\n💰 A soli 16,99€ invece di 19,99€ (-15%)\n🔎  \n⭐ 5249 Recensioni: 4.4 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 16.99,
+      "price_old": 19.99,
+      "discount": 15,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BQ7GCJBT?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0BQ7GCJBT",
+          "title": "Arnica Gel Forte 550 ml Arnica per Cavalli Uso Umano 98% Ideale per Massaggi Locali Crema Recupero Muscoli Sportiva con Vitamina E, Menta e ",
+          "price_new": 16.99,
+          "price_old": 19.99,
+          "discount": 15,
+          "amazon_url": "https://www.amazon.it/dp/B0BQ7GCJBT?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67045",
+      "source_image_url": "https://cdn4.telesco.pe/file/AoFpQM06S8Yisszv219SbWRqT3Z7YkiWZ5v9j6Xi-JLpQuPQDMWt-C-SaXpI60PeF6N66wPSwsyAlQsEojQ8KaxKRVNZ9K7rz9eQ7eYBvuGkeKqaoKTwz7_TYSHaZKhLVciLsSOM6vOjRocD5-xAE3Ncfx7hlJATPOPKn5JVnk0N7giIWB41KW9STOdwPJxi7BYI7ecJysgq4igYyBdbUMf3fGt_tNgQTnBrCaRamzEgg9XX7P77fp1Pfc6mLmByeL_SZs0S06AZyGGSN7DLlyk39hsxTebNvA5T0AFQiw6UyO6TNGSxtyF056O60qwcj5sRl7OvcKk0-7-atrZb0Q.jpg",
+      "source_published_at": "2026-12-28T17:44:21+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T17:47:55+01:00",
+      "published_at": "2026-12-28T17:47:55+01:00",
+      "expires_at": "2027-01-02T17:47:55+01:00",
+      "image": "images/2026-12-28/B0BQ7GCJBT.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0BQ7GCJBT.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:53:29+01:00",
+  "updated_at": "2026-12-28T14:09:05+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -8554,7 +8554,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66987",
-      "source_image_url": "https://cdn4.telesco.pe/file/iNDy6vOLGE4dd5dGQ6G0bHopPiQwq7vm5vFZQVVyumvTxVhnC82c_cBrQFatdefOEtvTavUfcqxpbQ8Nbd-fWizfw7pqJNEfKx3JUWPrVYY65d8oVjTHtc6SQ8jMmJN54GLPg1efQY1-M5dhlSPhfo8JboHdYuI93c2nWx4FddMs-g3Btd1BQxnGirdbklGv55BpE5uBgX96AVgKIXYm_WKwLu-DrZDOTkKeWAiloDahU0laytnevBuO-leboDXw0Y2in23doqM_KreFAL5onHGRX-P0Xamq-PL5FKlTU_ippdh5_rUQL9vvser2KLsIL_ZDu2posa7Gc4mvySfluA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/u_XVXSbBynRpkvCNk_Z-KX7pO84rKb12AyjqWWxqfLgbjqOEp0BG3eI9BWUsPpB2Q08shx2rNG9hzzRZ_2BPrhjm29d4w3z4grorrJeF7x86j1ayAiJWyqN94aZY7ndSx2l0YI-h-LEwTveov8moPII1F_R9tZExVpffdA8O2LGdn5HxDSQi5pCNJERKVJywvp-Mt5bT5UvurEkK-QnMUUNn71rpd-2AzqYPodWODMByC0Fx5QFFGDpLxIqzluRisfxiOTZ2Tj2-OWaxcgZ6DXLwZcAE-QkeANgdgz8Hr9gSH0t-xevMcG0Nb6updZxA8P0Zbt0ya9GcRFXM2Yh-9w.jpg",
       "source_published_at": "2026-12-27T14:09:01+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -10937,6 +10937,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0D6NBYJLV.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-28T13:53:29+01:00"
+    },
+    {
+      "id": "20261228-67030",
+      "asin": "B0FJL4YW73",
+      "title": "JETech Pellicola Protettiva per iPhone 18 Pro Max/17 Pro Max, 3 Pezzi",
+      "category": "Tecnologia",
+      "description": "👀 JETech Pellicola Protettiva per iPhone 18 Pro Max/17 Pro Max, 3 Pezzi\n💰 A soli 9,01€ invece di 9,99€ (-10%)\n🔎  \n⭐ 164109 Recensioni: 4.5 / 5.0\n🚚 Venduto da JE EU Store e spedito da Amazon",
+      "price_new": 9.01,
+      "price_old": 9.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FJL4YW73?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FJL4YW73",
+          "title": "JETech Pellicola Protettiva per iPhone 18 Pro Max/17 Pro Max, 3 Pezzi",
+          "price_new": 9.01,
+          "price_old": 9.99,
+          "discount": 10,
+          "amazon_url": "https://www.amazon.it/dp/B0FJL4YW73?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67030",
+      "source_image_url": "https://cdn4.telesco.pe/file/RcszvMWF-SCteg7worrFE7X3Z_xKUoCbRh82i_SDF8O869XuYjQ3vnLgh8dKWHFY4_xmksiGM3CdFQ9Yd9Y2ENZBDo31rltNucbVQAWRll3i8Vs88sWA8dznFGnch3IJ1HBr9-_D1-KsGSyaC9sqs-Y7xT8WgKcXCRqmkkhPTemh9ZIjs3hhUYviyAs1WlxXKVbswYNT4wtvWralWYZ4moJxOgj2lgYpDtjkfufYS2SWVNAmflzw7OwmDgMuyyaYOlt0fJQDqcj9UZbKHFlHwL2IsPu2dDy0KVzXsqsANC_9eft1AtZENrBz0Z2wY5T4FaTk7QE2H7F_I_80YNkmCQ.jpg",
+      "source_published_at": "2026-12-28T13:53:34+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T14:02:47+01:00",
+      "published_at": "2026-12-28T14:02:47+01:00",
+      "expires_at": "2027-01-02T14:02:47+01:00",
+      "image": "images/2026-12-28/B0FJL4YW73.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0FJL4YW73.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T18:10:05+01:00",
+  "updated_at": "2026-12-28T18:23:51+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -9201,7 +9201,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67003",
-      "source_image_url": "https://cdn4.telesco.pe/file/jYwPKhAOcjFXl9nHlsoERAWPUrlW-xhhOiqgZweLDFJAOQewKPQ8OPT40rb0SG0jYCwmggufZhVKTjZCynu1rnVuIWH-_69Jy2JggLV-99SqOccaiHrBUbkXd9_0m_puhilArpZs3pIAuGqqvbfaegy28jDCEcSqyW5KYbEQG4s1NMp4-END3FCkwYhXqjLULUaBGqNH3HkCXj99kUL-uQaJA7LEkd3eRn-iIeQizviipIWlhxZuCm0IkERIAVrqhepp79_OIjY1iZ5RZw2On3POIcNW0hNAkDZIHB8PT3nyS24ZSd5WWKLNzFOA-kPpwnPNAbtIYURmUgMeTDt4lA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Jrkk5-bmal0yj2ZQ4hPRDgn7xNdPlbypNmSmwFjTYp1PyBS4isRkk7JRlWDU0oN0OS4iAfi_iaSO-NIwHo25mOLM8lI6r6U_AoPufBpUOAl8ZBIL9IR6-alJ462kq2VB3oIYCPy9QBUdOlEd2b_NxNBQHNHhMm2jGzTWUaKGH1O3lI5u5XrMI6HixbS2Yq_qumbnTjEBnTMkn_J-NERZ9gR6bXnQM8EqsbTF0b7xPOyqFY-ssbpxG7muRDOzJDKqAANHrvEWdv_-yf72jmaMEKwSU-SnPgkdozxk16gbvF5x2i6Nk_z05PPgAM53ubA2Qzyy_qhyMfA5etjmFITRYA.jpg",
       "source_published_at": "2026-12-27T18:30:39+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -11836,6 +11836,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B071CP8PF9.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-28T18:10:05+01:00"
+    },
+    {
+      "id": "20261228-B0CZXW4PRS",
+      "asin": "B0CZXW4PRS",
+      "title": "adidas Uomo Essentials Shirt",
+      "category": "Moda",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 11.99,
+      "price_old": 12.99,
+      "discount": 8,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CZXW4PRS?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83890",
+      "source_image_url": null,
+      "source_published_at": "2026-12-28T17:06:20+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T18:17:25+01:00",
+      "published_at": "2026-12-28T18:17:25+01:00",
+      "expires_at": "2027-01-02T18:17:25+01:00",
+      "image": "images/2026-12-28/B0CZXW4PRS.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0CZXW4PRS.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261228-67047",
+      "asin": "B09NBF9PTK",
+      "title": "ZYB Custodia PC Portatile 13-13,3 Pollici,Custodia per MacBook Neo 13 MacBook Air 13 Pollici M5 M4 M3 M2 M1 2026 2025-2012,MacBook Pro 14/13",
+      "category": "Tecnologia",
+      "description": "👀 ZYB Custodia PC Portatile 13-13,3 Pollici,Custodia per MacBook Neo 13 MacBook Air 13 Pollici M5 M4 M3 M2 M1 2026 2025-2012,MacBook Pro 14/13 M5 M4 M3 M2 M1 2026-2012 Borsa etc 13.3 Laptop-Grigio Scuro\n💰 A soli 17,08€ invece di 19,98€ (-15%)\n🔎  \n⭐ 8639 Recensioni: 4.7 / 5.0\n🚚 Venduto da ZYB EU e spedito da Amazon",
+      "price_new": 17.08,
+      "price_old": 19.98,
+      "discount": 15,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B09NBF9PTK?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B09NBF9PTK",
+          "title": "ZYB Custodia PC Portatile 13-13,3 Pollici,Custodia per MacBook Neo 13 MacBook Air 13 Pollici M5 M4 M3 M2 M1 2026 2025-2012,MacBook Pro 14/13",
+          "price_new": 17.08,
+          "price_old": 19.98,
+          "discount": 15,
+          "amazon_url": "https://www.amazon.it/dp/B09NBF9PTK?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67047",
+      "source_image_url": "https://cdn4.telesco.pe/file/Gs1Tbl-7Y2WyVfiQ_ZgpN9gO8Gf0cY6Fd0spMR7O21GFZLKlMSNKF3sW0senbefzLjs51WgKiYzex89VfnOqa8fINTRrfkaRLuCiSjfgC0alE6YJwqZ0jPJFFwloDaAG5S-48wG2u4SKrhid3wt45CmNbElr8vw_dW-606Lw6s7H3Pr9duyP4_yDGszQJUhwGeonZhybfmkRAedw8sD13GbjjVBTUb4hJpBrJ8ZvyRsZ0s7U508Zpt4YH5SkYl-3Znlti5Qw6gdaoCiwdIiusZyb_E572eplathA0AW3jKYFW8najuod0ThVg49uxiXk4C4FdLJ2WFUuq3sK1vafdA.jpg",
+      "source_published_at": "2026-12-28T18:15:08+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T18:17:29+01:00",
+      "published_at": "2026-12-28T18:17:29+01:00",
+      "expires_at": "2027-01-02T18:17:29+01:00",
+      "image": "images/2026-12-28/B09NBF9PTK.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B09NBF9PTK.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

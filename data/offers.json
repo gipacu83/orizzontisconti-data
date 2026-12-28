@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T21:55:43+01:00",
+  "updated_at": "2026-12-28T21:55:46+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -12150,6 +12150,31 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0GHYL1C4X.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-28T20:03:37+01:00"
+    },
+    {
+      "id": "20261228-B0GR739P7S",
+      "asin": "B0GR739P7S",
+      "title": "HDR 10, Bordeless, AI 4K Upscaler",
+      "category": "Tecnologia",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 324.55,
+      "price_old": 380.21,
+      "discount": 15,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GR739P7S?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83893",
+      "source_image_url": null,
+      "source_published_at": "2026-12-28T18:39:52+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T21:47:44+01:00",
+      "published_at": "2026-12-28T21:47:44+01:00",
+      "expires_at": "2027-01-02T21:47:44+01:00",
+      "image": "images/2026-12-28/B0GR739P7S.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0GR739P7S.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

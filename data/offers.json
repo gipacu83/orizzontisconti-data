@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:21:30+01:00",
+  "updated_at": "2026-12-28T10:35:34+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -7917,7 +7917,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66973",
-      "source_image_url": "https://cdn4.telesco.pe/file/h-mML_t3gO95hxDOE_eKT5I-rPjLR26MXlh3xzUxcsI_YdrStyHBZ46FuWyga2FKKhptoSQRMQSMRp2sS1kk1MOGbj0zt_DNTfqG4YKZs9V6EmJ89v3-3J1zgg4fzXKMWa0wBmFl9wBEjY3jhSb5kCvUKF6lfiU_sSN-BIVOujI-ISuKtKdCiixa3yzoVFtDUu004Ave2-qijZCrE_EGDEnTclk9DoMdyPCULoSaGWulU58vg3uz6o4rAatLc6V9i1mShzSFZhU8jkTXapfzadtQtCmoCZcUf50AmmdcTU84OgDfvRWzJWLlGE3DGykKhtf65dT7wDkA0gYgCflqkg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/iYRRHVlrCD6kUSVVzToN6qP0w-pJtU94UtNv6V1v9IaFEF_ml_JIcYAqhbwAYFVJ7_utQbVT2H7IuDzL4Bc6MAZjMTnB0HPn-wRR9wAVWGVkFPwThTueQ19-iDK_EZ-mMlwSgS0PAf45iZdcF0httO-tcoQ8vdBs22u79ahalXiO-20FZ6pAP5FMknQRjCALtEOwISa_uAhl2XUnt0X1ZZ1wJe8Mw865jLnd8nzaruZKs5mv3g5OGZ9YasF6Hfn0T5eYfdNYZs4R5POfoggBMyp85GIsb2DoitHkWXzjNL_1WOkoubTZfNYBh7qDYenRDYo6_9Y4dbwKhL27Rfc48A.jpg",
       "source_published_at": "2026-12-27T10:33:28+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -9992,6 +9992,40 @@
       "expires_at": "2027-01-02T10:16:54+01:00",
       "image": "images/2026-12-28/B0HR1FMLMN.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0HR1FMLMN.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261228-67016",
+      "asin": "B0763N7WMP",
+      "title": "Cecotec Macchina da Caffè Espresso Power Espresso 20. 850 W, Pressione 20 Bar, Serbatoio 1,6 L, Uscita A Doppio Braccio, Vaporizzatore, Supe",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 Cecotec Macchina da Caffè Espresso Power Espresso 20. 850 W, Pressione 20 Bar, Serbatoio 1,6 L, Uscita A Doppio Braccio, Vaporizzatore, Superficie A Tazza Calda, Finiture in Acciaio Inox\n💰 A soli 52,99€ invece di 69,99€ (-24%)\n🔎",
+      "price_new": 52.99,
+      "price_old": 69.99,
+      "discount": 24,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0763N7WMP?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0763N7WMP",
+          "title": "Cecotec Macchina da Caffè Espresso Power Espresso 20. 850 W, Pressione 20 Bar, Serbatoio 1,6 L, Uscita A Doppio Braccio, Vaporizzatore, Supe",
+          "price_new": 52.99,
+          "price_old": 69.99,
+          "discount": 24,
+          "amazon_url": "https://www.amazon.it/dp/B0763N7WMP?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67016",
+      "source_image_url": "https://cdn4.telesco.pe/file/ZTODUItjqUm3M0cj_aBci24o9llXXneNaxtkWPz6ufCrdKlUHcpOXVU6igaevNz-6UfYMpIL0GIuia92A6jRNyR1TpkJvNnz0dDSLiKVYgdh2NOnY1GHnoMVQ6Hc4K82C_8n63aejneUn8SmMvBDQSZkZjRaEJcIg2uniTUc3S3H5E3inrEUkW-KhruQwNZSqjS8uSeNmFJ-fwiv7IAOhUdnDsOBPYg90FXUgKyd9gjQJelkVodgrnRxxLrjRcigOSy05vG_2tpdP9k1ZO-hpg2aG3vP1VknC-3ZS3mIYISyv5Hi10aeOesptUiIlNkG21fb6is6H36YThyBi11BhA.jpg",
+      "source_published_at": "2026-12-28T10:18:11+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T10:31:53+01:00",
+      "published_at": "2026-12-28T10:31:53+01:00",
+      "expires_at": "2027-01-02T10:31:53+01:00",
+      "image": "images/2026-12-28/B0763N7WMP.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0763N7WMP.jpg",
       "image_source": "channel_logo"
     }
   ]

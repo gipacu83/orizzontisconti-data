@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T03:24:21+01:00",
+  "updated_at": "2026-12-28T03:38:58+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -797,7 +797,7 @@
       "expires_at": "2026-12-30T02:21:45+01:00",
       "image": "images/2026-12-28/B08X5CK7DK.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B08X5CK7DK.jpg",
-      "source_image_url": "https://cdn4.telesco.pe/file/nbgYMnfsB6IZ4Ffqm4rMQVusEvvCJsFAtA3duYMVCAM3CorguAirYnfjDS1HriCNRAayXuQbXCaeSSZi48tJkTsokk_m1A-Uc-mA7Uwy0n-2zmStHFFCv0WYEqnfGKx2HoY4AB0aSLZhtovYBI8GPUepqciNmak5DD1FuG45UnSGIXyGW1Oirpd82SmK5-EqmAgjLoCsiGBmEiy9VOvBfW6E-JdQD8h8qwlnfyzX0gnnoXL0LoatVheEAsY05QI-GfmO8AASq8R1wcUF82uSMn8tiC1GXscAmCeV4IYfCt4T7ubY5tMyYlNMPI4GeyWnsKIx_yMhr7Q6a6ocmH-66g.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Y8-kQ4Hhc4Qjd8p1oYAReSspg1_K4-2x2gabDrTdcTW5yFWBx5p1qZg1uIbUH2KaWNUvr_1h8x_RVBRo4BrpV2l4q7GnONg-LdKwWrpY1_P-mElHP14PLSRzN-KLHJI49BV-NxJvGpQloZcWqfvEaIKXoMeMBUX_40Xc5-PY1XETEeIEDktrIMIlYOxSdp7N1IEHOwpBFDQ48e3J82uL-LoRYMMueKWdg8njZvej1M4kn6CO7dy8ZYoCfOvkCQQZA4_8TLB-VQsjrIcmt-fDkr2NCeTkWFnhoXXfuosFYoNnIwiWbSbs6DcqzISNKzpULSXzBL4fQcKjr3cT8wvRdg.jpg",
       "telegram_published_at": "2026-12-28T00:51:29+01:00",
       "image_source": "amazon_logo",
       "telegram_error": "HTTP Error 400: Bad Request {\"ok\":false,\"error_code\":400,\"description\":\"Bad Request: message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message\"}",

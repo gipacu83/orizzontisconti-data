@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:27:15+01:00",
+  "updated_at": "2026-12-28T19:40:44+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -9332,7 +9332,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67006",
-      "source_image_url": "https://cdn4.telesco.pe/file/fGYUza3hQQzwHd-8tV923IhUPdfCFFuWKYD17I5LAKjBMPW2faM6cZewBP-wYpSiyY3FgcsoY89ov2w-pOOfEcN5hwIsIk3P8VAG0OndESwWxU1Q-oGngZgk05AXik0FfsUW-YYYjNFI3BEW_rn2qZ_M0RgWrZYBQSK6JeiRC2bZDRG-FWioSz30E-rDZspkMAjSAJA3bmj4FKLMwl-9TYv0iG3ssR1T4xDDjXqvjBuhH3PK1nvzLbgeHgntIufYdiVaV7JSPdgtgply2ZM8pE3LqDETpxXwVB3QCk1HYvHN8-gCrwAuUNrMtctozGP0tl8sqKxDb32lqVV3TRO6_A.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/kwX5-81jtzmuZw2slBL2i7JHcyY5P0xSCeQuiSARs8wAVTSkVShTrYswb1_isvu1hNsUNiOLTgTJvsYBjOQ_lqYVBbuHbo_C_UFatsiQNKOMAJb06baFUauxnGNCo0Y6t3naH-OD8DmgpIFp3-xAHduqrZDZudVFLsI7OWBlrhml0Fb7J7xBI7f8x3AUGk8lHlLFjO_jnpGHYSOI1kJ8wyx4mCf0EXxCn6tfc336jEyCcCZAbnQgll6Sj1tP9WttYa4uCMcLZwH5W30uUxXvbSyXm9OtDyLe89_XUeWG9-ahYgpIk3jNbhaCPN8jNW08UXDco-Lrnp5WjuwT-ieM8Q.jpg",
       "source_published_at": "2026-12-27T19:16:48+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -9367,7 +9367,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67007",
-      "source_image_url": "https://cdn4.telesco.pe/file/O2kqRyxZgMw5dJC7n2HMSHGxVHANqeOb0it4HcHyQLT5j504rGGl4ZXlgVkoKbYydWSFtdrG_NYLpQcXFDCaOiotGMAvUN03h7pf_--93qMUMEmkxKvE3ER287YSznJ5mglas0kF8FztE0KlF2vz2FPy0yzDhNadEErwIDEU7Fbfc_Cyj0GU_DWPdckeJ72hrlUMnp3_JqWqhxYGlIHPP7hzIB7LuCTHVvBw-imDo2_yA20DgpVrhGYk7jWnswORLlXngR8oBPgvVjU4t0hfAX5La0GIetEAXcc4U388h9VurGj6ktkHZCca7E2-cS0oTEJrPVW6H-ZGLYrq0rGfJA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/SGxWHOV8gvP64Ea4JWLDnFnXIpRXd5VJHPjFBFB0NQLspNHWh8nhIJhb16xUMC9fW8gfL1e01fncQbbFK-_NlZ5Hw3glk0c_qoUl5eXa9chZ0R2rv45GZvaI4DIxa5ETxzSv9CJwlB4pobH0qhTXV2_N-PmBeQjY3uiKuXRWrpLI6fmNIfLlcz8eeb31mVsubrIcEcF8MrIMOae5-QEomsXajoQpl8PC1H2eJ_j8wPLpxMHcNjLTWQN8BFGNu3v6YwmCb3zonRk-s3BcS-cdqzq-Nk1OCJ0Lw12jvrSLn0smkriXf0JmcoyDxGaKiiABQGgoEgGo-_GHEWOnk9cEYw.jpg",
       "source_published_at": "2026-12-27T19:32:11+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -11993,6 +11993,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0FJL75S3F.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-28T19:27:15+01:00"
+    },
+    {
+      "id": "20261228-67051",
+      "asin": "B0DHRWZ31K",
+      "title": "Plafoniera LED Soffitto Quadrata 20W, Lampada da Soffitto LED Moderno 4000K",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 Plafoniera LED Soffitto Quadrata 20W, Lampada da Soffitto LED Moderno 4000K\n💰 A soli 9,49€ invece di 13,29€ (-29%)\n🔎",
+      "price_new": 9.49,
+      "price_old": 13.29,
+      "discount": 29,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DHRWZ31K?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DHRWZ31K",
+          "title": "Plafoniera LED Soffitto Quadrata 20W, Lampada da Soffitto LED Moderno 4000K",
+          "price_new": 9.49,
+          "price_old": 13.29,
+          "discount": 29,
+          "amazon_url": "https://www.amazon.it/dp/B0DHRWZ31K?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67051",
+      "source_image_url": "https://cdn4.telesco.pe/file/OgCLYaAm26oAfNVXF5RcZ0yDbUN3Ut4sYCCHntOYD8vGODMCQu8nNkaOJlQRugyctOrnBlWuwT69KHrZHarSUWNCQKBsKo0vIszMIpksLPOvqkJX2-hbcCHLb8X07GIzHY78AcXWvsOZuyYMu6V17HawN1DvtBGKYIwPceGbjuWsoTc05pRM_rEdlRL59ZvAWJC9O9IbHP2eliHQOnRNPUNAXfr3KUmUC5NQa9qRhhOWlEyoHgdQZQdwJ8-iyVFpcojO-awLsXFsKpCEOXw28DdnbOdhX6htKoNSOLMPHo6G0SORnByVCPaTVA0vsY6bmHnZF5Cbjw_3ppFvn6bVzg.jpg",
+      "source_published_at": "2026-12-28T19:16:42+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T19:33:00+01:00",
+      "published_at": "2026-12-28T19:33:00+01:00",
+      "expires_at": "2027-01-02T19:33:00+01:00",
+      "image": "images/2026-12-28/B0DHRWZ31K.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0DHRWZ31K.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

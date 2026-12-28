@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:11:07+01:00",
+  "updated_at": "2026-12-28T16:22:36+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -8903,7 +8903,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66996",
-      "source_image_url": "https://cdn4.telesco.pe/file/CIc5lmNN6ymii1T-9FGzoQzzjBXHq171l79F4z1feIZX7_yjyxDeoE4QU-Xy8WSUaNMaNMu01fQThU7HP6tPyZ4ZQssDEc3AMhuwLPXsgMzpZiDTcuNB5M6UQFMFrkOWpmL8Jylr_YqMfPyjSIr6L9laAr7ZzPQE5xO0oVN72NRbkpwwZgkmJ5I2Bcp9EqF8Pa4RAo8If65AAs0G3PTNqx0L8ajEWLVnc1Ty_O9vYJG0zRpvtUomF1jzk8kJMSToUhEmVnLsIL7wi7PS3GsmufMjPpGTrHkp_h1qSNFAsBiaVSwr9La8FDF_xap1yk0tm7COOdovberqY87-Sts72A.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/R2PekPPo123ca6adb2t7zJOto5oRk24koQFJ1WEGBGiVUicsqUkJ3NClCs_t7ajkmm95o2GBDn_bD63roFindGLpPIyAqCU1CcEpOWHsOFDUIiAIdF9bED-GCQjisJSheruk4nh49RbZtdDH_ft2H2O_Y902Sdl_igyWQsx-kw1PV6asbBE7k_7iU2jnfgtHE1qnDPwjgBhqH4zdAWvIzYKafanobl5WBITHgBV8J4sUnQeyXtz45sdZ42nTLv2VT8476NGvrJ-GYZpDMUMrM-f8VV_hQCp9lfP2ttoNPa7ePV8555DOi19eeJicCdFm5k73VaS7yeeg_vJxBw3-tQ.jpg",
       "source_published_at": "2026-12-27T16:27:21+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -11347,6 +11347,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0GGXYW9KN.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-28T16:11:07+01:00"
+    },
+    {
+      "id": "20261228-B097B1W1H2",
+      "asin": "B097B1W1H2",
+      "title": "Protein Works Vegan Complete Meal 500g",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 9.99,
+      "price_old": 12.99,
+      "discount": 23,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B097B1W1H2?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83887",
+      "source_image_url": null,
+      "source_published_at": "2026-12-28T15:05:27+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T16:16:59+01:00",
+      "published_at": "2026-12-28T16:16:59+01:00",
+      "expires_at": "2027-01-02T16:16:59+01:00",
+      "image": "images/2026-12-28/B097B1W1H2.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B097B1W1H2.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261228-67039",
+      "asin": "B0BXDVMLGM",
+      "title": "Lagostina Ingenio Essential Plus Padella Ø 26 cm, Padella Antiaderente in Alluminio per Gas e Forno (no induzione), Indicatore di Cottura Th",
+      "category": "Casa e cucina",
+      "description": "👀 Lagostina Ingenio Essential Plus Padella Ø 26 cm, Padella Antiaderente in Alluminio per Gas e Forno (no induzione), Indicatore di Cottura Thermosignal, Utilizzabile con Manico Removibile (non incluso)\n💰 A soli 16,99€ invece di 23,00€ (-26%)\n🔎  \n⭐ 737 Recensioni: 4.4 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 16.99,
+      "price_old": 23.0,
+      "discount": 26,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BXDVMLGM?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0BXDVMLGM",
+          "title": "Lagostina Ingenio Essential Plus Padella Ø 26 cm, Padella Antiaderente in Alluminio per Gas e Forno (no induzione), Indicatore di Cottura Th",
+          "price_new": 16.99,
+          "price_old": 23.0,
+          "discount": 26,
+          "amazon_url": "https://www.amazon.it/dp/B0BXDVMLGM?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67039",
+      "source_image_url": "https://cdn4.telesco.pe/file/IOHmQsdojt3b9H4yJHJSOYaj2Jc7P5gKlXvs9u_xW6uYSKgo_h_ts7jnj_cAkVDK7KEgiurs-Mdtd8nukBAGjsyEXlmxpPNSX-no2I125S-aiatE_j9cEgayQj3EbVpjU1TN-wFjBmDFCF6-59s1aSHSX3mu79RfssX9u600uvRKi7R6O26z-2DnzgJVM8hRywNjMTuhQ611hp0uQbfBo5NNIGCmE_T9kl4CyJCaTTEG_agPVTtMnm3XT3GcMMFI3anvEZK8u0sYRtTIZqySHGbB4xk3yFjR64iAOuGwgG8woj9nQmdJcMJXtq849b5s4gELMlrRehIal38YaFSolQ.jpg",
+      "source_published_at": "2026-12-28T16:12:01+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T16:17:00+01:00",
+      "published_at": "2026-12-28T16:17:00+01:00",
+      "expires_at": "2027-01-02T16:17:00+01:00",
+      "image": "images/2026-12-28/B0BXDVMLGM.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0BXDVMLGM.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

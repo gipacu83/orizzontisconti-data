@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T17:35:16+01:00",
+  "updated_at": "2026-12-28T17:45:32+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -8344,7 +8344,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66981",
-      "source_image_url": "https://cdn4.telesco.pe/file/nbgYMnfsB6IZ4Ffqm4rMQVusEvvCJsFAtA3duYMVCAM3CorguAirYnfjDS1HriCNRAayXuQbXCaeSSZi48tJkTsokk_m1A-Uc-mA7Uwy0n-2zmStHFFCv0WYEqnfGKx2HoY4AB0aSLZhtovYBI8GPUepqciNmak5DD1FuG45UnSGIXyGW1Oirpd82SmK5-EqmAgjLoCsiGBmEiy9VOvBfW6E-JdQD8h8qwlnfyzX0gnnoXL0LoatVheEAsY05QI-GfmO8AASq8R1wcUF82uSMn8tiC1GXscAmCeV4IYfCt4T7ubY5tMyYlNMPI4GeyWnsKIx_yMhr7Q6a6ocmH-66g.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Z5UnNw2cM42XpWjDbJ71hEcCzvDL9TuFK6F9-as9YAq5iK8waOQqOnT8dA7rGbV3xqsEzBviMibXwkusEqV9hutWqdLyuKFZCX0s4GlhgAbL7KgS3NHJWT3L_4pmSlgQm5l-4cXC2o_3G6U5KeN55QDgg-RS3ISXx_Sph5MgSk7jY1-Fx6GtP7ELo5uRRNHc2Bif6ZTGqgfd5HzRu_s9ztkb7xaIGgu8JLEkiyjPh3lS99dl4-1Gjvxr1vVL5236nFyGKiMgFHk36CA2yRFEV5XiIwgvkrWj-nVw2Y1XEpKChAFgLrpi7MQiduZghS3z4hcGw9qdjrtzJ0DD9OK4Lw.jpg",
       "source_published_at": "2026-12-27T12:36:41+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -11626,6 +11626,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B00IF96KX4.jpg",
       "image_source": "channel_logo",
       "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+    },
+    {
+      "id": "20261228-B0B42GB842",
+      "asin": "B0B42GB842",
+      "title": "adidas Unisex - Calzini sportivi",
+      "category": "Moda",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 6.99,
+      "price_old": 10.0,
+      "discount": 30,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0B42GB842?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83890",
+      "source_image_url": null,
+      "source_published_at": "2026-12-28T17:06:20+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T17:37:32+01:00",
+      "published_at": "2026-12-28T17:37:32+01:00",
+      "expires_at": "2027-01-02T17:37:32+01:00",
+      "image": "images/2026-12-28/B0B42GB842.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0B42GB842.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261228-67044",
+      "asin": "B0FJQP2WFN",
+      "title": "Caricatore USB C Rapido, 2-Pack 40W 4-Porto Presa USB Multipla PD+ QC3.0 Carica, Spina Alimentatore USBC Caricabatterie per iPhone 16 15 14 ",
+      "category": "Tecnologia",
+      "description": "👀 Caricatore USB C Rapido, 2-Pack 40W 4-Porto Presa USB Multipla PD+ QC3.0 Carica, Spina Alimentatore USBC Caricabatterie per iPhone 16 15 14 13 12 11 Pro Max, iPad, Samsung S25 S24 Spinotto Adattatore\n💰 A soli 13,71€ invece di 15,99€ (-14%)\n🔎  \n⭐ 35 Recensioni: 4.4 / 5.0\n🚚 Venduto da enshizhoulongyudianzishangwuyouxiangongsi e spedito da Amazon",
+      "price_new": 13.71,
+      "price_old": 15.99,
+      "discount": 14,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FJQP2WFN?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FJQP2WFN",
+          "title": "Caricatore USB C Rapido, 2-Pack 40W 4-Porto Presa USB Multipla PD+ QC3.0 Carica, Spina Alimentatore USBC Caricabatterie per iPhone 16 15 14 ",
+          "price_new": 13.71,
+          "price_old": 15.99,
+          "discount": 14,
+          "amazon_url": "https://www.amazon.it/dp/B0FJQP2WFN?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67044",
+      "source_image_url": "https://cdn4.telesco.pe/file/WXCYsByPcgjZIHeCi2S4lhw_BrHhhWTZFwD1R8izs1ilmdFWnBtANi5CtoqOtnNukDHYfg2XPY9J9Xm0jdjaxCI0Gvtw5Xvu_9a1mGjcTnjFlgyijqaN_0RtqK-JiVLsLw57dHvXeh2zg_Jsv1YCQy-pZeCyqORBMRwKWAit0yxVzbtVz7ttt4yobsawoedfoTYQAFT6t_j9x0k8S-Z6kj4Zj_SOkha6Avg9EldV8tmIPbbn4IbXXToeefQt6FsYuH7Q8Ii3-Y0TZiMjiFe0YcG4F0RVArgtaHGeeaweOCPXKx5YwiLpAWctercw2x6i41p8LfjU3LJeqsr2ftzAxw.jpg",
+      "source_published_at": "2026-12-28T17:28:57+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T17:37:41+01:00",
+      "published_at": "2026-12-28T17:37:41+01:00",
+      "expires_at": "2027-01-02T17:37:41+01:00",
+      "image": "images/2026-12-28/B0FJQP2WFN.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0FJQP2WFN.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

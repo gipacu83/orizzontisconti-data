@@ -7,12 +7,11 @@
     "errors": 0,
     "queued": 8
   },
-  "last_run_at": "2026-12-28T11:24:27+01:00",
+  "last_run_at": "2026-12-28T11:37:50+01:00",
   "last_summary": {
-    "new": 1,
-    "skipped": 162,
-    "paused": false,
-    "skipped_no_image": 1
+    "new": 2,
+    "skipped": 163,
+    "paused": false
   },
   "paused": false,
   "seen": [
@@ -95,6 +94,7 @@
     "pallok/83879|B0H99PB9BM",
     "pallok/83879|B0H99RGTYV",
     "pallok/83880|B0GK95NSBF",
+    "pallok/83881|B0DYVTSQ3D",
     "pallok/83881|B0HBCGS7BX",
     "pallok/83881|B0HCBP287X",
     "salvatore_aranzulla_offerte/66866|B0FHJRWHHM",
@@ -238,6 +238,7 @@
     "salvatore_aranzulla_offerte/67017|B0HJB5DWPB",
     "salvatore_aranzulla_offerte/67018|B07W6HCFYX",
     "salvatore_aranzulla_offerte/67019|B0DKPC7QFH",
+    "salvatore_aranzulla_offerte/67020|B0G7TMHWV6",
     "ultimaofferta/60306|B0FJ9XG43W",
     "ultimaofferta/60312|B0HMR6XKRK",
     "ultimaofferta/60319|B0C2S2J7JP",

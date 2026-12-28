@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:24:30+01:00",
+  "updated_at": "2026-12-28T11:37:50+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -8187,7 +8187,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66977",
-      "source_image_url": "https://cdn4.telesco.pe/file/eTGTW7ZiKwfduIZ5gjoyLu3nIKN0zjmDOEKAmL2YXGzRdb6y1FE84BDlmZnFYMWrGvdle4OIcGZc_BftLEzV4vPBqco7EpQvmzpwNmy0kxUSiVRiXiUhF2S0hQJslM9q-zAc1GBjSbA1oW4HqBVC0dZ00C7GKP4Z-Ck4fJUGPWv2oyPt-fzIeUDhIVBQxt_1ehOb-_9M02Va8mY-21J9M2DaUKzg-QRzaCSl_h50sHqkITDz6eSNCP__C_QcurtAOyZJjgzHoL4F8jN4Y_x1MMbUOGJdZ0oMyCUpg2DvRkAbVzkfh7YbPPVaNhY4bfUsfk_fp1DKT-pHUykdXz105A.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/gpXeReEuQt8tSc9N-eJO2AHTLVg6DLsAEwkeow-MifL599cNbHXd1HO9zKYtNzbrO5Lgb69jBJjq4YmzKNzJWaHW3Rj5DxNcQB9NwuMU1jl_U9fOrCXv7Br2aA5iseGobrEIJBfIm8kELvYKOooWH9_te7aBBluulOsBSxZE6OcklyCoYjDiqS6zw4IpUDprbSVFi0SOqDhTl5jFuQSLDvWqTRkhJpaAzd4Kq0i-fIrRfj49VR-M0WiAaFW2xL73HFKOQL0_laZAvqW23J3IFc5fjsIi77OgRg6QIxDIWPkca-WkHCdYyho-pz2vaKEnZ5TqhvtHU1sVWCTghPVBgg.jpg",
       "source_published_at": "2026-12-27T11:35:04+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -10214,6 +10214,65 @@
       "expires_at": "2027-01-02T11:17:11+01:00",
       "image": "images/2026-12-28/B0DKPC7QFH.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0DKPC7QFH.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261228-B0DYVTSQ3D",
+      "asin": "B0DYVTSQ3D",
+      "title": "FELIX Snack Liquidi, 44 Confezioni da 10g",
+      "category": "Casa e cucina",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 16.59,
+      "price_old": 22.62,
+      "discount": 27,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DYVTSQ3D?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83881",
+      "source_image_url": null,
+      "source_published_at": "2026-12-28T10:47:33+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T11:32:11+01:00",
+      "published_at": "2026-12-28T11:32:11+01:00",
+      "expires_at": "2027-01-02T11:32:11+01:00",
+      "image": "images/2026-12-28/B0DYVTSQ3D.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0DYVTSQ3D.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261228-67020",
+      "asin": "B0G7TMHWV6",
+      "title": "Lefant M210 Omni Robot Aspirapolvere Lavapavimenti Rullo 20.000Pa",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 Lefant M210 Omni Robot Aspirapolvere Lavapavimenti Rullo 20.000Pa\n💰 A soli 189,99€ invece di 559,00€ (-66%)\n🛒 Risparmia 10,00€ al Check-Out!\n🔎",
+      "price_new": 10.0,
+      "price_old": 559.0,
+      "discount": 98,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0G7TMHWV6?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0G7TMHWV6",
+          "title": "Lefant M210 Omni Robot Aspirapolvere Lavapavimenti Rullo 20.000Pa",
+          "price_new": 10.0,
+          "price_old": 559.0,
+          "discount": 98,
+          "amazon_url": "https://www.amazon.it/dp/B0G7TMHWV6?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67020",
+      "source_image_url": "https://cdn4.telesco.pe/file/XuKojEcqfCYLJmUxG1cTRS57_XqsY0RQT9q-fC70zw2JCpvkudpiRwMC-aaIQaNScoajGq0h4PnhOAGOPypgDrgLqOp_ihb-1XRBiaRz5wVWWtHRl4cuBHcjfI2WZ8fBNu7rZAtdQuW5kzHQMKjBzF_Six5ujSUvnxfB7PoCcgRYv7da016mrxkREyLDoSGpQv6WpVvVjIl_SuloqoBtVoaYrYIaqSgAWUJ9Ggqx2n26tZ2jsAARD83KPnZ2CTlKoJJW1s05mpzqK856veXyPk25A4QhpHmmTkFjkXFgE7BgVQXKLo0OJPIN5F5VF26lF6GKSOWj9b_1thodRD1AaQ.jpg",
+      "source_published_at": "2026-12-28T11:19:41+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T11:32:13+01:00",
+      "published_at": "2026-12-28T11:32:13+01:00",
+      "expires_at": "2027-01-02T11:32:13+01:00",
+      "image": "images/2026-12-28/B0G7TMHWV6.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0G7TMHWV6.jpg",
       "image_source": "channel_logo"
     }
   ]

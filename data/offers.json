@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:08:10+01:00",
+  "updated_at": "2026-12-28T11:24:27+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -10175,6 +10175,40 @@
       "expires_at": "2027-01-02T11:02:36+01:00",
       "image": "images/2026-12-28/B07W6HCFYX.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B07W6HCFYX.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261228-67019",
+      "asin": "B0DKPC7QFH",
+      "title": "ZzzQuil Natura Melatonina Integratore per Dormire, Gusto Mango e Banana, Con Valeriana, Camomilla, Vitamina B6 e Estratti alle Erbe, 72 Gomm",
+      "category": "Casa e cucina",
+      "description": "👀 ZzzQuil Natura Melatonina Integratore per Dormire, Gusto Mango e Banana, Con Valeriana, Camomilla, Vitamina B6 e Estratti alle Erbe, 72 Gommose\n💰 A soli 19,99€ invece di 27,39€ (-27%)\n🔎  \n⭐ 407 Recensioni: 4.5 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 19.99,
+      "price_old": 27.39,
+      "discount": 27,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DKPC7QFH?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DKPC7QFH",
+          "title": "ZzzQuil Natura Melatonina Integratore per Dormire, Gusto Mango e Banana, Con Valeriana, Camomilla, Vitamina B6 e Estratti alle Erbe, 72 Gomm",
+          "price_new": 19.99,
+          "price_old": 27.39,
+          "discount": 27,
+          "amazon_url": "https://www.amazon.it/dp/B0DKPC7QFH?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67019",
+      "source_image_url": "https://cdn4.telesco.pe/file/n0559dAc5ARQOkZ6z6nr3ckWH0Bdt5FrQPB1NW6PdSsltEhAWPU2HyKj4HFJXoMjVqMzRxyQIE852vmQQHmkuCrIlNgRAxYNrq_f0ZKdLaBR57zuThJ_RQHip7SEMwoGGTXcybhq928ODTNuTv6_BhEUmhsDoHyuiaB96-Eah6_ApGr3QOv4E91QADQ9rlCqdX7E7xcM8d8ELrqaKf9HbAWSZBaOKqqJ9-h8hI-9a5i2Hh5Nj4H7Jyh2vWlIg2PRETjuvmKPefPHrnycwuQvtHSxEgwyvqKxMu4dubp6Uvw4ShFk_CsWNGxPKVA81XfjDFnLcu1priP0GD2wem3S0w.jpg",
+      "source_published_at": "2026-12-28T11:04:16+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T11:17:11+01:00",
+      "published_at": "2026-12-28T11:17:11+01:00",
+      "expires_at": "2027-01-02T11:17:11+01:00",
+      "image": "images/2026-12-28/B0DKPC7QFH.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0DKPC7QFH.jpg",
       "image_source": "channel_logo"
     }
   ]

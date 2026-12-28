@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:51:14+01:00",
+  "updated_at": "2026-12-28T09:02:38+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -7612,7 +7612,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66968",
-      "source_image_url": "https://cdn4.telesco.pe/file/iKPChkwlIffrYwfImFy-xKdVQWX8j71qSj4aGTXnB4GKcg4vSiXGCboI4ktRRWQwSsH5saTDqAUMgPZmbwD2qnGGwD7dyh2UGrszSCtSgM1H6TDZurbqVyPhMPJXruN86T8NEBxQcNYliPTkvqDe6D4C6WhZ_OgEQz9TbLamIF6Y-eRzUieA4OEtVmxNCgdoobtCRf594ncQcZmJaeO7EjdALPem74emZPdXAwSmpmKtOuR8itrBl8suIZpDgorhhLm89zqrq2zDxFMC3giEjCBDHJuKS90HTpAVmm8Bl9JsMEmggR535s0f9JAgslbp-FyYbsYGRaMEDw6tci1KrQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/F8d2eE5MR2pSd-mwwL_2rRihlt6wVKSWEK67a9QOLz_YWfcUGd7sxi18wcsJtaJjdN3Zjb3zOXNegusRkpz-lIcscyB7b5z7JK2vh8RRasR_eFPKFr0FXdvFyGB7SyR3evOk2Yussz1A5Rj1-yk4PSpjx_UkpV_UrWdfTdebyHEmmnmndE6a4scjjb6w5-ttmTKKqgbNx07l5U9HmOvTP0QLq8t9ATVltnnyEa4rSNa15gwUeNzcb9mqzLbsvA4NSmhi9RySUnXzflhyb60SQDXSZBBOqDwLvOQ3gf3kqWsYX-MQlss0bJ90wVgGzgsnlJ2A3QVFiYo3NmYNDART3Q.jpg",
       "source_published_at": "2026-12-27T09:01:04+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -9656,6 +9656,31 @@
       "expires_at": "2027-01-02T08:31:48+01:00",
       "image": "images/2026-12-28/B0H8BJ69F3.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0H8BJ69F3.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261228-B0199CATB4",
+      "asin": "B0199CATB4",
+      "title": "Kinder Bueno White, 5 Confezioni",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 2.99,
+      "price_old": 3.99,
+      "discount": 25,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0199CATB4?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83877",
+      "source_image_url": null,
+      "source_published_at": "2026-12-28T08:31:29+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T08:57:35+01:00",
+      "published_at": "2026-12-28T08:57:35+01:00",
+      "expires_at": "2027-01-02T08:57:35+01:00",
+      "image": "images/2026-12-28/B0199CATB4.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0199CATB4.jpg",
       "image_source": "amazon_logo",
       "logo_small": true
     }

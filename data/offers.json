@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:24:59+01:00",
+  "updated_at": "2026-12-28T15:38:33+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -8772,7 +8772,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66993",
-      "source_image_url": "https://cdn4.telesco.pe/file/F6T6krypZh5S0-JpDXGk9vA12stIwbXuHAkwRFEHXkoDNS16Vaz_muVVxKqOTOaehXPD6hWJadC2RBfwheJkH1Y6R83M3o8Gz2I-dsT7WYQAd9v5T6p4qj1lwHWwGPzwpJtY3Sca0PyrYwji5Kux3BX_69g7BFE3nAHL-0yUJMYSRn5KXf_qp_UW-uNJ-5ezlSdByz2RAkWvd7XpBbj2X5HWjeAmg4GS7hArxdJJDCdF4FQoRYbkLRANfAL_gBhAfZ_eAWFSz4BvuE6C7gGRtrPacrnddfimVf6zfriiDtZx_NK7J365EfOwnDk03USKkrtuzM2SaJqi2fv1jvT22A.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/K-JIMfm4oVz3H2lgRhz600n42ddvpu0xD17cluQyxMHRDooGZ0tQRT-bj5cjLb-_h59_Yc_E_FyroNAH-z3C1Nv2QVBa4KfPk3YI0VT3ZsgaWErdRV6PFWaMXphZmDa1zY9IKlTb8DHAz3JMCjL8xzlY-hktPsqzBBE5Untq0hS5Gfsk_nx_VV9KDkhhsLSsHXFftvGtJ53JZOJVzcx86lgrUrfkkQOzpFPp7neR2uMqD0VqvVcQKzBQZBjAQMabEDEeE2SIgCVBTmIsIgydHxL2gLl82Jo1Sg2gRizkCpJYoICRXLBoCXWW7GgswNDy4TzyYOEZFObT2lwR7_94ZQ.jpg",
       "source_published_at": "2026-12-27T15:41:17+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -11190,6 +11190,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B087DJZ5TK.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-28T15:24:59+01:00"
+    },
+    {
+      "id": "20261228-B0FG8F3XZ8",
+      "asin": "B0FG8F3XZ8",
+      "title": "VELOCI!! NON DURERÀ MOLTO!",
+      "category": "Casa e cucina",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 3.77,
+      "price_old": 15.82,
+      "discount": 76,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FG8F3XZ8?tag=orizzontiscon-21",
+      "source_message_id": "ultimaofferta/60372",
+      "source_image_url": null,
+      "source_published_at": "2026-12-28T15:25:43+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T15:32:25+01:00",
+      "published_at": "2026-12-28T15:32:25+01:00",
+      "expires_at": "2027-01-02T15:32:25+01:00",
+      "image": "images/2026-12-28/B0FG8F3XZ8.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0FG8F3XZ8.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261228-67036",
+      "asin": "B074M9DZ4N",
+      "title": "Philips Saeco Filtro Acqua AquaClean, Fino a 5000 Tazze Senza Decalcificare",
+      "category": "Casa e cucina",
+      "description": "👀 Philips Saeco Filtro Acqua AquaClean, Fino a 5000 Tazze Senza Decalcificare\n💰 A soli 10,78€ invece di 19,99€ (-46%)\n🔎  \n⭐ 23995 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 10.78,
+      "price_old": 19.99,
+      "discount": 46,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B074M9DZ4N?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B074M9DZ4N",
+          "title": "Philips Saeco Filtro Acqua AquaClean, Fino a 5000 Tazze Senza Decalcificare",
+          "price_new": 10.78,
+          "price_old": 19.99,
+          "discount": 46,
+          "amazon_url": "https://www.amazon.it/dp/B074M9DZ4N?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67036",
+      "source_image_url": "https://cdn4.telesco.pe/file/dhMjFR6z0Ney6ZCQ5mR-suxD_T-D-MLg9O0sYY20oxo22a7IhsP1LWFJoiPqamm4DltPtFhTZ6bNzBQfaNt0HtssHOnv0P8fkoMDhl6yjMUXyEGWlfNETBjsipJG0LAFt1s_HXg7W50dd7hqrCxpzRPeGSHi-5VaBLxANJefLMwKjFNySXGIg0of3uAXxMquwXprmmw0I7R_TYr_m3_77ld8yAFOHqkQEvxepiKpoxoiSWsJpv3TpcAsk0XnRAZ00fW2Wx7rau8_tOiJ-0QNdETA1Xm8iHt9AOwLEc33wUo1Qfc3ukXdzKFCeFIh1kTVJCdNCw8rt-1AMZw3x5r5Hw.jpg",
+      "source_published_at": "2026-12-28T15:25:52+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T15:32:26+01:00",
+      "published_at": "2026-12-28T15:32:26+01:00",
+      "expires_at": "2027-01-02T15:32:26+01:00",
+      "image": "images/2026-12-28/B074M9DZ4N.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B074M9DZ4N.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

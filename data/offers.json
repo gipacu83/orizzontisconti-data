@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:38:57+01:00",
+  "updated_at": "2026-12-28T14:55:21+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -11094,6 +11094,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B08W5FNKVF.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-28T14:38:57+01:00"
+    },
+    {
+      "id": "20261228-67033",
+      "asin": "B0BJZ5CCZF",
+      "title": "JETech Custodia per iPad (A16) 11ª/10ª Gen, Nero",
+      "category": "Casa e cucina",
+      "description": "👀 JETech Custodia per iPad (A16) 11ª/10ª Gen, Nero\n💰 A soli 13,29€ invece di 13,99€ (-5%)\n🔎  \n⭐ 26519 Recensioni: 4.6 / 5.0\n🚚 Venduto da JE EU Store e spedito da Amazon",
+      "price_new": 13.29,
+      "price_old": 13.99,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BJZ5CCZF?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0BJZ5CCZF",
+          "title": "JETech Custodia per iPad (A16) 11ª/10ª Gen, Nero",
+          "price_new": 13.29,
+          "price_old": 13.99,
+          "discount": 5,
+          "amazon_url": "https://www.amazon.it/dp/B0BJZ5CCZF?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67033",
+      "source_image_url": "https://cdn4.telesco.pe/file/M5EeiBETFnFG5b62tyl6Fr1c9QrDqqVbJhrNz-snfiZ0QcIK_4iEo0ZaLBmQ4wKrVPcXAtcH5_uuO1pUEJcyImvVBLYgZveXbnq59tHiDmQx4VBJ9lSI4qVUXOfc8lj98aIph7ah1yYwABlhzDT0ZusRvCY6kHB1Oqd4VSyRTwYnbsezPTxSK5czbd5V-EfUuBV362qVjbGgDxVofhH9e0sykjuIt51GHBP-rK3MzVRT0M3eRuejT9AYkqZZ93Nu9M3LMyVGbl-cSPGB3vHQ6JcUG7W9kvjI3CglZADLb2x3msxsb3m5h3jznl6CWSAP_BoKQKlfOVO0Erg7jzsC-Q.jpg",
+      "source_published_at": "2026-12-28T14:39:44+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T14:47:33+01:00",
+      "published_at": "2026-12-28T14:47:33+01:00",
+      "expires_at": "2027-01-02T14:47:33+01:00",
+      "image": "images/2026-12-28/B0BJZ5CCZF.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0BJZ5CCZF.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:52:53+01:00",
+  "updated_at": "2026-12-28T20:03:33+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -12089,6 +12089,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0G6CM3G9G.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-28T19:52:53+01:00"
+    },
+    {
+      "id": "20261228-B0F5CNZGCT",
+      "asin": "B0F5CNZGCT",
+      "title": "Collezione da 2 pezzi",
+      "category": "Casa e cucina",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 15.87,
+      "price_old": 22.7,
+      "discount": 30,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0F5CNZGCT?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83895",
+      "source_image_url": null,
+      "source_published_at": "2026-12-28T19:52:16+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T19:55:03+01:00",
+      "published_at": "2026-12-28T19:55:03+01:00",
+      "expires_at": "2027-01-02T19:55:03+01:00",
+      "image": "images/2026-12-28/B0F5CNZGCT.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0F5CNZGCT.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261228-67053",
+      "asin": "B0GHYL1C4X",
+      "title": "Raplink Sacchetti Sottovuoto con Pompa Elettrica, 8 Buste Sottovuoto Vestiti (4 * 100x80cm, 4 * 74x54cm), Sacchi Sottovuoto per Viaggi, Tras",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 Raplink Sacchetti Sottovuoto con Pompa Elettrica, 8 Buste Sottovuoto Vestiti (4 * 100x80cm, 4 * 74x54cm), Sacchi Sottovuoto per Viaggi, Traslochi e Stoccaggio\n💰 A soli 17,14€ invece di 19,99€ (-14%)\n🔎",
+      "price_new": 17.14,
+      "price_old": 19.99,
+      "discount": 14,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GHYL1C4X?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GHYL1C4X",
+          "title": "Raplink Sacchetti Sottovuoto con Pompa Elettrica, 8 Buste Sottovuoto Vestiti (4 * 100x80cm, 4 * 74x54cm), Sacchi Sottovuoto per Viaggi, Tras",
+          "price_new": 17.14,
+          "price_old": 19.99,
+          "discount": 14,
+          "amazon_url": "https://www.amazon.it/dp/B0GHYL1C4X?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67053",
+      "source_image_url": "https://cdn4.telesco.pe/file/ef28LRqdBXiX0WYj7K0v1oghNDgl7Ka56JExvkFqJWocO58_s4IRqW6ywmISZcxXxdJ9pk9p5GtsisjvrXoBmrnWholWqrJ5g1jMIKG1if6Gv_McrgZ41qIue2dRWrE0nEcNPE2cz6biV2vlY9XF1cESHiqu1aPdUmC-ve7Nb2qbZjroD2Fy1hRANf0ZMJtNgOdENFPcO22y-pfiF9JnzpQzR1hJtxWjupo6ToFiz9kcMBWPig5YR5JpD-BC9m6MEkdbls2FEvXNODRzgpA4MiM_vlJKzxzn1nf6vwM9jKjc7P6jiN1KONyTEdsdSUwGdEb3zI3JT3cXxkmHt10QUw.jpg",
+      "source_published_at": "2026-12-28T19:47:29+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T19:55:05+01:00",
+      "published_at": "2026-12-28T19:55:05+01:00",
+      "expires_at": "2027-01-02T19:55:05+01:00",
+      "image": "images/2026-12-28/B0GHYL1C4X.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0GHYL1C4X.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

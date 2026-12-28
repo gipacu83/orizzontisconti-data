@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:05:40+01:00",
+  "updated_at": "2026-12-28T10:21:26+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -9938,6 +9938,65 @@
       "expires_at": "2027-01-02T10:02:05+01:00",
       "image": "images/2026-12-28/B002UHKARY.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B002UHKARY.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261228-B09MV5F123",
+      "asin": "B09MV5F123",
+      "title": "Pennello Lime Car Detailing 24mm",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 8.41,
+      "price_old": 9.9,
+      "discount": 15,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B09MV5F123?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83879",
+      "source_image_url": null,
+      "source_published_at": "2026-12-28T09:36:31+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T10:16:50+01:00",
+      "published_at": "2026-12-28T10:16:50+01:00",
+      "expires_at": "2027-01-02T10:16:50+01:00",
+      "image": "images/2026-12-28/B09MV5F123.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B09MV5F123.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261228-67015",
+      "asin": "B0HR1FMLMN",
+      "title": "Blackview Smartwatch Uomo Donna, Effettua e Rispondi alle Chiamate,1,85'' Orologio Intelligente Fitness,Cardiofrequenzimetro, Monitoraggio d",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 Blackview Smartwatch Uomo Donna, Effettua e Rispondi alle Chiamate,1,85'' Orologio Intelligente Fitness,Cardiofrequenzimetro, Monitoraggio del Sonno, Calcolatori per AndroidOS\n💰 A soli 19,99€ invece di 22,99€ (-13%)\n🔎",
+      "price_new": 19.99,
+      "price_old": 22.99,
+      "discount": 13,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HR1FMLMN?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0HR1FMLMN",
+          "title": "Blackview Smartwatch Uomo Donna, Effettua e Rispondi alle Chiamate,1,85'' Orologio Intelligente Fitness,Cardiofrequenzimetro, Monitoraggio d",
+          "price_new": 19.99,
+          "price_old": 22.99,
+          "discount": 13,
+          "amazon_url": "https://www.amazon.it/dp/B0HR1FMLMN?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67015",
+      "source_image_url": "https://cdn4.telesco.pe/file/cL2d_NYasN4j6ysox8Ir0753e2iMBVetzVyIFdsF05W_8ubjm7Dsxnzw53QPuTf1N4Ihl-FJq7NPaQ6ccCsMPl1-5oJFdlI3du4fh7LUZwCPlLBvGjVAzNoT-IsSr0X_Qp71VWhR_iC_SrxqFF7fK8MY7wYEn58LlVXAvWUswtQeNWnznJB_ngzJNVhxINR307q8J0PhoiF89T7zIx4R8fbF6tDGCXaaQtHXnt_VytKIohk0jJzb1X1Aq_C3c_dQ-bSnOEVDNlmCBvz-robUMGKHX1JtKwFJ6G0ayu6BhY1ZVwBMT1XblpbFqoxdRdG9Rc4CIe_mtHpzao99JeVa4g.jpg",
+      "source_published_at": "2026-12-28T10:02:44+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T10:16:54+01:00",
+      "published_at": "2026-12-28T10:16:54+01:00",
+      "expires_at": "2027-01-02T10:16:54+01:00",
+      "image": "images/2026-12-28/B0HR1FMLMN.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0HR1FMLMN.jpg",
       "image_source": "channel_logo"
     }
   ]

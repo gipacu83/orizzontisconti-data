@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:07:34+01:00",
+  "updated_at": "2026-12-28T13:22:09+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -8449,7 +8449,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66984",
-      "source_image_url": "https://cdn4.telesco.pe/file/a35nYY3oRY5cupB1LfqjZcMk-gAPfEGlr_WNeYJ4qDGAMU5RQ8adFfPJu4ct2SprZTavKvc0Rb5fomj027J2dm6y0BqBGcUohkTYDjSJVtF1VgvByMDFOB4sqGpNB-k4_njaLieZ6ZLILC7j3_Lc4ijphp7ORI1wyliTPpAl9e4A5XQjyzA3bm46q6JbsTY0oWwc8gOO7rZCFqUzYLYwX7yvs4sV6sUM81YH3hT4emtnq3MtQZFE-mGw1nT2NQlCV0PBy3OlwLooiCp3CmJXlA2pjxDhWk3iht6IFxFmcRaf3YLVZT_gwXm_Dw8_mwSZrpNJtLtI7wq0sGd4WCMOgw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/nd2H14QHyussPmLiGzLSyWKvCYwKSGFNTa219B-kCVnO0oBhAAJQAxSfxqPAE9jQ5yJfaVUCpYdUZTZhsa3dupsMZDCYiWyu8BDTe6PKsfx9F1iXRNA5KpD_c9zlNjac9Jd4vMbd4RPkZoIWfVZr_2EV6f4y9lBeaSPYK17YsCclFV2jcbOJge1aSW-v2UGxjmUhBXVHpDvDLX9qjue-AIFD1eSTVJUTY-fbPnPfEz7LOpkm0LY7PyeHuRkzQLNJ0bS4A5fjqCRWRTpYNmVD6cmq_jYwUAPatK71KSv_jkDWoFiZPJZs4kY1ZpTvBi83i9DLISDtIRE3nQHXx0jKDw.jpg",
       "source_published_at": "2026-12-27T13:22:50+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -10780,6 +10780,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B09BF5XGZ9.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-28T13:07:34+01:00"
+    },
+    {
+      "id": "20261228-B07CBCL2MN",
+      "asin": "B07CBCL2MN",
+      "title": "Mellin Pastina Cuoricini, 320g",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 0.76,
+      "price_old": 1.19,
+      "discount": 36,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B07CBCL2MN?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83882",
+      "source_image_url": null,
+      "source_published_at": "2026-12-28T11:32:58+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T13:17:05+01:00",
+      "published_at": "2026-12-28T13:17:05+01:00",
+      "expires_at": "2027-01-02T13:17:05+01:00",
+      "image": "images/2026-12-28/B07CBCL2MN.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B07CBCL2MN.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261228-67027",
+      "asin": "B0CDM8BDK6",
+      "title": "Omino Bianco Detersivo Lavatrice Igienizzante, 132 Lavaggi, 1760 ml x 3",
+      "category": "Casa e cucina",
+      "description": "👀 Omino Bianco Detersivo Lavatrice Igienizzante, 132 Lavaggi, 1760 ml x 3\n💰 A soli 11,97€ invece di 17,97€ (-33%)\n🔎  \n⭐ 3259 Recensioni: 4.7 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 11.97,
+      "price_old": 17.97,
+      "discount": 33,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CDM8BDK6?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0CDM8BDK6",
+          "title": "Omino Bianco Detersivo Lavatrice Igienizzante, 132 Lavaggi, 1760 ml x 3",
+          "price_new": 11.97,
+          "price_old": 17.97,
+          "discount": 33,
+          "amazon_url": "https://www.amazon.it/dp/B0CDM8BDK6?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67027",
+      "source_image_url": "https://cdn4.telesco.pe/file/MAVlycR7e0RLt5yp6sho610PxKWznY6E7CA_zhrVe-44qkFnHdipMYnfVMPkXyaYZ0o_LOBGNmnX7oGewMBU3MlrYWX5qXIRVGndFZLR7OlDoKlOB53n9MFnpGYoLXF3Lq9_AyspzSmSMLEqhF2cg-2x8OfOt3uMgfBv4wsJeIWuCVDz2PX_J6yj8RSVyPpbGqABnygFGNl3u5Qm48hBNpOu9FicEDZNq1eMT3gTmKKDHOHf3dDo3YZ5YebUPsDSq6eR79xmkv8KePCKoIaFSDptZvZQwLL9DOxk_4_ii6ta8QWyTHyS5WdNmELxaVpFRDFSGjDTZih46AtIdmLsog.jpg",
+      "source_published_at": "2026-12-28T13:07:23+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T13:17:08+01:00",
+      "published_at": "2026-12-28T13:17:08+01:00",
+      "expires_at": "2027-01-02T13:17:08+01:00",
+      "image": "images/2026-12-28/B0CDM8BDK6.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0CDM8BDK6.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

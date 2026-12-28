@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:35:37+01:00",
+  "updated_at": "2026-12-28T10:53:02+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -8004,7 +8004,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66974",
-      "source_image_url": "https://cdn4.telesco.pe/file/LepWL2En8eoJhkZHhjimNBdGNfpSAZOjs5Xm5wHCeJA51UiSLUjROR6x8hv59PmCc_9TWWnLZ8gNTBCudIuUhkwrHxFwYfNtSXV4ejWSagyLG6yO2wlxoSfN0MQupldKHoFW2POpgSU8i29MAyNiZPK7pindpoyEzh47GYdxNNUim2ZEI4Dq0Wr4SpQQdL6hAe_H1u7mw4xqeNIHTXhva_AaG9JDXIp5Gc_FVszRYrZC9sKRfXICrH2JZxZcxaSecDFahaiDk0P1e42Y9GSQsFV0jqGJrZ5kkub2PH9BIxbn_crTkAD_aElwtWhn0dgkl8WO9R5skmhOXWqYoO1w4g.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/F91mK6KzDG2afj19hY-UrZwfq1KetVSU1Ce_TMGPLs81Jbc5Jf6SmmlsKaTI5fwItYo_py-LkUCtwUPLwQVbGMMbWFBYo2p0ntLPZPHKCU3YkKUl1sQqfKpvrA8VHWVM1WyBCo-tPKWdK7aQfd3ddFYIpEnALGnVXIcYlRwrXd3E9mqS9IPNv2Cp4MMyWkV6Ml9Skj_x4E2Bcum3PzpiSQMn3TTDL7A5E15CQLMTibojgGlDhMsL9QdyzF017dGcHMuPAoR1WXtKYPKerEck8HfgU4JLm8nrukNOdgmYmUCT82g82jgZhUSACTs0fkbtaCkESVT1xHbB0b--lYaGIw.jpg",
       "source_published_at": "2026-12-27T10:48:51+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -10021,6 +10021,40 @@
       "expires_at": "2027-01-02T10:31:53+01:00",
       "image": "images/2026-12-28/B0763N7WMP.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0763N7WMP.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261228-67017",
+      "asin": "B0HJB5DWPB",
+      "title": "Apple iPhone 18 Pro Silicone Case with MagSafe - Olive ​​​​​​​",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 Apple iPhone 18 Pro Silicone Case with MagSafe - Olive ​​​​​​​\n💰 A soli 36,20€ invece di 59,00€ (-39%)\n🔎",
+      "price_new": 36.2,
+      "price_old": 59.0,
+      "discount": 39,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HJB5DWPB?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0HJB5DWPB",
+          "title": "Apple iPhone 18 Pro Silicone Case with MagSafe - Olive ​​​​​​​",
+          "price_new": 36.2,
+          "price_old": 59.0,
+          "discount": 39,
+          "amazon_url": "https://www.amazon.it/dp/B0HJB5DWPB?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67017",
+      "source_image_url": "https://cdn4.telesco.pe/file/Wc3uTqiksQYMVsEzqwM95bVlIBSYlul628GgCXTt65B46OSe0k3TA-9xHZf2cMx3rxEu_SESmDRatmfIvnC7qUefX22nyokicCCJfCwFlhUnkLCcdVl7ziuLoktYiWuf5BG-p9I1tRaiNXFQc1FB6QYtkC5qK00YhkKfuir7dpA2V7CgKYpfeA2lH13OYjoiZSQqsdmNBTkSRCgkZdGkogp1pu1-4w6wZexuVvO8W8lWPrZ9EoGCjMYXNwmm3XAB1WFL5CPoD009_V9-b3rfDJmb8ktQc27T5vSRTeKMhKJck2qZtcJgNp6N11yXWUwg1x2z2CpaP_BIEWUsVpfk2g.jpg",
+      "source_published_at": "2026-12-28T10:33:33+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-28T10:47:11+01:00",
+      "published_at": "2026-12-28T10:47:11+01:00",
+      "expires_at": "2027-01-02T10:47:11+01:00",
+      "image": "images/2026-12-28/B0HJB5DWPB.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-28/B0HJB5DWPB.jpg",
       "image_source": "channel_logo"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:27:08+01:00",
+  "updated_at": "2026-12-29T18:39:01+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14008,7 +14008,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0GX17PSN8.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-29T18:27:08+01:00"
+      "telegram_published_at": "2026-12-29T18:27:08+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -14289,6 +14290,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B09F3N3QXP.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-29T18:27:08+01:00"
+    },
+    {
+      "id": "20261229-67093",
+      "asin": "B0FJS6XM8Q",
+      "title": "Percentuale Richiesta: 19%",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 EOVWAEO Soluzione Detergente 2000 ml per Robot Aspirapolvere Dreame\n💰 A soli 23,87€ invece di 35,99€ (-34%)\n⚡ Percentuale Richiesta: 19%\n🔎",
+      "price_new": 23.87,
+      "price_old": 35.99,
+      "discount": 34,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FJS6XM8Q?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FJS6XM8Q",
+          "title": "Percentuale Richiesta: 19%",
+          "price_new": 23.87,
+          "price_old": 35.99,
+          "discount": 34,
+          "amazon_url": "https://www.amazon.it/dp/B0FJS6XM8Q?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67093",
+      "source_image_url": "https://cdn4.telesco.pe/file/Hq3a2KDB7BEWnTo2SAueYxmasvltAsKWdg2OkLdnS6IZT5nmRuCvhQLXxzvdnAoJh4mhk56yJGR4fbgPsIiYtPWzt1xYybZpfEvO37KC-YucET9_Rr232n7RXmAfO-1Eawj8p7xo6OMy6eOSSDHHFcjkPt4UJ_78vk8CHn-VtpBoT92WHqU5N72eCk-ijRwyBjxtGCqQ7xkbbDX7hS3xCvqaL-3_wakN1xXVGUnH1emtkxrPNuNRulN3dWQnjTudQU9hH95Jqn6MUc6CLqRTAiMFqGBqqsVZLg80BttcH_IiJix2LHw3dHriYWCQuAe5WhGSYDBl46jkvf70PQBdzQ.jpg",
+      "source_published_at": "2026-12-29T18:30:58+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T18:32:20+01:00",
+      "published_at": "2026-12-29T18:32:20+01:00",
+      "expires_at": "2027-01-03T18:32:20+01:00",
+      "image": "images/2026-12-29/B0FJS6XM8Q.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0FJS6XM8Q.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

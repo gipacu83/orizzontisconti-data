@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:56:36+01:00",
+  "updated_at": "2026-12-29T13:09:03+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -10829,7 +10829,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67027",
-      "source_image_url": "https://cdn4.telesco.pe/file/MAVlycR7e0RLt5yp6sho610PxKWznY6E7CA_zhrVe-44qkFnHdipMYnfVMPkXyaYZ0o_LOBGNmnX7oGewMBU3MlrYWX5qXIRVGndFZLR7OlDoKlOB53n9MFnpGYoLXF3Lq9_AyspzSmSMLEqhF2cg-2x8OfOt3uMgfBv4wsJeIWuCVDz2PX_J6yj8RSVyPpbGqABnygFGNl3u5Qm48hBNpOu9FicEDZNq1eMT3gTmKKDHOHf3dDo3YZ5YebUPsDSq6eR79xmkv8KePCKoIaFSDptZvZQwLL9DOxk_4_ii6ta8QWyTHyS5WdNmELxaVpFRDFSGjDTZih46AtIdmLsog.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/U-t1vqAMknZv30Zf3AsEwyu-qj78QPUx6YibTE-xqCx3xaeUcYTRR0LUwjpGt0ZfLThaWZ7XTSmjYcQLMyhEtduZAD9vFb_z92xRIlUzXnTng1PANnOKJwenT4kyYh1lQsIhw_WKK2BpuzntNqGntSf7axPAu4jl0e3mxIGOaR21MnpE0-_X6xCHC5ok5FR_YN1pUWkr2NZD2MEcLQfuF3ul5X_lh2QXnQjZuoYDMLj4hMpizdkRvgLQrXGG2Dth4hhydUJ1mlkpLU2PMctqA2VroHIANY6y-aWfMDhElKaLT-yFmFwuIVrOt-0rpOL4WKtlRpm5qRLssEi363QyGw.jpg",
       "source_published_at": "2026-12-28T13:07:23+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -13181,6 +13181,65 @@
       "expires_at": "2027-01-03T12:47:25+01:00",
       "image": "images/2026-12-29/B0BXF8TH5G.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0BXF8TH5G.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261229-B0BKJRPTPS",
+      "asin": "B0BKJRPTPS",
+      "title": "Calvin Klein Eternity for Her 100ml",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 48.64,
+      "price_old": 60.84,
+      "discount": 20,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BKJRPTPS?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83906",
+      "source_image_url": null,
+      "source_published_at": "2026-12-29T12:44:19+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T13:02:27+01:00",
+      "published_at": "2026-12-29T13:02:27+01:00",
+      "expires_at": "2027-01-03T13:02:27+01:00",
+      "image": "images/2026-12-29/B0BKJRPTPS.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0BKJRPTPS.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261229-67071",
+      "asin": "B098FJ6LXB",
+      "title": "Tapo L900-5 Striscia LED Smart WiFi RGB 5m Alexa Google Senza Hub",
+      "category": "Casa e cucina",
+      "description": "👀 Tapo L900-5 Striscia LED Smart WiFi RGB 5m Alexa Google Senza Hub\n💰 A soli 17,99€ invece di 29,99€ (-40%)\n🔎  \n⭐ 14074 Recensioni: 4.5 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 17.99,
+      "price_old": 29.99,
+      "discount": 40,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B098FJ6LXB?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B098FJ6LXB",
+          "title": "Tapo L900-5 Striscia LED Smart WiFi RGB 5m Alexa Google Senza Hub",
+          "price_new": 17.99,
+          "price_old": 29.99,
+          "discount": 40,
+          "amazon_url": "https://www.amazon.it/dp/B098FJ6LXB?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67071",
+      "source_image_url": "https://cdn4.telesco.pe/file/XAw_1X6TxY1gh3frfEtJYS-Lv3QoZonuU2UFHPF7IIMJ4sN721pVPMEmvhEhwN5Kzo0EkWltJAG2nVmwH5rf8ZwBPz2mBGWy56XKTBu9hfQyAXT683fnEsGKVrPaiwbA3e8HQC1v6NHNI_K4PqgPi58mhYf84bAtXKpG51kgRe3Qf7MEdDCTr-melo0UVQ9zKXAs_hKhq7obLoFQ418QYCh2wd3VQOb4tAbiCLgHUF256jOJolCMr3FZRDt_Fd1OeGJCBBGP2vsvMnd-JCvrQdsSR07QoFnFdmCjlRVXxeL28ltbW5oHKV8nDl3P8mggtAiHr1XzwD_EDMQ9C2GJsw.jpg",
+      "source_published_at": "2026-12-29T12:52:14+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T13:02:28+01:00",
+      "published_at": "2026-12-29T13:02:28+01:00",
+      "expires_at": "2027-01-03T13:02:28+01:00",
+      "image": "images/2026-12-29/B098FJ6LXB.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B098FJ6LXB.jpg",
       "image_source": "channel_logo"
     }
   ]

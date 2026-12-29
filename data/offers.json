@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T15:40:27+01:00",
+  "updated_at": "2026-12-29T15:56:45+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -11335,7 +11335,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67038",
-      "source_image_url": "https://cdn4.telesco.pe/file/vDRgo6RL8mLGk-6Y5w2m7_qE7t15z8QDL-BY6UH-f0mJ9JcitKIN65z4TRvKWJveQByuoBzvWE1JYxB1I9emtSVjzaGM1ovErPhhg4eSa2o0If6WnYhIwxe2sOIabDZvFiVBzpLk0uMVFphAXGyGpys4anG_z9Ya4_RsKkoxT3xPAGUGOFG2g6eEeLnQF60Ot3i35_bzacxMqL4VfZmWOxglHQMZVn0K8E8KscPdmWeVMB-LEqcFqSOwdCKOPyE6QGm-OMwEoWrZP2XJsfksidD5DBcKDXTPrPg0vfosTcJlX81AlOKheZzCacgwYZuyd3EA5kr0E9IgO_XH3UVgQA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/QJ5nc0_4m0ONXf-ouEXX3tQ6IS80DRzBEEXs5JU674d1vDiViDu5w0_iOHOnDfrV-TxIYcHUuUITPkOELjIJnu9XdWRmirGWL3V8C0-5caVprWFJVAdpKGgq4rgb0Dh_qrlFILtRfL3wl_ZNnownaDfK2Q32DHvM7xvtoVDcMJmSXqLXHMSZG34FkiMNnHdgH00qPwhMQVLtcbuE2SfAdDNzRe2YPnkDuFJGwXw-Y4WbRV6E046k9raSUcknEEfK2sfFG3Yx0joPHmqficJ5IfoVleN3BFuAS591BlnRJZTWJFJ1V2G5HRcWpO6vQgPnc8oCFsGZYtV8EFnpYQ50uA.jpg",
       "source_published_at": "2026-12-28T15:56:37+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -13729,6 +13729,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0HQGXQWH7.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-29T15:40:27+01:00"
+    },
+    {
+      "id": "20261229-67082",
+      "asin": "B0DJXPTRW6",
+      "title": "YARRAMATE Spruzzino Olio in Vetro Luce Blocco Scuro Verde per Friggitrice Aria 2 in 1, 470 ml Dosatore d'Oliva Bottiglia e Oliera Spray da C",
+      "category": "Casa e cucina",
+      "description": "👀 YARRAMATE Spruzzino Olio in Vetro Luce Blocco Scuro Verde per Friggitrice Aria 2 in 1, 470 ml Dosatore d'Oliva Bottiglia e Oliera Spray da Cucina, Nebulizzatore per Alimenti (Nero)\n💰 A soli 9,92€ invece di 16,99€ (-42%)\n🔎  \n⭐ 14086 Recensioni: 4.5 / 5.0\n🚚 Venduto da YARRAMATE e spedito da Amazon",
+      "price_new": 9.92,
+      "price_old": 16.99,
+      "discount": 42,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DJXPTRW6?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DJXPTRW6",
+          "title": "YARRAMATE Spruzzino Olio in Vetro Luce Blocco Scuro Verde per Friggitrice Aria 2 in 1, 470 ml Dosatore d'Oliva Bottiglia e Oliera Spray da C",
+          "price_new": 9.92,
+          "price_old": 16.99,
+          "discount": 42,
+          "amazon_url": "https://www.amazon.it/dp/B0DJXPTRW6?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67082",
+      "source_image_url": "https://cdn4.telesco.pe/file/vao5He11L19pbtOc5RW2wDWx8eY8FBGYUgEfb-lQf7AkpNlJ-jz4znoVtzKb7OBWWeJhTNaWJeDrFRKeq_bp8WHHsKImKTWdyzzMRHHV0H-chVflPEEgtvtTNnToVID7i0JCbPaNW_e26W9BEcVxWbwCuLFLTzPaVJqDgzcWpboXl3n4kwPi4coDV2oh34glAhTohLehEgs_8MycSuqPAv892d41sr1qAy80v1NXWFO1g9ipXLTpI2c2ysZIfOBebI-wehc4GEUsYo5OHhr0iolYJ3bwF8AKs8UuKzKGjIUo15Vg5fHA43nBQmFhP4lshm4soK9T9zDItVEy3UtUxA.jpg",
+      "source_published_at": "2026-12-29T15:41:35+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T15:47:28+01:00",
+      "published_at": "2026-12-29T15:47:28+01:00",
+      "expires_at": "2027-01-03T15:47:28+01:00",
+      "image": "images/2026-12-29/B0DJXPTRW6.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0DJXPTRW6.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

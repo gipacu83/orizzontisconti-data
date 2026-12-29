@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:12:58+01:00",
+  "updated_at": "2026-12-29T18:27:04+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -11946,7 +11946,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67048",
-      "source_image_url": "https://cdn4.telesco.pe/file/upceO2Lj1SBA_ncaBCKhqfp5jI_I39L0PYmMJ5M0kyVuTTBigw-Z2b49q7qFtYF2QsbMwn6BToYtCM1Ln_Y1bMGJRS1Zj6pFofUSBPd5C30EY-HhEUe_zf9Vw66OXc83zWwbVs3fp0Y51USnAwWTLBl4axxoSXKcSlZWoHOC2NYxNBGlAsWxnfBpX6l8KiW3YYs-K5Oc4QucPqkPApMuEyH2aygJMw9mMaeVeiget-2G1ML6wMK5q8aoY9SAfSslJ2lxm__-iABF9j5OnYKlD2qGmjYJumcjoPSrdv55Io-PsgfdAE9sZfnVjNY0kgbzeIr1iXr5dPnUZRhLcLHG5A.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/h1ah6OeGPB0zPBsDwDplSncep7D6G0KJz5TN66zwejuSPsU9iIj9eeZbxHyzwsQqM1kc1u6TzaqmijP8V7evZP9oOn5vtKzvnCdW517mhYDaR4EcYmHP6s8OEE5NW-2DI2B8oZ3lOm22NUFikeeb8oS1WiDvWIVWAJReyrTpjTgzroHKF5DZUJCJ8jI_Ut_Vo-o3En5jO8D8hm_oQ9RbpzKTMvIw5L-7mRAulkOORR-hvvmZkOyhV9V3AQHSTrxUQgp352fJ84G86JrpIK46i8D0mvGdFS7HxTcO_kh5H2bb4KvSsWQNb8AGrBqitFLL_LWCMO3nPVdqlWeFENR44A.jpg",
       "source_published_at": "2026-12-28T18:30:30+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -14008,7 +14008,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0GX17PSN8.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-29T18:12:58+01:00"
+      "telegram_published_at": "2026-12-29T18:12:58+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -14202,6 +14203,90 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B08BYLMK7C.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-29T18:12:58+01:00"
+    },
+    {
+      "id": "20261229-B0CZ45VSV4",
+      "asin": "B0CZ45VSV4",
+      "title": "Gimoka, Espresso Deciso, 50x Nespresso",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 6.9,
+      "price_old": 7.99,
+      "discount": 14,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CZ45VSV4?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83910",
+      "source_image_url": null,
+      "source_published_at": "2026-12-29T15:24:56+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T18:17:40+01:00",
+      "published_at": "2026-12-29T18:17:40+01:00",
+      "expires_at": "2027-01-03T18:17:40+01:00",
+      "image": "images/2026-12-29/B0CZ45VSV4.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0CZ45VSV4.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261229-B0H1J4V923",
+      "asin": "B0H1J4V923",
+      "title": "Wet & Dry, a Batteria",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 19.99,
+      "price_old": 29.9,
+      "discount": 33,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H1J4V923?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83914",
+      "source_image_url": null,
+      "source_published_at": "2026-12-29T18:01:02+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T18:17:41+01:00",
+      "published_at": "2026-12-29T18:17:41+01:00",
+      "expires_at": "2027-01-03T18:17:41+01:00",
+      "image": "images/2026-12-29/B0H1J4V923.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0H1J4V923.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261229-67092",
+      "asin": "B09F3N3QXP",
+      "title": "NEW'C 4 Pezzi, 2 x Pellicola Vetro Temperato per iPhone 13 (6,1\"), e 2 x Pellicola Vetro Protettiva Fotocamera Posteriore per iPhone 13 (6,1",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 NEW'C 4 Pezzi, 2 x Pellicola Vetro Temperato per iPhone 13 (6,1\"), e 2 x Pellicola Vetro Protettiva Fotocamera Posteriore per iPhone 13 (6,1\") -Antigraffio - Ultra Resistente - Vetro Durezza 9H\n💰 A soli 6,76€ invece di 7,89€ (-14%)\n🔎",
+      "price_new": 6.76,
+      "price_old": 7.89,
+      "discount": 14,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B09F3N3QXP?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B09F3N3QXP",
+          "title": "NEW'C 4 Pezzi, 2 x Pellicola Vetro Temperato per iPhone 13 (6,1\"), e 2 x Pellicola Vetro Protettiva Fotocamera Posteriore per iPhone 13 (6,1",
+          "price_new": 6.76,
+          "price_old": 7.89,
+          "discount": 14,
+          "amazon_url": "https://www.amazon.it/dp/B09F3N3QXP?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67092",
+      "source_image_url": "https://cdn4.telesco.pe/file/R1hmAzLEGY8c_CGtmLQDLVv4AE5wLXqx00l8ur8IcBfWw7gG-gyZJhrSo-iajj_mbolu5ID9f4GPfB4Lc56r2efr8ArMqM-vl1o_jBAQaAbg-lJQkcm__MYjgkW8b2Zi88RfgPF3NKYbrxHnJf5eXIRv5lsTdP3mnPDEHEP_XT-8s_zU32mNpXWVXRg9_-l-luVub0Ml_mZron8qbmG8chtYkFynHNz1IGIlcde79FnTrCq3HfIp7ngJmj53SiP_RXkByl_-stNvJgJS33QiRN9ln14tM0quEQuJWN6FT5mPVXJW3GMZl3BzQWodhWHPPF6B-SDmLfBz0ShivgSADg.jpg",
+      "source_published_at": "2026-12-29T18:15:34+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T18:17:44+01:00",
+      "published_at": "2026-12-29T18:17:44+01:00",
+      "expires_at": "2027-01-03T18:17:44+01:00",
+      "image": "images/2026-12-29/B09F3N3QXP.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B09F3N3QXP.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

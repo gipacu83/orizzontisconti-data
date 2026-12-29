@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:41:45+01:00",
+  "updated_at": "2026-12-29T19:56:46+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -12139,7 +12139,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67053",
-      "source_image_url": "https://cdn4.telesco.pe/file/ef28LRqdBXiX0WYj7K0v1oghNDgl7Ka56JExvkFqJWocO58_s4IRqW6ywmISZcxXxdJ9pk9p5GtsisjvrXoBmrnWholWqrJ5g1jMIKG1if6Gv_McrgZ41qIue2dRWrE0nEcNPE2cz6biV2vlY9XF1cESHiqu1aPdUmC-ve7Nb2qbZjroD2Fy1hRANf0ZMJtNgOdENFPcO22y-pfiF9JnzpQzR1hJtxWjupo6ToFiz9kcMBWPig5YR5JpD-BC9m6MEkdbls2FEvXNODRzgpA4MiM_vlJKzxzn1nf6vwM9jKjc7P6jiN1KONyTEdsdSUwGdEb3zI3JT3cXxkmHt10QUw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/jBc3d3eNiOTqTQDCu7ofI5PFaP0dDe1tw2p4vW6KnvEZ4exBPbyChgFRgTA-AQqqzRHn1_F1ixZeNXKZzLq7DmRZwHN-0p8ma-r247a66LY7aBL6hmkhJr2PaLvw-cJYTs4srNa0z8TGQXJdrBpea4BZsy3CfGjmeNxVLXNx9nSerDZYnlEF7TvdiNKggzg1M4PVVcIvuzT2CE9MauOMZBJD8QQ-B__3Mo7F3GELvLkT4ynb3o4T3rAKf7Ar4gVSYh2nwGTVh_Ur65M7G8_VDDuzV-oruTXS9blDXbiLz38D_RDzJebXM_KZPR4wErw_PJKfnY801SL7nSur2foWQg.jpg",
       "source_published_at": "2026-12-28T19:47:29+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -14008,7 +14008,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0GX17PSN8.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-29T19:41:45+01:00"
+      "telegram_published_at": "2026-12-29T19:41:45+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -14507,6 +14508,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B07RNQQMT3.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-29T19:41:45+01:00"
+    },
+    {
+      "id": "20261229-B0H7J27HJ3",
+      "asin": "B0H7J27HJ3",
+      "title": "HUAWEI WATCH GT 7 46mm",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 227.0,
+      "price_old": 249.0,
+      "discount": 9,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H7J27HJ3?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83916",
+      "source_image_url": null,
+      "source_published_at": "2026-12-29T19:30:52+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T19:47:27+01:00",
+      "published_at": "2026-12-29T19:47:27+01:00",
+      "expires_at": "2027-01-03T19:47:27+01:00",
+      "image": "images/2026-12-29/B0H7J27HJ3.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0H7J27HJ3.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261229-67097",
+      "asin": "B0HSSDG2XS",
+      "title": "Proiettore Stelle Soffitto, LED Astronauta Proiettore Stelle Telecomando",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 Proiettore Stelle Soffitto, LED Astronauta Proiettore Stelle Telecomando\n💰 A soli 15,19€ invece di 15,99€ (-5%)\n🔎",
+      "price_new": 15.19,
+      "price_old": 15.99,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HSSDG2XS?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0HSSDG2XS",
+          "title": "Proiettore Stelle Soffitto, LED Astronauta Proiettore Stelle Telecomando",
+          "price_new": 15.19,
+          "price_old": 15.99,
+          "discount": 5,
+          "amazon_url": "https://www.amazon.it/dp/B0HSSDG2XS?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67097",
+      "source_image_url": "https://cdn4.telesco.pe/file/qBkv3i7fsNTUTkzv2RLlH7eiOHPy3PoHcHpyWtwnvsy7GBiinTf1P9d4zM_7pwhRFhKpiBKKYY_AdPDpvQjfWl7zI4C70J56CTj98pnzQeKmKXJYF3bZWRWgl-REYZENu1I_BdG1X6byKqYrlU86c_E3GqTJoh4i5c916lO68Gv2a6G2JIkGQ2klR08c3NikbQaT82qKGWCDlV9fdx35DcLbuWCPyGNM2wpx7qvpEM4W0W16BE5FIzqXKEZJeNPy5CVcVZPpioYzo3Xy0ovHtOSzVGTMeLdRNhjK5GIzGPJvbNK6FhzHc5TUWOv0XI7nSZ2BuKM0Var4qBDV4G0XqA.jpg",
+      "source_published_at": "2026-12-29T19:32:34+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T19:47:28+01:00",
+      "published_at": "2026-12-29T19:47:28+01:00",
+      "expires_at": "2027-01-03T19:47:28+01:00",
+      "image": "images/2026-12-29/B0HSSDG2XS.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0HSSDG2XS.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:39:05+01:00",
+  "updated_at": "2026-12-29T18:51:12+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -11517,7 +11517,7 @@
       "coupon_page": false,
       "amazon_url": "https://www.amazon.it/dp/B07K7NXRQL?tag=orizzontiscon-21",
       "source_message_id": "pallok/83889",
-      "source_image_url": "https://cdn4.telesco.pe/file/p-kmAhKU_Nudj2ktDgbjrgtXXJMStWn01ADC6jfh2afIsAlfHgEpMDGMslu2f2YaGwIvyywNWkmXp32-Dw8ntWFbBHTZM1e5QRyh2R9g9jlw8vNcs3rqOqjkS3SCbIxW8faBPrUmFuSFdFtJMrEC_sFERtn49ink7_0Q9-LHFEIYzxVFRxe0BDrLQ3iE7Nln1G3Pky9KKUwbIEQpDO_29Fl6qS0BkUmjEJU_npPPct8QthQNwdJDoziQLq-Vr_RIvqECkcI4EfQOvB-bqeRnUwvPyGyueFSnxvhXy029_Xhz7sQ6se24E8VLO-2wZUxPzxKvOn7hovCCYNaAYgUSNA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/TuoTPL8cB5Bne4DoWZptZ1w5jDXZ_vnN1nnC3afLWYr2dEJ4IuyvNvRloiuho5-w7ZglHisEoYCYYN71qmRtE8w1eowvva1s0WIkXdXCjHr2_ThtY2RnQ455R9Bq_7_OWdVSJHxN6JeueyEqm5fLvr5GZgugHlm-MYtqcNuGGH-qCUg3EC-JAUJ7c13yi7IPyNu4bLZi2sh0-5TcHUwhylt6p_FEB6kBjQ9I8yi0i8aVDYksRx5ZM8sOGzJRfXPNAIl5qEm7Cpq3gfARETifAreSOoJqyJeaulno6zsoApGjiU6LxM7nISQEi7387oM07wADN9uhDGOEY81kgwun3A.jpg",
       "source_published_at": "2026-12-28T16:34:30+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -14008,7 +14008,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0GX17PSN8.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-29T18:39:05+01:00"
+      "telegram_published_at": "2026-12-29T18:39:05+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",

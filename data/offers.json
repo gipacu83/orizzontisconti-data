@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:27:22+01:00",
+  "updated_at": "2026-12-29T12:41:49+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -10655,7 +10655,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67025",
-      "source_image_url": "https://cdn4.telesco.pe/file/TjeCUduXBSfizBIXB3RA_FwJGEIaRaqVIheMu2IK7toL0fROC35NE12TPIUTfNaNNF9nEPfpDYeFtnn1XvCBNaJXSRI2m69paSREpae5-ZxIbLzE0uAsRebbbUAOC0ZHSpiWDnMZ9L-WOBOcYvJseIbEYlZtLD4jQ20aq5d3fQG3mMg2YbQ-QFoOrScd7I9itPGnh_RVVCMQP6r-YkcPzPVLe-OJ8-uwXbfEhanOPOtGo7YK89i3uxiUfcz63UAlY14_OO2P3pNOqNV30gTXko44dwrHK7jG4Y3NcVDWcGSPspe9dD1PDHJvQI6COprFXIFi1hbxN9pgfjuabgVDCw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/e81dlHBTotydBKXZPbzPpIvt33fDPbzfoSHDczXvCVNcDfDdngnzrV-LJ_QxbZehFEoQ44mVm34lMKSIuSi57cpr5vDLvqKqU2uh9vtOJP1O9mvFBW5QkO-eZ44VlB6noeWoy8XdcMy0IgUAMRqjTZrwKu6p1l7-NWliXIF1MnT9GR9ujx7wImBNdkmv63Km6WGvwEAuU9jhhSe3v9ZlU9Nztvbfmt-R00oRp7kFlIt2tU1ghrGVrx4TZxyVaDKTgsgue7ECH1JyFfTZHJ7hNuiz3ppBEji6oIQTnLlsqJDM1u4_N29ahVriSluj3dQC3tnSKCLmCPjRvGYHAddpiw.jpg",
       "source_published_at": "2026-12-28T12:36:39+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -13072,6 +13072,40 @@
       "expires_at": "2027-01-03T12:17:44+01:00",
       "image": "images/2026-12-29/B0FGDF3LH8.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0FGDF3LH8.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261229-67069",
+      "asin": "B01N2L33CH",
+      "title": "LG MH6535GDS Forno Microonde Smart Inverter con Grill, 25 Litri, 1000 W",
+      "category": "Casa e cucina",
+      "description": "👀 LG MH6535GDS Forno Microonde Smart Inverter con Grill, 25 Litri, 1000 W\n💰 A soli 139,00€ invece di 159,00€ (-13%)\n🔎  \n⭐ 2499 Recensioni: 4.4 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 139.0,
+      "price_old": 159.0,
+      "discount": 13,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B01N2L33CH?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B01N2L33CH",
+          "title": "LG MH6535GDS Forno Microonde Smart Inverter con Grill, 25 Litri, 1000 W",
+          "price_new": 139.0,
+          "price_old": 159.0,
+          "discount": 13,
+          "amazon_url": "https://www.amazon.it/dp/B01N2L33CH?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67069",
+      "source_image_url": "https://cdn4.telesco.pe/file/mix-YqK094TeMI4FGQZ8HbmgoDi3xiWMlDlBiSg7_TmionU_2Zse0SSZe02dSLl3c625iVTTgO1bSYwAi0LRvQwDLYA0EUvJmwlcgfqwh6g0ogrF68QixtHY34cdXsxUZtAGtmBsicw2xhOZ2c6H-cWs-AeMYl4HLZzSPUHIRFayfJkOZ8OoyO6fcDGikwuaagkfBlC_Adx70Maxm3a4nMYPWizSi43jdl9zFshE19ZeEn5zeYlBEy0LFbRFwI_D4qDEyWtvdf7NFTenCSGZoal0yiiJaPH7j0Z1f3_JR7rPszS-Lm4lOlgQHsEraKpayX_ggFsHIciVor5ILWFEfg.jpg",
+      "source_published_at": "2026-12-29T12:21:28+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T12:32:45+01:00",
+      "published_at": "2026-12-29T12:32:45+01:00",
+      "expires_at": "2027-01-03T12:32:45+01:00",
+      "image": "images/2026-12-29/B01N2L33CH.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B01N2L33CH.jpg",
       "image_source": "channel_logo"
     }
   ]

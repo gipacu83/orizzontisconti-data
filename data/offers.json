@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T09:38:33+01:00",
+  "updated_at": "2026-12-29T09:49:36+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -12547,6 +12547,65 @@
       "expires_at": "2027-01-03T09:32:18+01:00",
       "image": "images/2026-12-29/B0HC6S298J.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0HC6S298J.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261229-B0BWFVW6ZL",
+      "asin": "B0BWFVW6ZL",
+      "title": "Advanced Care Sport Fresh, 6x150ml",
+      "category": "Sport",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 13.0,
+      "price_old": 17.69,
+      "discount": 27,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BWFVW6ZL?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83898",
+      "source_image_url": null,
+      "source_published_at": "2026-12-29T09:01:44+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T09:41:59+01:00",
+      "published_at": "2026-12-29T09:41:59+01:00",
+      "expires_at": "2027-01-03T09:41:59+01:00",
+      "image": "images/2026-12-29/B0BWFVW6ZL.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0BWFVW6ZL.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261229-67058",
+      "asin": "B0024QL8MC",
+      "title": "STANLEY, FLESSOMETRO BI-MAT C.I. MT.5 1-30-697",
+      "category": "Casa e cucina",
+      "description": "👀 STANLEY, FLESSOMETRO BI-MAT C.I. MT.5 1-30-697\n💰 A soli 5,99€ invece di 9,70€ (-38%)\n🔎  \n⭐ 21657 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 5.99,
+      "price_old": 9.7,
+      "discount": 38,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0024QL8MC?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0024QL8MC",
+          "title": "STANLEY, FLESSOMETRO BI-MAT C.I. MT.5 1-30-697",
+          "price_new": 5.99,
+          "price_old": 9.7,
+          "discount": 38,
+          "amazon_url": "https://www.amazon.it/dp/B0024QL8MC?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67058",
+      "source_image_url": "https://cdn4.telesco.pe/file/ue5mS_OdZxLOz7G1UCxn8otNKolk2-Oue2RBA5I7HSk7QsZl8BIAfEDs1PhovtAUYJs5gOKjejsa3sP194vvrnyYT9I3ggUN1cIEwRHCBDpgdvFJXRwM71YT8AwOebkL2jYP3ys08B7-bxHsxriotuyKiebijG6Z7knuzVDbTUy8joOvWLCndxYxB93asL_2wv4i-UrJ_y4kmis_2nX-7GZdBUmnt2yrglyc7Qc0QUqEp44N2-iIzNTI55hu_i4PIYYwSHYCxrcCpIZS_PBGCKm9ol9-zilaecxHykr77OVNtyf4ItrPWmZaUyeb3txYsn4sVJa1AuW9cAeE3e9jSg.jpg",
+      "source_published_at": "2026-12-29T09:32:08+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T09:42:02+01:00",
+      "published_at": "2026-12-29T09:42:02+01:00",
+      "expires_at": "2027-01-03T09:42:02+01:00",
+      "image": "images/2026-12-29/B0024QL8MC.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0024QL8MC.jpg",
       "image_source": "channel_logo"
     }
   ]

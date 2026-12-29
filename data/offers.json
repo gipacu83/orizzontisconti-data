@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T11:37:44+01:00",
+  "updated_at": "2026-12-29T11:51:57+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -10446,7 +10446,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67022",
-      "source_image_url": "https://cdn4.telesco.pe/file/J2hojuviUHC2JlmOcbCD6P9WT0iF0z0nBtR7BqxjnliOjMZwGm1_NURQWVvzTVaIHvZe9dg6wUYh4YLp_xK1Tl_4dOVJHp_o3LdrgugNv1KI_fBgiK0QVzEEhhMWb7Ud0_bFVmfDw3zcLSwmjjNaxrkZLKgr9FRG7mA_71Pj3b3no771ufRaIdHlifTXjCwsg0PgVQTxwmZSQwArGiBm5d0wqtMk7p8yFSv1P5VwZIBlx45oYrjLA0nXkBD2Cg5s5dmRAf52nmvqAj1D-96YvLstGkTl6GeAGvLdh2rODnEoWDyyEUZECme3VGFWbMoWPgiCRZVAM_b1DuahNrPEmg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/AFZ1cyG6SKBnDDqS2RbyYmKbm8GQ0sQyfP_AezMFUwuyJ8VDkFNifkQi6MtG47r6VG3NCWVoQRpV0z5MYl3ZrnrBrQfV2V-NTvh8b7rlkOaTv3VI0TxLzJ0ZCkbYKszk6kU-ycan_kE5wKM9EFKuVuI4tmyaln2a1GmHwpfjZQ03sHFgAkjwTK3US5Y0HqN-YbykBmbTmBGTdGGAr3twccdnU8x40wvvuy4vcNP-E5WlYwd0Y2ACOE3eXukUFJFaPnum1mqHw3SLHqhzv6H6eGaGC20LuR7vuuSvvd0DPz38_yHdn8zdHFGzN5DHijW8iCehRdfsRv8tLqyneJvKKw.jpg",
       "source_published_at": "2026-12-28T11:50:29+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -12935,6 +12935,40 @@
       "expires_at": "2027-01-03T11:32:32+01:00",
       "image": "images/2026-12-29/B09ZBKRMG1.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B09ZBKRMG1.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261229-67066",
+      "asin": "B0976XLG3T",
+      "title": "Oral-B Testine di Ricambio iO Gentle Care, Bianche, 6 Ricambi",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 Oral-B Testine di Ricambio iO Gentle Care, Bianche, 6 Ricambi\n💰 A soli 27,99€ invece di 39,50€ (-29%)\n🔎",
+      "price_new": 27.99,
+      "price_old": 39.5,
+      "discount": 29,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0976XLG3T?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0976XLG3T",
+          "title": "Oral-B Testine di Ricambio iO Gentle Care, Bianche, 6 Ricambi",
+          "price_new": 27.99,
+          "price_old": 39.5,
+          "discount": 29,
+          "amazon_url": "https://www.amazon.it/dp/B0976XLG3T?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67066",
+      "source_image_url": "https://cdn4.telesco.pe/file/HOrEq5tihnXE-CfZtG7N3P9uk9D5NW4c1FNoaj68iXBz_gP5QCnnID2DJTSZNiQ6Bco-RC9BCwP-7urEs0JlCK6y039PNTaViJEjU9zC6dNUqd0lT9AKfF51oF0jSaLf9-GWc0P3PmZa44ncT8CUNGfmK8iRNS6NJzDUFkyn4G18a6o1IrRj8d6z7bVYnih02Nyf5ayVQ3M3iXRVdzEL59-sPSpvfWkc2btjJBTB1TvuXv2xi8QcA5UY4ERATb60MVXzp9e1uQmMKkczSfAAQMwXTeJrkClUdPM3_jdo5c8ZPSZG9LNWKuon68cOCL66mCrWRY3C641S0hY44Ry5pw.jpg",
+      "source_published_at": "2026-12-29T11:35:18+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T11:46:55+01:00",
+      "published_at": "2026-12-29T11:46:55+01:00",
+      "expires_at": "2027-01-03T11:46:55+01:00",
+      "image": "images/2026-12-29/B0976XLG3T.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0976XLG3T.jpg",
       "image_source": "channel_logo"
     }
   ]

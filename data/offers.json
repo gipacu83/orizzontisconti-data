@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:58:13+01:00",
+  "updated_at": "2026-12-29T18:12:55+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -11885,7 +11885,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67047",
-      "source_image_url": "https://cdn4.telesco.pe/file/Gs1Tbl-7Y2WyVfiQ_ZgpN9gO8Gf0cY6Fd0spMR7O21GFZLKlMSNKF3sW0senbefzLjs51WgKiYzex89VfnOqa8fINTRrfkaRLuCiSjfgC0alE6YJwqZ0jPJFFwloDaAG5S-48wG2u4SKrhid3wt45CmNbElr8vw_dW-606Lw6s7H3Pr9duyP4_yDGszQJUhwGeonZhybfmkRAedw8sD13GbjjVBTUb4hJpBrJ8ZvyRsZ0s7U508Zpt4YH5SkYl-3Znlti5Qw6gdaoCiwdIiusZyb_E572eplathA0AW3jKYFW8najuod0ThVg49uxiXk4C4FdLJ2WFUuq3sK1vafdA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/vhWMoyVPmjfpH3R1Q-LGDGyH4v0KlVBlKvAtQdOzW-UYd5E9LzvhP4V4WbOmvmQT536-ZwSiGCYkoDHQD8ER7GcSK9hbCbKicEhBA5Du261ILKgNqlvWzDWyKLk81mD-BH1TQUFKjCbX3G9LLDIXpLTnAP5cwBhD0zw3KkvJGCvnRHjmAJbDOQezuVPiPxisAAFlMIG6YI_JzSh1qUAoWCWh_rKZCRIXBHkorQuWSXW-SauHdWTLdRCanYEBn7oVxaWycg1ACwiLBaDg3ip0ofsOeQhNmwDh1i8wA_48TM-ucHf5gRvQE9MSpccq7iHqJalmDBQVFimM7J3UjYba3A.jpg",
       "source_published_at": "2026-12-28T18:15:08+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -14008,7 +14008,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0GX17PSN8.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-29T17:41:12+01:00"
+      "telegram_published_at": "2026-12-29T17:41:12+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -14132,6 +14133,74 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0BZ7SVY8G.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-29T17:41:12+01:00"
+    },
+    {
+      "id": "20261229-67090",
+      "asin": "B0HCCJ2H76",
+      "title": "L'offerta termina alle: 23:59",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 leegoal Catena luminosa ricaricabile con telecomando, 5 m/50 LED(1Pz)\n💰 A soli 8,54€ invece di 11,99€ (-29%)\n🕙 L'offerta termina alle: 23:59\n🔎",
+      "price_new": 8.54,
+      "price_old": 11.99,
+      "discount": 29,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HCCJ2H76?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0HCCJ2H76",
+          "title": "L'offerta termina alle: 23:59",
+          "price_new": 8.54,
+          "price_old": 11.99,
+          "discount": 29,
+          "amazon_url": "https://www.amazon.it/dp/B0HCCJ2H76?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67090",
+      "source_image_url": "https://cdn4.telesco.pe/file/s0GG64x2I04vMuLTRHTvxt2grqCktlP5rw0uwmm8x4M0hlrIhSyJo7F7Tjj_qPZhC1ngZ_y3akEaPcREMoUPUuQEh0BRuDz7_IHG7DJx18x1lCltmjiV3ZvHOSpn0A-QEi4nm-p4sj_bRNA2xXX1ypZVlG8PookoVgBwzGDm0WC1kwL1bQxo9JAV9hUJBXkJLdi9GgVqp-KfTsLI7iw_OW43BpcZzadjdXW1ZRGcpI_fxO99TsclpP5adUDPSM7M6Rn2kQfpJCADqQbTMHtwwJeqJa4I-F4T1YYSeffbOwbcwsYqjRKcWG4UGMC8NOe3gdqUXaaMUC5HfRsPOL8qLw.jpg",
+      "source_published_at": "2026-12-29T17:44:46+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T18:03:06+01:00",
+      "published_at": "2026-12-29T18:03:06+01:00",
+      "expires_at": "2027-01-03T18:03:06+01:00",
+      "image": "images/2026-12-29/B0HCCJ2H76.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0HCCJ2H76.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261229-67091",
+      "asin": "B08BYLMK7C",
+      "title": "Proiettore Stelle Soffitto 315 Colori+19 Film, Giochi Regalo Bambino Musica",
+      "category": "Casa e cucina",
+      "description": "👀 Proiettore Stelle Soffitto 315 Colori+19 Film, Giochi Regalo Bambino Musica\n💰 A soli 28,87€ invece di 36,99€ (-22%)\n🔎  \n⭐ 7719 Recensioni: 4.3 / 5.0\n🚚 Venduto da Onefire e spedito da Amazon",
+      "price_new": 28.87,
+      "price_old": 36.99,
+      "discount": 22,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B08BYLMK7C?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B08BYLMK7C",
+          "title": "Proiettore Stelle Soffitto 315 Colori+19 Film, Giochi Regalo Bambino Musica",
+          "price_new": 28.87,
+          "price_old": 36.99,
+          "discount": 22,
+          "amazon_url": "https://www.amazon.it/dp/B08BYLMK7C?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67091",
+      "source_image_url": "https://cdn4.telesco.pe/file/h2RAjmo9nVhLY_TqKiUhNb8KbAo9WSEOr2ous8bQISfGqLcb_Gh5NGrO4eCico6gdlhsGhF0ar0_opKTqJye4-tXF2b4LQ6EzbFJXuNd2ewZUKZyDne817C-zZ3VNEO-D-WvNCgaTyyOoWNNonS6CWrxVaKM6NDnzBvjgvrq8M95hTuVjCOoXMehkflzfOdD-iaf0EnPluT9umyY7tzjy1FTTgzLZh2TB_P3cI_QUEXoAo-2cxahZZHgZ-25cfnzPjW7p-mHvp4QG6b-ZB0EWRFvedmhonr93BO6ENeOmg1PF2_yAcUijDY1bY8STlZMYLP5KhxVwrVyiaspLCCBbw.jpg",
+      "source_published_at": "2026-12-29T18:00:10+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T18:03:07+01:00",
+      "published_at": "2026-12-29T18:03:07+01:00",
+      "expires_at": "2027-01-03T18:03:07+01:00",
+      "image": "images/2026-12-29/B08BYLMK7C.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B08BYLMK7C.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

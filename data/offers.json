@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:26:59+01:00",
+  "updated_at": "2026-12-29T14:42:12+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -11117,7 +11117,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67033",
-      "source_image_url": "https://cdn4.telesco.pe/file/M5EeiBETFnFG5b62tyl6Fr1c9QrDqqVbJhrNz-snfiZ0QcIK_4iEo0ZaLBmQ4wKrVPcXAtcH5_uuO1pUEJcyImvVBLYgZveXbnq59tHiDmQx4VBJ9lSI4qVUXOfc8lj98aIph7ah1yYwABlhzDT0ZusRvCY6kHB1Oqd4VSyRTwYnbsezPTxSK5czbd5V-EfUuBV362qVjbGgDxVofhH9e0sykjuIt51GHBP-rK3MzVRT0M3eRuejT9AYkqZZ93Nu9M3LMyVGbl-cSPGB3vHQ6JcUG7W9kvjI3CglZADLb2x3msxsb3m5h3jznl6CWSAP_BoKQKlfOVO0Erg7jzsC-Q.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/QgjG_PQD8NJJVTDwySDi4GNY0zERtPQZRXYTB4YVeuHnxzBevG9LTD2wFBJ-HPVIz3Gt8g4ft9Sr9iyFKBhce2l6BbGOnUuQwTJQlh3g5ij3ikRooE0hqpzpsyncgN8iRRsokWAek9LKIS3gJF8a4SR_RWNcmBk4uVt45WPy9MEytNCuPLyXLHL3eHHTFusFa5-5RhLBNzaKlhqaEtzhfcIc4x7PmJDCnY2njgN0au1O3JVxbuGF833btZQuASK-e3aPIWV6jcYw8H4jsaLQ9xgHMd42-E9VoIxr3FLn0fYEwYGnA70cM_IOYWuxDcxfPKK0t9VeaSA2rAy1ZA74ew.jpg",
       "source_published_at": "2026-12-28T14:39:44+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -13483,6 +13483,65 @@
       "expires_at": "2027-01-03T14:17:28+01:00",
       "image": "images/2026-12-29/B0H2J549FQ.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0H2J549FQ.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261229-B0GHM34LVQ",
+      "asin": "B0GHM34LVQ",
+      "title": "Con lavaggio e panno sollevabile",
+      "category": "Tecnologia",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 239.18,
+      "price_old": 279.99,
+      "discount": 15,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GHM34LVQ?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83908",
+      "source_image_url": null,
+      "source_published_at": "2026-12-29T14:01:12+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T14:32:46+01:00",
+      "published_at": "2026-12-29T14:32:46+01:00",
+      "expires_at": "2027-01-03T14:32:46+01:00",
+      "image": "images/2026-12-29/B0GHM34LVQ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0GHM34LVQ.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261229-67077",
+      "asin": "B0C7ZLKSP5",
+      "title": "JETech Custodia per iPad (A16) 11ª/10ª Gen, Navy",
+      "category": "Casa e cucina",
+      "description": "👀 JETech Custodia per iPad (A16) 11ª/10ª Gen, Navy\n💰 A soli 12,63€ invece di 13,99€ (-10%)\n🔎  \n⭐ 26562 Recensioni: 4.6 / 5.0\n🚚 Venduto da JE EU Store e spedito da Amazon",
+      "price_new": 12.63,
+      "price_old": 13.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0C7ZLKSP5?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0C7ZLKSP5",
+          "title": "JETech Custodia per iPad (A16) 11ª/10ª Gen, Navy",
+          "price_new": 12.63,
+          "price_old": 13.99,
+          "discount": 10,
+          "amazon_url": "https://www.amazon.it/dp/B0C7ZLKSP5?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67077",
+      "source_image_url": "https://cdn4.telesco.pe/file/jlDTuva-J5z_y3M3DztoGIyAmJo4t0T5mQ6TnH-6_5IQQihdmqrso6KPBxIxFVUDWpaQHGmsNUM8gQTpPFuBPyhnLlj41cGWa3ca2qPuqvEc7z9OnGsJ4RaphEtZrrfFAI7Sn9hA4-zMfIZJkV12C_-UZMNLU_ggQc7BqVTItJYjOgtXO50blBGaDXeeqWuTB16JUlYAKqu0ANRFgmk9eH_8pr7CNqqFIfL3LeKsC2XaIRkUkz_07HWfY0Q6ORW7822hWy4Is8fIJh7_YtaKjvqPPCOc3taxKLxFKrFX25S7fFQmWzOYnLiOvV8nraD3RWq-7ak5Hu_PbuQIM1yuSg.jpg",
+      "source_published_at": "2026-12-29T14:24:34+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T14:32:49+01:00",
+      "published_at": "2026-12-29T14:32:49+01:00",
+      "expires_at": "2027-01-03T14:32:49+01:00",
+      "image": "images/2026-12-29/B0C7ZLKSP5.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0C7ZLKSP5.jpg",
       "image_source": "channel_logo"
     }
   ]

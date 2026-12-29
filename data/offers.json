@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T09:49:40+01:00",
+  "updated_at": "2026-12-29T09:58:25+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -9995,7 +9995,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67015",
-      "source_image_url": "https://cdn4.telesco.pe/file/cL2d_NYasN4j6ysox8Ir0753e2iMBVetzVyIFdsF05W_8ubjm7Dsxnzw53QPuTf1N4Ihl-FJq7NPaQ6ccCsMPl1-5oJFdlI3du4fh7LUZwCPlLBvGjVAzNoT-IsSr0X_Qp71VWhR_iC_SrxqFF7fK8MY7wYEn58LlVXAvWUswtQeNWnznJB_ngzJNVhxINR307q8J0PhoiF89T7zIx4R8fbF6tDGCXaaQtHXnt_VytKIohk0jJzb1X1Aq_C3c_dQ-bSnOEVDNlmCBvz-robUMGKHX1JtKwFJ6G0ayu6BhY1ZVwBMT1XblpbFqoxdRdG9Rc4CIe_mtHpzao99JeVa4g.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/M8eW2kFubK0-tn4Lc5jhHmf8X96CWBOwDqykFXQB8pI5fxCRvlMKcNH3-Rtn7KNWVbj4IeD8zXxUy-r4-t4glJmglb0HTeGHjx0mAJb3jXuoqzpq5fSSgLLVOVnUmw1fQmqiBONmhGdUHzqrgY1yJT86FyghKViHlcZ-WrFj3bg3bfCX9we0DVDxHDlnJ5KJtzpJndAWO3aQJ5gtHZHLI8LlSDs_NRU1Wa5bO1dM-QjpoPMU1rh1MDkRoZibK1SOn0EjK2lu1wMsfT7FxVXAc77ys-pCJLx7gthxE1RvslwpTtg9FXZIoXoZoOa2bPg9z2SOdA90wHbhd1bvZTJLCQ.jpg",
       "source_published_at": "2026-12-28T10:02:44+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -12601,6 +12601,65 @@
       "expires_at": "2027-01-03T09:42:02+01:00",
       "image": "images/2026-12-29/B0024QL8MC.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0024QL8MC.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261229-B09PLJ6W93",
+      "asin": "B09PLJ6W93",
+      "title": "Dove Sapone Liquido Mani 6x250ml",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 7.33,
+      "price_old": 13.13,
+      "discount": 44,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B09PLJ6W93?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83899",
+      "source_image_url": null,
+      "source_published_at": "2026-12-29T09:28:48+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T09:51:16+01:00",
+      "published_at": "2026-12-29T09:51:16+01:00",
+      "expires_at": "2027-01-03T09:51:16+01:00",
+      "image": "images/2026-12-29/B09PLJ6W93.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B09PLJ6W93.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261229-67059",
+      "asin": "B08H5JP1Q4",
+      "title": "BONTEC Supporto TV Parete per Television da Plasma LED LCD Piatti e Curvi 23-70 inch, Inclinazione Girevole Staffa per TV con Doppio Braccio",
+      "category": "Tecnologia",
+      "description": "👀 BONTEC Supporto TV Parete per Television da Plasma LED LCD Piatti e Curvi 23-70 inch, Inclinazione Girevole Staffa per TV con Doppio Braccio Peso fino a 45kg, Max VESA 400x400mm, con Fascette per Cavi\n💰 A soli 25,72€ invece di 37,99€ (-32%)\n🔎  \n⭐ 79662 Recensioni: 4.7 / 5.0\n🚚 Venduto da bracketsales123 e spedito da Amazon",
+      "price_new": 25.72,
+      "price_old": 37.99,
+      "discount": 32,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B08H5JP1Q4?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B08H5JP1Q4",
+          "title": "BONTEC Supporto TV Parete per Television da Plasma LED LCD Piatti e Curvi 23-70 inch, Inclinazione Girevole Staffa per TV con Doppio Braccio",
+          "price_new": 25.72,
+          "price_old": 37.99,
+          "discount": 32,
+          "amazon_url": "https://www.amazon.it/dp/B08H5JP1Q4?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67059",
+      "source_image_url": "https://cdn4.telesco.pe/file/Rh1cx3SpMgGgNj7Wv1nPg5RSJH2xIhCny_-ecgsvoRYSXLjEVeq1hTjrumhO94l4L-IV2lAaQn0ZhQpO_zRrx7g_xz-Dad2zhoNWaQAqenYczIB6a0nD0gjhfF1LUkGgKlqKsaL6-dEnLF-2Q2SwLVifbt_cj6Vf5GAvDAfXy4sr3qBUefLxlQVWNp_x6tOLv6zKlCKMVGn_Gs1fBvTWQ7HqnhOuJX6UYTOIIEoZYtaZH9PerIxLLPsfsJlMB4D0IsLUeFW9nLIOHhtn4OzAeWYn2QTgnrB3h2X3BJc9xMEnNtFi1UaUce8D7-XWbr_iWYUDQXF1_ZElhdHWL7QIHA.jpg",
+      "source_published_at": "2026-12-29T09:47:30+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T09:51:20+01:00",
+      "published_at": "2026-12-29T09:51:20+01:00",
+      "expires_at": "2027-01-03T09:51:20+01:00",
+      "image": "images/2026-12-29/B08H5JP1Q4.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B08H5JP1Q4.jpg",
       "image_source": "channel_logo"
     }
   ]

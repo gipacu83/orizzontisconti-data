@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T16:28:24+01:00",
+  "updated_at": "2026-12-29T16:40:21+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -11431,7 +11431,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67040",
-      "source_image_url": "https://cdn4.telesco.pe/file/QPp5phHvi5EFoBID6nU1LdOIt8I4nAepBiYUYmu4sX6hws5Xtj1ZMbWeCY3qg3Zn2FeQ9l9ZGfmU3OhcuLYlIVi7gILyMBV--H8YIsHpeiZ1I2hjGyoCWkFuP2G9fr52HZvbF0EPPEMi1y7qLDqZJztIu6TIAUNa_MTbr3dZ6td8cfdqB4ufRa2xCnNqItUt2QaEyz3rISu0aO0V_uPeFdW9CULHMTv4jxXcHVUxrnIhH9wndnkI299pV38C6mf3x0NFvVlShiWH0WFulmi5TukTIycEyvI7ojCtMEW_2a_9pbn9nmhpW2uLIcVjeBPGJJvha13wzbdrtI5C5a_I5Q.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/aKjhF9tN2J4fgosbRCKOec7haqR5IaiLwWyOyi99m_01nt4VlohyYEH3T8sImYGjkPntVDGbzjZdGkSX4RNTqkhkm2v-hTBop9Qgo4uCYsuk7GZePNH-JT2OFivQDQZ8srsxnoLSpBzNahLYaviGrEeZgOPiZyK9pMnwO7w98D3tVZFfkaIQVIHfINxEg_f6mdVAKL7cJXBOyni57lKZV9vWcH4HIqZ1RFxdJiLFsWLblEjxnqzq_h256fnzcESlq1m5O-ttKOZmLLhzzq0NMqAUOvJVPGf2LPiohDcu_g_RMrDf4BE7Vre4FexJQJQjkk66FGxvnIxOHDkgMvGiNw.jpg",
       "source_published_at": "2026-12-28T16:27:23+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -11492,7 +11492,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67041",
-      "source_image_url": "https://cdn4.telesco.pe/file/ZfPlFvj_1ohiQq8XicikIon9Y-gHo4gFDpiqrjAldsfZPEmD_R4i54q1aKaXvHaV-ZMje2FDDvyHlUl9HqDRsGPOKdPQCjiXli_Dv56PLaKF8IheRnKsocMkmEFKC8B90RoSnW97KGiHoW9pMQuXoGjCNpKLbaL6zQluvf_Y5ZQ3uBrVsW6Ldjfs-t82s-x1NxoIlQcR95YOGhkcVsCvjktH1FQwQyZurKjVn94soc9eqFGo0mwLDDR1XZEtnnmk4KoZXW7vNc2x1TesQarM93B9RU4mtJZm1d-UNSH_WDDwiI1KOGAxNzoDwO8rN5OEV3ImkcEEErsq_rFvpXRGOQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/rf1VLVOuNoolqu57wFS3G4viyShLQhOJNC2YzfVoswnH8qlT5taRK9Dnk_KYCr8lrrZR-tQY8nsg9D1fMaa6oLC-Jl0h8cK4f8_xzuXSgQd3H-iGWczwN3CIgXLkHEhyDenZCM1RogLdgWhpk26omLiIqhELMJPrT__gfbgId__P9k1FMV-fdkAYxiZqgQlb0lWBqw3HsJI6Eug84xLWHL7nXLd8qk6f8NPtykkIfjj8RUtIqGM5Goo1jnLVAH-_xzw8yotb3eGPXSKdnargxuERJBDZ1mv7j-Ylhd8yENKJpPf07KZVYqaG3khKGBfuBA5GlSivUjJMuL0A--rofA.jpg",
       "source_published_at": "2026-12-28T16:42:45+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -13834,6 +13834,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0F2FCYLY3.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-29T16:28:24+01:00"
+    },
+    {
+      "id": "20261229-B07ZLMY1WT",
+      "asin": "B07ZLMY1WT",
+      "title": "Caffè Vergnano, Napoli, 12x Dolce Gusto",
+      "category": "Casa e cucina",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 2.72,
+      "price_old": 3.89,
+      "discount": 30,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B07ZLMY1WT?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83910",
+      "source_image_url": null,
+      "source_published_at": "2026-12-29T15:24:56+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T16:32:29+01:00",
+      "published_at": "2026-12-29T16:32:29+01:00",
+      "expires_at": "2027-01-03T16:32:29+01:00",
+      "image": "images/2026-12-29/B07ZLMY1WT.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B07ZLMY1WT.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261229-67085",
+      "asin": "B09KLRSG71",
+      "title": "Giochi Bambini Proiettore Stelle Soffitto, Luce Notturna Bambini Regalo",
+      "category": "Casa e cucina",
+      "description": "👀 Giochi Bambini Proiettore Stelle Soffitto, Luce Notturna Bambini Regalo\n💰 A soli 27,07€ invece di 34,99€ (-23%)\n🔎  \n⭐ 3667 Recensioni: 4.4 / 5.0\n🚚 Venduto da Onefire e spedito da Amazon",
+      "price_new": 27.07,
+      "price_old": 34.99,
+      "discount": 23,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B09KLRSG71?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B09KLRSG71",
+          "title": "Giochi Bambini Proiettore Stelle Soffitto, Luce Notturna Bambini Regalo",
+          "price_new": 27.07,
+          "price_old": 34.99,
+          "discount": 23,
+          "amazon_url": "https://www.amazon.it/dp/B09KLRSG71?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67085",
+      "source_image_url": "https://cdn4.telesco.pe/file/Y6gB8dL11TJUl8ApQFpwf-JGbB446Qk3I3nEOH-oPQjV6Ks9s9EBC3GyhOxzwXJjB-GqKXWL3Ftu1Smbe6k6Tf0D2H0hIUOBpyrPUw6ZE7DZ-2IA-_-3N-_cZpuIH1kTqWaEGB0HxFUzoFCGnUaRHh99IboG4-GyHItq9TIRJ-5fFPPsRf74ZUV9PM4E3jFdTWJbaxwXCtr4O1mTEHUQM2iP6vQLDBsXBAX48MleIXaewpnUOcgxR8n7UH7TxQbk3qu9yPFPTfYHhN7upx6qG8IMt1KAVIfHLB9z2pSu5-xYQWEhvru_loprFFOiJQWL57Hc0TRWJogQkp2FEdIZXw.jpg",
+      "source_published_at": "2026-12-29T16:27:46+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T16:32:34+01:00",
+      "published_at": "2026-12-29T16:32:34+01:00",
+      "expires_at": "2027-01-03T16:32:34+01:00",
+      "image": "images/2026-12-29/B09KLRSG71.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B09KLRSG71.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T15:28:01+01:00",
+  "updated_at": "2026-12-29T15:40:23+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -11239,7 +11239,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67036",
-      "source_image_url": "https://cdn4.telesco.pe/file/dhMjFR6z0Ney6ZCQ5mR-suxD_T-D-MLg9O0sYY20oxo22a7IhsP1LWFJoiPqamm4DltPtFhTZ6bNzBQfaNt0HtssHOnv0P8fkoMDhl6yjMUXyEGWlfNETBjsipJG0LAFt1s_HXg7W50dd7hqrCxpzRPeGSHi-5VaBLxANJefLMwKjFNySXGIg0of3uAXxMquwXprmmw0I7R_TYr_m3_77ld8yAFOHqkQEvxepiKpoxoiSWsJpv3TpcAsk0XnRAZ00fW2Wx7rau8_tOiJ-0QNdETA1Xm8iHt9AOwLEc33wUo1Qfc3ukXdzKFCeFIh1kTVJCdNCw8rt-1AMZw3x5r5Hw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/GhEhbrWj00trgPGYlqSWQHIQo8QQeSMY_3P5WIvn4dnc1fE8npI1SuHTV9_h0T7QT9uyUHGMSZHx6g-gpI3OT-AinE5azJKRLSH7Lq2jnCdXf40CWtV8iT-p7djEb7vfAQtqqRNhJkpiaN2WFMJK6BxPu04ekOnOJl3d9DRh8dEAhZDoP1yuRCYDVql4baQRh8fzJrWsV3TjKMguxBGPxSk-DyotUx8L6w37ewC-F_NKWvFCYULx0bC0c16AEH5ZLMHMXPqqWUrn_XAmFJERpKBlTVq1BDsoki3NnEJdEWSRUmPKR6MuTJeh5TmXr7yuHsTqXOO2RYmBIcxtxx0rMA.jpg",
       "source_published_at": "2026-12-28T15:25:52+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -13655,6 +13655,74 @@
       "expires_at": "2027-01-03T15:03:13+01:00",
       "image": "images/2026-12-29/B0CDW9961P.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0CDW9961P.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261229-67080",
+      "asin": "B0FJG8J48Q",
+      "title": "JETech Pellicola Protettiva Privacy per iPhone 17 Pro, 2 Pezzi",
+      "category": "Tecnologia",
+      "description": "👀 JETech Pellicola Protettiva Privacy per iPhone 17 Pro, 2 Pezzi\n💰 A soli 10,74€ invece di 11,99€ (-10%)\n🔎  \n⭐ 113600 Recensioni: 4.3 / 5.0\n🚚 Venduto da JE EU Store e spedito da Amazon",
+      "price_new": 10.74,
+      "price_old": 11.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FJG8J48Q?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FJG8J48Q",
+          "title": "JETech Pellicola Protettiva Privacy per iPhone 17 Pro, 2 Pezzi",
+          "price_new": 10.74,
+          "price_old": 11.99,
+          "discount": 10,
+          "amazon_url": "https://www.amazon.it/dp/B0FJG8J48Q?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67080",
+      "source_image_url": "https://cdn4.telesco.pe/file/jDr1mIZvU5Edu--QKfniLjmACzYIgmAhzeeDM4xr4_benMm0koWnU2aICYhXeOuoHu7QCHhU74MA_T_B-46hIE2JLC-XnTjxCWy6EWU5NmawKNlDVGK-EgbbllumcynRIqbPjT2C0g4ZLFDrBNS3ha8W7RBUyz49BYC61lTRu_eSUwIa4TdcVksZ0irtxHiQJAsvUAhbU74XSHt4EGupVOhHelg1mtjLG-DxnGLtTPAj6tdQ0I8HtplQAv4SgYVeM3dPc9YNFbCFYriO80Z_HOemnZ7S9MAHCZjAEfjDbTJo3BsFumRko84IutR_KGjZkVhRwF-lwBlxMtL9o5F-aA.jpg",
+      "source_published_at": "2026-12-29T15:10:47+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T15:32:32+01:00",
+      "published_at": "2026-12-29T15:32:32+01:00",
+      "expires_at": "2027-01-03T15:32:32+01:00",
+      "image": "images/2026-12-29/B0FJG8J48Q.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0FJG8J48Q.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261229-67081",
+      "asin": "B0HQGXQWH7",
+      "title": "Drsaec Cuffie Bluetooth, 2026 Nuovo Mini Auricolari Bluetooth 5.3",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 Drsaec Cuffie Bluetooth, 2026 Nuovo Mini Auricolari Bluetooth 5.3\n💰 A soli 22,79€ invece di 89,99€ (-75%)\n🔎",
+      "price_new": 22.79,
+      "price_old": 89.99,
+      "discount": 75,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HQGXQWH7?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0HQGXQWH7",
+          "title": "Drsaec Cuffie Bluetooth, 2026 Nuovo Mini Auricolari Bluetooth 5.3",
+          "price_new": 22.79,
+          "price_old": 89.99,
+          "discount": 75,
+          "amazon_url": "https://www.amazon.it/dp/B0HQGXQWH7?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67081",
+      "source_image_url": "https://cdn4.telesco.pe/file/SSjw_kba5KRnHca1XgQ3PnqX6V6Dw6dbc27lzLK8IS2iUxVkp4U342QfLylHOijOwD4qCH0ASoopjycW1W0EylgqM9zT2-457HaJJ9pURJMACbmnEC_UGs_gNlmX9rgMLANSfEFPGob6KZxpvQ4ayc1dc4SVUXA1yq8ISSw1vM6rfmGMGYuNeIuxj5qTI9akTz-IYKAuw1G28hDGgvgJBnx6HN_s0onkXiHz23P-qdBStEBAYCxbKv0Q4zhnrYqyzFD_UFIbJKu9DSMMQT-iIdEXJSnt2oaytMzqMvSsXLeKwym3-fZfUgmSQV2GbzAlmesDRG2xPEOYs1vlCQuQ2g.jpg",
+      "source_published_at": "2026-12-29T15:26:11+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T15:32:33+01:00",
+      "published_at": "2026-12-29T15:32:33+01:00",
+      "expires_at": "2027-01-03T15:32:33+01:00",
+      "image": "images/2026-12-29/B0HQGXQWH7.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0HQGXQWH7.jpg",
       "image_source": "channel_logo"
     }
   ]

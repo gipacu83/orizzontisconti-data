@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:51:15+01:00",
+  "updated_at": "2026-12-29T18:59:41+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -11981,7 +11981,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67050",
-      "source_image_url": "https://cdn4.telesco.pe/file/bJ_X4YONFFzaM54nauKMw_GX5Vc4ENEcZGNDxsIT0jQ4OMKekP4zTv0bDoVOkGEbn5lBy3Z7GyKRNm62HWnYUuFCoLvg7oCwGp0rRmjh5vy5DH91RQSqmV2-P3YHmGQ4PuWYtmlPeBr9gfilUrSEfDNbbaDliloTjlSt8nWYo2zGZZYWqQeMualJ9QB5tm-oZ_lg1Il2jNMtCVT0ZiQoGi-HZ6rpBYwOg6PvXf_JKLLwuPbO_PttQrYe9ab87LmaeN7NhqCISwZ25HTMP1ltCvQQsPI6PQTKbAhNhI5-1M0lDjepfP2KJZbyQPwC8g7-09Hjp7oJbfFfIpoxILNVKg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/dr5a3W6IB_MyvIs5_JTSAIwe5LlppznBZ1BhtrwRHYb6s1YcIMi0lQDteCz8e80JK16K7SuEnksY4MsrIdj-hfy8wJDLctmWQ_40LplKpFnO_tW4gFOh3sMyVOcJb9CDK7XO-Mx8BQ4E6Htb9A7WDeG-B-jpi48pa_pY_0uZ-58X-o2dR5r7tqY34WzI3gmMhqWXwtiU1lLfUAxTtbdHVHPDAarQSTMxq6egD3E-LDTYUtsP4yJlX30GIjzUS3qbPtr8jS_uUnK9MbMy6MtOghhDCxj7Yja1vKfjwZQqrWsg9LiEet24MNCqHYyGUTUMOVnEEv7VwZ42w26kSFJy3w.jpg",
       "source_published_at": "2026-12-28T19:01:19+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -14008,7 +14008,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0GX17PSN8.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-29T18:51:15+01:00"
+      "telegram_published_at": "2026-12-29T18:51:15+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -14324,6 +14325,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0FJS6XM8Q.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-29T18:39:05+01:00"
+    },
+    {
+      "id": "20261229-67094",
+      "asin": "B0HXKJGKV4",
+      "title": "2026 Cuffie Bluetooth 5.4, Auricolari Bluetooth Stereo HiFi Con 4 ENC Microfoni Anti-Rumore, Durata 60 Ore Cuffiette In Ear, Cuffiette Touch",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 2026 Cuffie Bluetooth 5.4, Auricolari Bluetooth Stereo HiFi Con 4 ENC Microfoni Anti-Rumore, Durata 60 Ore Cuffiette In Ear, Cuffiette Touch Control, LED-Display, Impermeabili IP7 Cuffie Senza Fili\n💰 A soli 23,99€ invece di 89,99€ (-73%)\n🔎",
+      "price_new": 23.99,
+      "price_old": 89.99,
+      "discount": 73,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HXKJGKV4?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0HXKJGKV4",
+          "title": "2026 Cuffie Bluetooth 5.4, Auricolari Bluetooth Stereo HiFi Con 4 ENC Microfoni Anti-Rumore, Durata 60 Ore Cuffiette In Ear, Cuffiette Touch",
+          "price_new": 23.99,
+          "price_old": 89.99,
+          "discount": 73,
+          "amazon_url": "https://www.amazon.it/dp/B0HXKJGKV4?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67094",
+      "source_image_url": "https://cdn4.telesco.pe/file/DhAtuuZJeQ8RU87YWH3WuzBtYHxWuAQLB3CYtH7o3m-r4a-GSYmQivTttRRzfZqhfZPE8_6NY0j3bOX9xllHXnamwG7nNNPeY05dad8nCdafNxwklV5qW4jGEVP5XGJrPpgcSEpi3puEwvBoSSOWK0VmSxk5QLK0VwnhHBPCQXhqTdbzsJUOteT0iH9KZCTNtUMwKUby7mD136ltliFqWUlp5OJxnYRRn1x60wjMafoYwItb6u5OOMUZ3jf4NxZCQF39zXCPuIJCNgjvdFg6cJu9Nq09NtNbK1YQBx_GCyCbYgiAkrsBox8kBgqleEhlN7hbHkp7WjWMPwZwNcEr6g.jpg",
+      "source_published_at": "2026-12-29T18:46:21+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T18:52:35+01:00",
+      "published_at": "2026-12-29T18:52:35+01:00",
+      "expires_at": "2027-01-03T18:52:35+01:00",
+      "image": "images/2026-12-29/B0HXKJGKV4.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0HXKJGKV4.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

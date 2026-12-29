@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T06:41:32+01:00",
+  "updated_at": "2026-12-29T06:41:36+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -7623,8 +7623,7 @@
       "image": "images/2026-12-29/B0F2J6B9ZK.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0F2J6B9ZK.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-28T08:07:45+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-29T06:41:36+01:00"
     },
     {
       "id": "20261227-B0H34MK9XC",
@@ -7650,8 +7649,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0H34MK9XC.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-28T08:07:45+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-29T06:41:36+01:00"
     },
     {
       "id": "20261227-B01N0NG4X4",
@@ -7677,8 +7675,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B01N0NG4X4.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-28T08:20:20+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-29T06:41:36+01:00"
     },
     {
       "id": "20261227-66969",
@@ -7713,8 +7710,7 @@
       "image": "images/2026-12-29/B0H4R8MPBS.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0H4R8MPBS.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-28T08:20:20+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-29T06:41:36+01:00"
     },
     {
       "id": "20261227-B0HJ68JST2",
@@ -7740,8 +7736,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0HJ68JST2.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-28T08:20:20+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-29T06:41:36+01:00"
     },
     {
       "id": "20261227-B0GHSNQKXX",

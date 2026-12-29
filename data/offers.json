@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T11:25:01+01:00",
+  "updated_at": "2026-12-29T11:37:40+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -10359,7 +10359,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67021",
-      "source_image_url": "https://cdn4.telesco.pe/file/NDl-OnOG0lrTsWh7Qo0sCretriwsiUGUXpUhmkJ6Bq-8gxsD6KeB0aASgxmMro8qE3F8nuyp72rXP98KphtwNPEyIWkpN-kCTeQ90dw7VYr0xQPjCVDG-UKcYibgdYa8MbH9ZwRg4KdF-A4e2ptYsAS42xiYLZLZlQARPvLqhpfpfBUZiAZ1b8ILFzO_7cr9VJAtg5ZHBeZaww3ZuptWykAmywTBAwVEHtgeuaiJsxxPpXU3O8flLRgVPd--ilBfGM0CRXQuJzH1h88CSLfGOAQY4wS4Ve3Zke8HXUXWX2Gpbetsw3QeCGzHWAc921i4-mO9sQBD0F7G7MFkXsum7w.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/AY-gSWX4TKA8spJ2mCqtpjlE0cr7I87Sf63ATcNWKMVpXE-5a-lZ0QzCcugSptEW5xisIQRknOu3o3NOgVIKbUQ_VcK4A558L3R4uoKsykkTWe9XyjmXTFOZle1QLetKaAsBl2sicBsWDeD0OOIAFhFnR-oj_Y-J-OEGFQSIX_hfusT_56H6akUwzAnLoT1FoKWJhwGGOAZienTw6z0EPffFiVxRJMWjFFr_58Hyl4pO-dwFKFjXpBT-RGBZdU0q3T0alct2XIPS0qGUw1_wOtjAJgqXaVWzr8ffBaP_pCusMhNeuMSYoZ6sE1H8_sUt4PC8ZgEhbvNcjn2ekYqcbA.jpg",
       "source_published_at": "2026-12-28T11:35:05+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -12881,6 +12881,65 @@
       "expires_at": "2027-01-03T11:17:32+01:00",
       "image": "images/2026-12-29/B07R29FDWX.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B07R29FDWX.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261229-B0GYSCC56H",
+      "asin": "B0GYSCC56H",
+      "title": "Nature Diet Proteine di Canapa 250g",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 4.85,
+      "price_old": 8.99,
+      "discount": 46,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GYSCC56H?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83900",
+      "source_image_url": null,
+      "source_published_at": "2026-12-29T10:03:36+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T11:32:31+01:00",
+      "published_at": "2026-12-29T11:32:31+01:00",
+      "expires_at": "2027-01-03T11:32:31+01:00",
+      "image": "images/2026-12-29/B0GYSCC56H.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0GYSCC56H.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261229-67065",
+      "asin": "B09ZBKRMG1",
+      "title": "PHILIPS LED Lampadina, Luce Bianca Calda, 100W, E27, 6 Pezzi",
+      "category": "Casa e cucina",
+      "description": "👀 PHILIPS LED Lampadina, Luce Bianca Calda, 100W, E27, 6 Pezzi\n💰 A soli 15,89€ invece di 19,03€ (-17%)\n🔎  \n⭐ 441 Recensioni: 4.5 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 15.89,
+      "price_old": 19.03,
+      "discount": 17,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B09ZBKRMG1?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B09ZBKRMG1",
+          "title": "PHILIPS LED Lampadina, Luce Bianca Calda, 100W, E27, 6 Pezzi",
+          "price_new": 15.89,
+          "price_old": 19.03,
+          "discount": 17,
+          "amazon_url": "https://www.amazon.it/dp/B09ZBKRMG1?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67065",
+      "source_image_url": "https://cdn4.telesco.pe/file/KeTYX-jedRvDWUDDpODVMAIuzipb9cvo0SOme_Fq4tDoz9jcd0FUwd5inmsGHnldjAODXbQkuiaBBs5pBgfxWng34YbnfbKxtKJCjzGDYK4rf32ZTQ3n1RSITro0O2LVeic34ElU6gmpN7R2xi0uEdhV475AT7ca2VBvqCIXb6EGv2rdO14McxsjSVJ1RnP3yXuIa8KTq0LLFeOKZwCHzGIWAoOJkoPUB-LCAEBI2yuu1JXCyJ3TE0RhofDEOKOnhn6xyBpzmJdGXAV5IxUJSTZ42Gk9YUm60p3ndsrN7M7Whlbix4HZEKyQLK_9EgJ22vcuhgM5Y07YAH9Viq0m5g.jpg",
+      "source_published_at": "2026-12-29T11:19:56+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T11:32:32+01:00",
+      "published_at": "2026-12-29T11:32:32+01:00",
+      "expires_at": "2027-01-03T11:32:32+01:00",
+      "image": "images/2026-12-29/B09ZBKRMG1.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B09ZBKRMG1.jpg",
       "image_source": "channel_logo"
     }
   ]

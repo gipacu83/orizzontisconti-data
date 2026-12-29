@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:08:21+01:00",
+  "updated_at": "2026-12-29T10:26:25+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -10028,7 +10028,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67016",
-      "source_image_url": "https://cdn4.telesco.pe/file/ZTODUItjqUm3M0cj_aBci24o9llXXneNaxtkWPz6ufCrdKlUHcpOXVU6igaevNz-6UfYMpIL0GIuia92A6jRNyR1TpkJvNnz0dDSLiKVYgdh2NOnY1GHnoMVQ6Hc4K82C_8n63aejneUn8SmMvBDQSZkZjRaEJcIg2uniTUc3S3H5E3inrEUkW-KhruQwNZSqjS8uSeNmFJ-fwiv7IAOhUdnDsOBPYg90FXUgKyd9gjQJelkVodgrnRxxLrjRcigOSy05vG_2tpdP9k1ZO-hpg2aG3vP1VknC-3ZS3mIYISyv5Hi10aeOesptUiIlNkG21fb6is6H36YThyBi11BhA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/vuwFurB71FEzAxtAV1eFLbJszF5Y3iP26bdz2DzxkQJA3kJbG_Ce6YHrCjoNAc-TyV_HRpuI30GiNkccwfYvG19KLZUIeczlwzvqm8KfvLUaJT52rjI98Kk_ZwrKLzoaU7ZHnrtRj6AMDzWr6p7AYYGwFNAA91a8V6VQ-N87g5n9KY-HLsJ83e4WzqdysqVZGw4oD-SdxfJ31FWu_ylWHAUsj9qdxbGyDKLo0gxBwgkuF6ww6TnxPSESWZeVRlTRntGnm-NNXg5SzgjLjFew4x7WIaNF2KVjSd4rV0xJbn26_qXFruhKGkV0chzMsMeD2pvtbasjELSv6SB6g5w50Q.jpg",
       "source_published_at": "2026-12-28T10:18:11+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -12650,6 +12650,65 @@
       "expires_at": "2027-01-03T09:51:20+01:00",
       "image": "images/2026-12-29/B08H5JP1Q4.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B08H5JP1Q4.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261229-B0C2Z81FWV",
+      "asin": "B0C2Z81FWV",
+      "title": "BTicino Multipresa Ultraslim 5 Prese",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 8.2,
+      "price_old": 10.91,
+      "discount": 25,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0C2Z81FWV?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83900",
+      "source_image_url": null,
+      "source_published_at": "2026-12-29T10:03:36+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T10:17:26+01:00",
+      "published_at": "2026-12-29T10:17:26+01:00",
+      "expires_at": "2027-01-03T10:17:26+01:00",
+      "image": "images/2026-12-29/B0C2Z81FWV.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0C2Z81FWV.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261229-67060",
+      "asin": "B09KZVCVL7",
+      "title": "Bialetti Caffettiera New Venus Bronze 4 Tazze, Manico anti scottatura, Adatta a Induzione, 4 Tazze (170 ml), Acciaio Inossidabile, Bronzo",
+      "category": "Casa e cucina",
+      "description": "👀 Bialetti Caffettiera New Venus Bronze 4 Tazze, Manico anti scottatura, Adatta a Induzione, 4 Tazze (170 ml), Acciaio Inossidabile, Bronzo\n💰 A soli 37,62€ invece di 46,90€ (-20%)\n🔎  \n⭐ 48327 Recensioni: 4.5 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 37.62,
+      "price_old": 46.9,
+      "discount": 20,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B09KZVCVL7?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B09KZVCVL7",
+          "title": "Bialetti Caffettiera New Venus Bronze 4 Tazze, Manico anti scottatura, Adatta a Induzione, 4 Tazze (170 ml), Acciaio Inossidabile, Bronzo",
+          "price_new": 37.62,
+          "price_old": 46.9,
+          "discount": 20,
+          "amazon_url": "https://www.amazon.it/dp/B09KZVCVL7?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67060",
+      "source_image_url": "https://cdn4.telesco.pe/file/baAOurVTdxpVwR1RMKLI0tZCfkotjnc4aQ-_Jh0TkD5dEPWEtXzaazSukrD2MlLVfVy23sMnTMSxVl1xDK8DEUs2MGhRMZJFNkTfvBKi4mUlLHxFvioxlo7oa18jLoxVcAgfZ1CgAlXxJuqkF7wMB3eVf03Px449wbK-0CEjZir1DhjkU-6h-jzbjvze5hg93jAj1w7rZeo8HP-wcacOqbs3gv0Q3opxJjw24bJEYp-ybDZJxKekWrCIOol-Ld5-r_xpHmc1UkSW07VIxu0F9WYG8bnZrHzeJ676LXFAYrWFo5LeD07d0DADbaeCzlSHThspMohxcedJ4Fw20qNwEA.jpg",
+      "source_published_at": "2026-12-29T10:02:54+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T10:17:29+01:00",
+      "published_at": "2026-12-29T10:17:29+01:00",
+      "expires_at": "2027-01-03T10:17:29+01:00",
+      "image": "images/2026-12-29/B09KZVCVL7.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B09KZVCVL7.jpg",
       "image_source": "channel_logo"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:27:08+01:00",
+  "updated_at": "2026-12-29T17:41:08+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -11763,7 +11763,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67045",
-      "source_image_url": "https://cdn4.telesco.pe/file/AoFpQM06S8Yisszv219SbWRqT3Z7YkiWZ5v9j6Xi-JLpQuPQDMWt-C-SaXpI60PeF6N66wPSwsyAlQsEojQ8KaxKRVNZ9K7rz9eQ7eYBvuGkeKqaoKTwz7_TYSHaZKhLVciLsSOM6vOjRocD5-xAE3Ncfx7hlJATPOPKn5JVnk0N7giIWB41KW9STOdwPJxi7BYI7ecJysgq4igYyBdbUMf3fGt_tNgQTnBrCaRamzEgg9XX7P77fp1Pfc6mLmByeL_SZs0S06AZyGGSN7DLlyk39hsxTebNvA5T0AFQiw6UyO6TNGSxtyF056O60qwcj5sRl7OvcKk0-7-atrZb0Q.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/XPcZfGhQYMIN042pNrxaLlG-YGmrbGP6TLMrokzpNlRQvGnPecwI0At7f6-lC39OiRYJJhFBw0x9yUn2rHDBvRNmDr5qgHjbyn14gsYtS4XBoP3TgG5z6kZmw4sRYjRJY5Z0DF3cOhJdC5V3F2Aj7cfpiJC4Bek07l0C0rd4b7xr-P1bUcQBFVthcWKSSaxfuwZAaDfpJvxAICmcCJowQVWKUDpeMIs9Fs9FjFwsO9uo79bj3HYfAzkW4PQZWYh0erUWgE1Zk8EJgRUyOeA1RTzqcM7Tbk9O6ictrRuf3DP_Ft7frgKyqwgAr_zDM9xjO-_TAM8eCsc6zTaYPsFnKg.jpg",
       "source_published_at": "2026-12-28T17:44:21+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -14008,7 +14008,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0GX17PSN8.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-29T17:27:08+01:00"
+      "telegram_published_at": "2026-12-29T17:27:08+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -14071,6 +14072,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0BG8X2B5B.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-29T17:27:08+01:00"
+    },
+    {
+      "id": "20261229-B09PZ85YRV",
+      "asin": "B09PZ85YRV",
+      "title": "Diversi colori",
+      "category": "Moda",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 39.98,
+      "price_old": 49.9,
+      "discount": 20,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B09PZ85YRV?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83913",
+      "source_image_url": null,
+      "source_published_at": "2026-12-29T17:16:04+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T17:32:43+01:00",
+      "published_at": "2026-12-29T17:32:43+01:00",
+      "expires_at": "2027-01-03T17:32:43+01:00",
+      "image": "images/2026-12-29/B09PZ85YRV.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B09PZ85YRV.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261229-67089",
+      "asin": "B0BZ7SVY8G",
+      "title": "ZYB Custodia PC 16 Pollici Portatil,Custodia Notebook 16 Pollici,Custodia Computer 16 per 2021-2026 MacBook Pro 16 M5 M4 M3 M2 M1,16 Lenovo ",
+      "category": "Tecnologia",
+      "description": "👀 ZYB Custodia PC 16 Pollici Portatil,Custodia Notebook 16 Pollici,Custodia Computer 16 per 2021-2026 MacBook Pro 16 M5 M4 M3 M2 M1,16 Lenovo ThinkBook/IdeaPad HP Acer ASUS DELL 16\" Laptop Borsa-Nero\n💰 A soli 17,07€ invece di 22,88€ (-25%)\n🔎  \n⭐ 8649 Recensioni: 4.7 / 5.0\n🚚 Venduto da ZYB EU e spedito da Amazon",
+      "price_new": 17.07,
+      "price_old": 22.88,
+      "discount": 25,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BZ7SVY8G?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0BZ7SVY8G",
+          "title": "ZYB Custodia PC 16 Pollici Portatil,Custodia Notebook 16 Pollici,Custodia Computer 16 per 2021-2026 MacBook Pro 16 M5 M4 M3 M2 M1,16 Lenovo ",
+          "price_new": 17.07,
+          "price_old": 22.88,
+          "discount": 25,
+          "amazon_url": "https://www.amazon.it/dp/B0BZ7SVY8G?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67089",
+      "source_image_url": "https://cdn4.telesco.pe/file/A7Dh7bOrFyNGoWV54Sa0fEOrulCMTIijxflif0yMzudJ-EUWL3JjOo3njb29wUmmU1A0Y4EWlvn8GBPUTZc-GB_vJ95OK8c44VSFuY3fFgba_XV-ui5t-IRxAXUMi5pHvjnUYJqV5oXlPBiJp7kWMr2LSabyMh9qFPmmN5IorqssE1-AD7KX2OG7sW_SbkwP7DqHGISIOaVQxUt1Et-es14p7UB7PEF-baMDB35dAkwtbnfS22oLDuEbhOsLr-BGWEsj8W9qxbNmoEGvmVRF8R5EXhhKnhs_NUH856j1BfwsCW36c0dP0poRUbQU2Z2uG0zkfScRhBMHEjb7HuzCEQ.jpg",
+      "source_published_at": "2026-12-29T17:29:22+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T17:32:46+01:00",
+      "published_at": "2026-12-29T17:32:46+01:00",
+      "expires_at": "2027-01-03T17:32:46+01:00",
+      "image": "images/2026-12-29/B0BZ7SVY8G.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0BZ7SVY8G.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

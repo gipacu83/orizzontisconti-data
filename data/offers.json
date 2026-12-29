@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T08:52:44+01:00",
+  "updated_at": "2026-12-29T08:52:48+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -9343,8 +9343,7 @@
       "image": "images/2026-12-29/B0FW563FR1.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0FW563FR1.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-28T10:35:37+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-29T08:52:48+01:00"
     },
     {
       "id": "20261227-67007",
@@ -9379,8 +9378,7 @@
       "image": "images/2026-12-29/B0DS273HXQ.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0DS273HXQ.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-28T10:35:37+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-29T08:52:48+01:00"
     },
     {
       "id": "20261227-67008",
@@ -9441,8 +9439,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0046VGJGI.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-28T10:53:05+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-29T08:52:48+01:00"
     },
     {
       "id": "20261227-B0C9MZY71G",
@@ -9468,8 +9465,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0C9MZY71G.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-28T10:53:05+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-29T08:52:48+01:00"
     },
     {
       "id": "20261228-B0D62XSMDN",
@@ -9495,8 +9491,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0D62XSMDN.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-28T10:53:05+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-29T08:52:48+01:00"
     },
     {
       "id": "20261228-B0FTSN9KM2",
@@ -12361,7 +12356,7 @@
       "source_image_url": null,
       "source_published_at": "2026-12-29T08:33:05+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-29T08:47:02+01:00",
       "published_at": "2026-12-29T08:47:02+01:00",
@@ -12386,7 +12381,7 @@
       "source_image_url": null,
       "source_published_at": "2026-12-29T08:33:05+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-29T08:47:03+01:00",
       "published_at": "2026-12-29T08:47:03+01:00",
@@ -12411,7 +12406,7 @@
       "source_image_url": null,
       "source_published_at": "2026-12-29T08:33:05+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-29T08:47:04+01:00",
       "published_at": "2026-12-29T08:47:04+01:00",
@@ -12436,7 +12431,7 @@
       "source_image_url": null,
       "source_published_at": "2026-12-29T08:33:05+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-29T08:47:06+01:00",
       "published_at": "2026-12-29T08:47:06+01:00",
@@ -12461,7 +12456,7 @@
       "source_image_url": null,
       "source_published_at": "2026-12-29T08:33:05+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-29T08:47:07+01:00",
       "published_at": "2026-12-29T08:47:07+01:00",

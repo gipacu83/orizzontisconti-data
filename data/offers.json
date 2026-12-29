@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T13:09:06+01:00",
+  "updated_at": "2026-12-29T13:23:02+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -10890,7 +10890,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67028",
-      "source_image_url": "https://cdn4.telesco.pe/file/nEMWtVP-nf780Kg45638po6DKt0Z9aBpXIfwzRWaIAaUWvALFio2gvX-K3KOrYIsWQPVsO3n8dwaVuuuN2HrJ37Sg9s1QoMwDEM2GyQjITQl7D43H8_vTDgbdffFWkH5p-quFJVL7LNvI1JOO__2svVU5zv6inxS5rUZQ6HkWoJYcwOZy54MXozdIxtpfej_uZANnZOPx6JCJ8K0xM_UbxmmxZADJeB9mbe_ORqYpIjCMfikflPwIiVbgLDQEvIuywT4bH0Jk3arfVfEOZxkr0xWaij6W9uyJLGTRiMhE4OVoYu17k8lGjkWRxBQxsIF2bc6U2x_-dFAUfHNcR3l-w.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/jy23wiM_RuYT16WSL_bSqxPcWprk5jyYUeLwp3ZaeE5mKPiS2fPA2xcyYuL8bTm__QIvlAVBqDQRZ_oEch7rOFFqbfakKVZ9LMcwZrb37r2_ZnblqGyxQRBlLMXc28zmoBXbEz09gvDepPvxZWT_85ncpq9SuE2bAyxXv4s6PH3b-WI8A51l2srTe6JJ1A28WNT06N_f_vxf396mhaGNyk4YRwuLrEhygmFgUovzhQACWEMSydTrgGbkYo5HaBXJGiZ5TtndcqEGKqwQwURyCbtkQR18mVWpu3_wptfKJxnMypmoVmSYwlUmXQpuvf9O9kJBiD_7y6toQICxzdY-ew.jpg",
       "source_published_at": "2026-12-28T13:22:47+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -13237,6 +13237,65 @@
       "expires_at": "2027-01-03T13:02:28+01:00",
       "image": "images/2026-12-29/B098FJ6LXB.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B098FJ6LXB.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261229-B0BZXN54FD",
+      "asin": "B0BZXN54FD",
+      "title": "Tanti numeri in pagina",
+      "category": "Casa e cucina",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 30.0,
+      "price_old": 39.9,
+      "discount": 25,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BZXN54FD?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83907",
+      "source_image_url": null,
+      "source_published_at": "2026-12-29T13:15:50+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T13:16:55+01:00",
+      "published_at": "2026-12-29T13:16:55+01:00",
+      "expires_at": "2027-01-03T13:16:55+01:00",
+      "image": "images/2026-12-29/B0BZXN54FD.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0BZXN54FD.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261229-67072",
+      "asin": "B0G3927BNL",
+      "title": "TrendPlain Spruzzino Olio per Friggitrice Aria 470ml, Dosatore Olio 2 in 1, Oliera Spray per Cucina, Insalata e Aceto, Accessori Cucina senz",
+      "category": "Casa e cucina",
+      "description": "👀 TrendPlain Spruzzino Olio per Friggitrice Aria 470ml, Dosatore Olio 2 in 1, Oliera Spray per Cucina, Insalata e Aceto, Accessori Cucina senza BPA (Nero)\n💰 A soli 10,28€ invece di 11,99€ (-14%)\n🔎  \n⭐ 38047 Recensioni: 4.6 / 5.0\n🚚 Venduto da TrendPlain e spedito da Amazon",
+      "price_new": 10.28,
+      "price_old": 11.99,
+      "discount": 14,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0G3927BNL?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0G3927BNL",
+          "title": "TrendPlain Spruzzino Olio per Friggitrice Aria 470ml, Dosatore Olio 2 in 1, Oliera Spray per Cucina, Insalata e Aceto, Accessori Cucina senz",
+          "price_new": 10.28,
+          "price_old": 11.99,
+          "discount": 14,
+          "amazon_url": "https://www.amazon.it/dp/B0G3927BNL?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67072",
+      "source_image_url": "https://cdn4.telesco.pe/file/lBKyv72LnksUlbMz-0m1gAy-PznwBBmhVtG61mWz6YhepRxTkfeFUXjzdoRzrIIKD0M6WCis_WBqFfuyMobX1TXYPLYp0BmAzfvGvLH7be3vS6ZScOCp5vbcGMKj5KmogoPzDEvwGSUUF3-tbxO5XXrLeVMleZOP03cwxpC8WMLEv4-mv7oYdlSiDUHnIy0fP3kJs8Ca7gcDQTkupED4l0whkPxrRZ_ymcKcNeF8Fy2l-cFYwzhx1eamPyovtgOqmPhl36INXnCjv9AQ1e19pBIJOb2ui5mqL_r5rX_uTCdbTAOrZ5skOVI8qF7DBI379nuER6VUEadQ0ZCj_4XsEg.jpg",
+      "source_published_at": "2026-12-29T13:07:38+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T13:16:58+01:00",
+      "published_at": "2026-12-29T13:16:58+01:00",
+      "expires_at": "2027-01-03T13:16:58+01:00",
+      "image": "images/2026-12-29/B0G3927BNL.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0G3927BNL.jpg",
       "image_source": "channel_logo"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:42:15+01:00",
+  "updated_at": "2026-12-29T14:53:20+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -8449,7 +8449,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66984",
-      "source_image_url": "https://cdn4.telesco.pe/file/MC5_NYDBOf74ACycsf3M95-lMsdnGXJH289H3tyZ0cvrEwRikR1bWvhV3xXnYiwWdx64ErmgjQI31e9AO8d-eJD15ZafX4SZFk_70ufP6b_Om61yQxLRaWs8pZ2ygG9XmaK8I54UomhxZBY0_wKJejtOp7rdhxeyOJKf1l3y328Ys3GM90ZNCT6QVhjlfG_aQ8uYqLoxRsANMIKiAFi3UOvkPmbIkv0fBCzUlmeCU41K62divo1Pv__Bpay4l03V40rtyf4NpvMIMoLXQqvibVE0fbFg0rQE4zcg1brnK7W1exJjQt9xOx1_2A0nnnE0slSNkzlNj1Oc4F768aAjpQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/UqDQnn3LW99a7D2KT5_gtUKg0vqbCm3TArQZTBR56gcrOnXYlb74lovq27E1EH_RJ9Qu_cl1gcR2gZmaquwCVkocmttaGNpK0tEqC5p64jEEINCOkavwwthpnQ05vDORM7s29LMc7l70D9hSaXR7jrD9p6AagAzsP3UrvoH588sILz1Y7FzSkpUQiIMEvcKnxZIUSBs1nAR0UevLEdDgCdfj4AcIGPjGKho69_F19MiLzFAj4OCW1e8WjT4yZQCghnJWq90SrA0yrhi5I8kHz0zYviOsiPlp3r_-Mq4Ob6caYWhgPqsf2UM8Hi7nMdpv34ArpGtBLt-oqryODYQVsQ.jpg",
       "source_published_at": "2026-12-27T13:22:50+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -13547,6 +13547,65 @@
       "expires_at": "2027-01-03T14:32:49+01:00",
       "image": "images/2026-12-29/B0C7ZLKSP5.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0C7ZLKSP5.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261229-B071L86DCT",
+      "asin": "B071L86DCT",
+      "title": "THE NORTH FACE BOREALIS CLASSIC Zaino",
+      "category": "Sport",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 84.9,
+      "price_old": 100.9,
+      "discount": 16,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B071L86DCT?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83909",
+      "source_image_url": null,
+      "source_published_at": "2026-12-29T14:44:04+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T14:46:46+01:00",
+      "published_at": "2026-12-29T14:46:46+01:00",
+      "expires_at": "2027-01-03T14:46:46+01:00",
+      "image": "images/2026-12-29/B071L86DCT.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B071L86DCT.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261229-67078",
+      "asin": "B07H4SFG4G",
+      "title": "Canon RF 35mm F1.8 Macro IS STM",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 Canon RF 35mm F1.8 Macro IS STM\n💰 A soli 380,43€ invece di 601,88€ (-37%)\n🔎",
+      "price_new": 380.43,
+      "price_old": 601.88,
+      "discount": 37,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B07H4SFG4G?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B07H4SFG4G",
+          "title": "Canon RF 35mm F1.8 Macro IS STM",
+          "price_new": 380.43,
+          "price_old": 601.88,
+          "discount": 37,
+          "amazon_url": "https://www.amazon.it/dp/B07H4SFG4G?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67078",
+      "source_image_url": "https://cdn4.telesco.pe/file/jpKr0kDRIIu5z4641hnbBC0YNh5igtAoXtU4LrJBDA8JzQnG4TNJt7wkSwHLKUvkYso8Ca9jIdZkZvX672Ql72rX9Xpbj8Npi5eJt5NIpDE5V7LxjiFDxMkWXSjlDM1VZzHKHfza6uldBJkbSk434-ljOBkonWYCoqkI1_e3xmmkqkF5x3cghppWnNpM5gemr83a1bUm7m5XJQxzgXCY6mKBlft-ATZseq76nEzSHS7nBL7JGLNGu8TuhJRoiUSXPRjFJADuHcZ_kzyebZ6sGZvbBYW3279tDT-eEqTUxUwDj0zdyt9hkpsQoHEupAA13DpV8D4TK248kY_9rOXQ0A.jpg",
+      "source_published_at": "2026-12-29T14:39:58+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T14:46:48+01:00",
+      "published_at": "2026-12-29T14:46:48+01:00",
+      "expires_at": "2027-01-03T14:46:48+01:00",
+      "image": "images/2026-12-29/B07H4SFG4G.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B07H4SFG4G.jpg",
       "image_source": "channel_logo"
     }
   ]

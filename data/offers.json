@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:09:56+01:00",
+  "updated_at": "2026-12-29T19:26:20+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -12016,7 +12016,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67051",
-      "source_image_url": "https://cdn4.telesco.pe/file/OgCLYaAm26oAfNVXF5RcZ0yDbUN3Ut4sYCCHntOYD8vGODMCQu8nNkaOJlQRugyctOrnBlWuwT69KHrZHarSUWNCQKBsKo0vIszMIpksLPOvqkJX2-hbcCHLb8X07GIzHY78AcXWvsOZuyYMu6V17HawN1DvtBGKYIwPceGbjuWsoTc05pRM_rEdlRL59ZvAWJC9O9IbHP2eliHQOnRNPUNAXfr3KUmUC5NQa9qRhhOWlEyoHgdQZQdwJ8-iyVFpcojO-awLsXFsKpCEOXw28DdnbOdhX6htKoNSOLMPHo6G0SORnByVCPaTVA0vsY6bmHnZF5Cbjw_3ppFvn6bVzg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/u69QtrM_cuRHP_wYNWlEepaC3TnM7GHSoJCc3uqRm2binInDilntmUu6Q2_EkaRcJaIyGS_Qg0lJNsOHD1uul3CCoIiHcnfEJmRHvCGE9eO4J2P1avihUJrTf2hS5VpMRPYbtuVvyKD8HrK_rJz3hN5uI4NRPpzcmNX7UtdvOm4nW0pesxXrAmT5oyZidQpebIG5xckzwdfEagBXR3Vak00ZBRp0bNEOwvVLZfzkcLqXkfmMfoFfGyOlyu5oqaeK6qVwOzQLh_5LrUbDsmYUYgfyiizmXfs0jyNqHquwvc9aKvhDQw0pTtQy7MUvY2onsD5944JOd9gvzVs4SGtDMg.jpg",
       "source_published_at": "2026-12-28T19:16:42+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -14008,7 +14008,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0GX17PSN8.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-29T19:09:56+01:00"
+      "telegram_published_at": "2026-12-29T19:09:56+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -14411,6 +14412,65 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-29T19:09:56+01:00"
+    },
+    {
+      "id": "20261229-B0BKQHST9H",
+      "asin": "B0BKQHST9H",
+      "title": "Durex Real Feel, 10 Profilattici",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 9.49,
+      "price_old": 13.99,
+      "discount": 32,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BKQHST9H?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83915",
+      "source_image_url": null,
+      "source_published_at": "2026-12-29T18:53:45+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T19:17:18+01:00",
+      "published_at": "2026-12-29T19:17:18+01:00",
+      "expires_at": "2027-01-03T19:17:18+01:00",
+      "image": "images/2026-12-29/B0BKQHST9H.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0BKQHST9H.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261229-67095",
+      "asin": "B0GCFZQNQ8",
+      "title": "Candure Pinzette Sopracciglia Professionale – Pinzetta Obliqua in Acciaio Inossidabile per Uomo e Donna, Sopracciglia, Mento, Peli del Viso ",
+      "category": "Casa e cucina",
+      "description": "👀 Candure Pinzette Sopracciglia Professionale – Pinzetta Obliqua in Acciaio Inossidabile per Uomo e Donna, Sopracciglia, Mento, Peli del Viso e Peli Incarniti con Custodia in Pelle (Nero)\n💰 A soli 5,41€ invece di 9,99€ (-46%)\n🔎  \n⭐ 17659 Recensioni: 4.3 / 5.0\n🚚 Venduto da Fairdealshop e spedito da Amazon",
+      "price_new": 5.41,
+      "price_old": 9.99,
+      "discount": 46,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GCFZQNQ8?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GCFZQNQ8",
+          "title": "Candure Pinzette Sopracciglia Professionale – Pinzetta Obliqua in Acciaio Inossidabile per Uomo e Donna, Sopracciglia, Mento, Peli del Viso ",
+          "price_new": 5.41,
+          "price_old": 9.99,
+          "discount": 46,
+          "amazon_url": "https://www.amazon.it/dp/B0GCFZQNQ8?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67095",
+      "source_image_url": "https://cdn4.telesco.pe/file/sMWz8zrJ71G5vph9ItBKKnBBub6pD-O8PmnksFoFrTxz40aZ3S0MtAuznzWe42CamWDcEbdKAINPrjQBPJYd-mz6a9jnYlIxeDtiBnzOlwflJrGNb9TdW5lRLTUGyx_xl6wds0H60SF1_z-pwPsqccmG37Hz5KIKZoSkHM1WbMC1e3zN64uT4GvJhH6QQzet_BrnvLKnOMUHWqImIg2rP-nlbto40tCylutm5y8C6WK-crsJsMfrhhF1Q8pd9lTsVcsABE-GEbb9HERx59TsWx4Bj8dR88uCvD4JoMFhAbM1G8w0voeg_xtrvML5pKMkPNz0Ju9maxNT2JMbJLWCAA.jpg",
+      "source_published_at": "2026-12-29T19:01:46+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T19:17:20+01:00",
+      "published_at": "2026-12-29T19:17:20+01:00",
+      "expires_at": "2027-01-03T19:17:20+01:00",
+      "image": "images/2026-12-29/B0GCFZQNQ8.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0GCFZQNQ8.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

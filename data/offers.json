@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:10:31+01:00",
+  "updated_at": "2026-12-29T14:26:55+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -8449,7 +8449,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66984",
-      "source_image_url": "https://cdn4.telesco.pe/file/BKB_07zt18cvcjO6lFGz3VOx6M523czOgMUtgYfbFtsQufWvrcP3UEeNBDnEumFhdedWCH09U1_Dbj8WbohVK2PhvKROD4Gd2MeI9GnTIRHgHHJSB8AXGUTi0LC4khw8ebb-PY1uiZx3ADZnEveC6O-xRnjLyJvrX7ozogpSHAdQOLOQAqqVSuVEx3VijjeqDpjOJyquU89EnE33gOkPEbopRaV4ldzdl71EveyCEXZOWoFA8cSp5atVY55vpEo5s5CqwrR4v7lXBnFBnQZzQBi90am-L6ncVSrB9dwON4Nh56b3IP8GRR4Dw-jUlBVxtqS-yaYXvnVg5TVQ697Mug.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/MC5_NYDBOf74ACycsf3M95-lMsdnGXJH289H3tyZ0cvrEwRikR1bWvhV3xXnYiwWdx64ErmgjQI31e9AO8d-eJD15ZafX4SZFk_70ufP6b_Om61yQxLRaWs8pZ2ygG9XmaK8I54UomhxZBY0_wKJejtOp7rdhxeyOJKf1l3y328Ys3GM90ZNCT6QVhjlfG_aQ8uYqLoxRsANMIKiAFi3UOvkPmbIkv0fBCzUlmeCU41K62divo1Pv__Bpay4l03V40rtyf4NpvMIMoLXQqvibVE0fbFg0rQE4zcg1brnK7W1exJjQt9xOx1_2A0nnnE0slSNkzlNj1Oc4F768aAjpQ.jpg",
       "source_published_at": "2026-12-27T13:22:50+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -11082,7 +11082,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67032",
-      "source_image_url": "https://cdn4.telesco.pe/file/f27vW-NYYIA3qxcUoDDblzuh9EDd0AkUSPRJnoTxV4_bylipL8oTfiCr8LKoLZPtSj0B2TRQem_BJs_KHJ4g_cJxjrCS77UVIu8CadzLRvccxsOpzDcJ4il7QzU55-bB69klqcuLPbJaUPboMsR4ZkqO7_ePQjXXvctqIIrNiSxr2TBHRpoaLk5dhxoswpsJRQ3eGIVZJCltopuOnK7Uen41D3k8z5G3rxYHCtR4TXYvuT4h1Z1a0Mej4CgDDyNDJEYQUisauYb1uuGhssrrBjxWAQ9MANBZLqZ7kzuCbuTZRG1SOUGWUA_xySnerQJzvt1JxxEMp590eWLqHoVGhA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/NTWL8bRY-IO4weJ2nx1hHD-wc_ZTKP1O2zQG2B9TDqIEspbUXB-ExACcqpS5SIdIdLWTuGCBM4j8ck9gAlu4qcjjfvqboXajbi0VXGwAoL7iPnn8ZV4V76RWz9z8IgkD_mdXi9wUsirUrOw4pTagBJ2qgqc-D035efhI4XSVzjcSvHNxV_8DNMcPWf9DbvKK3lbWmVkOdwDB43Jrgjsi714y7WzDPpe2D2iMRHrSuxowCHs8HxuwAjfXp44xI2qpkbtDtu1s5TigxSZ9sZ1F9MuXuUg673HDVhSXlbDgdA4vGA3l4nNombhQ6JnqFYbhupworyGshePQbCuNpN4pag.jpg",
       "source_published_at": "2026-12-28T14:24:20+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -13443,6 +13443,40 @@
       "expires_at": "2027-01-03T14:02:39+01:00",
       "image": "images/2026-12-29/B082Q25BDZ.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B082Q25BDZ.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261229-67076",
+      "asin": "B0H2J549FQ",
+      "title": "Cellularline localizzatore di oggetti Tracy Tag Dual compatibile con le app Apple Dov'è e Google Find Hub per iOS e Android con batteria CR2",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 Cellularline localizzatore di oggetti Tracy Tag Dual compatibile con le app Apple Dov'è e Google Find Hub per iOS e Android con batteria CR2032 e certificazione IP68, nero\n💰 A soli 9,49€ invece di 16,99€ (-44%)\n🔎",
+      "price_new": 9.49,
+      "price_old": 16.99,
+      "discount": 44,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H2J549FQ?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0H2J549FQ",
+          "title": "Cellularline localizzatore di oggetti Tracy Tag Dual compatibile con le app Apple Dov'è e Google Find Hub per iOS e Android con batteria CR2",
+          "price_new": 9.49,
+          "price_old": 16.99,
+          "discount": 44,
+          "amazon_url": "https://www.amazon.it/dp/B0H2J549FQ?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67076",
+      "source_image_url": "https://cdn4.telesco.pe/file/NBQ7H7eYkzTs5l1TZrZPojZJb3WMt4HF41cZca5raGoguVG5ORfPursX2K0P1mEmJ_3nnCPNd4rM6SffTFfNl5FQesYTp2ekpE7FWlq8NWQFOqbEne9cW5gKo67SxVOoMiiUmBo_4AC5UCtJCPEr_W83cjfj81GTDTRJOR2YFudIjBqWJvoKzWxOaN3NZMn4YVVJ3N-R0gI7qj1Ian9K_VIf9dDXj90pUcyz9Jz3dEFSSKVFeSmtjFiic8c5wDs1yib-Jscl5NZr3DDiGTWDV5q2T751S_clA6CZLuq-UX3KAbTlhQyGEwDO3fqaYxYeJ_6BqaUWoYHOcGxwHqBMQw.jpg",
+      "source_published_at": "2026-12-29T14:09:10+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T14:17:28+01:00",
+      "published_at": "2026-12-29T14:17:28+01:00",
+      "expires_at": "2027-01-03T14:17:28+01:00",
+      "image": "images/2026-12-29/B0H2J549FQ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0H2J549FQ.jpg",
       "image_source": "channel_logo"
     }
   ]

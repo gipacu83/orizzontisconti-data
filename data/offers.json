@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:09:11+01:00",
+  "updated_at": "2026-12-29T17:27:04+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -11676,7 +11676,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67044",
-      "source_image_url": "https://cdn4.telesco.pe/file/WXCYsByPcgjZIHeCi2S4lhw_BrHhhWTZFwD1R8izs1ilmdFWnBtANi5CtoqOtnNukDHYfg2XPY9J9Xm0jdjaxCI0Gvtw5Xvu_9a1mGjcTnjFlgyijqaN_0RtqK-JiVLsLw57dHvXeh2zg_Jsv1YCQy-pZeCyqORBMRwKWAit0yxVzbtVz7ttt4yobsawoedfoTYQAFT6t_j9x0k8S-Z6kj4Zj_SOkha6Avg9EldV8tmIPbbn4IbXXToeefQt6FsYuH7Q8Ii3-Y0TZiMjiFe0YcG4F0RVArgtaHGeeaweOCPXKx5YwiLpAWctercw2x6i41p8LfjU3LJeqsr2ftzAxw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/MjEPcXp9DVXP3SH0lfALUAXm47f7vtcV5NSubINnCtbV_OqqjjX1tOLwuOqF29lSOaAIGfDF2Cl9xApA1kvhQz9R4vBEvrAF3a_PcyOYdfQP8h5n-_EN5Au1Vd2B3eeIKrgqndn3Gtj-yHYRNkUOYgzMEZbVVVa_EnzW3CGhc5DBX-UOF6h3RnDIh8c2B7zVXT8HAXy9SNs7FdJ55ulD28C_J1tdzl9rwGEOay6-JfJB0i8F2Jg4yal240MNGYaDJx4E8wGEHIJjXn5oS1_pvw8UBpCHKUR0LUG4tp2TVDIKZ7JFvcRwy9VGZsqZS6-Fvtgq8qIu8MehYRUjMLWLYg.jpg",
       "source_published_at": "2026-12-28T17:28:57+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -14007,7 +14007,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0GX17PSN8.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-29T17:09:11+01:00"
+      "telegram_published_at": "2026-12-29T17:09:11+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -14034,6 +14035,40 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+    },
+    {
+      "id": "20261229-67088",
+      "asin": "B0BG8X2B5B",
+      "title": "OSRAM LED BASE PIN 20 320° bianco caldo 2700 K 1.8 W 200 lm",
+      "category": "Casa e cucina",
+      "description": "👀 OSRAM LED BASE PIN 20 320° bianco caldo 2700 K 1.8 W 200 lm\n💰 A soli 8,43€ invece di 16,99€ (-50%)\n🔎  \n⭐ 585 Recensioni: 4.3 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 8.43,
+      "price_old": 16.99,
+      "discount": 50,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BG8X2B5B?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0BG8X2B5B",
+          "title": "OSRAM LED BASE PIN 20 320° bianco caldo 2700 K 1.8 W 200 lm",
+          "price_new": 8.43,
+          "price_old": 16.99,
+          "discount": 50,
+          "amazon_url": "https://www.amazon.it/dp/B0BG8X2B5B?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67088",
+      "source_image_url": "https://cdn4.telesco.pe/file/dRdiuqpFwUtifzLcd6pWaRVPZhFTkLYNJrZ1ZaphQFEoh_8zxJMWvegcSLZDsCxzZlKeOjppjqVHtLkAeC8nK_qKkOBuULp6aSgF91IGuuT_7UY0Mt7mNsbraybPbkylEvS8rpk4z384YkhW-V3-FUAWVwP4Bg4QiJUmntrNEWpdSEXfZYFk-7gsEr7WtH8xwKSNnHHWPKg7zwTxVwBTxv6F-e0BsGEDurgjCZakHtWpTmmtkmK5RiJoo6OJxTn8n3AFW4VL8FoVaMy1m4bdSVAPcKJUAldrjnehn3lxsdfB1JJTHG_mTOwP_JrWy1zJeWyBlrHNPF8fgRoglqnftA.jpg",
+      "source_published_at": "2026-12-29T17:13:58+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T17:17:42+01:00",
+      "published_at": "2026-12-29T17:17:42+01:00",
+      "expires_at": "2027-01-03T17:17:42+01:00",
+      "image": "images/2026-12-29/B0BG8X2B5B.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0BG8X2B5B.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

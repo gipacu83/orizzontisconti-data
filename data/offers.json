@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T15:56:48+01:00",
+  "updated_at": "2026-12-29T16:12:00+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -11396,7 +11396,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67039",
-      "source_image_url": "https://cdn4.telesco.pe/file/IOHmQsdojt3b9H4yJHJSOYaj2Jc7P5gKlXvs9u_xW6uYSKgo_h_ts7jnj_cAkVDK7KEgiurs-Mdtd8nukBAGjsyEXlmxpPNSX-no2I125S-aiatE_j9cEgayQj3EbVpjU1TN-wFjBmDFCF6-59s1aSHSX3mu79RfssX9u600uvRKi7R6O26z-2DnzgJVM8hRywNjMTuhQ611hp0uQbfBo5NNIGCmE_T9kl4CyJCaTTEG_agPVTtMnm3XT3GcMMFI3anvEZK8u0sYRtTIZqySHGbB4xk3yFjR64iAOuGwgG8woj9nQmdJcMJXtq849b5s4gELMlrRehIal38YaFSolQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/YeeU_QegtxFf1WV67mXMZLrHnkBxjCKqreUQm961BKhcT2UhgraVW3U_uvNaTOfpRFRnbIaRw9C3bcRkyJ3TkYk3EP28H2b1ThniuTBYOu_kpk8EnSrh3Z8Q8UwqMr8WPAA5xkbA4PQl1r9-kUwoCAjPzIS57E24OTNaRbsSQJBwKm3d2pBPW4k4Tmes_d9UIaxCNP8L2wfdk8ujRXiL6tPZBhHKq0JRLU0LmQzT4iI0CYZFvjJ0dQ0cVw2l50NAdvWBVMtmvmWyscOh5Sn8V3ccpCVurdZliF_6FjN8zi-IxZhvalTS5L29gtrAf7eno34LeYdUIO8QTlbKs-MO1A.jpg",
       "source_published_at": "2026-12-28T16:12:01+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -13764,6 +13764,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0DJXPTRW6.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-29T15:56:48+01:00"
+    },
+    {
+      "id": "20261229-67083",
+      "asin": "B0BZKXWVVW",
+      "title": "Aogled Lampada da Specchio Bagno 40CM con Interruttore,10W Applique Bagno Bianco Freddo 6500K＆820LM,230V Luce Specchio LED Classe II",
+      "category": "Casa e cucina",
+      "description": "👀 Aogled Lampada da Specchio Bagno 40CM con Interruttore,10W Applique Bagno Bianco Freddo 6500K＆820LM,230V Luce Specchio LED Classe II\n💰 A soli 21,66€ invece di 27,99€ (-23%)\n🔎  \n⭐ 191 Recensioni: 4.6 / 5.0\n🚚 Venduto da rongpu-eu e spedito da Amazon",
+      "price_new": 21.66,
+      "price_old": 27.99,
+      "discount": 23,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BZKXWVVW?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0BZKXWVVW",
+          "title": "Aogled Lampada da Specchio Bagno 40CM con Interruttore,10W Applique Bagno Bianco Freddo 6500K＆820LM,230V Luce Specchio LED Classe II",
+          "price_new": 21.66,
+          "price_old": 27.99,
+          "discount": 23,
+          "amazon_url": "https://www.amazon.it/dp/B0BZKXWVVW?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67083",
+      "source_image_url": "https://cdn4.telesco.pe/file/PnYu_5vzD7Zh4dMyjolBb5_10xesQnaYHQEDQb863ZA6P2bOoNr3sGEqJe8SI4gmyQ0txiPPp6ys8yyxB89PpgYrzcVOpSI4gqKWqldOtubThizcFGC-2XxIHD7jDoJjElDhz2iVr8X2-L2-kPCbRE15Yhr9vdRGnhCTl0s7jlBmJJh3VZ6cYItsfal12iGddc1zwdzueL9C2W6_kPShp2UFVBYkf-wonhrpqYf153yUL1JlYx5IHvmSUH4W0rVFrxyGIClZn_i1yQP4WUad-ZO1bBii1QcBnJI1FRKdnfGmgo4d0EoKmH8941bg3MnnotW-fbZOWnvesMhJkn9ndw.jpg",
+      "source_published_at": "2026-12-29T15:56:56+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T16:03:07+01:00",
+      "published_at": "2026-12-29T16:03:07+01:00",
+      "expires_at": "2027-01-03T16:03:07+01:00",
+      "image": "images/2026-12-29/B0BZKXWVVW.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0BZKXWVVW.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

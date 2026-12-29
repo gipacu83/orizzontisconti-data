@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T16:12:04+01:00",
+  "updated_at": "2026-12-29T16:28:20+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -13799,6 +13799,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0BZKXWVVW.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-29T16:12:04+01:00"
+    },
+    {
+      "id": "20261229-67084",
+      "asin": "B0F2FCYLY3",
+      "title": "SWEET VIEW 2 Spruzzatore Olio e Distributore Olio, 470 ml, in vetro resistente alla luce, per cucina, friggitrice ad aria, cucina, insalata ",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 SWEET VIEW 2 Spruzzatore Olio e Distributore Olio, 470 ml, in vetro resistente alla luce, per cucina, friggitrice ad aria, cucina, insalata e barbecue\n💰 A soli 16,14€ invece di 17,99€ (-10%)\n🔎",
+      "price_new": 16.14,
+      "price_old": 17.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0F2FCYLY3?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0F2FCYLY3",
+          "title": "SWEET VIEW 2 Spruzzatore Olio e Distributore Olio, 470 ml, in vetro resistente alla luce, per cucina, friggitrice ad aria, cucina, insalata ",
+          "price_new": 16.14,
+          "price_old": 17.99,
+          "discount": 10,
+          "amazon_url": "https://www.amazon.it/dp/B0F2FCYLY3?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67084",
+      "source_image_url": "https://cdn4.telesco.pe/file/mNLrtLcRoxUcj9bNIza5YAh5hzYIjOmKt7SjynIdY0zmzfgp8zvlNlu2Nk6ufeUKuTCraasN_-xFTn3WDR9PkipxWDXuIM7-RllIBe4Qy8tv6vn0WSknI7vbS77sYKl75skzGQip1LyaSCcZW4TLd8WW-XIpIm93--JJnixwfFtJvAPLkf2ulf3u4LjYY3xVME5WCE8rofDZAByQuyAgUAiBjVEf9UdrDWsmKTWrQknO5jI2LmKoqfKPI0KZaKDKQnEvwUxh8yZc6dQ0q30yJcA-QXVHFWox-auCqBodO0O-k96RKwkC8mmw3I_vTipRcup-nWdtiXs9EMGTNnbjPg.jpg",
+      "source_published_at": "2026-12-29T16:12:22+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T16:17:47+01:00",
+      "published_at": "2026-12-29T16:17:47+01:00",
+      "expires_at": "2027-01-03T16:17:47+01:00",
+      "image": "images/2026-12-29/B0F2FCYLY3.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0F2FCYLY3.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:53:24+01:00",
+  "updated_at": "2026-12-29T15:13:25+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -8449,7 +8449,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66984",
-      "source_image_url": "https://cdn4.telesco.pe/file/UqDQnn3LW99a7D2KT5_gtUKg0vqbCm3TArQZTBR56gcrOnXYlb74lovq27E1EH_RJ9Qu_cl1gcR2gZmaquwCVkocmttaGNpK0tEqC5p64jEEINCOkavwwthpnQ05vDORM7s29LMc7l70D9hSaXR7jrD9p6AagAzsP3UrvoH588sILz1Y7FzSkpUQiIMEvcKnxZIUSBs1nAR0UevLEdDgCdfj4AcIGPjGKho69_F19MiLzFAj4OCW1e8WjT4yZQCghnJWq90SrA0yrhi5I8kHz0zYviOsiPlp3r_-Mq4Ob6caYWhgPqsf2UM8Hi7nMdpv34ArpGtBLt-oqryODYQVsQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/BKB_07zt18cvcjO6lFGz3VOx6M523czOgMUtgYfbFtsQufWvrcP3UEeNBDnEumFhdedWCH09U1_Dbj8WbohVK2PhvKROD4Gd2MeI9GnTIRHgHHJSB8AXGUTi0LC4khw8ebb-PY1uiZx3ADZnEveC6O-xRnjLyJvrX7ozogpSHAdQOLOQAqqVSuVEx3VijjeqDpjOJyquU89EnE33gOkPEbopRaV4ldzdl71EveyCEXZOWoFA8cSp5atVY55vpEo5s5CqwrR4v7lXBnFBnQZzQBi90am-L6ncVSrB9dwON4Nh56b3IP8GRR4Dw-jUlBVxtqS-yaYXvnVg5TVQ697Mug.jpg",
       "source_published_at": "2026-12-27T13:22:50+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -13611,6 +13611,40 @@
       "expires_at": "2027-01-03T14:46:48+01:00",
       "image": "images/2026-12-29/B07H4SFG4G.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B07H4SFG4G.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261229-67079",
+      "asin": "B0CDW9961P",
+      "title": "TRUMPETS Lampada Libro LED Pieghevole in Legno, Ricarica USB‑C",
+      "category": "Casa e cucina",
+      "description": "👀 TRUMPETS Lampada Libro LED Pieghevole in Legno, Ricarica USB‑C\n💰 A soli 14,70€ invece di 19,99€ (-26%)\n🔎  \n⭐ 496 Recensioni: 4.6 / 5.0\n🚚 Venduto da FUNG YU YONG e spedito da Amazon",
+      "price_new": 14.7,
+      "price_old": 19.99,
+      "discount": 26,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CDW9961P?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0CDW9961P",
+          "title": "TRUMPETS Lampada Libro LED Pieghevole in Legno, Ricarica USB‑C",
+          "price_new": 14.7,
+          "price_old": 19.99,
+          "discount": 26,
+          "amazon_url": "https://www.amazon.it/dp/B0CDW9961P?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67079",
+      "source_image_url": "https://cdn4.telesco.pe/file/u8Y8nFcHzcyRppyglILuBVV65mpavwCF7Pkpvx-1x2Qb0fJp-se2AAH2faHKl82Uhj3jXYQqo0UX_DFdAy-H4g5Avs-L6CbS0UiDef7bEuk3HiUVEHE3nbc5cflH2VTHEAyaKNdo3tCUbftpXB3yOI6-Y-obJzAIl6PmUR0ctaJLtn8Oj6GZjjnP9OJksovjwcbjEfQgG-bnS7TJ5adC_HdNiMQbGzHlhr-F126bFATBby7Qv_EvwTq2ksHG2PJyva3zylMYeKs8Myy8vZz7BjsmKV2vtS4gWKxFpXjqHk7ToPRyzRMa3MfeWWHeI_jyAAvtEZpkA5UgQGigzCAE7A.jpg",
+      "source_published_at": "2026-12-29T14:55:22+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T15:03:13+01:00",
+      "published_at": "2026-12-29T15:03:13+01:00",
+      "expires_at": "2027-01-03T15:03:13+01:00",
+      "image": "images/2026-12-29/B0CDW9961P.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0CDW9961P.jpg",
       "image_source": "channel_logo"
     }
   ]

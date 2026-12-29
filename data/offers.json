@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T11:51:59+01:00",
+  "updated_at": "2026-12-29T12:12:04+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -10507,7 +10507,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67023",
-      "source_image_url": "https://cdn4.telesco.pe/file/FubSQ8DEG7-ZoKqXwf_tE97YElpVVIIbuXwN_3w5eo8M4lcFs_i1de4XpWkGHBHVItWFfLTpK4wwUxvaHefRsGPuXTWgShygqGDVfDmXJNk0T-2zDdVhh1hbWgQu7_cFRNX9Hqd-8hx2z5c4lfQOMBna2LeRkFzwBYHybQrknBZzaoSx3aR5U6LbZ-EcgqWa8wdZJ153RZMGJkGQbqQnolBUpVC8FoECp2vwiTQbBQwMfEB0K5FtIaXShX8RIqDz-8LBAT1RAVoevlaJ1zKzkOZ7q7Q_jDG07moRau0bYPxkHzuYdHzCNE-83vlTvC3fDZHN5cXt-t2qBGXUOt4oNw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/VOLGqlC-DGQd4xOmPygtyGkgHtwLU8_pyBEoRuSQ5v3QVEdQhCcSuxhyoxwsd18YNdbqBNfI0stEx3Ay3-J6P0osQ5GODEkgQrTuMhDkjKi6gNj4K2CcoNq2D5iyJOjIfVIW3qvmeIYG2urd2T601UOYiES1FaoClxBO8mIj_SslWsBC6mKHySs1o4tCU9MmnpqRNIT6CbJQZe2P9-ccCjTJQE-KPcJPQAtTfcvC3KbgqueDBYncxMgqg8J90ElxqW3kfEmAA5rkbgYEbWfiA4ki9o6GRMLcefQTioFLCRQmaHnMgbEwfUQmqdNKwhJP1u0Hn_N7NcJLwBvl45nFFw.jpg",
       "source_published_at": "2026-12-28T12:05:53+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -12964,6 +12964,40 @@
       "expires_at": "2027-01-03T11:46:55+01:00",
       "image": "images/2026-12-29/B0976XLG3T.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0976XLG3T.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261229-67067",
+      "asin": "B0CJR1M69Q",
+      "title": "Blackview Smartwatch Uomo Donna, Effettua e Rispondi alle Chiamate,1,85'' Orologio Intelligente Fitness,Cardiofrequenzimetro, Monitoraggio d",
+      "category": "Tecnologia",
+      "description": "👀 Blackview Smartwatch Uomo Donna, Effettua e Rispondi alle Chiamate,1,85'' Orologio Intelligente Fitness,Cardiofrequenzimetro, Monitoraggio del Sonno, Calcolatori per Android iOS\n💰 A soli 18,99€ invece di 27,99€ (-32%)\n🔎  \n⭐ 3546 Recensioni: 4.2 / 5.0\n🚚 Venduto da CS TECHNOLOGIE e spedito da Amazon",
+      "price_new": 18.99,
+      "price_old": 27.99,
+      "discount": 32,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CJR1M69Q?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0CJR1M69Q",
+          "title": "Blackview Smartwatch Uomo Donna, Effettua e Rispondi alle Chiamate,1,85'' Orologio Intelligente Fitness,Cardiofrequenzimetro, Monitoraggio d",
+          "price_new": 18.99,
+          "price_old": 27.99,
+          "discount": 32,
+          "amazon_url": "https://www.amazon.it/dp/B0CJR1M69Q?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67067",
+      "source_image_url": "https://cdn4.telesco.pe/file/uUc3ZBozhxu3KhqKaVtLjsxY4x9caGpM2ynQy4lb9WY6QWaMLnQ-tHkAK2HoTZEwJF9cHICA9rRdespQps4-61w0b03jVPn2pIKlXS0LF1uHLfJePBiBb-wYqUicmEMqiG2SgD61uNGL5qCS57XkkwLQGy_E0MVw-frOZnxWpeRQgJ7mt-soVcF9JkgsIn36V_Hiuu7yk_SSbR9l4bNpqU15XDXICbQIq3m7Bxue4k8ZB8gYpmMA4c85S1Pk512SANMsH1ABmDLD44TyTcEoCvYtnHVn0qCDvUu12Ta3sdCeXY6LGrwa-T0UsruJrjn88F39OJbmsbsmrSSpUvum5Q.jpg",
+      "source_published_at": "2026-12-29T11:50:39+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T12:03:20+01:00",
+      "published_at": "2026-12-29T12:03:20+01:00",
+      "expires_at": "2027-01-03T12:03:20+01:00",
+      "image": "images/2026-12-29/B0CJR1M69Q.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0CJR1M69Q.jpg",
       "image_source": "channel_logo"
     }
   ]

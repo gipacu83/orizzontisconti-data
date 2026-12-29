@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:56:50+01:00",
+  "updated_at": "2026-12-29T20:14:14+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -7882,7 +7882,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66972",
-      "source_image_url": "https://cdn4.telesco.pe/file/tx3s2ziilf6k2x0HhGEDxfbGa-zRKdjjw-UVK0tPFkJeD3tNkRHPiPnCH7vqLV_e9yj9sBNqU07dszQ8-PZ5r3Bhv2udQZEZBOK6Y6zq8B4wYMG-MLxhTCsa2EYKmGjn7K9gxzaUMGdPLzvZpcc_CMrIclE086c9IJh8Bnr1UXIPUi6tKFlSkrfbztnMrMxHP3ngzxPSIWkAA85Yia09nCJeX12L02gcHzXM5Aaah-A2-43zkzUIEBBJljVnProYGv94NWzTFxfaKAmFUX5PMicmS4K9Z1VRr2jsMWcQZBNcCtsd-X8Np-UmwaEbPyRfKWlASuLRYSTr6rU92hkZIQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/XioHVwuysRz9FQ682pKIz0A4e8z8Tk-CdaEaA-sX2C_u0Kuwe4FAq0VjYyaGf-tG37tR0sgrlLPjMWIC8Cyy22-tUYJjfggV5isa4dNe-c9NtDUQFqlC-PFxI0Jd0HPTlB8FLJm1NLFxw5cZpY1jE1tYNH5xBcERB6rSbZuhjcdP30SKWA_vExwOIT10KFIN6_D-CL87NcKHtFdxVRFI6uhNJnOCMEAWV0oiqN1OLu_BidaQ5zTQo6n8I8WJ2ONNyFw-vrKoKeNqBjPCoPk8ICjArYvXcKFsCsDBgGwnEnx8S23VLh8w8v4dhOYbf_nPH5u79GXyBKK7prMGqQpxlQ.jpg",
       "source_published_at": "2026-12-27T10:02:39+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -8449,7 +8449,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66984",
-      "source_image_url": "https://cdn4.telesco.pe/file/BKB_07zt18cvcjO6lFGz3VOx6M523czOgMUtgYfbFtsQufWvrcP3UEeNBDnEumFhdedWCH09U1_Dbj8WbohVK2PhvKROD4Gd2MeI9GnTIRHgHHJSB8AXGUTi0LC4khw8ebb-PY1uiZx3ADZnEveC6O-xRnjLyJvrX7ozogpSHAdQOLOQAqqVSuVEx3VijjeqDpjOJyquU89EnE33gOkPEbopRaV4ldzdl71EveyCEXZOWoFA8cSp5atVY55vpEo5s5CqwrR4v7lXBnFBnQZzQBi90am-L6ncVSrB9dwON4Nh56b3IP8GRR4Dw-jUlBVxtqS-yaYXvnVg5TVQ697Mug.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/UqDQnn3LW99a7D2KT5_gtUKg0vqbCm3TArQZTBR56gcrOnXYlb74lovq27E1EH_RJ9Qu_cl1gcR2gZmaquwCVkocmttaGNpK0tEqC5p64jEEINCOkavwwthpnQ05vDORM7s29LMc7l70D9hSaXR7jrD9p6AagAzsP3UrvoH588sILz1Y7FzSkpUQiIMEvcKnxZIUSBs1nAR0UevLEdDgCdfj4AcIGPjGKho69_F19MiLzFAj4OCW1e8WjT4yZQCghnJWq90SrA0yrhi5I8kHz0zYviOsiPlp3r_-Mq4Ob6caYWhgPqsf2UM8Hi7nMdpv34ArpGtBLt-oqryODYQVsQ.jpg",
       "source_published_at": "2026-12-27T13:22:50+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -14568,6 +14568,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0HSSDG2XS.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-29T19:56:50+01:00"
+    },
+    {
+      "id": "20261229-67098",
+      "asin": "B0DBZPTRVQ",
+      "title": "JETech Pellicola Protettiva Privacy per iPhone 16 Pro, 2+2 Pezzi",
+      "category": "Tecnologia",
+      "description": "👀 JETech Pellicola Protettiva Privacy per iPhone 16 Pro, 2+2 Pezzi\n💰 A soli 12,34€ invece di 12,99€ (-5%)\n🔎  \n⭐ 86991 Recensioni: 4.4 / 5.0\n🚚 Venduto da JE EU Store e spedito da Amazon",
+      "price_new": 12.34,
+      "price_old": 12.99,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DBZPTRVQ?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DBZPTRVQ",
+          "title": "JETech Pellicola Protettiva Privacy per iPhone 16 Pro, 2+2 Pezzi",
+          "price_new": 12.34,
+          "price_old": 12.99,
+          "discount": 5,
+          "amazon_url": "https://www.amazon.it/dp/B0DBZPTRVQ?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67098",
+      "source_image_url": "https://cdn4.telesco.pe/file/dzBxf888uQ50VN83qUlKa_UC2TIyEM7GQ07_fc79tT1BOeUWyDTDPHCWHWxL1pjpmwaN0vqGFDvWdZ9NDOcepxmU8WQ3Mxf2LmrndbxIRaTDGjJLPkTrqlDOe3rm2RT-cx-PX9ol4RWDC3TGiwhCxpzz1-ToboH4xtVE1wcrD5jB-sJB0KjqM8L9Hpqggktp055IOkdGtgLBxQsC7eypVq6Z16quglIzBFsGwOci3vbNbRFHv0lWSB1mVIlqHcoiQJAx7flzx9GqNFFVU3FwAYRCPsT4NRa_Rd-2mph4jG_0OL1smLhblHN3_5XwgSsALqS61aO-pMbtzEpejUO7hQ.jpg",
+      "source_published_at": "2026-12-29T19:47:57+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T20:03:22+01:00",
+      "published_at": "2026-12-29T20:03:22+01:00",
+      "expires_at": "2027-01-03T20:03:22+01:00",
+      "image": "images/2026-12-29/B0DBZPTRVQ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0DBZPTRVQ.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

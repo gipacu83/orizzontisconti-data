@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T13:23:06+01:00",
+  "updated_at": "2026-12-29T13:38:44+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -13301,6 +13301,40 @@
       "expires_at": "2027-01-03T13:16:58+01:00",
       "image": "images/2026-12-29/B0G3927BNL.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0G3927BNL.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261229-67073",
+      "asin": "B0CLLYMZTT",
+      "title": "GENKENT Testine di Ricambio per Testine Oral b Bambini, Compatibili con Spazzolino Elettrico Oral B Bambini, Setole Morbide per Gengive Sens",
+      "category": "Casa e cucina",
+      "description": "👀 GENKENT Testine di Ricambio per Testine Oral b Bambini, Compatibili con Spazzolino Elettrico Oral B Bambini, Setole Morbide per Gengive Sensibili, Testina Confezione da 8 Pezzi\n💰 A soli 8,54€ invece di 8,99€ (-5%)\n🔎  \n⭐ 1161 Recensioni: 4.2 / 5.0\n🚚 Venduto da HOODASA e spedito da Amazon",
+      "price_new": 8.54,
+      "price_old": 8.99,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CLLYMZTT?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0CLLYMZTT",
+          "title": "GENKENT Testine di Ricambio per Testine Oral b Bambini, Compatibili con Spazzolino Elettrico Oral B Bambini, Setole Morbide per Gengive Sens",
+          "price_new": 8.54,
+          "price_old": 8.99,
+          "discount": 5,
+          "amazon_url": "https://www.amazon.it/dp/B0CLLYMZTT?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67073",
+      "source_image_url": "https://cdn4.telesco.pe/file/POW9KVqiOq_ALJas8ZUBUKhHwASHVgGbiIRRD61ujwkM4qENixUWBFc2MPqP6iDjG8IIjEDVhJtBTvTYXJhAMjiXhuxLA_QGl94NG1ESnRphTsHLyED__CzbAQ1gk9W7GT1tKjlbrF3EVPOFLg34GoZMyS3p7NggWIEKbld6RQZOx6pVOifY0i1nIfgd-wgnzEj7Gt-e8ID8UZTN6npWSK_OUhpB68yO7o9VdWfd8Z4oMekssHqHoQzhSnHJ9wxXDjeh4uVOD6vJKQg-fxwemCUZa0XoTQb0m82ZTaBZuCazmOw3-VFU7SKUXT33exvge-nFHIjVTFACo-queQIUXw.jpg",
+      "source_published_at": "2026-12-29T13:23:02+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-29T13:32:10+01:00",
+      "published_at": "2026-12-29T13:32:10+01:00",
+      "expires_at": "2027-01-03T13:32:10+01:00",
+      "image": "images/2026-12-29/B0CLLYMZTT.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0CLLYMZTT.jpg",
       "image_source": "channel_logo"
     }
   ]

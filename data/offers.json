@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T09:38:30+01:00",
+  "updated_at": "2026-12-29T09:38:33+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -9647,8 +9647,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0199CATB4.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-28T10:59:32+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-29T09:38:33+01:00"
     },
     {
       "id": "20261228-67011",
@@ -9683,8 +9682,7 @@
       "image": "images/2026-12-29/B0F8QSLQLK.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0F8QSLQLK.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-28T10:59:32+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-29T09:38:33+01:00"
     },
     {
       "id": "20261228-B0DC5QTVZB",
@@ -9710,8 +9708,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0DC5QTVZB.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-28T11:08:10+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-29T09:38:33+01:00"
     },
     {
       "id": "20261228-B0F8W2Z5CH",
@@ -9737,8 +9734,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B0F8W2Z5CH.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-28T11:08:10+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-29T09:38:33+01:00"
     },
     {
       "id": "20261228-67012",
@@ -9773,8 +9769,7 @@
       "image": "images/2026-12-29/B07LH73GZ9.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-29/B07LH73GZ9.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-28T11:08:10+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-29T09:38:33+01:00"
     },
     {
       "id": "20261228-B07LBLDXY8",
@@ -12476,7 +12471,7 @@
       "source_image_url": null,
       "source_published_at": "2026-12-29T09:28:48+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-29T09:32:14+01:00",
       "published_at": "2026-12-29T09:32:14+01:00",
@@ -12511,7 +12506,7 @@
       "source_image_url": "https://cdn4.telesco.pe/file/aeU2QZsctLkKfOc5OR0dE7kgyhjbtv59GMNQfoBq5CC5tu9RPU53bdAdel-DFh22aPvlLZ7ybpKW-Ec8d_Jx3mpoxW8J4tV-O-fAkH8GrV7ffiLGVl76_yIrqF-aytBIhBwLHiavPSpQf0egfbbBSYR6m-RyFym91Y4_M33SBWGVOyTElVOIrL5wS2NIV0XweISlxyfBE-iqYO5pALuu22mogoR-T09w-l3SyMLSDm1skB1C7ABdV_N7Tr4qKT3PfS0FGkb974kmjfCCX5DGnqanj53gWl3b0Ov5g8asZBTcbU9mnOMRWfL0Qu_XBUmSiYNKEZGXTAdsjIalu2F3Cw.jpg",
       "source_published_at": "2026-12-29T09:01:19+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-29T09:32:18+01:00",
       "published_at": "2026-12-29T09:32:18+01:00",
@@ -12545,7 +12540,7 @@
       "source_image_url": "https://cdn4.telesco.pe/file/QIcF9fJb1e7S4vaidEy5VKKXmuYjSYvA2cRs--zQWB5uVjYOXE-uwnx2p48w1ypC8h8ItMtTehvbcJvBmZ6-JUvA9ak375UUJ_z1KFuDIAJHAIEH5O49x53YscHg46yq7dcjheF8iG7q69yCbUvoNXpIABGF7o_1PTiJNu-8bWDp6xBGsVLh5WDHnQAsO00IR4I3XOrsGuxj7dm39cQloot-PPsMg3eTdingvctfetAqecUDCz66q1oN9bMFCF5lVfZR8J0QG3AJGaJKpG73QtYUxWkXL5R12fJcEttjfRDXl4Phlf2rJcwUs1dbO33-ieUQNBIBu-hjXeZiiCbmYA.jpg",
       "source_published_at": "2026-12-29T09:16:44+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-29T09:32:18+01:00",
       "published_at": "2026-12-29T09:32:18+01:00",

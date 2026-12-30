@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:21:38+01:00",
+  "updated_at": "2026-12-30T11:36:24+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -12983,7 +12983,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67066",
-      "source_image_url": "https://cdn4.telesco.pe/file/HOrEq5tihnXE-CfZtG7N3P9uk9D5NW4c1FNoaj68iXBz_gP5QCnnID2DJTSZNiQ6Bco-RC9BCwP-7urEs0JlCK6y039PNTaViJEjU9zC6dNUqd0lT9AKfF51oF0jSaLf9-GWc0P3PmZa44ncT8CUNGfmK8iRNS6NJzDUFkyn4G18a6o1IrRj8d6z7bVYnih02Nyf5ayVQ3M3iXRVdzEL59-sPSpvfWkc2btjJBTB1TvuXv2xi8QcA5UY4ERATb60MVXzp9e1uQmMKkczSfAAQMwXTeJrkClUdPM3_jdo5c8ZPSZG9LNWKuon68cOCL66mCrWRY3C641S0hY44Ry5pw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/iqpA8q7dfenGs_996j9yH6lwDeD9Wm_uEyu6IWu6zhcZexwBbzgCQEiVob50H3j6BpW-czbnuDnHy82K6j5v-o3TOAgxF0anpN3Rg6mKlkSIH9N2ycKZlX0Bv43TZXYSzgcuAoZ4O0L-MvxdRpPxR1MBgYRiZyDFe5FNNWFDPP-PZa-4kjgFFMqj2JgNYpXXolShp6MCWDmxov0M6uFOcI9XXHIShJJnhQInxGwayavMZ-1Tki_Q54CDCKeS6qsu2LyR7eXrhH0yOwbCjwg6QbCo2nL8hO3Lc4sKdgII65_BA5y79cqcTT4hMDf_Sp-OJZRnZ2lpbtl9dHgyBlAONQ.jpg",
       "source_published_at": "2026-12-29T11:35:18+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -15392,6 +15392,40 @@
       "expires_at": "2027-01-04T11:16:43+01:00",
       "image": "images/2026-12-30/B0FFB5SY39.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0FFB5SY39.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-67110",
+      "asin": "B0DBZPS819",
+      "title": "JETech Pellicola Protettiva Privacy per iPhone 16 Pro, 2 Pezzi",
+      "category": "Tecnologia",
+      "description": "👀 JETech Pellicola Protettiva Privacy per iPhone 16 Pro, 2 Pezzi\n💰 A soli 9,77€ invece di 11,99€ (-19%)\n🔎  \n⭐ 113718 Recensioni: 4.3 / 5.0\n🚚 Venduto da JE EU Store e spedito da Amazon",
+      "price_new": 9.77,
+      "price_old": 11.99,
+      "discount": 19,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DBZPS819?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DBZPS819",
+          "title": "JETech Pellicola Protettiva Privacy per iPhone 16 Pro, 2 Pezzi",
+          "price_new": 9.77,
+          "price_old": 11.99,
+          "discount": 19,
+          "amazon_url": "https://www.amazon.it/dp/B0DBZPS819?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67110",
+      "source_image_url": "https://cdn4.telesco.pe/file/RaDJG-Hvl05mfZ7woU5VMWm3CvvRcUX0A2eqfNp-YUZHLLAsE9DefJrPgUmsoqLpwamUSgyAa9FWXHU_AyJtTB1IbPZM76OnW16jXK8VmZTKsgToBT7bb1wEu7AQPUhIyp0OW67O3wkQpwxAECQU8P1cLZsF51TQpD8M3wuxXZHrRtj8kP27sDpBbNZD0zrucbMjujWvYzX3-YhOAnC8eJtwsW7ZalWi0KJLjMrdsbUpkQnRoybwMXQ6IohNBcR5h_lMUGxh9a6EGClKLmnAYsIsamUMmTLSbqvBkvpmH8qzErpiY4eaVByD6oPPCEfhT_LmzhFYqleZUdfksYQfaQ.jpg",
+      "source_published_at": "2026-12-30T11:20:10+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T11:32:01+01:00",
+      "published_at": "2026-12-30T11:32:01+01:00",
+      "expires_at": "2027-01-04T11:32:01+01:00",
+      "image": "images/2026-12-30/B0DBZPS819.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0DBZPS819.jpg",
       "image_source": "channel_logo"
     }
   ]

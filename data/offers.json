@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:51:41+01:00",
+  "updated_at": "2026-12-30T12:09:27+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -13100,7 +13100,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67068",
-      "source_image_url": "https://cdn4.telesco.pe/file/kxPkY5p_lnzUtye1S43lsT9G8Mi1thVTyFzU88UdreaTJzPvqwe7bhgA-AXvj5_4GjyTdNG6ZacsTiI8gaH1MlIb9Kp3wNcQ8qUfe2kJDQWLqcylcgaXybYygASfh2rOY0UBfOn9QUoMq3L8C9pPV0XBaPypKhm7xhI2JHIvYbNzXb5UffXAxX_SLG3rcJXK8UNxvQh3o5DKoujH8RBMXkC4taCpLyNx6HCRBRp5VP0_yTWZXe85rsZRP1L8Ku81fScPoUYVOJlUXv49VGtp_dwqcPxIIzrlhQVyHN_H_nhljXz-BEocEGXaLmu2smhQubK88YQ_aYUjurKqblovMQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Y9OIrFGyZLOi55Djxxm4Np3fl8AmYAgw-TM0afcSAd8RNckZtzndMrsD-mn5bVM1uDq_hfTmcT-5QWnDl-9Tq3nV5O2EUXn4oSEoOwi7ug8Eya4fZrOANlZMOxGchHvygOz2IPea7nuLazez4317FEK3Rv9yPcdRkUKi6bPiVSSdSPsWKbQof4AGfco7uhTnC0BRDeV3i9OKzWTUMnxHv1za5SfmTQyp2gGmZF5OceXVVOywPRMwzTP1gTUuZW9Wok_BK1mZlgaU6x9vGOiU2vxiTpIfsKo3L9pS3LdR8eE4CcRQeOPVxTGIyS3r5Ph9apg6jhH_3C9bpLl0JLdTgQ.jpg",
       "source_published_at": "2026-12-29T12:06:04+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -15451,6 +15451,40 @@
       "expires_at": "2027-01-04T11:47:00+01:00",
       "image": "images/2026-12-30/B084G9CCZK.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B084G9CCZK.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-67112",
+      "asin": "B0HW751SSC",
+      "title": "2027 Cuffie Bluetooth Auricolari Bluetooth 5.4, HiFi Stereo Cuffie Wireless",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 2027 Cuffie Bluetooth Auricolari Bluetooth 5.4, HiFi Stereo Cuffie Wireless\n💰 A soli 22,79€ invece di 89,99€ (-75%)\n🔎",
+      "price_new": 22.79,
+      "price_old": 89.99,
+      "discount": 75,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HW751SSC?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0HW751SSC",
+          "title": "2027 Cuffie Bluetooth Auricolari Bluetooth 5.4, HiFi Stereo Cuffie Wireless",
+          "price_new": 22.79,
+          "price_old": 89.99,
+          "discount": 75,
+          "amazon_url": "https://www.amazon.it/dp/B0HW751SSC?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67112",
+      "source_image_url": "https://cdn4.telesco.pe/file/PhLCg8ZprmL6DQuF_mRtDwKLeBXUrk8D3tinE70HIUK5-gJKaMSIXii4_xYZ-FAilgF8Elimac0pMPlzPKx64nf0HXn8w99-FPmv0v8PI6zZ4E4ZuFD8Fe3hyvAkwhfw8A5WSUPdl7GHfywG4nxaSptHmOjDBCEeLEVApWkh2HseCkg5WrESTpyalsTdsr6TlKJJ0ZZc3uS5pOj3MP_TFiV6XKEycsrVErc3TxfRzyWKCF2_I432Lyss2AoqMBAE19V53fyA8Z4pcEQnytUb3gJREGVk-LqIgN8Ufhi7n1zZL_0-XxLSPh0UmcRf0nO93yj-QONOlV3Z5EarTRCggQ.jpg",
+      "source_published_at": "2026-12-30T11:50:57+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T12:03:04+01:00",
+      "published_at": "2026-12-30T12:03:04+01:00",
+      "expires_at": "2027-01-04T12:03:04+01:00",
+      "image": "images/2026-12-30/B0HW751SSC.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0HW751SSC.jpg",
       "image_source": "channel_logo"
     }
   ]

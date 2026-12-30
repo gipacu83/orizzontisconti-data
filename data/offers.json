@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:36:48+01:00",
+  "updated_at": "2026-12-30T12:51:49+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -13269,7 +13269,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67071",
-      "source_image_url": "https://cdn4.telesco.pe/file/XAw_1X6TxY1gh3frfEtJYS-Lv3QoZonuU2UFHPF7IIMJ4sN721pVPMEmvhEhwN5Kzo0EkWltJAG2nVmwH5rf8ZwBPz2mBGWy56XKTBu9hfQyAXT683fnEsGKVrPaiwbA3e8HQC1v6NHNI_K4PqgPi58mhYf84bAtXKpG51kgRe3Qf7MEdDCTr-melo0UVQ9zKXAs_hKhq7obLoFQ418QYCh2wd3VQOb4tAbiCLgHUF256jOJolCMr3FZRDt_Fd1OeGJCBBGP2vsvMnd-JCvrQdsSR07QoFnFdmCjlRVXxeL28ltbW5oHKV8nDl3P8mggtAiHr1XzwD_EDMQ9C2GJsw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/CvkhABRSnioWFXZ8QqhwqVU-zwdKFCE8vKG9yhs4BtVlxecP77vQ53jBizJuufagjwo7PCCVJ4KuczFMAGXp2zKIqnhPqHND3H1Ovj3q6lM-k9bStij3EeeYDGPA0RB_URThxjWI7rP8WMB7kpMvU42lnVzE8MN4ev8ubP2JNl0BJYv0HRz5DyzjR7Vj22Gi4ne8rBiniPMKxIEmyiX-X3TiFok8AGKc5j_KL8OSIJII000un-KItqcNgEHK3BHhhjl5uh_7R1XinglqwJqvwxhuHMkxt5it1isS0LuQzMl-WtCjnV1vm4pkwckon9kKxTkeDetOkXIROFpc9IIoNw.jpg",
       "source_published_at": "2026-12-29T12:52:14+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -15558,6 +15558,40 @@
       "expires_at": "2027-01-04T12:32:08+01:00",
       "image": "images/2026-12-30/B0GN245TFD.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GN245TFD.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-67115",
+      "asin": "B0GYY8VZNT",
+      "title": "Ylatoial Lampada da Scrivania Doppia Testa, 25 Modalità Lampada da Tavolo",
+      "category": "Casa e cucina",
+      "description": "👀 Ylatoial Lampada da Scrivania Doppia Testa, 25 Modalità Lampada da Tavolo\n💰 A soli 27,07€ invece di 29,99€ (-10%)\n🔎  \n⭐ 467 Recensioni: 4.6 / 5.0\n🚚 Venduto da METISINNO SINGLE MEMBER PC e spedito da Amazon",
+      "price_new": 27.07,
+      "price_old": 29.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GYY8VZNT?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GYY8VZNT",
+          "title": "Ylatoial Lampada da Scrivania Doppia Testa, 25 Modalità Lampada da Tavolo",
+          "price_new": 27.07,
+          "price_old": 29.99,
+          "discount": 10,
+          "amazon_url": "https://www.amazon.it/dp/B0GYY8VZNT?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67115",
+      "source_image_url": "https://cdn4.telesco.pe/file/pSMI--8d0sOe-QHj6fFuB6R9dBZLy24TqwHSSR4DQFXzXK1d5z1Iq3-WzzZ0_xtwSnSIkkfaCnQ3UfhoP418p8um1L5BcXQZAIbyRXPkzc7dnYa49uNvjbM832i9Szbv2N5ONw9IThblGqPTFXVC2PmKJGiA3MfBB9o757B5_hlUprfY0OEUkyvybVGAC41NWpk7b64nd8IfEuKYDSZFJ07KVU46U7QtQ6xOLBKlRacQFvmpq005CvP7k495C7FPW2yjehSkXXTXYVyRDpXR3oGCUyHz3tajWt4nt5TGnHM6Oim95jg0uvZcw2Fy-eZrZe3_-s4gJK1QUrutvGFMjg.jpg",
+      "source_published_at": "2026-12-30T12:37:06+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T12:46:43+01:00",
+      "published_at": "2026-12-30T12:46:43+01:00",
+      "expires_at": "2027-01-04T12:46:43+01:00",
+      "image": "images/2026-12-30/B0GYY8VZNT.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GYY8VZNT.jpg",
       "image_source": "channel_logo"
     }
   ]

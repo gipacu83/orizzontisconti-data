@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:24:05+01:00",
+  "updated_at": "2026-12-30T09:37:30+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -12580,7 +12580,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67058",
-      "source_image_url": "https://cdn4.telesco.pe/file/ue5mS_OdZxLOz7G1UCxn8otNKolk2-Oue2RBA5I7HSk7QsZl8BIAfEDs1PhovtAUYJs5gOKjejsa3sP194vvrnyYT9I3ggUN1cIEwRHCBDpgdvFJXRwM71YT8AwOebkL2jYP3ys08B7-bxHsxriotuyKiebijG6Z7knuzVDbTUy8joOvWLCndxYxB93asL_2wv4i-UrJ_y4kmis_2nX-7GZdBUmnt2yrglyc7Qc0QUqEp44N2-iIzNTI55hu_i4PIYYwSHYCxrcCpIZS_PBGCKm9ol9-zilaecxHykr77OVNtyf4ItrPWmZaUyeb3txYsn4sVJa1AuW9cAeE3e9jSg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/DaqLC53hx5FSFbwGiMfEWQElMDpObz5brwfUXMe1Sd-Ayu_NbGq7_Hr9EtU0E9QkvBnvIAqE3cWdM8Yba4wccG6jrAdO72lx2fHf7odUYS_4qqsYkPEtVF3BEAIzgWGsz1iPFHiSy98HE8S9-5v8qWKIEdke3Jt3k7f09iAC_9B73uSuQfRpUB1t1yBTuRoDY1qlHTQ3d7bxElJh1ZQWkeq2fUl-RHzL2ZvsMSVFfwiYhSdqwbcOq_s9Cf70w_3kBB_7S1Zrq3I_SQFSkx5gnCuByD78QWbHmDcNCFqHN8QdW-MVrDZilCIytOFViLc3AWdzafbIEOXAaU2FXB8lSA.jpg",
       "source_published_at": "2026-12-29T09:32:08+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -14909,6 +14909,40 @@
       "expires_at": "2027-01-04T09:17:30+01:00",
       "image": "images/2026-12-30/B0DZ75KFLS.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0DZ75KFLS.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-67102",
+      "asin": "B0GSWK4QT5",
+      "title": "Dash Pods Detersivo Lavatrice In Capsule, 150 Lavaggi (3x50), Ambra, Rimuove le Macchie, Igienizza, Dona Freschezza, Brillantezza Per I Capi",
+      "category": "Casa e cucina",
+      "description": "👀 Dash Pods Detersivo Lavatrice In Capsule, 150 Lavaggi (3x50), Ambra, Rimuove le Macchie, Igienizza, Dona Freschezza, Brillantezza Per I Capi\n💰 A soli 39,99€ invece di 67,99€ (-41%)\n🔎  \n⭐ 389 Recensioni: 4.7 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 39.99,
+      "price_old": 67.99,
+      "discount": 41,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GSWK4QT5?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GSWK4QT5",
+          "title": "Dash Pods Detersivo Lavatrice In Capsule, 150 Lavaggi (3x50), Ambra, Rimuove le Macchie, Igienizza, Dona Freschezza, Brillantezza Per I Capi",
+          "price_new": 39.99,
+          "price_old": 67.99,
+          "discount": 41,
+          "amazon_url": "https://www.amazon.it/dp/B0GSWK4QT5?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67102",
+      "source_image_url": "https://cdn4.telesco.pe/file/qRpYsSRbMMMoyc02Y_k65xL6WaMhysPtXTf5BxzFTKt-5RekancNyLU3LLt9IkZplfTD9oeCtD76J5liLq-vH3srQOUDdil_yAUKfLrJql-2CcT8ZBkRhoRoDLVRpiwJGzSETYd57qw23yuQTiF4GPxqUAxvYVNRmhxy5625G81vPfIv2ZpW7W-mK-I9X1SBzJVplJrFA1317amg6d1fR8VWhkAsVDJpxckemiohmFzGqXqfq-VNy4-ln92XzwEle2734JXWGnYPvo3CvsIYo_I3YSxJEnSXNdQyXFiuiBfhFId7Xo1wB2MHWNk1bZDvIfPzsDUhXAs-12PLf9MmOw.jpg",
+      "source_published_at": "2026-12-30T09:16:56+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T09:32:26+01:00",
+      "published_at": "2026-12-30T09:32:26+01:00",
+      "expires_at": "2027-01-04T09:32:26+01:00",
+      "image": "images/2026-12-30/B0GSWK4QT5.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GSWK4QT5.jpg",
       "image_source": "channel_logo"
     }
   ]

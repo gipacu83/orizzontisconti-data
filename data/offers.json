@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T14:08:05+01:00",
+  "updated_at": "2026-12-30T14:21:53+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -13555,7 +13555,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67077",
-      "source_image_url": "https://cdn4.telesco.pe/file/jlDTuva-J5z_y3M3DztoGIyAmJo4t0T5mQ6TnH-6_5IQQihdmqrso6KPBxIxFVUDWpaQHGmsNUM8gQTpPFuBPyhnLlj41cGWa3ca2qPuqvEc7z9OnGsJ4RaphEtZrrfFAI7Sn9hA4-zMfIZJkV12C_-UZMNLU_ggQc7BqVTItJYjOgtXO50blBGaDXeeqWuTB16JUlYAKqu0ANRFgmk9eH_8pr7CNqqFIfL3LeKsC2XaIRkUkz_07HWfY0Q6ORW7822hWy4Is8fIJh7_YtaKjvqPPCOc3taxKLxFKrFX25S7fFQmWzOYnLiOvV8nraD3RWq-7ak5Hu_PbuQIM1yuSg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/NZ4NCYeUjJjym8CRRf1d38g09zuOWS7TBOTa25JdwLuvo4JI267ooAOUT9V9C17OSHHgzFY0KF1tHGku6cLDhrlk80eGhLlxlC1LD0q81AbRPXySZgSoS3THVvvUHItccGo9Rhvbsuo9J7f8QhBWlTr7Y8WuulfPc9DDJk7TyLEGDSP7_e2DmnAU1Wt096jOShPWOxkw5rMeDXlivkrqQYl_0gUCi_7C_chhgBVXLGHq-7NKhTJuhUq5JSGbwskfmag-mzWzUkfSWiYnB9KNwI_uLNAIvHJq0G3f7hdybVnBNy4xOzMOZLAFlXFUDElp8oCxkFCMRGWfU0tFoE9MLg.jpg",
       "source_published_at": "2026-12-29T14:24:34+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -14012,7 +14012,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GX17PSN8.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-30T14:08:05+01:00"
+      "telegram_published_at": "2026-12-30T14:08:05+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -15739,6 +15740,65 @@
       "expires_at": "2027-01-04T13:47:36+01:00",
       "image": "images/2026-12-30/B0F2DJTWNR.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0F2DJTWNR.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-B0DGQT7HSB",
+      "asin": "B0DGQT7HSB",
+      "title": "Barilla Pasta Al Bronzo 500g",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 0.77,
+      "price_old": 1.29,
+      "discount": 40,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DGQT7HSB?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83930",
+      "source_image_url": null,
+      "source_published_at": "2026-12-30T13:39:58+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T14:16:46+01:00",
+      "published_at": "2026-12-30T14:16:46+01:00",
+      "expires_at": "2027-01-04T14:16:46+01:00",
+      "image": "images/2026-12-30/B0DGQT7HSB.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0DGQT7HSB.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261230-67121",
+      "asin": "B0GY8ZQRXT",
+      "title": "Gritin Luce da Lettura per Libri a Letto con Torcia, 1000mAh Lunga Durata",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 Gritin Luce da Lettura per Libri a Letto con Torcia, 1000mAh Lunga Durata\n💰 A soli 9,49€ invece di 10,99€ (-14%)\n🔎",
+      "price_new": 9.49,
+      "price_old": 10.99,
+      "discount": 14,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GY8ZQRXT?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GY8ZQRXT",
+          "title": "Gritin Luce da Lettura per Libri a Letto con Torcia, 1000mAh Lunga Durata",
+          "price_new": 9.49,
+          "price_old": 10.99,
+          "discount": 14,
+          "amazon_url": "https://www.amazon.it/dp/B0GY8ZQRXT?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67121",
+      "source_image_url": "https://cdn4.telesco.pe/file/XdHDQM47TzzzZeZjCwzmyd0bKgVKmlkkG1EeLkds30-ZnW0DwoFyO6KG7F7kBTZG6-8qp_Hp-j5fqXo2inOOi7pyRlSA-4kWfPJgi1SeSGWUJ9gNEwOPJYTIzWugtTWvRtrlqL0-jns2kPepHoKsc0WyXgh3luCt7TidtnQbE8tqzzAwXvlrEfE6Q3omg6B2yhydgmbZyHC4bPo7lHND9XdObwcPQtJOm3UNi_Lqw-CWoUqlHErpg3Dj5GLiGSkRhhSyvSqXDapHmNei_brzGV0s1ANHuRJCqUQTKmD0aY84xZfisGMpwmR09EBbE6nRhEN5eL1B4vD-uWIAuK-LRA.jpg",
+      "source_published_at": "2026-12-30T14:09:26+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T14:16:47+01:00",
+      "published_at": "2026-12-30T14:16:47+01:00",
+      "expires_at": "2027-01-04T14:16:47+01:00",
+      "image": "images/2026-12-30/B0GY8ZQRXT.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GY8ZQRXT.jpg",
       "image_source": "channel_logo"
     }
   ]

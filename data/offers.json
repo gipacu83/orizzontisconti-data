@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:10:34+01:00",
+  "updated_at": "2026-12-30T13:24:27+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -13363,7 +13363,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67073",
-      "source_image_url": "https://cdn4.telesco.pe/file/POW9KVqiOq_ALJas8ZUBUKhHwASHVgGbiIRRD61ujwkM4qENixUWBFc2MPqP6iDjG8IIjEDVhJtBTvTYXJhAMjiXhuxLA_QGl94NG1ESnRphTsHLyED__CzbAQ1gk9W7GT1tKjlbrF3EVPOFLg34GoZMyS3p7NggWIEKbld6RQZOx6pVOifY0i1nIfgd-wgnzEj7Gt-e8ID8UZTN6npWSK_OUhpB68yO7o9VdWfd8Z4oMekssHqHoQzhSnHJ9wxXDjeh4uVOD6vJKQg-fxwemCUZa0XoTQb0m82ZTaBZuCazmOw3-VFU7SKUXT33exvge-nFHIjVTFACo-queQIUXw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/hR_8ZqZCPTPN1FC9KF9txzzYxpbh9POyfow1o5HOC64bPhEEYdVFdOYJUrJ6BX4ML3KqBlgYVkIs9TRvptGepMgVMezV_CWfXMLr-rDyF_53Unu2TTr23bwli6_McE9w7tXfuy-wBIvlewoN9RL4NNUFiK4DvLzmIcHiYpZqaDu7qJZbAnioBXk97kWEWp-PGGfMmysf1oqOlu9cdmJGTO8pAKK-kccu1ZUPhKJ8wRvyABMRaYMU5Eyziz-m4UZI8ySL4SNCqK3FHdL5BJgwbTRe7NUr-cLPNY1xlGNa5unZKihfHKOwHEh_mwKzotvnwCpxkd4UZeSyVyNGZlgbdg.jpg",
       "source_published_at": "2026-12-29T13:23:02+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -15616,6 +15616,65 @@
       "expires_at": "2027-01-04T13:02:58+01:00",
       "image": "images/2026-12-30/B0FLJP6QDQ.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0FLJP6QDQ.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-B0CW3KYTPL",
+      "asin": "B0CW3KYTPL",
+      "title": "Chef",
+      "category": "Casa e cucina",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 9.99,
+      "price_old": 18.99,
+      "discount": 47,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CW3KYTPL?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83928",
+      "source_image_url": null,
+      "source_published_at": "2026-12-30T12:58:06+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T13:17:13+01:00",
+      "published_at": "2026-12-30T13:17:13+01:00",
+      "expires_at": "2027-01-04T13:17:13+01:00",
+      "image": "images/2026-12-30/B0CW3KYTPL.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0CW3KYTPL.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261230-67117",
+      "asin": "B0DPM17XPX",
+      "title": "YARRAMATE Spruzzino Olio 2 in 1 per Friggitrice Aria 470 ml (Grigio)",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 YARRAMATE Spruzzino Olio 2 in 1 per Friggitrice Aria 470 ml (Grigio)\n💰 A soli 8,22€ invece di 11,99€ (-31%)\n🔎",
+      "price_new": 8.22,
+      "price_old": 11.99,
+      "discount": 31,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DPM17XPX?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DPM17XPX",
+          "title": "YARRAMATE Spruzzino Olio 2 in 1 per Friggitrice Aria 470 ml (Grigio)",
+          "price_new": 8.22,
+          "price_old": 11.99,
+          "discount": 31,
+          "amazon_url": "https://www.amazon.it/dp/B0DPM17XPX?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67117",
+      "source_image_url": "https://cdn4.telesco.pe/file/KKyaOUOFtE_RvEV1Z6Rw9mJu9O3wRjidc0_chs4OLpHzJEzyk9DwgaWDOSweEya_mD5v3VJkzXnXZrkfq0w-5GtO7VnnUnztifoSoiOrBtcX0llieJEVDM-1DAie1_Ocr2sfVIOywE-_PyGyv4oowg0zIu0MA4JirxE2CriZY60f_7CGxC6Oi4QXG6g_F7tNMFghuKUm99-WsEdoneESSumy3y_jM1Wej7ft8BwcOjInxkPvre3G76M1e0JkZbmqmCpJLMSPr4tBMypbiALrq98dUnHBIOFmYhfxI3fPCxk1ZC3KoQWAj3gg9qUDgqDoDmqw9ykOocawE8VtI2HPkw.jpg",
+      "source_published_at": "2026-12-30T13:07:54+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T13:17:15+01:00",
+      "published_at": "2026-12-30T13:17:15+01:00",
+      "expires_at": "2027-01-04T13:17:15+01:00",
+      "image": "images/2026-12-30/B0DPM17XPX.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0DPM17XPX.jpg",
       "image_source": "channel_logo"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T14:36:11+01:00",
+  "updated_at": "2026-12-30T14:51:56+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -12656,7 +12656,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67060",
-      "source_image_url": "https://cdn4.telesco.pe/file/YdfAE0kcp0JPhw6lO6mIo5ILrPf2Xbg_unCF668wzFivzyP40wsf0bvjv477Y1c10e31Phk9RcsSFNSJ337SZEirjzbXm3i1ll8bpLZh2lJiIxLV1vTaGM8XrmbCfbKfPBd9qCl9PVJKIHtzAAZ6lN7T7D0dqrsg-M4zPIPAXbwOlrXevJcAv2NsvBzo2iEH6rACLUXqjYnBeqFO17gUVrrx-TBeEFuiLlLZ2ikhmBFW4FWll0BUZhMEpzZZYxS33xuuOkvhE6Rj82yshaJW35TPjVrjYYzBUCwdCDDzooKJ369tBV3DO3noQQ_O-2wGS2T1BW1XNZWnu-rLZLeecw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/TS2Wq6mh2CQ_gbRw66qo00RHMYou_h1Ny6ozdlkm8ccLnVYUl7sqBC-NbjEYGypQLn6kDMnoIT0K287cOCVLCjBni9DaghVnX1Oh2Vw2kytnxIznHjgWt2RqD9xBG8xbtM02wJFwqaTSDmzPeWIpnWbDcdgapWD-bFWTyNV5AW3o7PudQLu-f2CWGogVKGkeLpzpqeM4lujIdQEyqg_es37Xrg1jFfKJISP3L559XBDilC35ZrsyYjgfRMKAJ2FDJ7hgeEuM3aH_yH1dKJ8dNeF7eyDbz9jrGFPy-3JbY1zf_ejLwYWPPxidAxEQPuGwX80ad1Ssi6PfYdku1cykNg.jpg",
       "source_published_at": "2026-12-29T10:02:54+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -13651,7 +13651,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67079",
-      "source_image_url": "https://cdn4.telesco.pe/file/u8Y8nFcHzcyRppyglILuBVV65mpavwCF7Pkpvx-1x2Qb0fJp-se2AAH2faHKl82Uhj3jXYQqo0UX_DFdAy-H4g5Avs-L6CbS0UiDef7bEuk3HiUVEHE3nbc5cflH2VTHEAyaKNdo3tCUbftpXB3yOI6-Y-obJzAIl6PmUR0ctaJLtn8Oj6GZjjnP9OJksovjwcbjEfQgG-bnS7TJ5adC_HdNiMQbGzHlhr-F126bFATBby7Qv_EvwTq2ksHG2PJyva3zylMYeKs8Myy8vZz7BjsmKV2vtS4gWKxFpXjqHk7ToPRyzRMa3MfeWWHeI_jyAAvtEZpkA5UgQGigzCAE7A.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Ad2E2BDkI0TrIlq1Lt7Pn8SDlEhJKD8BqUe5CfdiLWQ2E7hZzkjK1l2u1KjhAQErxybE-f9EA8DoTM9td5th9NjZUitm3YlAtyH1KRJKLzml-w-gKoRQxTIpAXJowDUNP8ssek38qmDlIxMV4-H_XstkWVYroweDmV30so06mqSwNU3-attL0tFyjNsaEk2n43atFsGB2ji5TXYMIcrD55q2sd_HeOIAlPR3vfMaWaWqf3O9V6p4Oysm75iT9Lk0wR6k0u2DAzx3oB3IsqaHEvNCjTPfWTbkK1PiDC7pGv36HmSx3OUaxC2Y5TSUnV6BOGb2Sbl8FWJ3EmCbVkpWOg.jpg",
       "source_published_at": "2026-12-29T14:55:22+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -14012,7 +14012,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GX17PSN8.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-30T14:21:57+01:00"
+      "telegram_published_at": "2026-12-30T14:21:57+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -15789,6 +15790,124 @@
       "expires_at": "2027-01-04T14:16:47+01:00",
       "image": "images/2026-12-30/B0GY8ZQRXT.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GY8ZQRXT.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-B0HHGWQHSK",
+      "asin": "B0HHGWQHSK",
+      "title": "NARWAL Aspirapolvere per materassi",
+      "category": "Casa e cucina",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 81.22,
+      "price_old": 89.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HHGWQHSK?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83931",
+      "source_image_url": null,
+      "source_published_at": "2026-12-30T14:16:54+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T14:46:49+01:00",
+      "published_at": "2026-12-30T14:46:49+01:00",
+      "expires_at": "2027-01-04T14:46:49+01:00",
+      "image": "images/2026-12-30/B0HHGWQHSK.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0HHGWQHSK.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261230-B0FPXDM828",
+      "asin": "B0FPXDM828",
+      "title": "LEGO Disney Divertimento in spiaggia",
+      "category": "Bambini",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 13.33,
+      "price_old": 19.99,
+      "discount": 33,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FPXDM828?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83931",
+      "source_image_url": null,
+      "source_published_at": "2026-12-30T14:16:54+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T14:46:51+01:00",
+      "published_at": "2026-12-30T14:46:51+01:00",
+      "expires_at": "2027-01-04T14:46:51+01:00",
+      "image": "images/2026-12-30/B0FPXDM828.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0FPXDM828.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261230-67122",
+      "asin": "B0HB3PKDWG",
+      "title": "JETech Cover Opaca per iPhone 18 Pro Max, Nero",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 JETech Cover Opaca per iPhone 18 Pro Max, Nero\n💰 A soli 11,13€ invece di 12,99€ (-14%)\n🔎",
+      "price_new": 11.13,
+      "price_old": 12.99,
+      "discount": 14,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HB3PKDWG?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0HB3PKDWG",
+          "title": "JETech Cover Opaca per iPhone 18 Pro Max, Nero",
+          "price_new": 11.13,
+          "price_old": 12.99,
+          "discount": 14,
+          "amazon_url": "https://www.amazon.it/dp/B0HB3PKDWG?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67122",
+      "source_image_url": "https://cdn4.telesco.pe/file/L5NCyb20uX1wXL8RPcFGWlWHHD314p2_V4tsyH9MN3XEiXOTBU0GOHxx-puRMVy6tnBOa61_nP8pIAq6JYh6mNlX4DoMnFFtMIYl-vBvqghNbSOiAZAjm6H-QtHVvxI6GEAzg6zFuJH_XpOoQeBWyd9wBXpYHz-xllzIYVvKVX9kU5uwAL4MiMOE0Fjj4HeJWWt8rHpEQZitxQ1-ij6lsTmOcUQqZgNVgWuUb5S9NetvO6G6JwoilQ0Qz3Cj9La2L4PJpSsstfv_Oh__OVlzr2TE-yUcFr5V7q9yFrD75EMhXH1LFnaSkMCpSZafMMCsxYBc7qyQ9BHLNCuJIpqQuw.jpg",
+      "source_published_at": "2026-12-30T14:24:50+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T14:46:53+01:00",
+      "published_at": "2026-12-30T14:46:53+01:00",
+      "expires_at": "2027-01-04T14:46:53+01:00",
+      "image": "images/2026-12-30/B0HB3PKDWG.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0HB3PKDWG.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-67123",
+      "asin": "B0GR9PVY6T",
+      "title": "YARRAMATE Spruzzatore olio vetro blu scuro 470 ml per cucinare (Marrone scuro Nero)",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 YARRAMATE Spruzzatore olio vetro blu scuro 470 ml per cucinare (Marrone scuro Nero)\n💰 A soli 8,57€ invece di 10,99€ (-22%)\n🔎",
+      "price_new": 8.57,
+      "price_old": 10.99,
+      "discount": 22,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GR9PVY6T?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GR9PVY6T",
+          "title": "YARRAMATE Spruzzatore olio vetro blu scuro 470 ml per cucinare (Marrone scuro Nero)",
+          "price_new": 8.57,
+          "price_old": 10.99,
+          "discount": 22,
+          "amazon_url": "https://www.amazon.it/dp/B0GR9PVY6T?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67123",
+      "source_image_url": "https://cdn4.telesco.pe/file/JamD2OEKdJ5-h1a4czRhVMfWmXlEj8vUWWZX2w6kRK0_NB4gtQV3aHV7szKyWDg1pNUP7HKCq1HKnA3HR2iX1tpFmdcBMExrORd1br5cKLOyJg98cqtQpKlpdwAc6JqQeOvHefsAjGysRqd21Tfk4ZU3LTUiY3Lo-K4h_X19aEXk8tQqyFNnTsbmLRShviZRgT3wGT66HeRcvFh0IdNOIzYoqWqeCui1YnlAcYylm0Vji76KsyCzN5xN-a-XjkjT3URDXH0LakvgKHytsTuHHPgE5Jx11QqWMLRDtS4G04zv0aymWkJ-W099qTBPzTIj2yieV2NQ0EhaTmScJkRaqQ.jpg",
+      "source_published_at": "2026-12-30T14:40:15+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T14:46:54+01:00",
+      "published_at": "2026-12-30T14:46:54+01:00",
+      "expires_at": "2027-01-04T14:46:54+01:00",
+      "image": "images/2026-12-30/B0GR9PVY6T.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GR9PVY6T.jpg",
       "image_source": "channel_logo"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T18:54:25+01:00",
+  "updated_at": "2026-12-30T19:08:50+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-30T18:54:25+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -14465,7 +14466,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67095",
-      "source_image_url": "https://cdn4.telesco.pe/file/sMWz8zrJ71G5vph9ItBKKnBBub6pD-O8PmnksFoFrTxz40aZ3S0MtAuznzWe42CamWDcEbdKAINPrjQBPJYd-mz6a9jnYlIxeDtiBnzOlwflJrGNb9TdW5lRLTUGyx_xl6wds0H60SF1_z-pwPsqccmG37Hz5KIKZoSkHM1WbMC1e3zN64uT4GvJhH6QQzet_BrnvLKnOMUHWqImIg2rP-nlbto40tCylutm5y8C6WK-crsJsMfrhhF1Q8pd9lTsVcsABE-GEbb9HERx59TsWx4Bj8dR88uCvD4JoMFhAbM1G8w0voeg_xtrvML5pKMkPNz0Ju9maxNT2JMbJLWCAA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Bgsju6vKAZEWhVDYS0U-iZU6F09s9p4TmPZQGIjg06G3beVK7oWVBGT__Mk5hxASJXNZcBgzJFaK21vPOoADdIjbnOer1J9YZ91OQ5FFiwiyXQ51NPGglNo-GTds5ATEyPFFNR3V0Ty-Za2sV7U87_Byc_pRX1Ve2QpitgkBqgl8l_6zWe5fF9XdnAX_pDun4vnbn6hNi2Lt5WF8lXtxblc_5fomzx2JpraSUWF3u44uLT6dy-38rUKjpavdDoOqrc1lH_Som5MbRmVaT90UgJ6lWW-HkyNw9OqmsaAuTuCBqqkLNBa7Lu1u2QdYamUPffvjDflJq3su9oFg33uIdA.jpg",
       "source_published_at": "2026-12-29T19:01:46+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -16673,6 +16674,40 @@
       "expires_at": "2027-01-04T18:47:20+01:00",
       "image": "images/2026-12-30/B0G3X18H3V.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0G3X18H3V.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-67139",
+      "asin": "B0CBQ1NBBT",
+      "title": "Trust Verto Mouse Verticale Cablato, Mouse Ergonomico con Filo, Bianco",
+      "category": "Casa e cucina",
+      "description": "👀 Trust Verto Mouse Verticale Cablato, Mouse Ergonomico con Filo, Bianco\n💰 A soli 14,59€ invece di 16,90€ (-14%)\n🔎  \n⭐ 13302 Recensioni: 4.5 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 14.59,
+      "price_old": 16.9,
+      "discount": 14,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CBQ1NBBT?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0CBQ1NBBT",
+          "title": "Trust Verto Mouse Verticale Cablato, Mouse Ergonomico con Filo, Bianco",
+          "price_new": 14.59,
+          "price_old": 16.9,
+          "discount": 14,
+          "amazon_url": "https://www.amazon.it/dp/B0CBQ1NBBT?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67139",
+      "source_image_url": "https://cdn4.telesco.pe/file/rpx9D6lwgmwDFKtNbAeFNlg5k0IwP1gXjPMIv4fJYauFPFoURuYRmj1FDoPXFRCopIxBCk3EPdfC5CqnvzkAkSov5kL10hcq3uxxzs7jo5F8_nIj-tgxy4SSNHDiH-4U3ECv5zLKWig1aY8mF4JnKbf78CIZBZ-b2xngmViXQXocQl4JCRGb_Mwxyy_AdPQEpOgHeLuyMsPCVoywaeWZZof9svWbqJShRge0X2ChmuiNsG93r79wpVbjQ2dySvM8aByt_7ySUyzSrOAmJ67tQV8miGxib0EXnF1SS75_EF4m5LxNH-9vH6ZyRa8D4wyeFpTA-1iNy92hbeLBeuCs5A.jpg",
+      "source_published_at": "2026-12-30T18:46:27+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T19:02:40+01:00",
+      "published_at": "2026-12-30T19:02:40+01:00",
+      "expires_at": "2027-01-04T19:02:40+01:00",
+      "image": "images/2026-12-30/B0CBQ1NBBT.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0CBQ1NBBT.jpg",
       "image_source": "channel_logo"
     }
   ]

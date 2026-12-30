@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:07:49+01:00",
+  "updated_at": "2026-12-30T23:07:53+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14012,9 +14012,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GX17PSN8.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-30T22:52:55+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-30T23:07:53+01:00",
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "id": "20261229-B0GF89TPFY",

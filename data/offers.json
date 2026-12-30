@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:51:52+01:00",
+  "updated_at": "2026-12-30T13:10:31+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -13328,7 +13328,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67072",
-      "source_image_url": "https://cdn4.telesco.pe/file/lBKyv72LnksUlbMz-0m1gAy-PznwBBmhVtG61mWz6YhepRxTkfeFUXjzdoRzrIIKD0M6WCis_WBqFfuyMobX1TXYPLYp0BmAzfvGvLH7be3vS6ZScOCp5vbcGMKj5KmogoPzDEvwGSUUF3-tbxO5XXrLeVMleZOP03cwxpC8WMLEv4-mv7oYdlSiDUHnIy0fP3kJs8Ca7gcDQTkupED4l0whkPxrRZ_ymcKcNeF8Fy2l-cFYwzhx1eamPyovtgOqmPhl36INXnCjv9AQ1e19pBIJOb2ui5mqL_r5rX_uTCdbTAOrZ5skOVI8qF7DBI379nuER6VUEadQ0ZCj_4XsEg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/KI9lgAYvvbQj1brhrowYbStmdQMWZVFblt9N1v8-lMi3Fu4FnrnzgcKTRSLWQYaDvtzA1IEaapwDHkap0hzFr926XU5APxp13nZecp7iENLB7IB_Tq8vNJu1mrIAgUmpAk5DJZzXww9MFpnaI_lImx-vzZSEwNDB3HcqlLQJbRqN-6X95Ku7IHRwceXMf4nOIPP8nDutUVhBPHzhtQg98HWC1vba3b3oY7x874UJUQDJ4oyapmD_wJbH_5hlgdGBYVTHhbO0yibit3mic9-roG8Lq5wJjMlniz8_1aTYIeI_HJpr_T8J_hpd75sBugoYRhZQA4iffKHqHhNGZfpXqA.jpg",
       "source_published_at": "2026-12-29T13:07:38+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -15587,6 +15587,40 @@
       "expires_at": "2027-01-04T12:46:43+01:00",
       "image": "images/2026-12-30/B0GYY8VZNT.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GYY8VZNT.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-67116",
+      "asin": "B0FLJP6QDQ",
+      "title": "Azororo Cover per Samsung Galaxy A18/A17 5G, Premium PU Pelle Custodia, Magnetica Carta Fessura Portafoglio Case, Flip Cavalletto Custodia p",
+      "category": "Tecnologia",
+      "description": "👀 Azororo Cover per Samsung Galaxy A18/A17 5G, Premium PU Pelle Custodia, Magnetica Carta Fessura Portafoglio Case, Flip Cavalletto Custodia per Samsung Galaxy A18/A17 - Blu verde\n💰 A soli 13,29€ invece di 13,99€ (-5%)\n🔎  \n⭐ 9696 Recensioni: 4.6 / 5.0\n🚚 Venduto da Jingrusz e spedito da Amazon",
+      "price_new": 13.29,
+      "price_old": 13.99,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FLJP6QDQ?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FLJP6QDQ",
+          "title": "Azororo Cover per Samsung Galaxy A18/A17 5G, Premium PU Pelle Custodia, Magnetica Carta Fessura Portafoglio Case, Flip Cavalletto Custodia p",
+          "price_new": 13.29,
+          "price_old": 13.99,
+          "discount": 5,
+          "amazon_url": "https://www.amazon.it/dp/B0FLJP6QDQ?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67116",
+      "source_image_url": "https://cdn4.telesco.pe/file/eA1WjiY8srWlv3ufG7dQ6-n3QLOU3E6mrv4OIDxILLHTz7xpSw_ONBFuZINBx_UrQffZ0HP3z1tw_vw-q2RU_JaOnTwAqjnuKrXraYlyD5FAs2Re4CsOVEwt_OwB0i9oHxNXwvowlGBgT4pQB_3KId7isfQE7I5qpIxY87TQYX5d98fRWSl3ff2FD3oIukxYUsmDELrI4_AJi_Dl4RJD1J82hDtSLybZPiXaBke4tDZ6T9wky9KVDq8FGcK0D4gWIYcD5j2bIBqociWzCSTO-1C4WcRHxB5iacUPgxqyWUAfHsqmhV_DteFOFqsp60XJ0b_QzDkptv3botwqXt8A2g.jpg",
+      "source_published_at": "2026-12-30T12:52:30+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T13:02:58+01:00",
+      "published_at": "2026-12-30T13:02:58+01:00",
+      "expires_at": "2027-01-04T13:02:58+01:00",
+      "image": "images/2026-12-30/B0FLJP6QDQ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0FLJP6QDQ.jpg",
       "image_source": "channel_logo"
     }
   ]

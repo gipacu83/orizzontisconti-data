@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T14:52:00+01:00",
+  "updated_at": "2026-12-30T15:07:14+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -13686,7 +13686,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67080",
-      "source_image_url": "https://cdn4.telesco.pe/file/jDr1mIZvU5Edu--QKfniLjmACzYIgmAhzeeDM4xr4_benMm0koWnU2aICYhXeOuoHu7QCHhU74MA_T_B-46hIE2JLC-XnTjxCWy6EWU5NmawKNlDVGK-EgbbllumcynRIqbPjT2C0g4ZLFDrBNS3ha8W7RBUyz49BYC61lTRu_eSUwIa4TdcVksZ0irtxHiQJAsvUAhbU74XSHt4EGupVOhHelg1mtjLG-DxnGLtTPAj6tdQ0I8HtplQAv4SgYVeM3dPc9YNFbCFYriO80Z_HOemnZ7S9MAHCZjAEfjDbTJo3BsFumRko84IutR_KGjZkVhRwF-lwBlxMtL9o5F-aA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/ItE3fwtZeWS4_92uculoPPEAhIEkOM26i-RXoMdCLb9Ne8UvPQ0Z6lwubACiKuzS9ypkE6uW8yS9dwsnqVE97U5EUdcb_V7T2t1ZB0-nv-T4HJsowANyzHncUxS0iqhcc5B-ddQYhd14si36YDQTT1aQLQORVU5Cs3qF-xt1nSaREVYBvo49neqi4exC18T-hPKsqVeN3_eNiPalnLhL1YLSsYLqQDemgPU32r8qCKzJQCXLgTJGf2s7PTmgE6qkziDHhSWilZL_rx1Q1Z5U0_rsI53al70F36BASrp1N2y4gfXkKJu1tVpzrNcvMdDiGFnvqi180ylLqQnJDjx6uA.jpg",
       "source_published_at": "2026-12-29T15:10:47+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -14012,7 +14012,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GX17PSN8.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-30T14:52:00+01:00"
+      "telegram_published_at": "2026-12-30T14:52:00+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -15903,6 +15904,40 @@
       "expires_at": "2027-01-04T14:46:54+01:00",
       "image": "images/2026-12-30/B0GR9PVY6T.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GR9PVY6T.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-67124",
+      "asin": "B09NBH1HKG",
+      "title": "ZYB Custodia PC Portatile 13-13,3 Pollici, Custodia per MacBook Neo 13 MacBook Air 13 Pollici M5 M4 M3 M2 M1 2026 2025-2012, MacBook Pro 14/",
+      "category": "Tecnologia",
+      "description": "👀 ZYB Custodia PC Portatile 13-13,3 Pollici, Custodia per MacBook Neo 13 MacBook Air 13 Pollici M5 M4 M3 M2 M1 2026 2025-2012, MacBook Pro 14/13 M5 M4 M3 M2 M1 2026-2012 Borsa etc 13.3\" Laptop - Nero\n💰 A soli 16,13€ invece di 20,98€ (-23%)\n🔎  \n⭐ 8666 Recensioni: 4.7 / 5.0\n🚚 Venduto da ZYB EU e spedito da Amazon",
+      "price_new": 16.13,
+      "price_old": 20.98,
+      "discount": 23,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B09NBH1HKG?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B09NBH1HKG",
+          "title": "ZYB Custodia PC Portatile 13-13,3 Pollici, Custodia per MacBook Neo 13 MacBook Air 13 Pollici M5 M4 M3 M2 M1 2026 2025-2012, MacBook Pro 14/",
+          "price_new": 16.13,
+          "price_old": 20.98,
+          "discount": 23,
+          "amazon_url": "https://www.amazon.it/dp/B09NBH1HKG?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67124",
+      "source_image_url": "https://cdn4.telesco.pe/file/VhRMlepfOQEqPs9Q8N0Asnf0FUkGgJTGDF34p_LW8tXza4aJ7zf7U48QHOFgbRLFkTO6528eHOT9YzkoKz9UPax2MEnHL-hLFQlfCJvgN1Tuw-DnhBCPsH7MB_8XX-PrZR_YXUAag10XxadtknI2AyhLKLspWGo-CiHksvsKsMoWqtyihK592tsR8xdBGsvAfiw6GVDopaZa66zHaCYo9yuXzHM_jnhzYkcywOZ-vSNjFi_xtMu9ds1k8rXKv6apgfn2UdHSbnYi4vG5ybY5qqOj6Av5qqt6SmhKJSVIQWP4O1fVLrh_n1FZC41ULb2Az6GCbHFWLJIuAeBYjKQ1Bw.jpg",
+      "source_published_at": "2026-12-30T14:55:38+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T15:02:20+01:00",
+      "published_at": "2026-12-30T15:02:20+01:00",
+      "expires_at": "2027-01-04T15:02:20+01:00",
+      "image": "images/2026-12-30/B09NBH1HKG.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B09NBH1HKG.jpg",
       "image_source": "channel_logo"
     }
   ]

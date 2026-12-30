@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T10:36:39+01:00",
+  "updated_at": "2026-12-30T10:39:00+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -11715,7 +11715,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0F543DWRJ.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-30T10:36:39+01:00"
+      "telegram_published_at": "2026-12-29T12:27:22+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261228-B00X4F3LSG",
@@ -11741,7 +11742,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B00X4F3LSG.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-30T10:36:39+01:00"
+      "telegram_published_at": "2026-12-29T12:27:22+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261228-67045",
@@ -11776,7 +11778,8 @@
       "image": "images/2026-12-30/B0BQ7GCJBT.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0BQ7GCJBT.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-30T10:36:39+01:00"
+      "telegram_published_at": "2026-12-29T12:41:52+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261228-B0F54SPMXK",
@@ -11802,7 +11805,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0F54SPMXK.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-30T10:36:39+01:00"
+      "telegram_published_at": "2026-12-29T12:41:52+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261228-67046",
@@ -11837,7 +11841,8 @@
       "image": "images/2026-12-30/B071CP8PF9.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B071CP8PF9.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-30T10:36:39+01:00"
+      "telegram_published_at": "2026-12-29T12:41:52+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261228-B0CZXW4PRS",
@@ -12744,7 +12749,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67062",
-      "source_image_url": "https://cdn4.telesco.pe/file/TMECRYks5sRGVaCIpnxKY2OgVh-Ntb0G_DeWmT_BVn1UDygp3yMfQwlaYsVzwkmE1Q39UE3819rnRt3W6IiOvRixID20_Ki7E5SKiLyc8Yl-INl2RfilFkcAdnuZYUrX4aznvYYFCavWX09yG8Z2KyYpEXJYtDeIWfdwbjG67eos2VgKtxqRQ0_wM7RsTbSBO8O8tQlau__eQK9qmp0m8D358GrQsadnLbkFYEWBV5G6S3oIPn5JtnNdc3GtrEIdNrkIusbUnQkcvjKasfiY50qM-Vy1gmNK8KiE16FqH5oFbzAL23PZOEj4GcdxayVAO8IImWoHWEBmBwM0wVi0yw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/YWIjFk9GfAvEQOv8wJr55A75t4ln-p1LvyhNw-3F9sraJ81R6BPjrGSLoWr4p4zOXMdo5WUBbybI6VvgPw7Z3mrlqItRiTWKRm3xAzwCqXLMbqGHFmSy2UYvvSl-6e_86v939ZwY22bM41pvXJhaQPx_1E-u3lLVOaqYCXIYXIsNTp8I_SEFhUgpoC-9FlgR8w2x-Et015owcLbO9v2vpIna5PsOFziukGvSZ5jhR9ngKpwGgi66fHUWX98LrWW-hmsS8y8RANa4wPwBrEhBeH7slDmK7Ug5GpJA5jjNIKsD0LDLYFIKt43yED5EzuU_P2EcEa3N4LbctGQ6VUGjJQ.jpg",
       "source_published_at": "2026-12-29T10:33:43+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -15170,6 +15175,40 @@
       "expires_at": "2027-01-04T10:17:20+01:00",
       "image": "images/2026-12-30/B000EGWOEU.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B000EGWOEU.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-67106",
+      "asin": "B0FPR1BJ38",
+      "title": "Rowenta Classic 2.0, Bilancia con Schermo Invisibile LED Facile da Leggere, Capacità 180kg, Design Moderno e Funzioni Intelligenti, AutoAcce",
+      "category": "Casa e cucina",
+      "description": "👀 Rowenta Classic 2.0, Bilancia con Schermo Invisibile LED Facile da Leggere, Capacità 180kg, Design Moderno e Funzioni Intelligenti, AutoAccensione e Spegnimento Automatico, Colore Eucalipto, BS1903V0\n💰 A soli 12,34€ invece di 24,99€ (-51%)\n🔎  \n⭐ 387 Recensioni: 4.4 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 12.34,
+      "price_old": 24.99,
+      "discount": 51,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FPR1BJ38?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FPR1BJ38",
+          "title": "Rowenta Classic 2.0, Bilancia con Schermo Invisibile LED Facile da Leggere, Capacità 180kg, Design Moderno e Funzioni Intelligenti, AutoAcce",
+          "price_new": 12.34,
+          "price_old": 24.99,
+          "discount": 51,
+          "amazon_url": "https://www.amazon.it/dp/B0FPR1BJ38?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67106",
+      "source_image_url": "https://cdn4.telesco.pe/file/e9whnJTAm12ZHs6g1Silr0ar8lIv2kuwHaqadGfaGddxGC80kSK1ze493Ij6RTZ7FyUkzHK2i5Ts5wFFdpBcYUjnTYGzg5KJVWHy_VJyWw7w9jMqP22qjJdV5OB2-ki34gvlvCJg23cy5J9LsZ51KInjyOS2HZMhqwZA4iiF4_t-HkveZq0q2SQB9BBNDYzwLwHTzNw0wwsFSUW9jeR7Gc003stmSJpYShANHyBM4zeKFiZKxa41YVRvv0eW8IGcRwi0r9_gRChXYVW_I5lEG0YmjCUV9uKqHgylgjLoHp3970kvFKSJtR5tFfW5UYzNWZ3depkhqWMJvsJHPnvMFQ.jpg",
+      "source_published_at": "2026-12-30T10:18:33+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T10:32:38+01:00",
+      "published_at": "2026-12-30T10:32:38+01:00",
+      "expires_at": "2027-01-04T10:32:38+01:00",
+      "image": "images/2026-12-30/B0FPR1BJ38.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0FPR1BJ38.jpg",
       "image_source": "channel_logo"
     }
   ]

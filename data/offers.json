@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:45:08+01:00",
+  "updated_at": "2026-12-30T19:55:26+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-30T19:45:08+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",

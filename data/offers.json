@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:24:30+01:00",
+  "updated_at": "2026-12-30T13:37:21+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -15671,6 +15671,56 @@
       "image": "images/2026-12-30/B0DPM17XPX.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0DPM17XPX.jpg",
       "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-B0GZYYKS41",
+      "asin": "B0GZYYKS41",
+      "title": "Soundcore di Anker P42i Auricolari ANC",
+      "category": "Tecnologia",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 52.99,
+      "price_old": 79.99,
+      "discount": 34,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GZYYKS41?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83929",
+      "source_image_url": "https://cdn4.telesco.pe/file/tqcbpNpGmSsRVpJ4VA-FmnBP5jCLIglH5J7yz2MGymlR9kOdbaQ250OvnIHWnPQb8qB_UrMbpt9po9Nf9Wis19xgh9HdLGk-kqS_0WMMy8-adMsHCkxN9-udDd45OriYFL5v_QUSd2SQpuZFE1xiWMko26CeyUq6E-GHIK8cnUm8k5vShYznQH5ggnIWlRRJAJ6NtBmf7Tzs0aoltyS2L6q57N7O36CaBh4lOJRsmJvzSYh36DJv4TChPSCSD41ezexeQTlzFLeqsMfYAqi8ttIxPwPOWHv6tHmYtF7VAFdvOM2dEpIIi9t8jozD_h4XeH_3aOt88YqaQHCcJopyiA.jpg",
+      "source_published_at": "2026-12-30T13:20:20+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T13:32:05+01:00",
+      "published_at": "2026-12-30T13:32:05+01:00",
+      "expires_at": "2027-01-04T13:32:05+01:00",
+      "image": "images/2026-12-30/B0GZYYKS41.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GZYYKS41.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261230-B0DB1753RZ",
+      "asin": "B0DB1753RZ",
+      "title": "Soundcore Select 4 Go, Mini Speaker",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 25.49,
+      "price_old": 29.99,
+      "discount": 15,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DB1753RZ?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83929",
+      "source_image_url": null,
+      "source_published_at": "2026-12-30T13:20:20+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T13:32:05+01:00",
+      "published_at": "2026-12-30T13:32:05+01:00",
+      "expires_at": "2027-01-04T13:32:05+01:00",
+      "image": "images/2026-12-30/B0DB1753RZ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0DB1753RZ.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

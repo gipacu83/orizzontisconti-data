@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T10:06:34+01:00",
+  "updated_at": "2026-12-30T10:23:48+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -15146,6 +15146,40 @@
       "expires_at": "2027-01-04T10:02:24+01:00",
       "image": "images/2026-12-30/B084S4JF2G.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B084S4JF2G.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-67105",
+      "asin": "B000EGWOEU",
+      "title": "Batterie Varta Electronics CR123A Batteria al litio pacco da 2 in confezione originale da 2",
+      "category": "Casa e cucina",
+      "description": "👀 Batterie Varta Electronics CR123A Batteria al litio pacco da 2 in confezione originale da 2\n💰 A soli 4,66€ invece di 8,43€ (-45%)\n🔎  \n⭐ 18246 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 4.66,
+      "price_old": 8.43,
+      "discount": 45,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B000EGWOEU?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B000EGWOEU",
+          "title": "Batterie Varta Electronics CR123A Batteria al litio pacco da 2 in confezione originale da 2",
+          "price_new": 4.66,
+          "price_old": 8.43,
+          "discount": 45,
+          "amazon_url": "https://www.amazon.it/dp/B000EGWOEU?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67105",
+      "source_image_url": "https://cdn4.telesco.pe/file/SitUuQ5B8nglK6HmS1Rwb2PA8D4i3Izr2pT_f7wbJrp3D_BCnKCmgsYQVDItK12rbtFLklfSYG-YBXQXc-__TO9GqCIBd8jfHyPuo54rNGSl0EoAoAjd1E7REZHDt6oQu_Vyw29qJISDApZCmgrKCcumXYvXavd1SsYESj8FofTwRbn2swUamr0faPjwZyiZKWtLfmWg0BELaoCVX39_N6wd7poolR2X1XEr26BarFweGD_OhlAGSD72x5NWFZzJR82vMwBOoYnk5JkLByDNX43MRNoFhtddAHRq2Vk3lqLERZtE72fK7jIgjluX81wBYaRKlKFTnsQnlGD1k3ndZw.jpg",
+      "source_published_at": "2026-12-30T10:03:08+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T10:17:20+01:00",
+      "published_at": "2026-12-30T10:17:20+01:00",
+      "expires_at": "2027-01-04T10:17:20+01:00",
+      "image": "images/2026-12-30/B000EGWOEU.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B000EGWOEU.jpg",
       "image_source": "channel_logo"
     }
   ]

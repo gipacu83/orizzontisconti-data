@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:10:45+01:00",
+  "updated_at": "2026-12-30T09:24:01+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -12486,7 +12486,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67056",
-      "source_image_url": "https://cdn4.telesco.pe/file/aeU2QZsctLkKfOc5OR0dE7kgyhjbtv59GMNQfoBq5CC5tu9RPU53bdAdel-DFh22aPvlLZ7ybpKW-Ec8d_Jx3mpoxW8J4tV-O-fAkH8GrV7ffiLGVl76_yIrqF-aytBIhBwLHiavPSpQf0egfbbBSYR6m-RyFym91Y4_M33SBWGVOyTElVOIrL5wS2NIV0XweISlxyfBE-iqYO5pALuu22mogoR-T09w-l3SyMLSDm1skB1C7ABdV_N7Tr4qKT3PfS0FGkb974kmjfCCX5DGnqanj53gWl3b0Ov5g8asZBTcbU9mnOMRWfL0Qu_XBUmSiYNKEZGXTAdsjIalu2F3Cw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/CuO3Ew95pk9aiv-ado-FlnUKOGKCjK-pgtWIXPo1T3XV0IRVTItHSza8PKPjC0T0jNc771J763l76IUWXkYSkBIvDw-eeUOg3u7dQPf77dqtVFJlgoCog-84KyTOI_bYeggnZAHCSyrfhG9L9L47QmMgFY-zLvB98vWrzReH8EV4z33A8LbftrGPo4GnaHlbUgSAWux3mmKN24m-vJb7sMHpaeymU8HdWruJt4GaZi-Jj16Q4QJE6LZ95_cNEunISu1AbfuVmUwYAIiOxmqznXrVshkWv3NfcUjAYJdItylRoHvFCoE6ss6LXK5cpNFTSMi07S2oWq-0rt3MjzGiXA.jpg",
       "source_published_at": "2026-12-29T09:01:19+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -12522,7 +12522,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67057",
-      "source_image_url": "https://cdn4.telesco.pe/file/QIcF9fJb1e7S4vaidEy5VKKXmuYjSYvA2cRs--zQWB5uVjYOXE-uwnx2p48w1ypC8h8ItMtTehvbcJvBmZ6-JUvA9ak375UUJ_z1KFuDIAJHAIEH5O49x53YscHg46yq7dcjheF8iG7q69yCbUvoNXpIABGF7o_1PTiJNu-8bWDp6xBGsVLh5WDHnQAsO00IR4I3XOrsGuxj7dm39cQloot-PPsMg3eTdingvctfetAqecUDCz66q1oN9bMFCF5lVfZR8J0QG3AJGaJKpG73QtYUxWkXL5R12fJcEttjfRDXl4Phlf2rJcwUs1dbO33-ieUQNBIBu-hjXeZiiCbmYA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/ZPzyS7jtaavJXc7IXT-VLa1oZ0A71gmPxhHAfB_c7x4bRbpcfiSv6W8pg1CXe2GfAfPVgG8HsNG4Ke6Y8dbFvRIoPashFE4fGS4xfBnPt-G5DeysqwYmL0g0TnRQjNKNab25IKVUnNpBMicazNqD6a2OoAqxveMf1Bty3ON2omq8P0Kylm3o0npqhceQkaCkNwulRO-zWFJ3qPS5woWkFAW_zNlZG5Naq_9LqUNksT41y5Akp_Pw4iWT6SOdsB3GehvKh3iMsLFd7weYZm_01obkkF08GyZ8VO-5uQIobzxAifNIRlAjvYWEpCORWDcfEZJdds9UEjJRIFcy_Xo8dw.jpg",
       "source_published_at": "2026-12-29T09:16:44+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -14831,6 +14831,90 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GF6G5Q5N.jpg",
       "image_source": "amazon_logo",
       "logo_small": true
+    },
+    {
+      "id": "20261230-B08KJ644F1",
+      "asin": "B08KJ644F1",
+      "title": "Garofalo Pasta da 500g",
+      "category": "Casa e cucina",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 0.74,
+      "price_old": 1.35,
+      "discount": 45,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B08KJ644F1?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83921",
+      "source_image_url": null,
+      "source_published_at": "2026-12-30T08:53:14+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T09:17:28+01:00",
+      "published_at": "2026-12-30T09:17:28+01:00",
+      "expires_at": "2027-01-04T09:17:28+01:00",
+      "image": "images/2026-12-30/B08KJ644F1.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B08KJ644F1.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261230-B0FBS92X5K",
+      "asin": "B0FBS92X5K",
+      "title": "VELOCI!! NON DURERÀ MOLTO!",
+      "category": "Moda",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 36.99,
+      "price_old": 110.0,
+      "discount": 66,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FBS92X5K?tag=orizzontiscon-21",
+      "source_message_id": "ultimaofferta/60402",
+      "source_image_url": null,
+      "source_published_at": "2026-12-30T09:06:44+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T09:17:29+01:00",
+      "published_at": "2026-12-30T09:17:29+01:00",
+      "expires_at": "2027-01-04T09:17:29+01:00",
+      "image": "images/2026-12-30/B0FBS92X5K.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0FBS92X5K.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261230-67101",
+      "asin": "B0DZ75KFLS",
+      "title": "Apple iPad con chip A16: display Liquid Retina da 11'', 256 GB, Wi Fi 6, fotocamera frontale e posteriore da 12MP, Touch ID, autonomia di un",
+      "category": "Casa e cucina",
+      "description": "👀 Apple iPad con chip A16: display Liquid Retina da 11'', 256 GB, Wi Fi 6, fotocamera frontale e posteriore da 12MP, Touch ID, autonomia di un giorno intero di batteria — Azzurro\n💰 A soli 549,00€ invece di 639,00€ (-14%)\n🔎  \n⭐ 12503 Recensioni: 4.8 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 549.0,
+      "price_old": 639.0,
+      "discount": 14,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DZ75KFLS?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DZ75KFLS",
+          "title": "Apple iPad con chip A16: display Liquid Retina da 11'', 256 GB, Wi Fi 6, fotocamera frontale e posteriore da 12MP, Touch ID, autonomia di un",
+          "price_new": 549.0,
+          "price_old": 639.0,
+          "discount": 14,
+          "amazon_url": "https://www.amazon.it/dp/B0DZ75KFLS?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67101",
+      "source_image_url": "https://cdn4.telesco.pe/file/aElwp9ebsYPzkvKkuhEUfkAyzM1b43oUBTGwbeVJ10Q_Wv_N_gDLqTtgcUOIauTQG4wRrhhkfHbvX13f26KeoneG11dZqjZdG39RDdUdClY--TFuUpr9ZK4PeTDMFSNbQjxHcniV5scClBJ-W_KZS88z4voIM1KlDaLw1L7cAUbhlhwREnVQ9aDON-wMw1gR3cssvu0CCjOcx_g0qkn_8bnatiKdK258szWdfwMIuqDVYUMvMOcAmqpP5CX96jk1M3qMTWkuKMPSnDsFJgUOO2OtiuDtD6DYvRDO0dwO4rY9E64jbKdzg-GSmLY0hQC0ZLQOoG8EUbe5yTtEwNQabQ.jpg",
+      "source_published_at": "2026-12-30T09:01:31+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T09:17:30+01:00",
+      "published_at": "2026-12-30T09:17:30+01:00",
+      "expires_at": "2027-01-04T09:17:30+01:00",
+      "image": "images/2026-12-30/B0DZ75KFLS.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0DZ75KFLS.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

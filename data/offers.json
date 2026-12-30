@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:23:49+01:00",
+  "updated_at": "2026-12-30T16:37:21+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -13922,7 +13922,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67086",
-      "source_image_url": "https://cdn4.telesco.pe/file/TVMCS6L4_0GCNtaPbZXPmTZ7rAtSV-C37qFVUpPPlPxyMvPcsIaQGtHmi2a6QhOWKukv712JsgfC4lXUHqzvQQcmAH1zhiufoF3FgUGngA8pS_lpGgcdTDagjEmM12VB9vtHQEUe-vS9CncuiorPX83Jz8buvYQP5p7HYdfEG4jCO0G82lny1mg8Czg0n95vUfaOAvFl_LxnMrsVXPK-TXC4OoyTsOXuOWiAB4aIpS57qj6wmMi79fwPEaYFFkRQCyQM9skcfi1oCvSM-LcUciuaIFSb3RjLzIzogYbx4ZBi0Jac3mWUzL08sCNOl12js6u-UWSYTVFlZj49xZA5PA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/tiUDJ7lV6jsQu8i7EDOSAKUDnnExI8-dvsLL2wT5TevCqNYom5HwFz6c4qiG3_-3PKLeXVGLiZO8IGNhLumKGWoe-5AD0qzlc1wUl_3WaUm4unf6hCo-2I3u--_1JqCqWpY6nP_U3v-k8xlRppR27ChyAwHEW6aE_VW9oSdl8mQ5CgkHyqpQsQITVvEE-G9hHCTc5iRH1Itts0r1SAo1glt4Vmv3_eYtoGJdY9ZYg084KHkg_XjkMyVibNxBtTisSLSVCjSJ3Ng1dM_1gACPGYVMAhwkxDcC0Go78JGFmN_E1d38dYm2xqVZK8iVoogMcOfG9ZrQEf7V6mMfH6RN0g.jpg",
       "source_published_at": "2026-12-29T16:43:10+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -14012,7 +14012,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GX17PSN8.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-30T16:23:49+01:00"
+      "telegram_published_at": "2026-12-30T16:23:49+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -16197,6 +16198,40 @@
       "expires_at": "2027-01-04T16:17:13+01:00",
       "image": "images/2026-12-30/B0DTHWJBC8.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0DTHWJBC8.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-67130",
+      "asin": "B07V6JDHZZ",
+      "title": "Percentuale Richiesta: 13%",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 KICHLY Set di contenitori in vetro per la conservazione degli alimenti - 18 pezzi (9 contenitori e 9 coperchi) - A tenuta d'aria, a prova di perdite - Senza BPA\n💰 A soli 25,26€ invece di 28,99€ (-13%)\n⚡ Percentuale Richiesta: 13%\n🔎",
+      "price_new": 25.26,
+      "price_old": 28.99,
+      "discount": 13,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B07V6JDHZZ?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B07V6JDHZZ",
+          "title": "Percentuale Richiesta: 13%",
+          "price_new": 25.26,
+          "price_old": 28.99,
+          "discount": 13,
+          "amazon_url": "https://www.amazon.it/dp/B07V6JDHZZ?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67130",
+      "source_image_url": "https://cdn4.telesco.pe/file/iwmOu6C71KB3cHl6ju7aZFpzsmc6uJBvwLhLZ7CVq8Qk1A1O98_nrIWXR-9IqYjE-Q_HSo_WkN2wU2XaISe3HF0smuN_Ek2bfPp9dsFJiB8FKjybNqZWUp1LRfJgeFxq0qvfNGdZrpBjJhGGvVpU3ZRsE228HLOq8hyVe9bDbW2Ex5GhHlJIEN8jXpViVtUs3KR0pXhtivPefqd7SLIS4ySwX0hwVIeeNnrOOmbCiQ9VYFaYV4maYhRQgtGvnWffEZkEcPwzfciA--NwHPlzZmdSYYiH5EL-GzoQzOHG959QrhCDOXhOVuqnbR7gEFqD5pBRvIh2ypsbov0EB5VLCw.jpg",
+      "source_published_at": "2026-12-30T16:27:57+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T16:32:12+01:00",
+      "published_at": "2026-12-30T16:32:12+01:00",
+      "expires_at": "2027-01-04T16:32:12+01:00",
+      "image": "images/2026-12-30/B07V6JDHZZ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B07V6JDHZZ.jpg",
       "image_source": "channel_logo"
     }
   ]

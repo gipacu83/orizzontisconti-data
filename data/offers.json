@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:40:46+01:00",
+  "updated_at": "2026-12-30T15:52:18+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -13791,7 +13791,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67083",
-      "source_image_url": "https://cdn4.telesco.pe/file/PnYu_5vzD7Zh4dMyjolBb5_10xesQnaYHQEDQb863ZA6P2bOoNr3sGEqJe8SI4gmyQ0txiPPp6ys8yyxB89PpgYrzcVOpSI4gqKWqldOtubThizcFGC-2XxIHD7jDoJjElDhz2iVr8X2-L2-kPCbRE15Yhr9vdRGnhCTl0s7jlBmJJh3VZ6cYItsfal12iGddc1zwdzueL9C2W6_kPShp2UFVBYkf-wonhrpqYf153yUL1JlYx5IHvmSUH4W0rVFrxyGIClZn_i1yQP4WUad-ZO1bBii1QcBnJI1FRKdnfGmgo4d0EoKmH8941bg3MnnotW-fbZOWnvesMhJkn9ndw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/B8N5TDzEKjAm6VU-UMagssHsvHcDYhpSxfVExgeXiJ2foZtYp3fsOfCQuoy6N0krnd61Wl5fsTRerIhCDVTfNrIHdPLLTDw4JPlutf03rzEB33Q2gEva7ygPrw1soS6Nz7PRsdIB_0Dy7GvNiMchMd7PvxiTtC_4t4o7mDqBS_cZcRCR6ThxxTbTMkbg_aiXME14kQsrTM8rUBv8qq8Da8AiYqDEGUh7EAwbK6XJcCI-JSc7Vei5cVNsFdQaYuI5Oa6LldCB809Axbq2KMKp_qp_pEvSsOAYJpGcq_vA5YRINgiw0O8hZr2mKMseZpAOiPPhxI7SiQFLRe-7uMwcKg.jpg",
       "source_published_at": "2026-12-29T15:56:56+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -14012,7 +14012,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GX17PSN8.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-30T15:40:46+01:00"
+      "telegram_published_at": "2026-12-30T15:40:46+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -16008,6 +16009,65 @@
       "expires_at": "2027-01-04T15:33:13+01:00",
       "image": "images/2026-12-30/B0HBBLN618.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0HBBLN618.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-B0GK2QSTSM",
+      "asin": "B0GK2QSTSM",
+      "title": "360 Lavaggi, 8 x 952 ml",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 22.32,
+      "price_old": 29.04,
+      "discount": 23,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GK2QSTSM?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83927",
+      "source_image_url": null,
+      "source_published_at": "2026-12-30T12:46:53+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T15:46:50+01:00",
+      "published_at": "2026-12-30T15:46:50+01:00",
+      "expires_at": "2027-01-04T15:46:50+01:00",
+      "image": "images/2026-12-30/B0GK2QSTSM.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GK2QSTSM.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261230-67127",
+      "asin": "B0D8GKY3V2",
+      "title": "Lampada scrivania dimmerabile lampada da lettura con porta di ricarica USB, 3 modalità di illuminazione, carica wireless,lampada da tavolo p",
+      "category": "Casa e cucina",
+      "description": "👀 Lampada scrivania dimmerabile lampada da lettura con porta di ricarica USB, 3 modalità di illuminazione, carica wireless,lampada da tavolo portatile pieghevole per la lettura della camera da lett\n💰 A soli 24,00€ invece di 28,99€ (-17%)\n🔎  \n⭐ 69 Recensioni: 4.3 / 5.0\n🚚 Venduto da TRIPLETTT e spedito da Amazon",
+      "price_new": 24.0,
+      "price_old": 28.99,
+      "discount": 17,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0D8GKY3V2?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0D8GKY3V2",
+          "title": "Lampada scrivania dimmerabile lampada da lettura con porta di ricarica USB, 3 modalità di illuminazione, carica wireless,lampada da tavolo p",
+          "price_new": 24.0,
+          "price_old": 28.99,
+          "discount": 17,
+          "amazon_url": "https://www.amazon.it/dp/B0D8GKY3V2?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67127",
+      "source_image_url": "https://cdn4.telesco.pe/file/B9EcBAHwQMhAl7V8vIX5pjrlz_hGev0gfylTELSSRV3KUf2tMaM5sbqej80XimDvEStc12TJZcdSjXwiJ0GZ_M84l8ccxpk09J7m8EqTiklM_vCYso6cU2mha2zhKZMLqi--YcUV-syqimuq33sf1ZI7cYMDiyypUlhCA9tHt0Qh_Nle8rnXEkXwgV54jMbtoUTSEjc4WVEg00TPEoPb39386Bkr5KA1A0L7c26LprP1EfIVM-zzKpKedHyIYUOO9l9lvBvV-Bklr4a-ThHkrxtvT85N13b4HlLjO85YuRdhR_RbxPtoQZvUuBVLF-eqtryFhXA1Pahjtt5cukiMjQ.jpg",
+      "source_published_at": "2026-12-30T15:41:48+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T15:46:53+01:00",
+      "published_at": "2026-12-30T15:46:53+01:00",
+      "expires_at": "2027-01-04T15:46:53+01:00",
+      "image": "images/2026-12-30/B0D8GKY3V2.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0D8GKY3V2.jpg",
       "image_source": "channel_logo"
     }
   ]

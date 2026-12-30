@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:53:29+01:00",
+  "updated_at": "2026-12-30T17:09:57+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14012,7 +14012,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GX17PSN8.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-30T16:53:29+01:00"
+      "telegram_published_at": "2026-12-30T16:53:29+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -14063,7 +14064,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67088",
-      "source_image_url": "https://cdn4.telesco.pe/file/dRdiuqpFwUtifzLcd6pWaRVPZhFTkLYNJrZ1ZaphQFEoh_8zxJMWvegcSLZDsCxzZlKeOjppjqVHtLkAeC8nK_qKkOBuULp6aSgF91IGuuT_7UY0Mt7mNsbraybPbkylEvS8rpk4z384YkhW-V3-FUAWVwP4Bg4QiJUmntrNEWpdSEXfZYFk-7gsEr7WtH8xwKSNnHHWPKg7zwTxVwBTxv6F-e0BsGEDurgjCZakHtWpTmmtkmK5RiJoo6OJxTn8n3AFW4VL8FoVaMy1m4bdSVAPcKJUAldrjnehn3lxsdfB1JJTHG_mTOwP_JrWy1zJeWyBlrHNPF8fgRoglqnftA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/H62DzmFThpS4HfwqtBJSnxf6DDtKlClCf0c8u2_lfIrQxb-Rb0zARQsKaAv4K_UOSte92AUcWJVbMH6Pvq4R1V9e5Vq0sK2QV1m0niYk1C7LzYgOh1LKprleh8hnER4K5JkICZs7skYKLrFrtFzPbVDPPVkbevPhmAF_xTBNEdrbeZq-BabhJZ2VtbjJb1wKkUFrLXniickWLnjGgUTbZ1jddfCbC4AWMV81426r0BXTLWYrdb_hZ8RBDYiReLleE15rU2a8z-49TRBRzHJwkx4FwI_Q3R0TXDIA-3aVjMeTlH293TRjcTgU9BQ898H9OihzrKWWu1DCsKPFHIX55A.jpg",
       "source_published_at": "2026-12-29T17:13:58+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -16298,6 +16299,40 @@
       "expires_at": "2027-01-04T16:47:08+01:00",
       "image": "images/2026-12-30/B0F9KWKZ1K.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0F9KWKZ1K.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-67132",
+      "asin": "B073JSGN3Z",
+      "title": "VELAMP - Ciabatta Multipresa Piatta a Presa Multipla con Spina Piccola 10A (1 Presa Schuko + 10/16A e 2 Prese 10/16A), Ciabatta Elettrica Mu",
+      "category": "Casa e cucina",
+      "description": "👀 VELAMP - Ciabatta Multipresa Piatta a Presa Multipla con Spina Piccola 10A (1 Presa Schuko + 10/16A e 2 Prese 10/16A), Ciabatta Elettrica Multipresa con Interruttore, Cavo 1,4m, Prese Sicure - Bianco\n💰 A soli 10,90€ invece di 11,90€ (-8%)\n🔎  \n⭐ 1441 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 10.9,
+      "price_old": 11.9,
+      "discount": 8,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B073JSGN3Z?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B073JSGN3Z",
+          "title": "VELAMP - Ciabatta Multipresa Piatta a Presa Multipla con Spina Piccola 10A (1 Presa Schuko + 10/16A e 2 Prese 10/16A), Ciabatta Elettrica Mu",
+          "price_new": 10.9,
+          "price_old": 11.9,
+          "discount": 8,
+          "amazon_url": "https://www.amazon.it/dp/B073JSGN3Z?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67132",
+      "source_image_url": "https://cdn4.telesco.pe/file/hsUG7H74U2oFey0XpniMl36WU65A_6oGJG1KGMbXMZUMZ_q4G2LD3SHUF_F5Y62qV5wgQBAvwi1v1Ik28eLsRV6B3ZvdvLtXYSaisvq-9VKOjjJjeZ3_LhXP5JILKffPacTGBMTopx7SbjRF-HqGIcLYSFFUTT9raT7dRv4U4snnXS8hEWQaGKvZe4t5lPT0-wYNtMIzCh9IaC9_VHPwVIYyy0nZuOUTfopCUfPuY9Rk7BL0dJDbWbbz2bHvV-QYhM6EX_Mxtp8XhL7aHSFaenkAZU3Cow5sLe8qV5npbJuP84kVa1dtTh-HUMc04_m1LxBRj-DwzJaG2O-llXqmng.jpg",
+      "source_published_at": "2026-12-30T16:58:45+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T17:02:49+01:00",
+      "published_at": "2026-12-30T17:02:49+01:00",
+      "expires_at": "2027-01-04T17:02:49+01:00",
+      "image": "images/2026-12-30/B073JSGN3Z.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B073JSGN3Z.jpg",
       "image_source": "channel_logo"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:07:17+01:00",
+  "updated_at": "2026-12-30T15:26:04+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -15933,6 +15933,40 @@
       "expires_at": "2027-01-04T15:02:20+01:00",
       "image": "images/2026-12-30/B09NBH1HKG.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B09NBH1HKG.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-67125",
+      "asin": "B0CRDN8ZH2",
+      "title": "ERKO Nastro Isolante Elettrico PVC 19mm x 20m, Giallo-Verde, 6kV",
+      "category": "Casa e cucina",
+      "description": "👀 ERKO Nastro Isolante Elettrico PVC 19mm x 20m, Giallo-Verde, 6kV\n💰 A soli 3,40€ invece di 5,06€ (-33%)\n🔎  \n⭐ 2294 Recensioni: 4.4 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 3.4,
+      "price_old": 5.06,
+      "discount": 33,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CRDN8ZH2?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0CRDN8ZH2",
+          "title": "ERKO Nastro Isolante Elettrico PVC 19mm x 20m, Giallo-Verde, 6kV",
+          "price_new": 3.4,
+          "price_old": 5.06,
+          "discount": 33,
+          "amazon_url": "https://www.amazon.it/dp/B0CRDN8ZH2?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67125",
+      "source_image_url": "https://cdn4.telesco.pe/file/FzfyTunZAK4e18IrpG15LkUntCfCiQvs4DETRCVP0NAW7EbsrNoo8Vl3Oxpr1klsYUIdDGrDVbUzJc_Ogmzq0w7kryLxhEyE4NyASvraqHmDyawH9ApXC4MxSRW64x7qUGSnBoMHBjcx0KM3KIZiOmOK7e9Dum8rF3dhdF4nuKSayJXXwYFUNrldJW0WnW7tcGz-qi8M-7Rob4GER4LbRc0BSh2-Co3qS9B7Yu1STIzBK8JSspETLUEZTJk1EQkw3Fz9GC2KwvRXPiN70HZ7GtxT4ubDrkG8WOQb2BsAWQzTrtggBacTlVzQiKLMrjJi4dFTFJyMzUL_ggtFlZO9vA.jpg",
+      "source_published_at": "2026-12-30T15:11:02+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T15:17:35+01:00",
+      "published_at": "2026-12-30T15:17:35+01:00",
+      "expires_at": "2027-01-04T15:17:35+01:00",
+      "image": "images/2026-12-30/B0CRDN8ZH2.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0CRDN8ZH2.jpg",
       "image_source": "channel_logo"
     }
   ]

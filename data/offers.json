@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:10:01+01:00",
+  "updated_at": "2026-12-30T17:21:57+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14126,7 +14126,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67089",
-      "source_image_url": "https://cdn4.telesco.pe/file/A7Dh7bOrFyNGoWV54Sa0fEOrulCMTIijxflif0yMzudJ-EUWL3JjOo3njb29wUmmU1A0Y4EWlvn8GBPUTZc-GB_vJ95OK8c44VSFuY3fFgba_XV-ui5t-IRxAXUMi5pHvjnUYJqV5oXlPBiJp7kWMr2LSabyMh9qFPmmN5IorqssE1-AD7KX2OG7sW_SbkwP7DqHGISIOaVQxUt1Et-es14p7UB7PEF-baMDB35dAkwtbnfS22oLDuEbhOsLr-BGWEsj8W9qxbNmoEGvmVRF8R5EXhhKnhs_NUH856j1BfwsCW36c0dP0poRUbQU2Z2uG0zkfScRhBMHEjb7HuzCEQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/M4xZrkG43wYJpFnggs0eZZo1GwbA3MP47fAwmv0zri_3PA105lgb98PlH_C5c2snkQAQyE5zbhzh3fO2UfZJuwR3CdAMfyf2mtZTWFdqXyIPDhOFONOCcSmvypkIYdfdW60MoQIeH86Oi4oBzwDBuMO9Ksggi64-b2CG4Vyy7yPceolVfaDbz0lhBMunmMEoPO67pZ1Dyri_5VxxtNKwHjUxsRKSNfTHOUQ0Cr30-7HKGZyP-038pyf36TuMAIM9NPiwGf2UUParXpPEfEXNKDAEXgb8Ou_GEzgFH3ZflM2iJUvD_L0K3e20sgRY6IRn2E8838gtqFZpJE8i_2eXQg.jpg",
       "source_published_at": "2026-12-29T17:29:22+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -16340,6 +16340,40 @@
       "expires_at": "2027-01-04T17:02:49+01:00",
       "image": "images/2026-12-30/B073JSGN3Z.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B073JSGN3Z.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-67133",
+      "asin": "B0C4L9J3GK",
+      "title": "Metapen A8 Penna per iPad 2018-2026,Attrazione Magnetica,Rifiuto Palmo",
+      "category": "Casa e cucina",
+      "description": "👀 Metapen A8 Penna per iPad 2018-2026,Attrazione Magnetica,Rifiuto Palmo\n💰 A soli 21,27€ invece di 32,99€ (-36%)\n🔎  \n⭐ 64610 Recensioni: 4.5 / 5.0\n🚚 Venduto da metapen IT e spedito da Amazon",
+      "price_new": 21.27,
+      "price_old": 32.99,
+      "discount": 36,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0C4L9J3GK?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0C4L9J3GK",
+          "title": "Metapen A8 Penna per iPad 2018-2026,Attrazione Magnetica,Rifiuto Palmo",
+          "price_new": 21.27,
+          "price_old": 32.99,
+          "discount": 36,
+          "amazon_url": "https://www.amazon.it/dp/B0C4L9J3GK?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67133",
+      "source_image_url": "https://cdn4.telesco.pe/file/ej4Fz-Y60-WUntDnd5WpCxeYs0o96SwRRrMcRe_BytVu__pI2DEcifMN8VxQnSTcQ6FibcLa6bgx20Y4WAy8J2Fb8B67jDB3Y2E7WJZCX7YKn1aDEQEpFW5l3tRlJDFkIuVv-OF4dPJ35oK2iCIV93ZuCv5jb1nt6nWMysE6y58ztql2y23qQvIRgDwg17Z7QuktLjHlMnr2p56pwUfCkCXr5dSRp7WPshRoPdQjxIJHb6XYRs5Fep4SqW3cqrY3ziKZiNrIH6F6mTa96QVWpdUeAx5Azei8xEeS4N3LcH2MjJ0kCf3c2KR-1hNjtE2j_ex-j2TJsXiUjqKQVVm00g.jpg",
+      "source_published_at": "2026-12-30T17:14:09+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T17:17:03+01:00",
+      "published_at": "2026-12-30T17:17:03+01:00",
+      "expires_at": "2027-01-04T17:17:03+01:00",
+      "image": "images/2026-12-30/B0C4L9J3GK.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0C4L9J3GK.jpg",
       "image_source": "channel_logo"
     }
   ]

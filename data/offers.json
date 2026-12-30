@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:36:38+01:00",
+  "updated_at": "2026-12-30T19:45:04+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-30T19:36:38+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -14596,7 +14597,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67098",
-      "source_image_url": "https://cdn4.telesco.pe/file/dzBxf888uQ50VN83qUlKa_UC2TIyEM7GQ07_fc79tT1BOeUWyDTDPHCWHWxL1pjpmwaN0vqGFDvWdZ9NDOcepxmU8WQ3Mxf2LmrndbxIRaTDGjJLPkTrqlDOe3rm2RT-cx-PX9ol4RWDC3TGiwhCxpzz1-ToboH4xtVE1wcrD5jB-sJB0KjqM8L9Hpqggktp055IOkdGtgLBxQsC7eypVq6Z16quglIzBFsGwOci3vbNbRFHv0lWSB1mVIlqHcoiQJAx7flzx9GqNFFVU3FwAYRCPsT4NRa_Rd-2mph4jG_0OL1smLhblHN3_5XwgSsALqS61aO-pMbtzEpejUO7hQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/vzCI1phNpU-DUUFS2VIN1K99Dkq4TZhJw2SP60Q6SidAvzXbugmXbiwOMqf4rXIxvXc7184tT2w9hV-Lwo5o-ZYSBcgbA3LW0l5Opfu4GjP9_HMePs1-fnmj0ZAjkW0sIleafRWf2rAb2YY6CspX5T12BWaR8XROzPYwvWdhIzqR_aJncpMStg389Fz-6ZwS63qDLQHCWkh7pUEBmI0Ak3G0lmVYaO7lgd-eTccWqy_9YvXR8LEyEAkHghjKAcfi29hrI3r4zoVCAo3mDV0EPSSBFS_RYxWRCJB-CxCjxD0XQVOq6r8B1nRDw3-oPhg72a86a6Mmk-9_dbxZaKoEkA.jpg",
       "source_published_at": "2026-12-29T19:47:57+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -16807,6 +16808,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0DSVWX1VL.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-30T19:36:38+01:00"
+    },
+    {
+      "id": "20261230-67142",
+      "asin": "B006T2YLOE",
+      "title": "Ribimex Aspiracenere Elettrico Cenerill, Aspiratore Cenere da 18 L, 1000 W",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 Ribimex Aspiracenere Elettrico Cenerill, Aspiratore Cenere da 18 L, 1000 W\n💰 A soli 17,99€ invece di 36,90€ (-51%)\n🔎",
+      "price_new": 17.99,
+      "price_old": 36.9,
+      "discount": 51,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B006T2YLOE?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B006T2YLOE",
+          "title": "Ribimex Aspiracenere Elettrico Cenerill, Aspiratore Cenere da 18 L, 1000 W",
+          "price_new": 17.99,
+          "price_old": 36.9,
+          "discount": 51,
+          "amazon_url": "https://www.amazon.it/dp/B006T2YLOE?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67142",
+      "source_image_url": "https://cdn4.telesco.pe/file/PPHLETxfwjtf3fgiBOS5Gqa11T600woC45ITm8qFzamurFRGEgiDO2GIgeKTjOio0nuuNnpRWxB8vwZkIz7kkHVWwNtAXpr0KsJPSXXH4fyE6leCxR2BsPf8Sj9WyQjc16MBvIvqbSvgRBamGJawYGe60sYZXoMaUYWG1qwrlyXm-bcGoE7Yj_rdZyR65uLY_Y_6x8HbyA5CnGsG5oqp-SQYYM1gmsL2ePA3OZr8Ikj0QNbIV6Hg_x5ztVIQYD2Ls4SjvSCD6sXIkSXUJLUWRmokoG4T8FJMdp9Nfwdd5kb7Hf9T2978mNBbpO7iI3lboyxykucK9l8k8aZL3-pNag.jpg",
+      "source_published_at": "2026-12-30T19:32:39+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T19:38:22+01:00",
+      "published_at": "2026-12-30T19:38:22+01:00",
+      "expires_at": "2027-01-04T19:38:22+01:00",
+      "image": "images/2026-12-30/B006T2YLOE.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B006T2YLOE.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

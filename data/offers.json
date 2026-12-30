@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:53:23+01:00",
+  "updated_at": "2026-12-30T10:06:31+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -12696,7 +12696,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67060",
-      "source_image_url": "https://cdn4.telesco.pe/file/baAOurVTdxpVwR1RMKLI0tZCfkotjnc4aQ-_Jh0TkD5dEPWEtXzaazSukrD2MlLVfVy23sMnTMSxVl1xDK8DEUs2MGhRMZJFNkTfvBKi4mUlLHxFvioxlo7oa18jLoxVcAgfZ1CgAlXxJuqkF7wMB3eVf03Px449wbK-0CEjZir1DhjkU-6h-jzbjvze5hg93jAj1w7rZeo8HP-wcacOqbs3gv0Q3opxJjw24bJEYp-ybDZJxKekWrCIOol-Ld5-r_xpHmc1UkSW07VIxu0F9WYG8bnZrHzeJ676LXFAYrWFo5LeD07d0DADbaeCzlSHThspMohxcedJ4Fw20qNwEA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/TS2Wq6mh2CQ_gbRw66qo00RHMYou_h1Ny6ozdlkm8ccLnVYUl7sqBC-NbjEYGypQLn6kDMnoIT0K287cOCVLCjBni9DaghVnX1Oh2Vw2kytnxIznHjgWt2RqD9xBG8xbtM02wJFwqaTSDmzPeWIpnWbDcdgapWD-bFWTyNV5AW3o7PudQLu-f2CWGogVKGkeLpzpqeM4lujIdQEyqg_es37Xrg1jFfKJISP3L559XBDilC35ZrsyYjgfRMKAJ2FDJ7hgeEuM3aH_yH1dKJ8dNeF7eyDbz9jrGFPy-3JbY1zf_ejLwYWPPxidAxEQPuGwX80ad1Ssi6PfYdku1cykNg.jpg",
       "source_published_at": "2026-12-29T10:02:54+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -15092,6 +15092,65 @@
       "expires_at": "2027-01-04T09:47:28+01:00",
       "image": "images/2026-12-30/B09GYCC1N7.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B09GYCC1N7.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-B0CN3VW631",
+      "asin": "B0CN3VW631",
+      "title": "Columbia Powder Lite Piumino Uomo",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 67.99,
+      "price_old": 81.99,
+      "discount": 17,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CN3VW631?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83923",
+      "source_image_url": null,
+      "source_published_at": "2026-12-30T09:45:41+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T10:02:23+01:00",
+      "published_at": "2026-12-30T10:02:23+01:00",
+      "expires_at": "2027-01-04T10:02:23+01:00",
+      "image": "images/2026-12-30/B0CN3VW631.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0CN3VW631.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261230-67104",
+      "asin": "B084S4JF2G",
+      "title": "Fujifilm instax SQUARE White Marble, Film Pellicola Istantanea, Formato Quadrato, 62x62 mm, Confezione da 10 Foto",
+      "category": "Casa e cucina",
+      "description": "👀 Fujifilm instax SQUARE White Marble, Film Pellicola Istantanea, Formato Quadrato, 62x62 mm, Confezione da 10 Foto\n💰 A soli 21,25€ invece di 23,45€ (-9%)\n🔎  \n⭐ 873 Recensioni: 4.7 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 21.25,
+      "price_old": 23.45,
+      "discount": 9,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B084S4JF2G?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B084S4JF2G",
+          "title": "Fujifilm instax SQUARE White Marble, Film Pellicola Istantanea, Formato Quadrato, 62x62 mm, Confezione da 10 Foto",
+          "price_new": 21.25,
+          "price_old": 23.45,
+          "discount": 9,
+          "amazon_url": "https://www.amazon.it/dp/B084S4JF2G?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67104",
+      "source_image_url": "https://cdn4.telesco.pe/file/Y64wMFLSHSq7GJY9T7R5NL0rGNhArtOSWZrseOJbSDJ5WajQ_d16TN2Gfb7d1ZsWx7khkJDCMnm1191WOupjdhdeB4tHDTXTIlX_TrXwXwFXqp_XNSPOnQLz57qs49DzyhrAsHuzbSOPcq9hHx-Po7x6Z31nbo1Genwt9wnkrQGXeuwLKLYVOA7tAiUIx0XRkUymjvVdfFCiQ8p0YkQoLAsmqlNfWwVV9w70tEZOzcUCF_e14yMk84vMjReq724qPfafxGyMLkzfQjRC2688tUtQJAl5X9mg0cnbYSYgbmbLi5Yt1vlx-SU39sLby3MbdImcwpBrFq6tylASilwBaQ.jpg",
+      "source_published_at": "2026-12-30T09:47:44+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T10:02:24+01:00",
+      "published_at": "2026-12-30T10:02:24+01:00",
+      "expires_at": "2027-01-04T10:02:24+01:00",
+      "image": "images/2026-12-30/B084S4JF2G.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B084S4JF2G.jpg",
       "image_source": "channel_logo"
     }
   ]

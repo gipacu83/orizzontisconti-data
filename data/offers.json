@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:23:51+01:00",
+  "updated_at": "2026-12-30T19:23:55+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -3399,7 +3399,7 @@
       "source_message_id": "pallok/83847",
       "source_image_url": null,
       "source_published_at": "2026-12-25T19:11:22+01:00",
-      "status": "published",
+      "status": "expired",
       "telegram_status": "published",
       "telegram_message_id": 216,
       "checked_at": "2026-12-25T19:16:52+01:00",
@@ -14012,9 +14012,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GX17PSN8.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-30T19:08:54+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-30T19:23:55+01:00",
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -16738,14 +16737,15 @@
       "source_image_url": "https://cdn4.telesco.pe/file/BZfdEZz7HjRhB_oLLOmIyWCX5SXBMS8aNcvmhu7gF_dROgP8i9E0LhGEGhyutyRSLgy2O3XE6FntxjLyBxgZ9-OlA2jXRpfzlG-p2ii1GA5FjcASYkneo4myPmIrnw91ZyPqYhk7Q_rj7EaRpaGXOz5tsai8FujFBYYx9QFIgQAK6UER6SB6DuNBu488zdyVtXZbaSJTkMSIy2O8Tvjx8pNDW1Gms9s1vv61iO7ott_x5qL0kqa60FWEo1dM3cEG5IbJ-I9rIIwq28i81S3jpEF4rxntu9bKZJjLzMYMx6UDZNxeIH5IZLr_nc9WMrJmUaV3iPzqaiUqa9GTrWYVBA.jpg",
       "source_published_at": "2026-12-30T19:01:52+01:00",
       "status": "published",
-      "telegram_status": "pending",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 648,
       "checked_at": "2026-12-30T19:17:26+01:00",
       "published_at": "2026-12-30T19:17:26+01:00",
       "expires_at": "2027-01-04T19:17:26+01:00",
       "image": "images/2026-12-30/B0GNS5D8FK.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GNS5D8FK.jpg",
-      "image_source": "channel_logo"
+      "image_source": "channel_logo",
+      "telegram_published_at": "2026-12-30T19:23:55+01:00"
     }
   ]
 }

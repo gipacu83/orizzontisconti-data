@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:23:55+01:00",
+  "updated_at": "2026-12-30T19:36:33+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-30T19:23:55+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -14561,7 +14562,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67097",
-      "source_image_url": "https://cdn4.telesco.pe/file/qBkv3i7fsNTUTkzv2RLlH7eiOHPy3PoHcHpyWtwnvsy7GBiinTf1P9d4zM_7pwhRFhKpiBKKYY_AdPDpvQjfWl7zI4C70J56CTj98pnzQeKmKXJYF3bZWRWgl-REYZENu1I_BdG1X6byKqYrlU86c_E3GqTJoh4i5c916lO68Gv2a6G2JIkGQ2klR08c3NikbQaT82qKGWCDlV9fdx35DcLbuWCPyGNM2wpx7qvpEM4W0W16BE5FIzqXKEZJeNPy5CVcVZPpioYzo3Xy0ovHtOSzVGTMeLdRNhjK5GIzGPJvbNK6FhzHc5TUWOv0XI7nSZ2BuKM0Var4qBDV4G0XqA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/MQ4bjB05t2oyLjPkg_Mo5BuOL-inNbYOKyd3QutR2_KHlfcwAtjvvFJyJ7p87CJsZzuwZYmzcoIp3Z3ecMNC8lLXH6LSwprLv5f-CRJ8EpkGy5OkU5CmOg_MKWHNotbDJxqRBVh1CecPwbHGOpeycA1tmMzRiGWf6PWUtqCBuMTBl4O95bTbKC0k6Q5Wf1CxqL7J-lkV9FlHCu8rp-rKeSpDYJ0H1h4BSHNoW18f_UOmnSs5y8TujfFQeSNAjE4O0VGEXsd0fyzKQnz8uMOUF0ggothVOOfIu2vqDNeR2QBQBfLW9mUnx4imbHyDGFlRs50bEYhbQr0P9-2w8DFq_Q.jpg",
       "source_published_at": "2026-12-29T19:32:34+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -16746,6 +16747,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GNS5D8FK.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-30T19:23:55+01:00"
+    },
+    {
+      "id": "20261230-B0H369CMJN",
+      "asin": "B0H369CMJN",
+      "title": "COUPON| WKHYUC38",
+      "category": "Casa e cucina",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 10.67,
+      "price_old": 21.34,
+      "discount": 50,
+      "coupon_page": true,
+      "amazon_url": "https://www.amazon.it/dp/B0H369CMJN?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83939",
+      "source_image_url": null,
+      "source_published_at": "2026-12-30T19:10:39+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T19:30:25+01:00",
+      "published_at": "2026-12-30T19:30:25+01:00",
+      "expires_at": "2027-01-04T19:30:25+01:00",
+      "image": "images/2026-12-30/B0H369CMJN.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0H369CMJN.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261230-67141",
+      "asin": "B0DSVWX1VL",
+      "title": "Percentuale Richiesta: 31%",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 BIWIN M100 SSD SATA III 2,5\" 1 TB fino a 550 MB/s per PC e laptop\n💰 A soli 107,34€ invece di 119,99€ (-11%)\n⚡ Percentuale Richiesta: 31%\n🔎",
+      "price_new": 107.34,
+      "price_old": 119.99,
+      "discount": 11,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DSVWX1VL?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DSVWX1VL",
+          "title": "Percentuale Richiesta: 31%",
+          "price_new": 107.34,
+          "price_old": 119.99,
+          "discount": 11,
+          "amazon_url": "https://www.amazon.it/dp/B0DSVWX1VL?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67141",
+      "source_image_url": "https://cdn4.telesco.pe/file/pWRD_BQk6S1XCqP1ylCqSAHamPVuka-FSoWsf_Q9aAfZs_2wdyFJjzDPfjq1gqlcxpKC9oMGs2SR8ElTlOELGsup7z1P0xB7GJAMXTH5oUXziySSywnbDBTDqaI5Km-ZX5K-SawWBSBzeTfaVKfI4he20SkLZtp2GFv5NUw8VftxMRazQ_YfGxucWFFqbxFfS4Jk_uoTTDj_hiFJKXBmCbXnVvaPpJn9y3nhP8jwmyoiCCqy9AZO46OUVX2-o3DR_K7CqXCz7AA73tz8Tv1e15Hx7whjWz4xBS3t_sJULAtPMA6Yder2tYewHbDTbJ0ckuv7DgAs7_HHfiS6NDqdQg.jpg",
+      "source_published_at": "2026-12-30T19:17:16+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T19:30:25+01:00",
+      "published_at": "2026-12-30T19:30:25+01:00",
+      "expires_at": "2027-01-04T19:30:25+01:00",
+      "image": "images/2026-12-30/B0DSVWX1VL.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0DSVWX1VL.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:10:50+01:00",
+  "updated_at": "2026-12-30T16:23:45+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -13887,7 +13887,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67085",
-      "source_image_url": "https://cdn4.telesco.pe/file/Y6gB8dL11TJUl8ApQFpwf-JGbB446Qk3I3nEOH-oPQjV6Ks9s9EBC3GyhOxzwXJjB-GqKXWL3Ftu1Smbe6k6Tf0D2H0hIUOBpyrPUw6ZE7DZ-2IA-_-3N-_cZpuIH1kTqWaEGB0HxFUzoFCGnUaRHh99IboG4-GyHItq9TIRJ-5fFPPsRf74ZUV9PM4E3jFdTWJbaxwXCtr4O1mTEHUQM2iP6vQLDBsXBAX48MleIXaewpnUOcgxR8n7UH7TxQbk3qu9yPFPTfYHhN7upx6qG8IMt1KAVIfHLB9z2pSu5-xYQWEhvru_loprFFOiJQWL57Hc0TRWJogQkp2FEdIZXw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/kOLIPX2K-PVmKXj50zeH1ydg_lMeaCa4AtcvjNe-KO67GCZn9BHfPWLOyv1Xp3zG0luDjI0ceAjK0N-cBSIYSP4BT29QxRtuV_e7Z7xujBlC764QROqIGc0P9lZjYNhter8hQk-uD-g33AgbmsvqQGg7BVzvpcmLKyHoP77w0uWrADLK8Df8cIswF5Ehh1lLW3w4b3xfCrMB2dt0NHDXq26I7rNQap5ronbuy5QpbymYbBY_rBnxyipQ7DLSOruyp5sC6CDw4i_OeTnFHhnzUw8aaX4tr_fA12n5IfYuszlNsWz4BNCaccljmJyJrw4v4yPRNmU1ATImbJJ0o_LzrA.jpg",
       "source_published_at": "2026-12-29T16:27:46+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -14012,7 +14012,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GX17PSN8.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-30T16:10:50+01:00"
+      "telegram_published_at": "2026-12-30T16:10:50+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -16109,6 +16110,90 @@
       "expires_at": "2027-01-04T16:03:06+01:00",
       "image": "images/2026-12-30/B0GFWFX8TM.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GFWFX8TM.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-B0HPM447QY",
+      "asin": "B0HPM447QY",
+      "title": "Apple Alimentatore USB-C da 140W (2026)",
+      "category": "Casa e cucina",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 94.9,
+      "price_old": 119.0,
+      "discount": 20,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HPM447QY?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83933",
+      "source_image_url": null,
+      "source_published_at": "2026-12-30T15:39:36+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T16:17:08+01:00",
+      "published_at": "2026-12-30T16:17:08+01:00",
+      "expires_at": "2027-01-04T16:17:08+01:00",
+      "image": "images/2026-12-30/B0HPM447QY.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0HPM447QY.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261230-B0D2HKCMBP",
+      "asin": "B0D2HKCMBP",
+      "title": "IP55, Bluetooth 5.3, cancellazione rumore",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 149.0,
+      "price_old": 199.0,
+      "discount": 25,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0D2HKCMBP?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83934",
+      "source_image_url": null,
+      "source_published_at": "2026-12-30T16:09:12+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T16:17:09+01:00",
+      "published_at": "2026-12-30T16:17:09+01:00",
+      "expires_at": "2027-01-04T16:17:09+01:00",
+      "image": "images/2026-12-30/B0D2HKCMBP.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0D2HKCMBP.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261230-67129",
+      "asin": "B0DTHWJBC8",
+      "title": "decqle “Pro” Adattatore Universale da Viaggio, con 3 USB-C(28W) e 2 USB-A",
+      "category": "Casa e cucina",
+      "description": "👀 decqle “Pro” Adattatore Universale da Viaggio, con 3 USB-C(28W) e 2 USB-A\n💰 A soli 16,28€ invece di 24,99€ (-35%)\n🔎  \n⭐ 4454 Recensioni: 4.6 / 5.0\n🚚 Venduto da MONGERA e spedito da Amazon",
+      "price_new": 16.28,
+      "price_old": 24.99,
+      "discount": 35,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DTHWJBC8?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DTHWJBC8",
+          "title": "decqle “Pro” Adattatore Universale da Viaggio, con 3 USB-C(28W) e 2 USB-A",
+          "price_new": 16.28,
+          "price_old": 24.99,
+          "discount": 35,
+          "amazon_url": "https://www.amazon.it/dp/B0DTHWJBC8?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67129",
+      "source_image_url": "https://cdn4.telesco.pe/file/BzLR0WPvjYLM5iUQm09yPdmvmcaqaO8CV4bnjJ7lW31kelXITynUtAiKVW6ZjB1uI_F6VpM37edcxyfN3MzauJenFKTbHTz4G9DIXh1pmYIqla42iIEYVVSJ8rk-OLsXudJcbxKvsfZ78sjUHimUT9d0_wm36-1TjxMfi-pEZQc3l9MrZvgLdNfTDtVSZ4JoJxRix1WOWFV5rnDhEH5ZpPRzYQzQNoWHr9XY7cg1_RkRIzCqcv4vgd3HS2gYHwcB9vv7OiEdV4MUUIqgwEMdjrINMgyCINHHV6nsLwZv9dHhm5U4MSnHKwxDz7tARpCUYgfSUZkJ4yCH_9wGOF72Gg.jpg",
+      "source_published_at": "2026-12-30T16:12:33+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T16:17:13+01:00",
+      "published_at": "2026-12-30T16:17:13+01:00",
+      "expires_at": "2027-01-04T16:17:13+01:00",
+      "image": "images/2026-12-30/B0DTHWJBC8.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0DTHWJBC8.jpg",
       "image_source": "channel_logo"
     }
   ]

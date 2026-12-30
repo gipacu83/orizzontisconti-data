@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:39:24+01:00",
+  "updated_at": "2026-12-30T17:54:31+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-30T17:39:24+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -14195,7 +14196,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67091",
-      "source_image_url": "https://cdn4.telesco.pe/file/h2RAjmo9nVhLY_TqKiUhNb8KbAo9WSEOr2ous8bQISfGqLcb_Gh5NGrO4eCico6gdlhsGhF0ar0_opKTqJye4-tXF2b4LQ6EzbFJXuNd2ewZUKZyDne817C-zZ3VNEO-D-WvNCgaTyyOoWNNonS6CWrxVaKM6NDnzBvjgvrq8M95hTuVjCOoXMehkflzfOdD-iaf0EnPluT9umyY7tzjy1FTTgzLZh2TB_P3cI_QUEXoAo-2cxahZZHgZ-25cfnzPjW7p-mHvp4QG6b-ZB0EWRFvedmhonr93BO6ENeOmg1PF2_yAcUijDY1bY8STlZMYLP5KhxVwrVyiaspLCCBbw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Vh29kBDZwByChKmW1yUta4wr842aQEGu6IKZgSa-dE4EkH_0aRyfNOfR1JDC0K7CKwQ1gYFYLPKbOOAQMErLvB9R0PbEQfvP2MPbDl2b9Fx8GY7mdcVtFllQY8152V_kRQzAOj07ssKMZgdjOaW8EzsdcvZpwQAU53CPuoyWwFJ6UG2St5rsaIH7ow2pFGiNKKl1kIxN3eNInHdohx7bOAab42ABAFD8Wbl98w9q6bN-1iDLOOZXRvuPMH0ff5qiJWAhI2y6KP3PCwtI1s7vF3DiwXbALTtXVnE7FocAAYqFhgWLfMP3k7aDuXZ7tKgpLJMMwl3Ma-btlP7dS-U3OQ.jpg",
       "source_published_at": "2026-12-29T18:00:10+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -16415,6 +16416,40 @@
       "expires_at": "2027-01-04T17:32:42+01:00",
       "image": "images/2026-12-30/B0G51J1N66.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0G51J1N66.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-67135",
+      "asin": "B0CRSDHQ9P",
+      "title": "Vantamo Allarme Personale Antiaggressione per Autodifesa Donna Con Doppio 130dB Altoparlante, Kit Autodifesa Femminile Con Luce Luminosa Str",
+      "category": "Casa e cucina",
+      "description": "👀 Vantamo Allarme Personale Antiaggressione per Autodifesa Donna Con Doppio 130dB Altoparlante, Kit Autodifesa Femminile Con Luce Luminosa Stroboscopica e Indicatore Di Carica Della Batteria\n💰 A soli 17,99€ invece di 29,99€ (-40%)\n🔎  \n⭐ 7683 Recensioni: 4.6 / 5.0\n🚚 Venduto da Vantamo UK e spedito da Amazon",
+      "price_new": 17.99,
+      "price_old": 29.99,
+      "discount": 40,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CRSDHQ9P?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0CRSDHQ9P",
+          "title": "Vantamo Allarme Personale Antiaggressione per Autodifesa Donna Con Doppio 130dB Altoparlante, Kit Autodifesa Femminile Con Luce Luminosa Str",
+          "price_new": 17.99,
+          "price_old": 29.99,
+          "discount": 40,
+          "amazon_url": "https://www.amazon.it/dp/B0CRSDHQ9P?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67135",
+      "source_image_url": "https://cdn4.telesco.pe/file/QpwcfJzNU1kN5avlRjQbRapfZzgOiOiPzQ7auEYC-OYfg1whH3oQSQ_ZLVQtdnn1Sl40xJ8HL3OsQ0Fx8TasxHxT0B7DXQSuxjaS_mH8a7bt3IvDiolVeuo3PLe3oTUlj5YXbv8ksML1MntGUY2FGqo4wfh8ehucvS_p8r56v-ruJ5PxtGfzMVJlAWg643KQ5gve_Owp_9_Wlqz86-b7bu3gl7P9U2L-WuT0F6gME260ton_VoIfN88NFmJLVmQGIyWyelYMrvnOYFKM4gv1Wx7QcBYx3BkVslJyCMxl4zMQvJlhiWHH_6AnJEGulh-kXBh48pgLh0LQIWozD0Sigg.jpg",
+      "source_published_at": "2026-12-30T17:44:53+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T17:47:33+01:00",
+      "published_at": "2026-12-30T17:47:33+01:00",
+      "expires_at": "2027-01-04T17:47:33+01:00",
+      "image": "images/2026-12-30/B0CRSDHQ9P.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0CRSDHQ9P.jpg",
       "image_source": "channel_logo"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:26:07+01:00",
+  "updated_at": "2026-12-30T15:40:44+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -13721,7 +13721,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67081",
-      "source_image_url": "https://cdn4.telesco.pe/file/SSjw_kba5KRnHca1XgQ3PnqX6V6Dw6dbc27lzLK8IS2iUxVkp4U342QfLylHOijOwD4qCH0ASoopjycW1W0EylgqM9zT2-457HaJJ9pURJMACbmnEC_UGs_gNlmX9rgMLANSfEFPGob6KZxpvQ4ayc1dc4SVUXA1yq8ISSw1vM6rfmGMGYuNeIuxj5qTI9akTz-IYKAuw1G28hDGgvgJBnx6HN_s0onkXiHz23P-qdBStEBAYCxbKv0Q4zhnrYqyzFD_UFIbJKu9DSMMQT-iIdEXJSnt2oaytMzqMvSsXLeKwym3-fZfUgmSQV2GbzAlmesDRG2xPEOYs1vlCQuQ2g.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/qhqiIjCdUV_Dt7CVfTEr6xfboDJNznMQ8Xo-_zb8cCSL_eEMEF8Cr_LG3MgwtWul7mS4EKCUgkRLh6-aiBteu7LxC_r4rLTGP9m079BcgKANq1BHrSPpjNGOKjBmxYv1OmfnHjl7FWsfciu0hZxRDgIKeAtspODwTc5Dyzv7rtPEE0I4yvl3lNmebeagUFsQds-4s2BLs-R1nFC3ICXyXP1mh_2FIY_JBGGb9i_R85xVfOx7CfkzGVJqgFbP9onDvEGi-EBnzebMhrMGekL5flwLRzwhpKu5mQ6j5utCNqJfjxc79cpw7q702lbFSIyGYQLBhMBtOB4PNlbgdgagIQ.jpg",
       "source_published_at": "2026-12-29T15:26:11+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -13756,7 +13756,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67082",
-      "source_image_url": "https://cdn4.telesco.pe/file/vao5He11L19pbtOc5RW2wDWx8eY8FBGYUgEfb-lQf7AkpNlJ-jz4znoVtzKb7OBWWeJhTNaWJeDrFRKeq_bp8WHHsKImKTWdyzzMRHHV0H-chVflPEEgtvtTNnToVID7i0JCbPaNW_e26W9BEcVxWbwCuLFLTzPaVJqDgzcWpboXl3n4kwPi4coDV2oh34glAhTohLehEgs_8MycSuqPAv892d41sr1qAy80v1NXWFO1g9ipXLTpI2c2ysZIfOBebI-wehc4GEUsYo5OHhr0iolYJ3bwF8AKs8UuKzKGjIUo15Vg5fHA43nBQmFhP4lshm4soK9T9zDItVEy3UtUxA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/abC7M4izxX8QPdWGCwTzCQ7j3LfH1TRNFZcMJi-mA-vQ4MxBAO6WWKyXALYbLn10_MIqU2-LTWI9YTGayOdkqxq3kMdT5B9FkvIGqY1otJQqf3mUSBSBsWPrpjM4H5cW58Vbgw-uZfJmSp9v76gUDFjrvGI9YKjD7kx9hoTDSiN7a8IU073_xjJ9cFE3OqmM8hYml73ELwgy0GkmzPU0FXUprqu_cqj6xyMGk40Cf9tQIPwhxACD1FcXTyB6Z5WKDrz1zSIGZWO7xaoP9QaOn-C9rvhlgQagykxObMcrkijyeMz2btxCvbJ0-HwDOwoTZibYniooZveIdETl2UPyqw.jpg",
       "source_published_at": "2026-12-29T15:41:35+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -14012,7 +14012,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0GX17PSN8.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-30T15:07:17+01:00"
+      "telegram_published_at": "2026-12-30T15:07:17+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -15970,6 +15971,40 @@
       "expires_at": "2027-01-04T15:17:35+01:00",
       "image": "images/2026-12-30/B0CRDN8ZH2.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0CRDN8ZH2.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-67126",
+      "asin": "B0HBBLN618",
+      "title": "Morpilot Batteria di Ricambio per Dyson V12, Compatibile con V12 Slim, Detect Slim, Absolute, Origin, V12s Submarine, SV20 SV26 SV30 SV34 SV",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 Morpilot Batteria di Ricambio per Dyson V12, Compatibile con V12 Slim, Detect Slim, Absolute, Origin, V12s Submarine, SV20 SV26 SV30 SV34 SV40 SV42 SV44 SV46 SV49 SV52\n💰 A soli 75,99€ invece di 79,99€ (-5%)\n🔎",
+      "price_new": 75.99,
+      "price_old": 79.99,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HBBLN618?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0HBBLN618",
+          "title": "Morpilot Batteria di Ricambio per Dyson V12, Compatibile con V12 Slim, Detect Slim, Absolute, Origin, V12s Submarine, SV20 SV26 SV30 SV34 SV",
+          "price_new": 75.99,
+          "price_old": 79.99,
+          "discount": 5,
+          "amazon_url": "https://www.amazon.it/dp/B0HBBLN618?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67126",
+      "source_image_url": "https://cdn4.telesco.pe/file/CjgcAqm4zAyppmMtLTnApmdzjzoNssbtIHhYkpISe38c4MobHDur5QQykkC6lYDFhOHPqm1bch1dNvqVcBkuC6-DVRhhSqttyHNu9_2ce8mNs_ofvjHawgA4zyPyRdHM47gI6x1-5EsdlZDA7D2tGk5merxObL-oyPfJxIAjgwHMmBDWVlOccNvInbVhYOp33VSWixE1n1qhWQKkN1a5Po5qhW4b_FnWQnq39veLGdVTz4OQwdT6P473tMIfnaZ-cnWjX0OcwHImh3ysVqAd4qdqFbjA4GZOyfvgR2LbqgYS6Wfo93D6SMXzT0HD_cySg42NG0A49milGhDwaBMCpQ.jpg",
+      "source_published_at": "2026-12-30T15:26:25+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T15:33:13+01:00",
+      "published_at": "2026-12-30T15:33:13+01:00",
+      "expires_at": "2027-01-04T15:33:13+01:00",
+      "image": "images/2026-12-30/B0HBBLN618.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0HBBLN618.jpg",
       "image_source": "channel_logo"
     }
   ]

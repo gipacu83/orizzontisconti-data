@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:22:00+01:00",
+  "updated_at": "2026-12-30T17:39:19+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-30T17:22:00+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -16377,6 +16378,40 @@
       "expires_at": "2027-01-04T17:17:03+01:00",
       "image": "images/2026-12-30/B0C4L9J3GK.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0C4L9J3GK.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-67134",
+      "asin": "B0G51J1N66",
+      "title": "Spunta la casella Coupon nella pagina!",
+      "category": "Casa e cucina",
+      "description": "👀 Lefant M330 Plus Robot Aspirapolvere Lavapavimenti Grigio Nobile\n💰 A soli 139,98€ invece di 227,09€ (-38%)\n🎟️ Spunta la casella Coupon nella pagina!\n🔎  \n⭐ 4124 Recensioni: 4.4 / 5.0\n🚚 Venduto da Lefant Robotics e spedito da Amazon",
+      "price_new": 139.98,
+      "price_old": 227.09,
+      "discount": 38,
+      "coupon_page": true,
+      "amazon_url": "https://www.amazon.it/dp/B0G51J1N66?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0G51J1N66",
+          "title": "Spunta la casella Coupon nella pagina!",
+          "price_new": 139.98,
+          "price_old": 227.09,
+          "discount": 38,
+          "amazon_url": "https://www.amazon.it/dp/B0G51J1N66?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67134",
+      "source_image_url": "https://cdn4.telesco.pe/file/M2lz6gCdv4VJhHQo0uJyBuTxkiR1hi3UZVxv71N8ZbGLxn2GOvbk-4fz21FQjXzUUMe7dkNSPC3h965v_n4hIKeFjv69RWKnsCf6vpdBo9b4CwbP5XBV-Zznm_wLZ6CpTC2K7s53YmYXTPoHCn4NZMgF3NjzJkPSCvatuLK9-zcUeagqK8blsTlQA4oOR7Pguw4dalDqMVfKnZHqSEoAHDgznzG-5mhgUTDQbO9vLo4IRz0zP6cZGS63AnxKNUs8OU-4NW0syLS2K9UttVrGvkn_76Z-yf2Mfw_XUOgZdNPoCYLrvDS-dwmGyY9nVYIlD3sIOsd3GMBcVJd2xNS3gw.jpg",
+      "source_published_at": "2026-12-30T17:29:31+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T17:32:42+01:00",
+      "published_at": "2026-12-30T17:32:42+01:00",
+      "expires_at": "2027-01-04T17:32:42+01:00",
+      "image": "images/2026-12-30/B0G51J1N66.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0G51J1N66.jpg",
       "image_source": "channel_logo"
     }
   ]

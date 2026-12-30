@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:16:51+01:00",
+  "updated_at": "2026-12-30T12:22:23+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -15510,6 +15510,31 @@
       "image": "images/2026-12-30/B0823GC41H.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0823GC41H.jpg",
       "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-B0H2FKCV97",
+      "asin": "B0H2FKCV97",
+      "title": "Google TV, Gaming 120Hz DLG",
+      "category": "Tecnologia",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 899.0,
+      "price_old": 949.0,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H2FKCV97?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83926",
+      "source_image_url": null,
+      "source_published_at": "2026-12-30T11:45:14+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T12:18:05+01:00",
+      "published_at": "2026-12-30T12:18:05+01:00",
+      "expires_at": "2027-01-04T12:18:05+01:00",
+      "image": "images/2026-12-30/B0H2FKCV97.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0H2FKCV97.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

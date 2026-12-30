@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T21:07:58+01:00",
+  "updated_at": "2026-12-30T21:25:15+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-30T21:07:58+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -16903,6 +16904,31 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0FR54P3D8.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-30T20:24:32+01:00"
+    },
+    {
+      "id": "20261230-B0HF1TWNCX",
+      "asin": "B0HF1TWNCX",
+      "title": "King C. Gillette Rasoio Elettrico Barba",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 22.99,
+      "price_old": 25.89,
+      "discount": 11,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HF1TWNCX?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83941",
+      "source_image_url": null,
+      "source_published_at": "2026-12-30T21:13:04+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T21:17:31+01:00",
+      "published_at": "2026-12-30T21:17:31+01:00",
+      "expires_at": "2027-01-04T21:17:31+01:00",
+      "image": "images/2026-12-30/B0HF1TWNCX.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0HF1TWNCX.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

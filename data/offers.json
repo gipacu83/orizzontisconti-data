@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T18:07:53+01:00",
+  "updated_at": "2026-12-30T18:24:19+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-30T17:54:35+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -14282,7 +14283,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67092",
-      "source_image_url": "https://cdn4.telesco.pe/file/R1hmAzLEGY8c_CGtmLQDLVv4AE5wLXqx00l8ur8IcBfWw7gG-gyZJhrSo-iajj_mbolu5ID9f4GPfB4Lc56r2efr8ArMqM-vl1o_jBAQaAbg-lJQkcm__MYjgkW8b2Zi88RfgPF3NKYbrxHnJf5eXIRv5lsTdP3mnPDEHEP_XT-8s_zU32mNpXWVXRg9_-l-luVub0Ml_mZron8qbmG8chtYkFynHNz1IGIlcde79FnTrCq3HfIp7ngJmj53SiP_RXkByl_-stNvJgJS33QiRN9ln14tM0quEQuJWN6FT5mPVXJW3GMZl3BzQWodhWHPPF6B-SDmLfBz0ShivgSADg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/mIkqY1D8cX4A4scMiugP01Iubblngb0UUImA8LoBzCa6WViChsK7KC0wHQ5yptvlNpcjALloQiJiM0994vA2XZLyVooffO3OMh1ZETlvBQWG6dmtK5R6VOCjGzwFwxaFi5dXD0GY2m-LIyGsDpr9Pth2DS1ZUvE4r988wvyk-ZFkeHilEcInGXims4R8eEoukgiaiS6beBnOCFkuvNVY7_lT0GKUgL0ySjiFy2KNdp_IPyp7CY63pz01r4ir8flB6_GibxhnaetjKOfbJxckXhQX4IqSw1VLvOwzXhTcH_85GD1RZ0xMhaXbCfrdEbN_0sG7SPjHZt-AOMcGKHD_YQ.jpg",
       "source_published_at": "2026-12-29T18:15:34+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -16459,6 +16460,90 @@
       "expires_at": "2027-01-04T17:47:33+01:00",
       "image": "images/2026-12-30/B0CRSDHQ9P.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0CRSDHQ9P.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-B0FSHDBMG7",
+      "asin": "B0FSHDBMG7",
+      "title": "JBL Tune 730 BT, Cuffie Over-ear Wireless",
+      "category": "Tecnologia",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 49.9,
+      "price_old": 59.99,
+      "discount": 17,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FSHDBMG7?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83937",
+      "source_image_url": null,
+      "source_published_at": "2026-12-30T18:03:22+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T18:17:22+01:00",
+      "published_at": "2026-12-30T18:17:22+01:00",
+      "expires_at": "2027-01-04T18:17:22+01:00",
+      "image": "images/2026-12-30/B0FSHDBMG7.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0FSHDBMG7.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261230-B0CX1ST2GB",
+      "asin": "B0CX1ST2GB",
+      "title": "EASTPAK Padded Pak’r Zaino 24L",
+      "category": "Sport",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 19.99,
+      "price_old": 24.99,
+      "discount": 20,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CX1ST2GB?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83937",
+      "source_image_url": null,
+      "source_published_at": "2026-12-30T18:03:22+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T18:17:23+01:00",
+      "published_at": "2026-12-30T18:17:23+01:00",
+      "expires_at": "2027-01-04T18:17:23+01:00",
+      "image": "images/2026-12-30/B0CX1ST2GB.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0CX1ST2GB.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261230-67136",
+      "asin": "B0H8MYQTD4",
+      "title": "JETech Cover Magnetica Opaco per Google Pixel 11 Pro XL, Nero",
+      "category": "Casa e cucina",
+      "description": "👀 JETech Cover Magnetica Opaco per Google Pixel 11 Pro XL, Nero\n💰 A soli 13,29€ invece di 13,99€ (-5%)\n🔎  \n⭐ 12874 Recensioni: 4.6 / 5.0\n🚚 Venduto da SaiJi-Direct e spedito da Amazon",
+      "price_new": 13.29,
+      "price_old": 13.99,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H8MYQTD4?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0H8MYQTD4",
+          "title": "JETech Cover Magnetica Opaco per Google Pixel 11 Pro XL, Nero",
+          "price_new": 13.29,
+          "price_old": 13.99,
+          "discount": 5,
+          "amazon_url": "https://www.amazon.it/dp/B0H8MYQTD4?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67136",
+      "source_image_url": "https://cdn4.telesco.pe/file/CWujzQL1a2Hb__GuVTSXXboFiEg8CqjMwGNj1NvXsnpulbyfGxQqVfpSs-0YRXXqfWLYAbtP0nON90EdOFmsX_ND8WB2o-3_BADRwqwwYjNUoeDCRmJfuYV-pAXfRndpmEiLDz_VK64NrGVMfVfl_nvqa-rQC1BtFsxfbASKXMJDG2qU0GIWbb4w1bScY3WCc53jcJIrICJK81PN1bGPOEsRXQjWW8Qm6YJMQrywrAHHZ5cRIz5OwbRh-fNSmiWj5rbx7fOC55bw1DR_ItkgeE7r7ricjnS__mg5T1vtGP3OQk8OljVj8-_EdqR_3Yc4DziWrWFDZLkaLrv83gqqAQ.jpg",
+      "source_published_at": "2026-12-30T18:00:17+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T18:17:25+01:00",
+      "published_at": "2026-12-30T18:17:25+01:00",
+      "expires_at": "2027-01-04T18:17:25+01:00",
+      "image": "images/2026-12-30/B0H8MYQTD4.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0H8MYQTD4.jpg",
       "image_source": "channel_logo"
     }
   ]

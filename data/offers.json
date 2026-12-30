@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T20:11:52+01:00",
+  "updated_at": "2026-12-30T20:24:29+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-30T19:55:29+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -16868,6 +16869,40 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-30T20:11:52+01:00"
+    },
+    {
+      "id": "20261230-67143",
+      "asin": "B0FR54P3D8",
+      "title": "Plafoniera con sensore di movimento 2PCS, 1800LM 18 W con sensore radar e tre dischi di selezione della temperatura, (3000K/4000K/6500K) per",
+      "category": "Casa e cucina",
+      "description": "👀 Plafoniera con sensore di movimento 2PCS, 1800LM 18 W con sensore radar e tre dischi di selezione della temperatura, (3000K/4000K/6500K) per Corridoio, Scale, Garage, Cantina Ø22cm\n💰 A soli 21,59€ invece di 27,99€ (-23%)\n🔎  \n⭐ 90 Recensioni: 4.5 / 5.0\n🚚 Venduto da HK CHUNWANG TRADING LIMITED e spedito da Amazon",
+      "price_new": 21.59,
+      "price_old": 27.99,
+      "discount": 23,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FR54P3D8?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FR54P3D8",
+          "title": "Plafoniera con sensore di movimento 2PCS, 1800LM 18 W con sensore radar e tre dischi di selezione della temperatura, (3000K/4000K/6500K) per",
+          "price_new": 21.59,
+          "price_old": 27.99,
+          "discount": 23,
+          "amazon_url": "https://www.amazon.it/dp/B0FR54P3D8?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67143",
+      "source_image_url": "https://cdn4.telesco.pe/file/HoXP1lomJ8cwbrtIwn7_YimGIetUaR0t9FO1qj8AvjushKsb97siCw6-6wEb6twjl7tV7qdMzA5NMGfCb6JX0-k_Kw2BuG4GVRDj5nhDEQn9ZFxoeWNoi7lUxW7Gydl_4_SUeIrICmSDvR69tWTfQ355IOM0Kq-OI3y1jHxQG9Ji-0MD6kU5BfOlBipn314rINcJtGuIA7kpLvcePUMw0XwBcVkUS0y4plQ1UqXzYem5rMfFNNvAvCE9jov3_GuNqFu20-Z_GeaNJqFPp77JxGGgmhe-NFZhUF2L_Oex498Iooqu0Oe_bay2btaBbNMNCCnTdjSeO-6i7kba3qBOKQ.jpg",
+      "source_published_at": "2026-12-30T19:48:02+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T20:17:14+01:00",
+      "published_at": "2026-12-30T20:17:14+01:00",
+      "expires_at": "2027-01-04T20:17:14+01:00",
+      "image": "images/2026-12-30/B0FR54P3D8.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0FR54P3D8.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T10:39:03+01:00",
+  "updated_at": "2026-12-30T10:54:07+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -12780,7 +12780,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67063",
-      "source_image_url": "https://cdn4.telesco.pe/file/uHpBzCFRoDVYydxxRSLgHCf0lwYa4hvhNcxM7OCQqKhinq2evSEtIhgasK1B8GZX16KM6i0vJFoSWDnpK-3pDerGPawTsiVP05hvJKsJo_xPKl-FX8oFlkYc3HdfC_rAiusuGuQgdmkmyAvfMJH_V-cKwmYyTjyMGd9Fjm_vhuLipgI2oSyKon5p8Ez95Sc7CzTvHsZWZjVFONryhUdp1o2S15Do-Ga4EBreir2P6OUx-nQumQxMUgn-yRs8LRW3wSFv6YsgDSO8ERGLQCgkzkoi6yTJIAWlEWlZzSafdfWsgEgbxsrz_PhK4-v7dKpqumFNL7EhbPvOcaIbcuBT6w.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/cK0n14CuhSWZ0ql9_adfkPVQFZi4yrCNab0y4PBii46Yce4jpRZ9SWUDMfKUAoUxo6UBOx92sjY48KDAQGNgkeShbktkin6VXN4-iqI-TPVCyXh4X40ycZHXyFFBC7IVDCPo4-YyXXdMvFXQjTfTk85t_-3q_f9Tk_rZov3FoAgiq1LT5w_3TmhSFLc2oNuRO5esedYsjkY9NpahAXVVVP0fKwLc8NGQOzwz2Cu7dD08pyP57YWpue9eqEUQ0Z__2uk5xWHcmo9CDIa4H_cj6gc-vrsqSWp6bkHqy5ZEonCnaGy5cXd7jI6VGXzldOSmISvkvVIJTMaI9YHYmiCDrQ.jpg",
       "source_published_at": "2026-12-29T10:49:07+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -15204,6 +15204,65 @@
       "expires_at": "2027-01-04T10:32:38+01:00",
       "image": "images/2026-12-30/B0FPR1BJ38.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0FPR1BJ38.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261230-B075FFYGXN",
+      "asin": "B075FFYGXN",
+      "title": "Applica coupon 15% in pagina",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 15.84,
+      "price_old": 18.64,
+      "discount": 15,
+      "coupon_page": true,
+      "amazon_url": "https://www.amazon.it/dp/B075FFYGXN?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83924",
+      "source_image_url": null,
+      "source_published_at": "2026-12-30T10:30:19+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T10:47:13+01:00",
+      "published_at": "2026-12-30T10:47:13+01:00",
+      "expires_at": "2027-01-04T10:47:13+01:00",
+      "image": "images/2026-12-30/B075FFYGXN.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B075FFYGXN.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261230-67107",
+      "asin": "B0H723416L",
+      "title": "Oral-B Dentifricio Sbiancante 3D White Bianco Ghiaccio Denti Bianchi, 12x75ml",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 Oral-B Dentifricio Sbiancante 3D White Bianco Ghiaccio Denti Bianchi, 12x75ml\n💰 A soli 14,99€ invece di 23,88€ (-37%)\n🔎",
+      "price_new": 14.99,
+      "price_old": 23.88,
+      "discount": 37,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H723416L?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0H723416L",
+          "title": "Oral-B Dentifricio Sbiancante 3D White Bianco Ghiaccio Denti Bianchi, 12x75ml",
+          "price_new": 14.99,
+          "price_old": 23.88,
+          "discount": 37,
+          "amazon_url": "https://www.amazon.it/dp/B0H723416L?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67107",
+      "source_image_url": "https://cdn4.telesco.pe/file/fj-GtuaGW1XKQ3XOAjlD6VjwLsf27LehIISHrwogf-owOmwSMRg--I7_jgdYnJaxH3vquOksnBLIHvYPaGpBKA1bCPy5WBmIXvTcspYECHjsm151kt83GmTE-7fSAg1aroeWpHV8Mv2FyKxMoHJO9tlI3R5WxvXaV7iB4i3myme5ETzF-AwfpmAJdvopz6vxuL3VyymDhDAGb6WIUudv49db5HcNGZejYY0YZoM9StESldetWSlHZyuHJR87iDaKE5DqnUBiCnXmhhSdgcU7SmnCjp08TopTAAMEN1Nvs305jFxhMQ01LFi9316gnGmnK8xn5u6IXlfR8RxER34WQA.jpg",
+      "source_published_at": "2026-12-30T10:33:57+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-30T10:47:15+01:00",
+      "published_at": "2026-12-30T10:47:15+01:00",
+      "expires_at": "2027-01-04T10:47:15+01:00",
+      "image": "images/2026-12-30/B0H723416L.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0H723416L.jpg",
       "image_source": "channel_logo"
     }
   ]

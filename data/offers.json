@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:41:10+01:00",
+  "updated_at": "2026-12-31T12:53:04+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T12:41:10+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -15563,7 +15564,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67115",
-      "source_image_url": "https://cdn4.telesco.pe/file/pSMI--8d0sOe-QHj6fFuB6R9dBZLy24TqwHSSR4DQFXzXK1d5z1Iq3-WzzZ0_xtwSnSIkkfaCnQ3UfhoP418p8um1L5BcXQZAIbyRXPkzc7dnYa49uNvjbM832i9Szbv2N5ONw9IThblGqPTFXVC2PmKJGiA3MfBB9o757B5_hlUprfY0OEUkyvybVGAC41NWpk7b64nd8IfEuKYDSZFJ07KVU46U7QtQ6xOLBKlRacQFvmpq005CvP7k495C7FPW2yjehSkXXTXYVyRDpXR3oGCUyHz3tajWt4nt5TGnHM6Oim95jg0uvZcw2Fy-eZrZe3_-s4gJK1QUrutvGFMjg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/HJzXW6w6wrrzgeDx_CROCjpBsl3NEYmBuOZmAHeyc9Ld0P8fe9bLpislXifPDqqKrBanPd-oEwVpSCZaVzS3ncnTGghew9iiN1ujn3MtdU126XGkkdGECVaw0L4OJ112Tpm3HNWOUhSYH-PCjSJmGjsLPb0FxX2_ztWIgLjYt-XwuIHXSFJJeaDfSxd5evy0NtLmRZRhD3BidlaN-y6_gtvejX-JalGZ40eLjuLyxFIka2u7voFacXnqZaHTTr_scmV07L_YdqQLstUYB71yODLYU8sMwb1BUyH5loaA-kY1ywlq1DJ0l_gl-Qk3T5EjMBr5RtM3_nVOuqrWnaqh5A.jpg",
       "source_published_at": "2026-12-30T12:37:06+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -15598,7 +15599,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67116",
-      "source_image_url": "https://cdn4.telesco.pe/file/eA1WjiY8srWlv3ufG7dQ6-n3QLOU3E6mrv4OIDxILLHTz7xpSw_ONBFuZINBx_UrQffZ0HP3z1tw_vw-q2RU_JaOnTwAqjnuKrXraYlyD5FAs2Re4CsOVEwt_OwB0i9oHxNXwvowlGBgT4pQB_3KId7isfQE7I5qpIxY87TQYX5d98fRWSl3ff2FD3oIukxYUsmDELrI4_AJi_Dl4RJD1J82hDtSLybZPiXaBke4tDZ6T9wky9KVDq8FGcK0D4gWIYcD5j2bIBqociWzCSTO-1C4WcRHxB5iacUPgxqyWUAfHsqmhV_DteFOFqsp60XJ0b_QzDkptv3botwqXt8A2g.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/omrPOsUMtcTsAwFWdVfDoJpiNC1lri2WDZPDLAKK-S_mbCCqhE-vZFCNtWgr6Tj5Qn7Nf8LdM_c8NquQkp1AtaPURxPdHP5Wp8hAxfFJWwN801Wc_MKiejdV-wliIQPV_qbgumHp4pwUMY7640a7oqnquoL8stkiq4UFBDKYwxD1XSlBdUV2OU2GSKimr46UW4I5bUUh8QCcIWzwSUULxu2xZbRRvDgzpj3T244bHnuTJWo0Vh_QSsY435E9pCMIISjKIjcxI6H2kob6UoHJAYYn3gqRmio5Y3RvZqGMTOOtWt8EbLyKXj7Se3Jvm_6Iu98hmf143SEYjariIVFh0A.jpg",
       "source_published_at": "2026-12-30T12:52:30+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -15930,7 +15931,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67123",
-      "source_image_url": "https://cdn4.telesco.pe/file/nt59_78AAWf2WZ_oM7lmRHbcTDJsLYS7cb3BBTMaL8hpUIERrf_gxuhfWXRiHhJWhg0ZVQ0XiFYghFDPKBadABY3k9tP5zG95Hp9lFWDamYbt5XzSLX_MawMXr3-tLd-7R-IfsnU4cX8fe_Rf-ee80r8Hfeh67yOSxdM8j_4QROPV6NRungGtOVY39kOJW60gixW_Kar94AUa-ecOORqR85X0vfSlu5Y8xSg6VqWGvP46_c3-9b1s1oZE1zttovKsoTMJk3OZQ-KAqBQVj2T-bSPW_1Dg83Mia6rykQh6aygAqYwnyKEpBbx_k9xmGejeLjE48gkX19G1oSt6ZI0ww.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/JamD2OEKdJ5-h1a4czRhVMfWmXlEj8vUWWZX2w6kRK0_NB4gtQV3aHV7szKyWDg1pNUP7HKCq1HKnA3HR2iX1tpFmdcBMExrORd1br5cKLOyJg98cqtQpKlpdwAc6JqQeOvHefsAjGysRqd21Tfk4ZU3LTUiY3Lo-K4h_X19aEXk8tQqyFNnTsbmLRShviZRgT3wGT66HeRcvFh0IdNOIzYoqWqeCui1YnlAcYylm0Vji76KsyCzN5xN-a-XjkjT3URDXH0LakvgKHytsTuHHPgE5Jx11QqWMLRDtS4G04zv0aymWkJ-W099qTBPzTIj2yieV2NQ0EhaTmScJkRaqQ.jpg",
       "source_published_at": "2026-12-30T14:40:15+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -17807,6 +17808,124 @@
       "expires_at": "2027-01-05T12:16:41+01:00",
       "image": "images/2026-12-31/B0DCW9LSYJ.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0DCW9LSYJ.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261231-B07KQ1TM1H",
+      "asin": "B07KQ1TM1H",
+      "title": "OhO Occhiali sport da sole con speaker",
+      "category": "Casa e cucina",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 8.14,
+      "price_old": 33.78,
+      "discount": 76,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B07KQ1TM1H?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83952",
+      "source_image_url": null,
+      "source_published_at": "2026-12-31T12:42:08+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T12:47:06+01:00",
+      "published_at": "2026-12-31T12:47:06+01:00",
+      "expires_at": "2027-01-05T12:47:06+01:00",
+      "image": "images/2026-12-31/B07KQ1TM1H.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B07KQ1TM1H.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261231-B0FCS4W5J8",
+      "asin": "B0FCS4W5J8",
+      "title": "OHO AI Smart Glasses Open‑Ear ChatGPT",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 21.82,
+      "price_old": 67.88,
+      "discount": 68,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FCS4W5J8?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83952",
+      "source_image_url": null,
+      "source_published_at": "2026-12-31T12:42:08+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T12:47:10+01:00",
+      "published_at": "2026-12-31T12:47:10+01:00",
+      "expires_at": "2027-01-05T12:47:10+01:00",
+      "image": "images/2026-12-31/B0FCS4W5J8.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0FCS4W5J8.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261231-67158",
+      "asin": "B0DB899XLS",
+      "title": "Trust Yuno Mouse Ergonomico Senza Filo, Mouse Verticale Ricaricabile, Nero",
+      "category": "Casa e cucina",
+      "description": "👀 Trust Yuno Mouse Ergonomico Senza Filo, Mouse Verticale Ricaricabile, Nero\n💰 A soli 25,08€ invece di 27,99€ (-10%)\n🔎  \n⭐ 1705 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 25.08,
+      "price_old": 27.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DB899XLS?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DB899XLS",
+          "title": "Trust Yuno Mouse Ergonomico Senza Filo, Mouse Verticale Ricaricabile, Nero",
+          "price_new": 25.08,
+          "price_old": 27.99,
+          "discount": 10,
+          "amazon_url": "https://www.amazon.it/dp/B0DB899XLS?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67158",
+      "source_image_url": "https://cdn4.telesco.pe/file/OAA_7g9soAlS6JnLTav9FBZJB4UhOclN-GCywKnSWyj2BDX2n3ADMR7O3wP-zxf-Vp7zj6hD2Cp0RkmqSfkTccG8AqgLxp-zO6KX5PUz1rO_iB4GNvIzqTgV77gGdZaBvXLxxOuLEIog7_oMbj9v4H_iRAP9qfT0Gh7NUv7HMhUdD8pFoq8-iOuEvIJQrkpgwfkuznGRx63wYrdoSy4WSMhk-KiMEWlUOI0RxOIn-DVWrzkk_B3S8lt_VBfyF6-1-5HWbmR_BTp21HhxVwhffqrHQMZKIAXhruEz55Vy3muMDiUxsyDOW85y0ZRNh4cOJajnJ8envX8H_7CLGdTCzw.jpg",
+      "source_published_at": "2026-12-31T12:21:36+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T12:47:12+01:00",
+      "published_at": "2026-12-31T12:47:12+01:00",
+      "expires_at": "2027-01-05T12:47:12+01:00",
+      "image": "images/2026-12-31/B0DB899XLS.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0DB899XLS.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261231-67159",
+      "asin": "B0CBSH4L2R",
+      "title": "Swiffer 3D, Starter Kit Manico Scopa + 16 Panni Pavimenti + 8 Lavapavimenti",
+      "category": "Casa e cucina",
+      "description": "👀 Swiffer 3D, Starter Kit Manico Scopa + 16 Panni Pavimenti + 8 Lavapavimenti\n💰 A soli 20,99€ invece di 25,84€ (-19%)\n🔎  \n⭐ 2671 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 20.99,
+      "price_old": 25.84,
+      "discount": 19,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CBSH4L2R?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0CBSH4L2R",
+          "title": "Swiffer 3D, Starter Kit Manico Scopa + 16 Panni Pavimenti + 8 Lavapavimenti",
+          "price_new": 20.99,
+          "price_old": 25.84,
+          "discount": 19,
+          "amazon_url": "https://www.amazon.it/dp/B0CBSH4L2R?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67159",
+      "source_image_url": "https://cdn4.telesco.pe/file/dFnmIFXEl0aKue0V2UOKiW9RVXGOr5x2aqrgSGvvqFTn8akmamRvDKh9tRh8yI6TbzukgEJRzjB7baB1ccF5saKVuiIKYEQkaM41Z3lrCLEElbL1LfakuxcxylMZtGIFyJOSlXe2Bvl5qsSJpB8GKiCFb-jUGZSFP0vnEt87xjnzlNuOPOjGA_EnORht8lUoGp80Zqe_z-wUyt6yq7_F2g7qcD8L3PyZ6E-podODjxJDwa94lg9Tr6tZXs33DkpD08kssAN899T1MLSo7a1rpi4EqaYP0qMCdNJhj06HA71QCOu220OXRb_VwEHHf2gWHHacrdwrVFqiRgz-hSZj0g.jpg",
+      "source_published_at": "2026-12-31T12:37:01+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T12:47:13+01:00",
+      "published_at": "2026-12-31T12:47:13+01:00",
+      "expires_at": "2027-01-05T12:47:13+01:00",
+      "image": "images/2026-12-31/B0CBSH4L2R.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0CBSH4L2R.jpg",
       "image_source": "channel_logo"
     }
   ]

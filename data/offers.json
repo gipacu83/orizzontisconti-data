@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:37:15+01:00",
+  "updated_at": "2026-12-31T19:54:28+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -16891,7 +16891,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67143",
-      "source_image_url": "https://cdn4.telesco.pe/file/HoXP1lomJ8cwbrtIwn7_YimGIetUaR0t9FO1qj8AvjushKsb97siCw6-6wEb6twjl7tV7qdMzA5NMGfCb6JX0-k_Kw2BuG4GVRDj5nhDEQn9ZFxoeWNoi7lUxW7Gydl_4_SUeIrICmSDvR69tWTfQ355IOM0Kq-OI3y1jHxQG9Ji-0MD6kU5BfOlBipn314rINcJtGuIA7kpLvcePUMw0XwBcVkUS0y4plQ1UqXzYem5rMfFNNvAvCE9jov3_GuNqFu20-Z_GeaNJqFPp77JxGGgmhe-NFZhUF2L_Oex498Iooqu0Oe_bay2btaBbNMNCCnTdjSeO-6i7kba3qBOKQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/rSo-OOZb6_tjxeGxmVJRKK-z9UOKq3DCHvbs9RybxwUO6KfJB08SRvMHq_nqNMzkDWPEMUKpL-aQ3gtf0xJ7ClKTz-OlUJ-qSko0z3gT395D6Lb0lD1LMmcGEklzvnNQbRoD5-Xlji1tCfaEBMws2zPsyMITvCy9hdbGKeKKVjsRhX0N3ER3UCXNHVEHvDSXm2bASX189TA2Jgq8TlEEyf1280ra0n1mTVNKBV5NEZA41N6p4cPbVTzzsTaHXBZ3Xib1mpaHHOR6NlLOkqLRgQ9wgJJDY7v_EVznk_KuU6b9geHAnRovcAiqJI0z968scRqBa0OJaPCTRhs5eJIomQ.jpg",
       "source_published_at": "2026-12-30T19:48:02+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18575,7 +18575,8 @@
       "image": "images/2026-12-31/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-31T19:37:15+01:00"
+      "telegram_published_at": "2026-12-31T19:37:15+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -19056,6 +19057,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B09PFYS1ZZ.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-31T19:37:15+01:00"
+    },
+    {
+      "id": "20261231-67186",
+      "asin": "B0CJF4PXD1",
+      "title": "Vimmk Irrigatore Orale Senza Fili, Idropulsore Dentale ad Acqua con Irrigatore Orale Dentale Ricaricabile Impermeabile IPX7 per Viaggi a Cas",
+      "category": "Casa e cucina",
+      "description": "👀 Vimmk Irrigatore Orale Senza Fili, Idropulsore Dentale ad Acqua con Irrigatore Orale Dentale Ricaricabile Impermeabile IPX7 per Viaggi a Casa (Bianco)\n💰 A soli 23,72€ invece di 35,99€ (-34%)\n🔎  \n⭐ 3911 Recensioni: 4.3 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 23.72,
+      "price_old": 35.99,
+      "discount": 34,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CJF4PXD1?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0CJF4PXD1",
+          "title": "Vimmk Irrigatore Orale Senza Fili, Idropulsore Dentale ad Acqua con Irrigatore Orale Dentale Ricaricabile Impermeabile IPX7 per Viaggi a Cas",
+          "price_new": 23.72,
+          "price_old": 35.99,
+          "discount": 34,
+          "amazon_url": "https://www.amazon.it/dp/B0CJF4PXD1?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67186",
+      "source_image_url": "https://cdn4.telesco.pe/file/En4cNadSFACcq9UK4J-36IrGamZrLi8IQMjEWPSzv-NCEx7LScPc0dY1JM_SMIpugmEAUavA8yQ1_uvR3mhjmXK6RxwGNoFM9ND5oVpAIIkZ3lFj_hm1PqnifrOfL8ZnTg48FDKs-bV2ueanGDQOjrxrUOwRL-PDm_PxAMWIQ_VFaD1MD9nolIm-qWXXw7ehEbSw_scKh3-gyawL30EDS_yHXH9aRBqiu5JV4R9WEec8P0iCtBGXqUvVkf785s1rMpBAAAvKCx90vSre3da8vinuZNRaxkgggQOzmvn2SEeHAhqEemvv7Kq57ChjghyYQlXVuiDt2wWa1wh0tQ1L3g.jpg",
+      "source_published_at": "2026-12-31T19:32:14+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T19:47:26+01:00",
+      "published_at": "2026-12-31T19:47:26+01:00",
+      "expires_at": "2027-01-05T19:47:26+01:00",
+      "image": "images/2026-12-31/B0CJF4PXD1.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0CJF4PXD1.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

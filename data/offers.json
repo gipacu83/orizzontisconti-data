@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T10:52:09+01:00",
+  "updated_at": "2026-12-31T11:09:14+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T10:52:09+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -15327,7 +15328,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67109",
-      "source_image_url": "https://cdn4.telesco.pe/file/kaWu_DC_AFbi8y2u7-U5wL5o-kEduDgCFI756R3wxbpUxsfHPVGmTR_KLI5LYTcB_JJRd5l9vGi4O0FJz8gr_oDqWJLiihJQQzi1vVt572t0a3hKuL6x80kDSRie9zjowHw4KISZakjA8Qs50DHqNK4sIPy6gifF5tW6LNXO3XfLUPCeIkTOcaLjdxlOx9AwEd3lGNX0zhnyt3YCtods3KIcKq-I-f92kvFkk0G29VIi3UO_1pEilKDivcJGu9O3bazN1QWU3XfCk9ogdyK2xiPotWISG8MymoUTS3_0aRi50LPYgUGiCr8hWtVKj2Em4EKevWDDIQxpbs-2AubTHA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/HHoh2vM4Qcsa9h7MQJlE7_QII5UUUSsOzBDUxXfbIPq1a9NtuIFYhCr4o4hLa4vUAq1ZxJT9fNTEKKpNE_YBXS2J6bD5h1ty5fLRM0mwUs1d-HWjRa0ydlU2Wuf1lwjXMjldaIMP2VMdC6eWNHKR0eB7ynTfwtN7M6usyf9m9FJF_WMqh_8ODOfJ6kRLE6HHGVq_JezltR-RT-zPCSFfWdqwUPnBZ1e7mupDegfpxGzLfdj6DFY_4QPkfl3jl4xW9EQftUZCtV9vb2YSduVtDs-a56Di0fgFtSjo-ynHxWlyE3Gmrq-FAkZiOTMw1ZliBv0YMclA8ZF4wAAtBG2UgQ.jpg",
       "source_published_at": "2026-12-30T11:04:44+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -17481,6 +17482,40 @@
       "expires_at": "2027-01-05T10:47:05+01:00",
       "image": "images/2026-12-31/B0GNMZCWXB.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0GNMZCWXB.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261231-67152",
+      "asin": "B0FSK1SPL6",
+      "title": "INIU Adattatore USB C a HDMI, Certificato HDMI Ufficiale 4K@60Hz",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 INIU Adattatore USB C a HDMI, Certificato HDMI Ufficiale 4K@60Hz\n💰 A soli 8,99€ invece di 10,99€ (-18%)\n🔎",
+      "price_new": 8.99,
+      "price_old": 10.99,
+      "discount": 18,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FSK1SPL6?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FSK1SPL6",
+          "title": "INIU Adattatore USB C a HDMI, Certificato HDMI Ufficiale 4K@60Hz",
+          "price_new": 8.99,
+          "price_old": 10.99,
+          "discount": 18,
+          "amazon_url": "https://www.amazon.it/dp/B0FSK1SPL6?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67152",
+      "source_image_url": "https://cdn4.telesco.pe/file/jcGAMKTg_eMteGZbthvb3XlmExI5zoRZ6k69ScwM0hVPKtNLwvHS42DzrcHsGwSs-jACQg9AsNIPN8k2Uhq2rQkC78ja6CmOm120eddtdc20hOzRMEg-2QANRqNXhJYn0bKkLWSqP2gIwQkLCvB_MSi_MZfYNg7XtN-BRbUweuaRLj8crUjSQ-J_tV7c-AGRhuPaP8IjMJXsRzBYOwR3DDbrwHd4MEIbZKqpRK83qu9XTs2Tp_um3n-wdlWWuPbZEOjTo7lTzEIM7yQ2LSG0g6aeaEW-w3V6MCpmeA_d316nUUQIgB3fGm6SlVjYu_UD6VbFwbbl7CJYxW989unbHQ.jpg",
+      "source_published_at": "2026-12-31T10:49:16+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T11:02:50+01:00",
+      "published_at": "2026-12-31T11:02:50+01:00",
+      "expires_at": "2027-01-05T11:02:50+01:00",
+      "image": "images/2026-12-31/B0FSK1SPL6.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0FSK1SPL6.jpg",
       "image_source": "channel_logo"
     }
   ]

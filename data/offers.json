@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:50:37+01:00",
+  "updated_at": "2026-12-31T12:07:16+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T11:50:37+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -15467,7 +15468,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67113",
-      "source_image_url": "https://cdn4.telesco.pe/file/KGl3H2mVI8NFX-2UtLlQlTqJUV48DLted2QO6B8URnkNN8ptBW_9SF7mrUXNMWmYx9yrmtV8Cl2l_gew8ijxio9BOUq_J1qJsMv0bf-hOyd8q8OaUV13izgg5_qM5dJ3vmoLPkTWBrdm6U-wE69khfuPIipc3WJTNZL8vw4Eabvy597nA97_NZ5JeA-wRkdtmlcrxOhUFxOEjoR7PnAgyIfTv32tKeYWc5dvVr799GbsnuUPf5lMrhjyzgLx_ZsTZeBM1QzdAEtVMRZMmvTdEieGY9UWg1ESE184YHTunzYepROaJIH2raqUwTKfY0bPgf3gMJXYSbI_ub9moLiouw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Ekx_GMyi_-Wb_3isiWLmFOg9Wr7Mi5uHou07QP0wwZiz8qT5-czo8TQKPyGkjojt9QZB2HjrWX9W3KFM8YpfnB1dPgfyY6hw4i-i7OJHrIe1H7xgVI5JHncKSFsx19zDitpEkq0AxrjykmGhGeCQ2hJf1_bwNb6i479y8Mu-1DV4aEPhR8p7czfdnq3YtoAzN8gwyr-Cwg_eelKuot2iAHw1ztde9guUPP5jZklcCOVh21X8cfPKUAM8hzt-7xql9Gjy8HVh79YNrnGwFFVPTp8rsXpoLfA9Cv4i5YwZAqdWxrVQ81Cg0u6vUSqtpXCv77kwK_dmAaeIjGumOB1RUg.jpg",
       "source_published_at": "2026-12-30T12:06:21+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -17701,6 +17702,90 @@
       "expires_at": "2027-01-05T11:46:41+01:00",
       "image": "images/2026-12-31/B0FH5J2YK7.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0FH5J2YK7.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261231-B07VVZPFRZ",
+      "asin": "B07VVZPFRZ",
+      "title": "Mirtillo",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 5.99,
+      "price_old": 9.99,
+      "discount": 40,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B07VVZPFRZ?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83950",
+      "source_image_url": null,
+      "source_published_at": "2026-12-31T11:31:45+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T12:02:32+01:00",
+      "published_at": "2026-12-31T12:02:32+01:00",
+      "expires_at": "2027-01-05T12:02:32+01:00",
+      "image": "images/2026-12-31/B07VVZPFRZ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B07VVZPFRZ.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261231-B07XL3VL44",
+      "asin": "B07XL3VL44",
+      "title": "Mentadent Dentifricio 4x75gr",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 0.84,
+      "price_old": 5.0,
+      "discount": 83,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B07XL3VL44?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83951",
+      "source_image_url": null,
+      "source_published_at": "2026-12-31T11:49:00+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T12:02:33+01:00",
+      "published_at": "2026-12-31T12:02:33+01:00",
+      "expires_at": "2027-01-05T12:02:33+01:00",
+      "image": "images/2026-12-31/B07XL3VL44.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B07XL3VL44.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261231-67156",
+      "asin": "B07G9N1Q43",
+      "title": "Finish Curalavastoviglie, Additivo Lavastoviglie, 3 Prodotti da 250 ml, Cura Lavastoglie al Limone",
+      "category": "Casa e cucina",
+      "description": "👀 Finish Curalavastoviglie, Additivo Lavastoviglie, 3 Prodotti da 250 ml, Cura Lavastoglie al Limone\n💰 A soli 10,47€ invece di 11,49€ (-9%)\n🔎  \n⭐ 10639 Recensioni: 4.8 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 10.47,
+      "price_old": 11.49,
+      "discount": 9,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B07G9N1Q43?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B07G9N1Q43",
+          "title": "Finish Curalavastoviglie, Additivo Lavastoviglie, 3 Prodotti da 250 ml, Cura Lavastoglie al Limone",
+          "price_new": 10.47,
+          "price_old": 11.49,
+          "discount": 9,
+          "amazon_url": "https://www.amazon.it/dp/B07G9N1Q43?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67156",
+      "source_image_url": "https://cdn4.telesco.pe/file/eJJf8AucnIAJ78Hh6pfsNawxFr3S0UM7v4w3PLbU39UDKIJhWtv5LX6mDJldQjXF1x8Gnfx1b3efTvGguvF-dmKJ-5WMxP-_F0sof5Fm7hEcrOqlAU1kSnLpuEYPkbtZ4eiommxxC1Ism15fUS8s-GXyt3R5pkmXl3PGtjqMoYhFn-lKM7yjgvyO1iA2FHZkXcdbglWo0F1Nm_0Miux4xBjsqrV0l6hC9Ywj5ZZKzY_qjtxTlbfwm642fAE9pUNi5kqku0Y_beAwg3drAHVcWNpfSNecFumvb1eyLP3JymtccCYu6OosxfVaDyaeBmFm2D9vBxsVBceENrcXJXhgow.jpg",
+      "source_published_at": "2026-12-31T11:50:51+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T12:02:34+01:00",
+      "published_at": "2026-12-31T12:02:34+01:00",
+      "expires_at": "2027-01-05T12:02:34+01:00",
+      "image": "images/2026-12-31/B07G9N1Q43.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B07G9N1Q43.jpg",
       "image_source": "channel_logo"
     }
   ]

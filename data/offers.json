@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:08:52+01:00",
+  "updated_at": "2026-12-31T17:21:55+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -16420,7 +16420,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67134",
-      "source_image_url": "https://cdn4.telesco.pe/file/M2lz6gCdv4VJhHQo0uJyBuTxkiR1hi3UZVxv71N8ZbGLxn2GOvbk-4fz21FQjXzUUMe7dkNSPC3h965v_n4hIKeFjv69RWKnsCf6vpdBo9b4CwbP5XBV-Zznm_wLZ6CpTC2K7s53YmYXTPoHCn4NZMgF3NjzJkPSCvatuLK9-zcUeagqK8blsTlQA4oOR7Pguw4dalDqMVfKnZHqSEoAHDgznzG-5mhgUTDQbO9vLo4IRz0zP6cZGS63AnxKNUs8OU-4NW0syLS2K9UttVrGvkn_76Z-yf2Mfw_XUOgZdNPoCYLrvDS-dwmGyY9nVYIlD3sIOsd3GMBcVJd2xNS3gw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/NkgQw1vgBVNhmH9IG5yZDdN9tlxQLw8ndkwWVooP69dspkz8yM5B8IdTuOIwWD7eiYODJhu-WR_t4-AYgEAlZiqeQe5n4g274FpqxxNVERrgz2FFYt-twxObPwd5BGrDqD9zP6gafFfjMX4F11OcMVFfrvrVOjU3lvTi18RCoqdCsT1arcLx0B4VVEmCweCr2brurGx7kVjV0tb4wqb2iwW6YFtHPEGJ1ocHi1j9viD_AtcCPDaRKnd_BdAstQrR0wOUciR5ajZ9Q2tsjADwS1bHF1RVENECNJ9trvt3IQg3LzuaJmr47TLg_phzPTMtgmb9iDp4BZMV5Wr1y9NB_w.jpg",
       "source_published_at": "2026-12-30T17:29:31+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18575,7 +18575,8 @@
       "image": "images/2026-12-31/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-31T17:08:52+01:00"
+      "telegram_published_at": "2026-12-31T17:08:52+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -18689,6 +18690,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0HDDRNQMT.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-31T17:08:52+01:00"
+    },
+    {
+      "id": "20261231-B08R6ZQF5R",
+      "asin": "B08R6ZQF5R",
+      "title": "Neutro Roberts, Sapone 6x200ml",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 5.94,
+      "price_old": 10.2,
+      "discount": 42,
+      "coupon_page": true,
+      "amazon_url": "https://www.amazon.it/dp/B08R6ZQF5R?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83959",
+      "source_image_url": null,
+      "source_published_at": "2026-12-31T17:08:42+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T17:16:45+01:00",
+      "published_at": "2026-12-31T17:16:45+01:00",
+      "expires_at": "2027-01-05T17:16:45+01:00",
+      "image": "images/2026-12-31/B08R6ZQF5R.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B08R6ZQF5R.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261231-67177",
+      "asin": "B0GHRJVM4V",
+      "title": "UPXNBOR 2 Pezzi Lampada da Tavolo Senza Fili in Metallo, Lampada Comodino",
+      "category": "Casa e cucina",
+      "description": "👀 UPXNBOR 2 Pezzi Lampada da Tavolo Senza Fili in Metallo, Lampada Comodino\n💰 A soli 34,29€ invece di 39,99€ (-14%)\n🔎  \n⭐ 2340 Recensioni: 4.5 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 34.29,
+      "price_old": 39.99,
+      "discount": 14,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GHRJVM4V?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GHRJVM4V",
+          "title": "UPXNBOR 2 Pezzi Lampada da Tavolo Senza Fili in Metallo, Lampada Comodino",
+          "price_new": 34.29,
+          "price_old": 39.99,
+          "discount": 14,
+          "amazon_url": "https://www.amazon.it/dp/B0GHRJVM4V?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67177",
+      "source_image_url": "https://cdn4.telesco.pe/file/JbhV-PWboziJEd47PiPHaqT2X01sqondRgNuskWaGk56X7ZCAeJlxIWWxxkf8pbaYWmStUgqn1DpLly4QGpP3fbiUYNyo-8fn_GibvJqGlsjAl7diUvDjx-UHWIV8MT5vqX33ulf4Bq9hD4vLdQUeg6FUmiOLCt5vfyuSeDHm_KUjbZO8BHj9w65hnKa-5uUi0rbe3LKCNeiN3pzv_NlZXWpvoWOPa6ffFzdt5v42ocqCTL1jOix5s4elKW4XG2VlBR1oZGB__o4PMMGjiPWq7b6yFSbGPWVWJMVJCaD2AIaA9B6Sa8HsGj1Tt1ESIyUAlPMWuQbFoP-5B_kZiRnJQ.jpg",
+      "source_published_at": "2026-12-31T17:13:47+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T17:16:47+01:00",
+      "published_at": "2026-12-31T17:16:47+01:00",
+      "expires_at": "2027-01-05T17:16:47+01:00",
+      "image": "images/2026-12-31/B0GHRJVM4V.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0GHRJVM4V.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

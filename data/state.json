@@ -7,12 +7,11 @@
     "errors": 0,
     "queued": 0
   },
-  "last_run_at": "2026-12-31T20:06:44+01:00",
+  "last_run_at": "2026-12-31T20:22:31+01:00",
   "last_summary": {
     "new": 1,
-    "skipped": 247,
-    "paused": false,
-    "skipped_no_image": 1
+    "skipped": 248,
+    "paused": false
   },
   "paused": false,
   "seen": [
@@ -532,6 +531,7 @@
     "ultimaofferta/60352|B0046VGJGI",
     "ultimaofferta/60372|B0FG8F3XZ8",
     "ultimaofferta/60402|B0FBS92X5K",
-    "ultimaofferta/60418|B015FXXBW0"
+    "ultimaofferta/60418|B015FXXBW0",
+    "ultimaofferta/60431|B0GDXCMW5R"
   ]
 }

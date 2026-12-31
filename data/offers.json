@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T20:06:47+01:00",
+  "updated_at": "2026-12-31T20:22:31+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -15118,7 +15118,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67106",
-      "source_image_url": "https://cdn4.telesco.pe/file/nt59_78AAWf2WZ_oM7lmRHbcTDJsLYS7cb3BBTMaL8hpUIERrf_gxuhfWXRiHhJWhg0ZVQ0XiFYghFDPKBadABY3k9tP5zG95Hp9lFWDamYbt5XzSLX_MawMXr3-tLd-7R-IfsnU4cX8fe_Rf-ee80r8Hfeh67yOSxdM8j_4QROPV6NRungGtOVY39kOJW60gixW_Kar94AUa-ecOORqR85X0vfSlu5Y8xSg6VqWGvP46_c3-9b1s1oZE1zttovKsoTMJk3OZQ-KAqBQVj2T-bSPW_1Dg83Mia6rykQh6aygAqYwnyKEpBbx_k9xmGejeLjE48gkX19G1oSt6ZI0ww.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/GYCiGC7jJ_x4gl5qlFxJy4wB631dveRRvRWeV9GpISc--h08WNsyhSLlx7GCW4-TCCvVTZcpJJIUhvBDqd4pU2AIOeC7OxtIggZYMa0CJ_xxEMuS8CVJtkLGponLSLtAk8mE7yMRQp8HYIzY5l4oVRH-Y0z8xnviyeidoR755O432mYVfa8sSEuvWCgTFe-gftfwrhzNNbky59_HmCh_ASJCe6ut8gf314LrGZb_PzNgbnrz-Tp9j-_lAWiGG5sxfT2NnFmXCRjxKXIbV6sStFZchlE5IKawTo3ElzPEwyPeYpaigblgSn28yrxYGat2Y-NplHSd1zZLoDNYhW2rjg.jpg",
       "source_published_at": "2026-12-30T10:18:33+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18575,7 +18575,8 @@
       "image": "images/2026-12-31/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-31T19:54:31+01:00"
+      "telegram_published_at": "2026-12-31T19:54:31+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -19126,6 +19127,31 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0G6WYF52M.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-31T20:06:47+01:00"
+    },
+    {
+      "id": "20261231-B0GDXCMW5R",
+      "asin": "B0GDXCMW5R",
+      "title": "VELOCI!! NON DURERÀ MOLTO!",
+      "category": "Casa e cucina",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 8.99,
+      "price_old": 39.0,
+      "discount": 77,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GDXCMW5R?tag=orizzontiscon-21",
+      "source_message_id": "ultimaofferta/60431",
+      "source_image_url": null,
+      "source_published_at": "2026-12-31T19:57:59+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T20:17:08+01:00",
+      "published_at": "2026-12-31T20:17:08+01:00",
+      "expires_at": "2027-01-05T20:17:08+01:00",
+      "image": "images/2026-12-31/B0GDXCMW5R.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0GDXCMW5R.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

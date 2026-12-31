@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:21:59+01:00",
+  "updated_at": "2026-12-31T17:37:30+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -16455,7 +16455,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67135",
-      "source_image_url": "https://cdn4.telesco.pe/file/QpwcfJzNU1kN5avlRjQbRapfZzgOiOiPzQ7auEYC-OYfg1whH3oQSQ_ZLVQtdnn1Sl40xJ8HL3OsQ0Fx8TasxHxT0B7DXQSuxjaS_mH8a7bt3IvDiolVeuo3PLe3oTUlj5YXbv8ksML1MntGUY2FGqo4wfh8ehucvS_p8r56v-ruJ5PxtGfzMVJlAWg643KQ5gve_Owp_9_Wlqz86-b7bu3gl7P9U2L-WuT0F6gME260ton_VoIfN88NFmJLVmQGIyWyelYMrvnOYFKM4gv1Wx7QcBYx3BkVslJyCMxl4zMQvJlhiWHH_6AnJEGulh-kXBh48pgLh0LQIWozD0Sigg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/uMXxuqPO1_fOTCSsLqW4JokHNhpPfAOgwreetiydbM0jMGeivvH0AyGtMCN4L5MDHPTn0C9nyylt3YlpKXk6RZfkQyCvVDlx4i2EzvJyNlZFuvmyxZLnCEeyXmB-27l2pl6kcVciPMPzXqRBd_pkujjTc2A-Z9wLupXuskJ43hWGyYUTiXUXRiYtJZHHmrzykEtIDtyb_473XdfaEf2JCnTrqUu0D1G7Z5aUump2w3yiRoAeenZWAsRXUuP2J1ODSa2lpEBzM-BL_eAmrzR-rwvz3cUgopQJLA_3_DUTspGJCUlBNc-azJrZw4x81sJztY4EptBi7UQDj_O5UfSOsA.jpg",
       "source_published_at": "2026-12-30T17:44:53+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18575,7 +18575,8 @@
       "image": "images/2026-12-31/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-31T17:21:59+01:00"
+      "telegram_published_at": "2026-12-31T17:21:59+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -18750,6 +18751,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0GHRJVM4V.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-31T17:21:59+01:00"
+    },
+    {
+      "id": "20261231-67178",
+      "asin": "B0DWWV5CY2",
+      "title": "Cuffie Gaming Wireless per PC, 2,4GHz Wireless+5.3 Bluetooth, mimetico",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 Cuffie Gaming Wireless per PC, 2,4GHz Wireless+5.3 Bluetooth, mimetico\n💰 A soli 41,99€ invece di 52,71€ (-20%)\n🔎",
+      "price_new": 41.99,
+      "price_old": 52.71,
+      "discount": 20,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DWWV5CY2?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DWWV5CY2",
+          "title": "Cuffie Gaming Wireless per PC, 2,4GHz Wireless+5.3 Bluetooth, mimetico",
+          "price_new": 41.99,
+          "price_old": 52.71,
+          "discount": 20,
+          "amazon_url": "https://www.amazon.it/dp/B0DWWV5CY2?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67178",
+      "source_image_url": "https://cdn4.telesco.pe/file/u6FXrCEZ_XOl98VglpVfXye2YEnfqJc7WisE1Cf-ql0YtVavIH43_JOMrg86IvbjgQjTR2t4GI7OFN7VARUXYsXG5Us7VPNlCLlk3x1bXf1el7r6YAi_06sGN556irKGYzYBqBQhl_a07rQKCYHPmS9QQM55Gg7FxFDVpAEKr2IEPrFYOV6RyDRAUDUIQoegwLqzEmsJJulbGwXVIohEnUs4XJw0YdUTI1lFWRHg_Agbk-zzRQGcYX9dz5k2lA441xLd8HFGWJEX0KyqtbaNpfTbW5L7fzc0H0zsq53uMh7XFjCz3AJaHbNAIJb8twTBum77lhbd43CMOigUvMeWug.jpg",
+      "source_published_at": "2026-12-31T17:29:11+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T17:32:12+01:00",
+      "published_at": "2026-12-31T17:32:12+01:00",
+      "expires_at": "2027-01-05T17:32:12+01:00",
+      "image": "images/2026-12-31/B0DWWV5CY2.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0DWWV5CY2.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

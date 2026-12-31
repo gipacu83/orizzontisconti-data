@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T09:50:59+01:00",
+  "updated_at": "2026-12-31T10:06:38+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T09:50:59+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -15083,7 +15084,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67105",
-      "source_image_url": "https://cdn4.telesco.pe/file/SitUuQ5B8nglK6HmS1Rwb2PA8D4i3Izr2pT_f7wbJrp3D_BCnKCmgsYQVDItK12rbtFLklfSYG-YBXQXc-__TO9GqCIBd8jfHyPuo54rNGSl0EoAoAjd1E7REZHDt6oQu_Vyw29qJISDApZCmgrKCcumXYvXavd1SsYESj8FofTwRbn2swUamr0faPjwZyiZKWtLfmWg0BELaoCVX39_N6wd7poolR2X1XEr26BarFweGD_OhlAGSD72x5NWFZzJR82vMwBOoYnk5JkLByDNX43MRNoFhtddAHRq2Vk3lqLERZtE72fK7jIgjluX81wBYaRKlKFTnsQnlGD1k3ndZw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/olM0fvdZbH1bolveNMY8kYr3XkOtcj_XbJ0HiXqAma2UkyZmut2R8joSzB9qxh7eQy9XTXXTuuDyjWToGmkgRsdX3okwawsmX7fucyqGEvIKdhrZzAEpmUZLPxNp1nIqXHssRU8W35Bkes6vwZ7E-MSD6bJ-cnpZmFgbQlA_cDVzD-7QP-9-bO44eJanuh_zDrO9gBEwdkqB6vB1dqWeKV2J1MLt7CeO4Ng4d0BbgcG2kpUhMqCA6zKO9bkR67V_EGMjlON66P-TeZWrukTQ4RXGw5kAGgwLxPdAuIM_DgKrHwwI_6jY0wY7md6fdsANwO8MsINxVKgQ2t4d2lMgrg.jpg",
       "source_published_at": "2026-12-30T10:03:08+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -17346,6 +17347,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0BSNSTQ5X.jpg",
       "image_source": "amazon_logo",
       "logo_small": true
+    },
+    {
+      "id": "20261231-67148",
+      "asin": "B0DSW6SF34",
+      "title": "Tapo C230 3K 5MP Telecamera WiFi Interno Videocamera Sorveglianza 360°",
+      "category": "Casa e cucina",
+      "description": "👀 Tapo C230 3K 5MP Telecamera WiFi Interno Videocamera Sorveglianza 360°\n💰 A soli 31,99€ invece di 39,99€ (-20%)\n🔎  \n⭐ 53852 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 31.99,
+      "price_old": 39.99,
+      "discount": 20,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DSW6SF34?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DSW6SF34",
+          "title": "Tapo C230 3K 5MP Telecamera WiFi Interno Videocamera Sorveglianza 360°",
+          "price_new": 31.99,
+          "price_old": 39.99,
+          "discount": 20,
+          "amazon_url": "https://www.amazon.it/dp/B0DSW6SF34?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67148",
+      "source_image_url": "https://cdn4.telesco.pe/file/ooAlSUuKunjc1LNcMzFmnNfSO5QdgCSBzy-g_QGrWdaARMlSGi8nq22lcA1Wdcok79Jzog4pF6VWVPf0LWvpSb_9pT6cRL_gx9b0k1huMkpHZisZpv-f88AyLXQq0NNgM1yq96r_y9E3z3ex2PIpHPuUTyPV8Irw1GlFMyE1fJZ8loEph6KcJNO0yIswc5YsniRInkISEXX5P7nGPLz4-usASN8Ziy09d_ama8jVCWCHL4qqfZMWa7fMlpBGhL9ezpAXUrj3RLlEZdBrp8H3dYM6oCV73JO2SBIqim222v1G7llGgsQtOegkLFcau_gJCgzJGpSVgB1zBHmQESKAeA.jpg",
+      "source_published_at": "2026-12-31T09:47:42+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T10:02:23+01:00",
+      "published_at": "2026-12-31T10:02:23+01:00",
+      "expires_at": "2027-01-05T10:02:23+01:00",
+      "image": "images/2026-12-31/B0DSW6SF34.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0DSW6SF34.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

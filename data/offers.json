@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:53:07+01:00",
+  "updated_at": "2026-12-31T13:07:46+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T12:53:07+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -15659,7 +15660,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67117",
-      "source_image_url": "https://cdn4.telesco.pe/file/KKyaOUOFtE_RvEV1Z6Rw9mJu9O3wRjidc0_chs4OLpHzJEzyk9DwgaWDOSweEya_mD5v3VJkzXnXZrkfq0w-5GtO7VnnUnztifoSoiOrBtcX0llieJEVDM-1DAie1_Ocr2sfVIOywE-_PyGyv4oowg0zIu0MA4JirxE2CriZY60f_7CGxC6Oi4QXG6g_F7tNMFghuKUm99-WsEdoneESSumy3y_jM1Wej7ft8BwcOjInxkPvre3G76M1e0JkZbmqmCpJLMSPr4tBMypbiALrq98dUnHBIOFmYhfxI3fPCxk1ZC3KoQWAj3gg9qUDgqDoDmqw9ykOocawE8VtI2HPkw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/HHgwRCevGTlsD7jr9N_vh7_ROqArrAbGIIwa4GkJUyw9Ht0cnXgw-THQaiiUtNNVI0CowJEXFvdDoFzXdAMsxrl_09d0gjTIf1QyTz7T3NARW5H34CiieFAYmHQASrcN4m_U7yKOyMcaWoDxy-sa11Vj5G9aQNlu9DFQz4gklqlN0UQFJE_d4sgeddxoBPchqsiUKLTjmhNhIzoTkEwx_aZo3XZmXKClwH7ifIKZ0XLCdDoRdX4ZSH-507pr9CpIR1rMpWyIPO0zFl6JfUFYCMUa-0RgaZcYJTBP28JHErpcqvZGs24saurMwShQ6Qk82r2qIQmYTs-Rtqp4S6Zukg.jpg",
       "source_published_at": "2026-12-30T13:07:54+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -17921,6 +17922,40 @@
       "expires_at": "2027-01-05T12:47:13+01:00",
       "image": "images/2026-12-31/B0CBSH4L2R.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0CBSH4L2R.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261231-67160",
+      "asin": "B0GQPW6PQH",
+      "title": "Oral-B Testine di Ricambio Pro Cross Action, Nere, 12 Ricambi",
+      "category": "Casa e cucina",
+      "description": "👀 Oral-B Testine di Ricambio Pro Cross Action, Nere, 12 Ricambi\n💰 A soli 27,99€ invece di 59,99€ (-53%)\n🔎  \n⭐ 571 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 27.99,
+      "price_old": 59.99,
+      "discount": 53,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GQPW6PQH?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GQPW6PQH",
+          "title": "Oral-B Testine di Ricambio Pro Cross Action, Nere, 12 Ricambi",
+          "price_new": 27.99,
+          "price_old": 59.99,
+          "discount": 53,
+          "amazon_url": "https://www.amazon.it/dp/B0GQPW6PQH?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67160",
+      "source_image_url": "https://cdn4.telesco.pe/file/NYM4BS1wdd1jXiACACCbif01b1YA86YNCHhrHn0tISYTmNsQLkXkTLQwNyZzGqvFN4U5racW25W-lXt4Q7UExO7x69tsvyAAWdy41Wd05h54gZi1rzhivvtuHDbwYXTwxFgmcfHaJSfv6RpPJFkrwB3tbp3uQo1bsA8GnueldrdKnE7nIQk8-lC8f9lBYv6Hi9FbwBxWcbhjS6B2z1jM-GLOK8EtMGXG5am8tDM3oosJXsGe_Xmq74NjLTkJApGlZhn7qr67Xwfr7VHrATimKGbtar3Ur4AR4FyeBgexUEmVIV2-8tAd38ZwMZNhVUe7a5DBq4Gt-M229FpyIh-dFQ.jpg",
+      "source_published_at": "2026-12-31T12:52:25+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T13:02:18+01:00",
+      "published_at": "2026-12-31T13:02:18+01:00",
+      "expires_at": "2027-01-05T13:02:18+01:00",
+      "image": "images/2026-12-31/B0GQPW6PQH.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0GQPW6PQH.jpg",
       "image_source": "channel_logo"
     }
   ]

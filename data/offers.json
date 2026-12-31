@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T10:37:44+01:00",
+  "updated_at": "2026-12-31T10:52:06+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T10:37:44+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -15214,7 +15215,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67108",
-      "source_image_url": "https://cdn4.telesco.pe/file/lHiGtsCDGh2BkkzIafZxBQZd7QC0IYzCmpTm36NPKObzhzKD3fPxI4HmZ4qQ0QhsqjQ4IuKLrkTMj_tyZNoZet32XABDCtaSULd0M4Q9lIt3DHYSDG5X_5MLw2iZgSUCYFLJa5SyPT6gwdwXpDmZHeYX6XHtfgMrnVfFOVWNIiVD8tkyA-4LxlmqEiDlH1ilfOLA-kzhLuq0cYS048HeTjeAs-dEtHkkan8xfYzLVOTGcvTipgoFGaQmHPCQJA4WjF3ntBArZ6_uvWmmXRQdkwj5S-iZAVhQgRBIO49H8IcGZfzco3vP2lsysnlVic73clEH1H0MXXWD42rn5CwLpg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/HQnLYvNlWhVOhCWKMxV47TmJbcttBKLg5Zr1Hoz53T8ZTPmUkkx-HHmISIrO9YoqSedCsYZfN4Pa4M2rQh0RjRe7Mfib9bn2oxBmCNPT-cdT98pPIBkHwx9dIGNDS3phEdluAKKzwVBS1veMuMJWDpIagkf6NljskyfzWeeAslO_k38MLD6aE6_kQKkejbUUM9bDpAaGoMSO8qcpqqMssSx8ASv_39loJZnWFtXK3RfHUevpsEFf_PWNCZ0dFsKpqr4ozRdujh2VL6zvImJ3XOCnJgVj-vesBB-8KlF5ebfY3uyAZLSBj_7XUE8fdR8NAg6Zf4VAG8lcHyRHeeTOcQ.jpg",
       "source_published_at": "2026-12-30T10:49:20+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -17451,6 +17452,40 @@
       "expires_at": "2027-01-05T10:32:22+01:00",
       "image": "images/2026-12-31/B08H9J3Z3F.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B08H9J3Z3F.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261231-67151",
+      "asin": "B0GNMZCWXB",
+      "title": "Oral-B Testine di Ricambio Pro Sensitive Clean, Bianche, 16 Ricambi",
+      "category": "Casa e cucina",
+      "description": "👀 Oral-B Testine di Ricambio Pro Sensitive Clean, Bianche, 16 Ricambi\n💰 A soli 32,99€ invece di 69,99€ (-53%)\n🔎  \n⭐ 2607 Recensioni: 4.7 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 32.99,
+      "price_old": 69.99,
+      "discount": 53,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GNMZCWXB?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GNMZCWXB",
+          "title": "Oral-B Testine di Ricambio Pro Sensitive Clean, Bianche, 16 Ricambi",
+          "price_new": 32.99,
+          "price_old": 69.99,
+          "discount": 53,
+          "amazon_url": "https://www.amazon.it/dp/B0GNMZCWXB?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67151",
+      "source_image_url": "https://cdn4.telesco.pe/file/JW28CbByn-f-A12UeQzTAE1dOluqscXlPsXvk2IXWnZUE408DTsUIkEQDrBLeM0aqhdRvsMX1A83jlxews_oSx4eL3U9SbHVVvQFd2bHINUaQfQ1hXnvPefrLWwQc7SjjjL6jSXeoYUOGbUXlnUJ81k3BIEPxJ_5R4V1Ye0Pmilp187xrVUIWHtesUS7v-cGblNEJrhLoBIOmjtIyuNor33cCgucPUaY3a8SR4bSjRso1yp7UyJmDFV5-EoVP1vuNiEKwvdKkJ6NPDGkt61LYIVf5GJF6zVr-xCoxug8YUmeE8-0fSt9rdI_yBJDyebqwiJzge2k2gti8TaEe6-d5A.jpg",
+      "source_published_at": "2026-12-31T10:33:52+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T10:47:05+01:00",
+      "published_at": "2026-12-31T10:47:05+01:00",
+      "expires_at": "2027-01-05T10:47:05+01:00",
+      "image": "images/2026-12-31/B0GNMZCWXB.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0GNMZCWXB.jpg",
       "image_source": "channel_logo"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:55:08+01:00",
+  "updated_at": "2026-12-31T15:10:23+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T14:55:08+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -16000,7 +16001,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67125",
-      "source_image_url": "https://cdn4.telesco.pe/file/FzfyTunZAK4e18IrpG15LkUntCfCiQvs4DETRCVP0NAW7EbsrNoo8Vl3Oxpr1klsYUIdDGrDVbUzJc_Ogmzq0w7kryLxhEyE4NyASvraqHmDyawH9ApXC4MxSRW64x7qUGSnBoMHBjcx0KM3KIZiOmOK7e9Dum8rF3dhdF4nuKSayJXXwYFUNrldJW0WnW7tcGz-qi8M-7Rob4GER4LbRc0BSh2-Co3qS9B7Yu1STIzBK8JSspETLUEZTJk1EQkw3Fz9GC2KwvRXPiN70HZ7GtxT4ubDrkG8WOQb2BsAWQzTrtggBacTlVzQiKLMrjJi4dFTFJyMzUL_ggtFlZO9vA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/RhPnPrDFO62rgxtXPLsXLrz0sHTMT9fi6CG3t8Iobj8rtkSyCBxA1lH5PtLXekz6FTmwvN_w2IbtxtXZkiAKcqQvVZQo3L3h4sHwbsGS5GhjBJ6iebQcMYO3120upWgwJ-nqNLcB-6Eg2PbyOMVw3jVUMQwwjzi_4f2GGIstHfPuXuhKts7Hd2K7kHrTlJbWkmZzgUL_SJutm0COGMG_P7tIr2REIT7lN_FUYwFdJ5012EIS00xr-08alUaoiHNUbneUyxCV0yKHiEj6IwasDpKcwL_jGg40LVyJrl9ojloZhWWxc2Xxm3siTdnPGIjXTYLDaPWdQp-agHAzUrVShg.jpg",
       "source_published_at": "2026-12-30T15:11:02+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18207,6 +18208,40 @@
       "expires_at": "2027-01-05T14:47:28+01:00",
       "image": "images/2026-12-31/B01NCXCY4L.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B01NCXCY4L.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261231-67168",
+      "asin": "B0F8JCL796",
+      "title": "Lenor Ammorbidente Lavatrice Concentrato 440 Lavaggi (8X55), Risveglio Primaverile, Lenzuola Che Profumano Di Pulito Fino A 1 Settimana",
+      "category": "Casa e cucina",
+      "description": "👀 Lenor Ammorbidente Lavatrice Concentrato 440 Lavaggi (8X55), Risveglio Primaverile, Lenzuola Che Profumano Di Pulito Fino A 1 Settimana\n💰 A soli 28,99€ invece di 47,99€ (-40%)\n🔎  \n⭐ 205 Recensioni: 4.7 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 28.99,
+      "price_old": 47.99,
+      "discount": 40,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0F8JCL796?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0F8JCL796",
+          "title": "Lenor Ammorbidente Lavatrice Concentrato 440 Lavaggi (8X55), Risveglio Primaverile, Lenzuola Che Profumano Di Pulito Fino A 1 Settimana",
+          "price_new": 28.99,
+          "price_old": 47.99,
+          "discount": 40,
+          "amazon_url": "https://www.amazon.it/dp/B0F8JCL796?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67168",
+      "source_image_url": "https://cdn4.telesco.pe/file/SbExvr1FrfQzOWGzF4Lth5IG-zGG3rGYoSLiJGWL3ETkmGcyABK2IJGtyxCb_sb92_xw5I7m4Oltos6GXJb49sxspJ2-uOsV9EfFQfJQGz0fKP_-CbegDu9uqIHyr9I5nLuIBsUDW4_OjIPqV2oZTZYry5xZuDrrME5K290ynDIYCWPIbBxA2O7_LlN2hIFY3KutuN2uiyBAOTbyUNKTsh08ZRKJ3ploboHBTJyL-8AzalPdWo8HfTqeja_-_ZdJIoSm4_lDr5vOSljuu4xdIAu_VCAEHVZ56xCw6Hm1F_p21-cc4jrCe53tTl5Jv1cD4xb_J9QQxCrKJnHm_T0T0A.jpg",
+      "source_published_at": "2026-12-31T14:55:17+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T15:03:04+01:00",
+      "published_at": "2026-12-31T15:03:04+01:00",
+      "expires_at": "2027-01-05T15:03:04+01:00",
+      "image": "images/2026-12-31/B0F8JCL796.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0F8JCL796.jpg",
       "image_source": "channel_logo"
     }
   ]

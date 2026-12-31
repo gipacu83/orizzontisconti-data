@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:38:58+01:00",
+  "updated_at": "2026-12-31T11:50:34+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T11:38:58+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -15432,7 +15433,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67112",
-      "source_image_url": "https://cdn4.telesco.pe/file/PhLCg8ZprmL6DQuF_mRtDwKLeBXUrk8D3tinE70HIUK5-gJKaMSIXii4_xYZ-FAilgF8Elimac0pMPlzPKx64nf0HXn8w99-FPmv0v8PI6zZ4E4ZuFD8Fe3hyvAkwhfw8A5WSUPdl7GHfywG4nxaSptHmOjDBCEeLEVApWkh2HseCkg5WrESTpyalsTdsr6TlKJJ0ZZc3uS5pOj3MP_TFiV6XKEycsrVErc3TxfRzyWKCF2_I432Lyss2AoqMBAE19V53fyA8Z4pcEQnytUb3gJREGVk-LqIgN8Ufhi7n1zZL_0-XxLSPh0UmcRf0nO93yj-QONOlV3Z5EarTRCggQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/dTGbK5cmTJ-bsbsTj78Km9qknh2u9q4YoY7AjlB64xUToXKcx8jrIn_DNFGO64Z7KMrI0ooquBWwYJO2oImJGe5W-1IoYrfx0-D88Q6Fyb-qVrlbZKUz4dxIBno2aRnCeUu28p9o7ESUXMynMPHNlrkrTMrPEDcRH6j2TznqVza9YonKqzv0hI1ASi6Uj6PN0FdnIJ7rsDp6ODeY1xCxu6_ndXXMaZS5W5ASdKA6vBcY3uJWubAFzVdDNiEaAAzWs1VGqCHDMJigAK9tnPRCqyHgrVcVC1pIUzhZHVcg0sc9XqCWJzmtMccXmlJNQXEcPoUSolNhPre8k2irwradzw.jpg",
       "source_published_at": "2026-12-30T11:50:57+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -17671,6 +17672,40 @@
       "expires_at": "2027-01-05T11:32:37+01:00",
       "image": "images/2026-12-31/B097JSTC99.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B097JSTC99.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261231-67155",
+      "asin": "B0FH5J2YK7",
+      "title": "Tapo C400 FHD Telecamera WiFi Esterno Senza Fili Batteria 180 Giorni",
+      "category": "Casa e cucina",
+      "description": "👀 Tapo C400 FHD Telecamera WiFi Esterno Senza Fili Batteria 180 Giorni\n💰 A soli 40,99€ invece di 49,99€ (-18%)\n🔎  \n⭐ 17090 Recensioni: 4.4 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 40.99,
+      "price_old": 49.99,
+      "discount": 18,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FH5J2YK7?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FH5J2YK7",
+          "title": "Tapo C400 FHD Telecamera WiFi Esterno Senza Fili Batteria 180 Giorni",
+          "price_new": 40.99,
+          "price_old": 49.99,
+          "discount": 18,
+          "amazon_url": "https://www.amazon.it/dp/B0FH5J2YK7?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67155",
+      "source_image_url": "https://cdn4.telesco.pe/file/NFl9VCLJCK5Q7htIZ5pQvUPknTQcgv7XpyjkoTsngGkJ-JwlhlXUkxDw0dZwslp9eDW2jgNIXI8FzO6XuEC-BEncL6yJpsLdOW27KX4nurHAJ5blly1TjdU5_9bR_q8ojAnOIRhn-6JSNyIsr9e8NEyIYrSohOLwQtlE90WFQG6tKslXPUgFKnY2lwxVjPjh4bxKroUvN7KJ3cPRgPzE7zm4RsHifFipI0C2KymPHOZXCDugjpTqFWll8bulD59Pkn6YFLsIWyhbsF8bm11JZwF1iMMMHbfsawnKWaEr0ZciT546ekaGXCCaDdyVCFkV3-lnvoLMRhfPKDuNdtrWeg.jpg",
+      "source_published_at": "2026-12-31T11:35:27+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T11:46:41+01:00",
+      "published_at": "2026-12-31T11:46:41+01:00",
+      "expires_at": "2027-01-05T11:46:41+01:00",
+      "image": "images/2026-12-31/B0FH5J2YK7.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0FH5J2YK7.jpg",
       "image_source": "channel_logo"
     }
   ]

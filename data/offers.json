@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:23:46+01:00",
+  "updated_at": "2026-12-31T21:37:27+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -18575,7 +18575,8 @@
       "image": "images/2026-12-31/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-31T21:23:46+01:00"
+      "telegram_published_at": "2026-12-31T21:23:46+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -19152,6 +19153,31 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T20:22:35+01:00"
+    },
+    {
+      "id": "20261231-B09ZDDNW67",
+      "asin": "B09ZDDNW67",
+      "title": "Neutro Roberts, Detergente Intimo 4x200ml",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 5.16,
+      "price_old": 9.96,
+      "discount": 48,
+      "coupon_page": true,
+      "amazon_url": "https://www.amazon.it/dp/B09ZDDNW67?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83960",
+      "source_image_url": null,
+      "source_published_at": "2026-12-31T21:25:15+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T21:32:07+01:00",
+      "published_at": "2026-12-31T21:32:07+01:00",
+      "expires_at": "2027-01-05T21:32:07+01:00",
+      "image": "images/2026-12-31/B09ZDDNW67.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B09ZDDNW67.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

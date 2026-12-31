@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:23:18+01:00",
+  "updated_at": "2026-12-31T13:37:57+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T13:23:18+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -15747,7 +15748,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67119",
-      "source_image_url": "https://cdn4.telesco.pe/file/jsto5rOfs92d9uOSeYKcDboIhac6e9curJ3ORzk14k_xhY5JonGjVOhPQIGUdDzrzxnENJjZmLA76TxXBnY3rtq9Mpz52QmV15Zbjk8Zh_HgKlTA5yv1cX7WH1r8QxS2CqgGAGzFgYOTG4VyFK0MpOsYTXRvbl6--Ej9VixgZ-hV2wIRboxiO_8qSOHtWogtQt19Ok9PPtoFTFH_X-eldfXR5UuxE07aNWcJbz2rsEbRdsDwOSozzgkdG8MOKck-LGRdfu3Bc8TmREb6bszXQuHXXsTAU0KAp4DDyYwSyEvjWqWbyAEZZUcqnROb44idCt2Ny3QXY0pHBs8vIV10KQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/e3I_4pyqspbrHsccrmrfpw4ea9SauwMlpmv1zOe8Quj4a4RKj4SZpfy8DJHqCrXdHGN9UGXOiG7LVZW0stWgmc39nz3K1YEUrPCdzP6-CBa374XecRNAuZ9zIKpoqTam1R05b-vvcbILzUr0CFQbHkVk7zgseVRKalP5Suevtn6xYaGlo0YAWYSY9J3UiJABLtw9J33hcl-Ukv-xu680H_DGoiS8x7XGKh2j-gwBJYbJTf_L0ldKByuLfRW413gn04IEgl4WzhHvCABYLp-1XL-thtunSk2qaz0_3FRjvoZNEFn6owD3XuP-chbmfvZ2kjRJgYpC0OgLdk-Wn6hXqA.jpg",
       "source_published_at": "2026-12-30T13:38:39+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -17997,6 +17998,40 @@
       "expires_at": "2027-01-05T13:17:00+01:00",
       "image": "images/2026-12-31/B0HJB48B6P.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0HJB48B6P.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261231-67162",
+      "asin": "B08H9NCKV2",
+      "title": "Vanish Oxi Action Multipower Polvere Rosa, Smacchiatore per Capi Colorati, 1 Confezione da 1Kg di Smacchiatore per Bucato, Additivo Lavatric",
+      "category": "Casa e cucina",
+      "description": "👀 Vanish Oxi Action Multipower Polvere Rosa, Smacchiatore per Capi Colorati, 1 Confezione da 1Kg di Smacchiatore per Bucato, Additivo Lavatrice Multiazione senza Candeggina\n💰 A soli 6,64€ invece di 9,69€ (-31%)\n🔎  \n⭐ 4347 Recensioni: 4.7 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 6.64,
+      "price_old": 9.69,
+      "discount": 31,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B08H9NCKV2?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B08H9NCKV2",
+          "title": "Vanish Oxi Action Multipower Polvere Rosa, Smacchiatore per Capi Colorati, 1 Confezione da 1Kg di Smacchiatore per Bucato, Additivo Lavatric",
+          "price_new": 6.64,
+          "price_old": 9.69,
+          "discount": 31,
+          "amazon_url": "https://www.amazon.it/dp/B08H9NCKV2?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67162",
+      "source_image_url": "https://cdn4.telesco.pe/file/JsDdQAWVowZMNGvi0Jjv2msmlSxs2Th10kgrZvZBEZBHtFXzdDy4RMNEwtC1tFLt4KjJ_gDTQsnI5Ap9wqZlRa79soMd-w0_Y_A4ITwWxjhC7YGzUPkgoVcbtc1b2HuWAxpaRHndAKUbjdB_Dt_8d3HWRKyAkfdwzK5YH5l5f1uYW5LQaveA6dHLJvnvVgQoymBabGdIuQ8VPNFZpqACGsVBYvvmuYZ3fAsT2C4I7VVgurqcS1bMRdtQLj7MFloUQMLXg9nn92dA3fhuPzLbKvB84sQkWHmE5kNUHlrgWdTE9FCsjiD6QL9idHajxQD_sTDsgPbftoIDeqtv-rT4KA.jpg",
+      "source_published_at": "2026-12-31T13:23:13+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T13:32:27+01:00",
+      "published_at": "2026-12-31T13:32:27+01:00",
+      "expires_at": "2027-01-05T13:32:27+01:00",
+      "image": "images/2026-12-31/B08H9NCKV2.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B08H9NCKV2.jpg",
       "image_source": "channel_logo"
     }
   ]

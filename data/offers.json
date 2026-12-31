@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T09:20:58+01:00",
+  "updated_at": "2026-12-31T09:36:48+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T09:20:58+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -14987,7 +14988,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67103",
-      "source_image_url": "https://cdn4.telesco.pe/file/nw6N7C68Qt1C0BX92FjBH0dU3hdKtS3KqbpDBB5I7QJxWDx19zRMvfim4zLA_mOFfdyFB0-vxhriuV57FHuoZZ-g6YetDILvyd6m-7iWVy3I7W6rFR-gevsE8x5Vg7j_cA0m0aWpsUib8feKfJ8Dt8Zlv3-Pi51zonKATtQa4mC1qbb-VUDw_5h2Le-KCxDq7bRG7bL_CcQcYYymmBAcH8zCxRzXnTv1am14AZkDclqDdObQizrEo3WU6L-fp-cmOeFowxzQYJOI5DW0AIz1y5KJQpL7RNo5ayHN-obmdflSEEqv8NCeGTBXlonaV8KDKvwUYBXx2P6shZTLXJ2q8g.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/RGh9sMGIdEZQ16DnqEtPtn8AJNoxaDgNGQvghctJCWk5cpzVAoh41AUYHvbXVJKNE0noT66Z2mW3phWyKz10PIVxPXvurwz1iOOxenUqN73AoXdcUlC0jmh2rOoSxxORlzZKqE1x8PA2-zchgGrQjPpGYhoNhupQfZf28lSkZLNDb6D1McXYE2mB0DU52Kx6NelLEkQTRuUngS-tOyHFWbSsVizSNtmf_CBncJra1QDyj7Ua14Hb03Lu9mTc8sBZ_NyzX3XDlGx4-MD13ks48zsMKyAI5pN55CW_WBabODE_6_7HVAqCsjfc9YdR-lp38sv7wJVW2QPBlnNNv4aljQ.jpg",
       "source_published_at": "2026-12-30T09:32:21+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -17244,6 +17245,65 @@
       "expires_at": "2027-01-05T09:16:41+01:00",
       "image": "images/2026-12-31/B0BNYSVV3J.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0BNYSVV3J.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261231-B08MSWM9HL",
+      "asin": "B08MSWM9HL",
+      "title": "Tanti numeri e colori",
+      "category": "Moda",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 27.5,
+      "price_old": 33.0,
+      "discount": 17,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B08MSWM9HL?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83945",
+      "source_image_url": null,
+      "source_published_at": "2026-12-31T09:17:21+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T09:32:14+01:00",
+      "published_at": "2026-12-31T09:32:14+01:00",
+      "expires_at": "2027-01-05T09:32:14+01:00",
+      "image": "images/2026-12-31/B08MSWM9HL.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B08MSWM9HL.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261231-67147",
+      "asin": "B093LT2N4Q",
+      "title": "DURACELL AAA Batterie Alcaline Plus (Confezione da 12) 1.5V, LR03",
+      "category": "Casa e cucina",
+      "description": "👀 DURACELL AAA Batterie Alcaline Plus (Confezione da 12) 1.5V, LR03\n💰 A soli 8,99€ invece di 13,49€ (-33%)\n🔎  \n⭐ 61438 Recensioni: 4.7 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 8.99,
+      "price_old": 13.49,
+      "discount": 33,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B093LT2N4Q?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B093LT2N4Q",
+          "title": "DURACELL AAA Batterie Alcaline Plus (Confezione da 12) 1.5V, LR03",
+          "price_new": 8.99,
+          "price_old": 13.49,
+          "discount": 33,
+          "amazon_url": "https://www.amazon.it/dp/B093LT2N4Q?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67147",
+      "source_image_url": "https://cdn4.telesco.pe/file/E5sTn-ut9yl-8Up3IV1VxapmRbO4W8otNFfnklANvtHl-xs0iOZ_0n8Vy6VS-udCcWqRJdsFBrkAd9q-h5Wekcj4o_O3VxEKbc4fGAdRooafitytUsrFlmBNR-1WOfAhZeZ4SoK-qyTqRq7avhDXCF8u8B-2xQuOCFDElfNiFFt4dlIp_u4LyZ3G-3aYHkIF7QwW9pXD8tGCZT47LHlvwvtFBjkQzZ_dlBZym94iU3NGtUZt-SdgI_WETeojuWyi6cjbrRoeryzWwkdMba3gsZhil68LW0jzdLV-fSJO_Nac1yie5kPTd6ad_KjBoT3q2TCKRbBpbdsI4Zvh1gtZoQ.jpg",
+      "source_published_at": "2026-12-31T09:16:54+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T09:32:16+01:00",
+      "published_at": "2026-12-31T09:32:16+01:00",
+      "expires_at": "2027-01-05T09:32:16+01:00",
+      "image": "images/2026-12-31/B093LT2N4Q.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B093LT2N4Q.jpg",
       "image_source": "channel_logo"
     }
   ]

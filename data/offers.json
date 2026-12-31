@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T20:06:44+01:00",
+  "updated_at": "2026-12-31T20:06:47+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -7268,7 +7268,7 @@
       "source_message_id": "salvatore_aranzulla_offerte/66965",
       "source_image_url": "https://cdn4.telesco.pe/file/jSU7gl6Do8d5TkG4rb5VUZTPL4G_miixrydPOD_IOS8rdzlOKdY6-IedIhPVQYXbZ5MA3kX5M0_iVQRGGKdtFesxWNE5E4LEEtBO2e9QeL0s1F_5yqRxMaETepsCmhuChppwNlk5kOUa8kC4pFuC7yaHem9_zxTDmxmeEfK4iY101dTZYS3Z5oFPkMDlSRswZrN_WyzTBLv1L9vVDlsDP235vSNCPeiT1uAY2ZiMFMfP_BLK1rdiR8LOfXC8V_EWEmsSY66qi_CyztZyBBxQZjcIOWWcthvALAtiu10l-19tbuaXS1k_9cO0tOLyQCCzYbwOwzBmLOG7-j4ERfhxeQ.jpg",
       "source_published_at": "2026-12-26T19:47:19+01:00",
-      "status": "published",
+      "status": "expired",
       "telegram_status": "published",
       "telegram_message_id": 331,
       "checked_at": "2026-12-26T20:02:44+01:00",
@@ -19117,14 +19117,15 @@
       "source_image_url": "https://cdn4.telesco.pe/file/Kv4MEjt3qAVGnDqtbIDSz30SeQ94sbLieNpCK1VESaEfYKkRZQXUhsVbz0dJKbcEbJjmiokVYCVMrXgI_nI54wXk5OvouMG2sX11w5iId9T_laaJ2YM0h994FE_7h2VADUMDxYU-XFXCdC_lWlVrznyx3OpHJwX9f2GBNQr3ovqHbveYS-mFfYaHTFIWk5TTPDIXqnRMdxa9Msr_jlWhfkj9x3VVYCC6VraO3_hwi56mteGReUOrSZvHZNzMpCOjN9sjygjJLElY5HyQvuAGWn6ckl7okG0RTsHS6yleWoFMagR2i_0FKwJB7OXh-VlLzHJQ_NG03YiC9969N-6thw.jpg",
       "source_published_at": "2026-12-31T19:47:38+01:00",
       "status": "published",
-      "telegram_status": "pending",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 725,
       "checked_at": "2026-12-31T20:02:37+01:00",
       "published_at": "2026-12-31T20:02:37+01:00",
       "expires_at": "2027-01-05T20:02:37+01:00",
       "image": "images/2026-12-31/B0G6WYF52M.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0G6WYF52M.jpg",
-      "image_source": "channel_logo"
+      "image_source": "channel_logo",
+      "telegram_published_at": "2026-12-31T20:06:47+01:00"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:58:54+01:00",
+  "updated_at": "2026-12-31T23:07:30+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -15179,7 +15179,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67107",
-      "source_image_url": "https://cdn4.telesco.pe/file/DKTnlbM4NJUtQdwf5tr3hoCFXncKAbEKpC1EMMZhDFV1XiBamJwAeMqq14fMXBgMsnY0vxrshvM8ozOAPHDe3yie_21ApojKLGmEy1rJXM-AZabK9KORKuvXukhhVLkVdMxbGS_IlSs9nfy1gkRBT1Ikz_KzFsfCOFInRC5T4IJCdJcePMJnZuuurW_sYh3ZEo1pZvB8kPTxqyWPYKdr2fdj8kZyLtcO-bO1ZmpCeEV8S_GFS1VHrWvmdzdISvb9rz0REfqEJF4oHhvcaeKdQZHJVrSCKfcvpZ8fA4cG_Rew59yFlWaOtZylnkFKiEwtrfQ88ltlMmuBS92npK6ZMg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/AnHj48-C2DTwQSo-jVkSra8McCnPG-bkvZUvtcQZJ-446rRBeAwV0Gzy-UaBFYs407Ywz_RiKeRXTzisHMTZpVN-Ux2-Cl4RaKmRYs7aAuQVYUHKsXDVrEaZ03qVTkIjT8V5IZwFoRwiv5iM4Jja2phmVU55b589eoI26d54ZYHFS0C9c3uAfXnrgkMwbZ8-3TWNKXvuunKIqC-fkub5UhJUgEb8fPBQvD1PZzYa3uZc0h4nYePDxX3Ra7Y465JIVEoSBUWfhNER_EXW-1fFIkl24mxs3r8dl0KKDrxyRGapYvx19Y_U8K5pPfd-r0qRw_ES4MwJooWWAgs4qrmEWg.jpg",
       "source_published_at": "2026-12-30T10:33:57+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18575,7 +18575,8 @@
       "image": "images/2026-12-31/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-31T22:52:01+01:00"
+      "telegram_published_at": "2026-12-31T22:52:01+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",

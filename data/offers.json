@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T09:36:51+01:00",
+  "updated_at": "2026-12-31T09:50:56+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T09:36:51+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -15048,7 +15049,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67104",
-      "source_image_url": "https://cdn4.telesco.pe/file/Y64wMFLSHSq7GJY9T7R5NL0rGNhArtOSWZrseOJbSDJ5WajQ_d16TN2Gfb7d1ZsWx7khkJDCMnm1191WOupjdhdeB4tHDTXTIlX_TrXwXwFXqp_XNSPOnQLz57qs49DzyhrAsHuzbSOPcq9hHx-Po7x6Z31nbo1Genwt9wnkrQGXeuwLKLYVOA7tAiUIx0XRkUymjvVdfFCiQ8p0YkQoLAsmqlNfWwVV9w70tEZOzcUCF_e14yMk84vMjReq724qPfafxGyMLkzfQjRC2688tUtQJAl5X9mg0cnbYSYgbmbLi5Yt1vlx-SU39sLby3MbdImcwpBrFq6tylASilwBaQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/PcIRlq1KzbkfY3hGvm7gO2Sqkw2ZdYmH6AWcTWqCDcMW7AafeffJ-YWdqs_Ul6p_WUTvQmoOmreQivx8NnMQcR4-dlzHSTOQQKsXlY04qfh-HcG5qGKc6sAmJ2dY9ZPywZrS__IMV6Q66RpL9WBz8pL9R_1N0WGEkZK4lf0DxEWDftdWm7gUmomcn68DqLKjRHgAH9qycaoCZ7c1HrJSQyIEcReSvWYmuWNNxPwnT9yQX_LtmXzYn-pVlEQdSQCZmGCRl9Ysrq528UjasFSM-eddqS1IExuvUFblEYge6Xps8i7CUtSiXAS6SuhZEMQQ4s9s6nBd1NTzDGBYSWnMGA.jpg",
       "source_published_at": "2026-12-30T09:47:44+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -17300,6 +17301,56 @@
       "image": "images/2026-12-31/B093LT2N4Q.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B093LT2N4Q.jpg",
       "image_source": "channel_logo"
+    },
+    {
+      "id": "20261231-B06XFWJSW7",
+      "asin": "B06XFWJSW7",
+      "title": "Vivident Xylit Chewing Gum 75x",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 3.59,
+      "price_old": 4.6,
+      "discount": 22,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B06XFWJSW7?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83946",
+      "source_image_url": null,
+      "source_published_at": "2026-12-31T09:35:27+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T09:46:46+01:00",
+      "published_at": "2026-12-31T09:46:46+01:00",
+      "expires_at": "2027-01-05T09:46:46+01:00",
+      "image": "images/2026-12-31/B06XFWJSW7.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B06XFWJSW7.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261231-B0BSNSTQ5X",
+      "asin": "B0BSNSTQ5X",
+      "title": "Cantina Castelli Lambrusco 6x750ml",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 17.94,
+      "price_old": 24.89,
+      "discount": 28,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BSNSTQ5X?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83946",
+      "source_image_url": null,
+      "source_published_at": "2026-12-31T09:35:27+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T09:46:47+01:00",
+      "published_at": "2026-12-31T09:46:47+01:00",
+      "expires_at": "2027-01-05T09:46:47+01:00",
+      "image": "images/2026-12-31/B0BSNSTQ5X.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0BSNSTQ5X.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

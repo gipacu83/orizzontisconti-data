@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:07:50+01:00",
+  "updated_at": "2026-12-31T13:23:15+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T13:07:50+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -15684,7 +15685,7 @@
       "coupon_page": false,
       "amazon_url": "https://www.amazon.it/dp/B0GZYYKS41?tag=orizzontiscon-21",
       "source_message_id": "pallok/83929",
-      "source_image_url": "https://cdn4.telesco.pe/file/tqcbpNpGmSsRVpJ4VA-FmnBP5jCLIglH5J7yz2MGymlR9kOdbaQ250OvnIHWnPQb8qB_UrMbpt9po9Nf9Wis19xgh9HdLGk-kqS_0WMMy8-adMsHCkxN9-udDd45OriYFL5v_QUSd2SQpuZFE1xiWMko26CeyUq6E-GHIK8cnUm8k5vShYznQH5ggnIWlRRJAJ6NtBmf7Tzs0aoltyS2L6q57N7O36CaBh4lOJRsmJvzSYh36DJv4TChPSCSD41ezexeQTlzFLeqsMfYAqi8ttIxPwPOWHv6tHmYtF7VAFdvOM2dEpIIi9t8jozD_h4XeH_3aOt88YqaQHCcJopyiA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/FGHhjGM7r6jrXu_Zr0y4ZMyzWPalkEiBSD4XefoMjwZNCA8WGZ5QpTv4Ds7VFYQlbSuSysT6B09aLapmJS371srXBTkf4ufV37ZenPp6SrkpeaMX0k73HgLy4msV62MScwFyuYdQDpilXZJUiIju8Yo42dj9icKLwSGBenM5ofv4dA1AmWvoTgIcTdCcMAUtcVxPjGyeDy2XlT_CJCSOI_k5P-6KCRIgMFuQRGG9TnOhT3ONZyY7ubxf7ZJpEkaS7jX9jCyYZE55HBexk8oJIQga3aVDjoihinqfj6wgXxAa4GrtWjf1Lyei1jhmtDRMDHsnUakNN7EgM8H-tjbR5Q.jpg",
       "source_published_at": "2026-12-30T13:20:20+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -17959,6 +17960,40 @@
       "expires_at": "2027-01-05T13:02:18+01:00",
       "image": "images/2026-12-31/B0GQPW6PQH.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0GQPW6PQH.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261231-67161",
+      "asin": "B0HJB48B6P",
+      "title": "Apple iPhone 18 Pro Max Silicone Case with MagSafe",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 Apple iPhone 18 Pro Max Silicone Case with MagSafe\n💰 A soli 41,28€ invece di 59,00€ (-30%)\n🔎",
+      "price_new": 41.28,
+      "price_old": 59.0,
+      "discount": 30,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HJB48B6P?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0HJB48B6P",
+          "title": "Apple iPhone 18 Pro Max Silicone Case with MagSafe",
+          "price_new": 41.28,
+          "price_old": 59.0,
+          "discount": 30,
+          "amazon_url": "https://www.amazon.it/dp/B0HJB48B6P?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67161",
+      "source_image_url": "https://cdn4.telesco.pe/file/ccj3Zx1_YYUJgkv3PtbUYGZBFBCxrnypsJ6eKZxdJPugyRIGbAY-swQNgA-xsRi-K2p0iBQz616rRFZ3bpDWFPNqO9mq9OGr8i2ztVsk8dp-g0cnZ73GKkm0L-4uTOS3-dAE5OC7ixFwN6ON8NTIaoABHa4OfMtLh0lITJIZoYDlNbRLPaU91Xnk900B01gOgckKk0d0l4Y-nrKOKf8g6iXw3cYb6gGteFrMFj2EKSd9WJqyJlwNULdfTSO-S_Nc5FFViFeTz88S3ZgoBgcC8frJUkUgOdVRkcmHDZnGAwTR_NGc3j8z19VttGEhemxl8gyzq9AvNTRrOIrTvquevg.jpg",
+      "source_published_at": "2026-12-31T13:07:49+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T13:17:00+01:00",
+      "published_at": "2026-12-31T13:17:00+01:00",
+      "expires_at": "2027-01-05T13:17:00+01:00",
+      "image": "images/2026-12-31/B0HJB48B6P.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0HJB48B6P.jpg",
       "image_source": "channel_logo"
     }
   ]

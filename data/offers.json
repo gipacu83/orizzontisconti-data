@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:40:01+01:00",
+  "updated_at": "2026-12-31T08:40:04+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -5346,7 +5346,7 @@
       "source_message_id": "pallok/83849",
       "source_image_url": null,
       "source_published_at": "2026-12-26T07:52:33+01:00",
-      "status": "published",
+      "status": "expired",
       "telegram_status": "published",
       "telegram_message_id": 272,
       "checked_at": "2026-12-26T08:31:49+01:00",
@@ -14012,9 +14012,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0GX17PSN8.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-31T08:21:48+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-31T08:40:04+01:00",
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -14712,8 +14711,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0GF6G5Q5N.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-30T15:26:07+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-31T08:40:04+01:00"
     },
     {
       "id": "20261230-B08KJ644F1",
@@ -14739,8 +14737,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B08KJ644F1.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-30T15:26:07+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-31T08:40:04+01:00"
     },
     {
       "id": "20261230-B0FBS92X5K",
@@ -14766,8 +14763,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0FBS92X5K.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-30T15:26:07+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-31T08:40:04+01:00"
     },
     {
       "id": "20261230-67101",
@@ -14802,8 +14798,7 @@
       "image": "images/2026-12-31/B0DZ75KFLS.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0DZ75KFLS.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-30T15:26:07+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-31T08:40:04+01:00"
     },
     {
       "id": "20261230-67102",
@@ -17094,7 +17089,7 @@
       "source_image_url": null,
       "source_published_at": "2026-12-31T08:09:29+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-31T08:32:35+01:00",
       "published_at": "2026-12-31T08:32:35+01:00",
@@ -17119,7 +17114,7 @@
       "source_image_url": null,
       "source_published_at": "2026-12-31T08:09:29+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-31T08:32:37+01:00",
       "published_at": "2026-12-31T08:32:37+01:00",
@@ -17144,7 +17139,7 @@
       "source_image_url": null,
       "source_published_at": "2026-12-31T08:23:05+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-31T08:32:41+01:00",
       "published_at": "2026-12-31T08:32:41+01:00",
@@ -17169,7 +17164,7 @@
       "source_image_url": null,
       "source_published_at": "2026-12-31T08:23:05+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2026-12-31T08:32:42+01:00",
       "published_at": "2026-12-31T08:32:42+01:00",

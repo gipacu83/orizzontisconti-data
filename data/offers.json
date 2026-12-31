@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:51:50+01:00",
+  "updated_at": "2026-12-31T19:09:48+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -16734,7 +16734,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67140",
-      "source_image_url": "https://cdn4.telesco.pe/file/BZfdEZz7HjRhB_oLLOmIyWCX5SXBMS8aNcvmhu7gF_dROgP8i9E0LhGEGhyutyRSLgy2O3XE6FntxjLyBxgZ9-OlA2jXRpfzlG-p2ii1GA5FjcASYkneo4myPmIrnw91ZyPqYhk7Q_rj7EaRpaGXOz5tsai8FujFBYYx9QFIgQAK6UER6SB6DuNBu488zdyVtXZbaSJTkMSIy2O8Tvjx8pNDW1Gms9s1vv61iO7ott_x5qL0kqa60FWEo1dM3cEG5IbJ-I9rIIwq28i81S3jpEF4rxntu9bKZJjLzMYMx6UDZNxeIH5IZLr_nc9WMrJmUaV3iPzqaiUqa9GTrWYVBA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/AVpGMNwauBWFDm_KjbsV4XTZmAHB8tuh6PbPQ06dAAHJiv-IFcAGqIZnJEBCCY89oJ5Yhn2XtNP4gzt93rh28sRxP-lHmfkEU6SqocPU3EELndM8mpKfgB6X01Yu9ilNnzyLYOilDDiDUWmyGoySrtxmVeRTLoFqkeRIi1KRZhlxWeYB3FgYUxxBPeq_iv-iv4agQzJMiqGMADPrkAeXEtXGMKONEWatJzqVW7XtMQlxaSIgTZuZIkiKKw8AcZjZZceJjREyGKGSQYGiBAakD-OpyYImCkEuz1uFQp97isR43AmEIkiAgAcYXWFPcyCMa2_j-T7NjAZuuJbNw-JTHQ.jpg",
       "source_published_at": "2026-12-30T19:01:52+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18575,7 +18575,8 @@
       "image": "images/2026-12-31/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-31T18:51:50+01:00"
+      "telegram_published_at": "2026-12-31T18:51:50+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -18951,6 +18952,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0F6V888G8.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-31T18:38:27+01:00"
+    },
+    {
+      "id": "20261231-67183",
+      "asin": "B0HJ8LFQY2",
+      "title": "The Legend of Zelda: Ocarina of Time - Nintendo Switch 2 - Ed. Italiana - Versione su scheda",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 The Legend of Zelda: Ocarina of Time - Nintendo Switch 2 - Ed. Italiana - Versione su scheda\n💰 A soli 54,99€ invece di 69,99€ (-21%)\n🔎",
+      "price_new": 54.99,
+      "price_old": 69.99,
+      "discount": 21,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HJ8LFQY2?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0HJ8LFQY2",
+          "title": "The Legend of Zelda: Ocarina of Time - Nintendo Switch 2 - Ed. Italiana - Versione su scheda",
+          "price_new": 54.99,
+          "price_old": 69.99,
+          "discount": 21,
+          "amazon_url": "https://www.amazon.it/dp/B0HJ8LFQY2?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67183",
+      "source_image_url": "https://cdn4.telesco.pe/file/BHi_aRxp1UqrlYmVKcUVgf-UJlB0aLdtLZ9s4suLAQeO1kYIIA2pc0V8xYuwo6GlDxjoAk6qUq9zoU8zf_BmobznrXrmX76aCVQvkW_sqoP8h4J-3MKHsrUt3cjyM4-0nyNCycr1OWU-h-Qb-Z0ekyAVLzqz7vxaldBnSiNmY5giQ0V7gST6qslYPRcaAXqvQY4blnHQc4BBIwTCy0m6tfWeh6X2PPdwn8pBuqtgTxjy7EFpdj8-uQjlxor0AtEjVq7nUt0CcE5NPgEzJ0tahMNx7Uh4uYfEqoVriGEMO8AB5KGW5TNj9HGe89NtW0uOrdnz9s2wF58HVZ6kO88U5Q.jpg",
+      "source_published_at": "2026-12-31T18:46:03+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T19:02:44+01:00",
+      "published_at": "2026-12-31T19:02:44+01:00",
+      "expires_at": "2027-01-05T19:02:44+01:00",
+      "image": "images/2026-12-31/B0HJ8LFQY2.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0HJ8LFQY2.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

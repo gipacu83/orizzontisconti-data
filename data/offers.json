@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:06:48+01:00",
+  "updated_at": "2026-12-31T14:22:04+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T14:06:48+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -15895,7 +15896,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67122",
-      "source_image_url": "https://cdn4.telesco.pe/file/L5NCyb20uX1wXL8RPcFGWlWHHD314p2_V4tsyH9MN3XEiXOTBU0GOHxx-puRMVy6tnBOa61_nP8pIAq6JYh6mNlX4DoMnFFtMIYl-vBvqghNbSOiAZAjm6H-QtHVvxI6GEAzg6zFuJH_XpOoQeBWyd9wBXpYHz-xllzIYVvKVX9kU5uwAL4MiMOE0Fjj4HeJWWt8rHpEQZitxQ1-ij6lsTmOcUQqZgNVgWuUb5S9NetvO6G6JwoilQ0Qz3Cj9La2L4PJpSsstfv_Oh__OVlzr2TE-yUcFr5V7q9yFrD75EMhXH1LFnaSkMCpSZafMMCsxYBc7qyQ9BHLNCuJIpqQuw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/gGa8ePqDR1ZRfaNHazz5Z8I6zdSYMeT2Mao2glpgjsJ2IFspm5Kt2Gr3EPtezBSDlycbi4GnKr9im0u4gs4L_es0SBNMRJScWsg7UG79QNqI48zuVmDFE5j-VJfpoTdi2ruWhTnCgqdMIqqYCFlMPrimFeUoj6t2yKeM8AlCD3gktefmxIgbB0vwxhT4F5Yat6chH5rp8fijsTPdDpIQjB277FS1xcVzBosa0j_XKX7dmXKgLHJywpqQphoYYlSGUA2NplrqRHZ1NxJfN71DnAzGPRY_1ZFeUYsW5FEmcAqfZ_SE0a66aXiNozn_eHy5dooSfPZ_DzC9nniinooRLQ.jpg",
       "source_published_at": "2026-12-30T14:24:50+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18069,6 +18070,99 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0DYPGL26T.jpg",
       "image_source": "amazon_logo",
       "logo_small": true
+    },
+    {
+      "id": "20261231-B06X997WDQ",
+      "asin": "B06X997WDQ",
+      "title": "1 Batteria 40V 2Ah e Caricabatterie",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 82.24,
+      "price_old": 117.26,
+      "discount": 30,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B06X997WDQ?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83954",
+      "source_image_url": null,
+      "source_published_at": "2026-12-31T14:14:32+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T14:16:52+01:00",
+      "published_at": "2026-12-31T14:16:52+01:00",
+      "expires_at": "2027-01-05T14:16:52+01:00",
+      "image": "images/2026-12-31/B06X997WDQ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B06X997WDQ.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261231-67164",
+      "asin": "B01J14O3JE",
+      "title": "Philips Hoverfly Applique LED da esterno, Alluminio, Nero",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 Philips Hoverfly Applique LED da esterno, Alluminio, Nero\n💰 A soli 18,49€ invece di 32,78€ (-44%)\n🔎",
+      "price_new": 18.49,
+      "price_old": 32.78,
+      "discount": 44,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B01J14O3JE?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B01J14O3JE",
+          "title": "Philips Hoverfly Applique LED da esterno, Alluminio, Nero",
+          "price_new": 18.49,
+          "price_old": 32.78,
+          "discount": 44,
+          "amazon_url": "https://www.amazon.it/dp/B01J14O3JE?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67164",
+      "source_image_url": "https://cdn4.telesco.pe/file/V18f2TE75KGigKX3KfBTU8rzWdPGoVzqXRxKoEu51TJYzlI0mdJYFF3LL7jysxxC9vn7kq5EJixgDGFjcQtrAmBbubnp5rFPzu50T9xON69cz1tONWxaJl_eK-gSC0L3U8ccjYNzc7Cw5svM-vU98R9NIbsFbhxMUx6MCA-dac4e6JhqTk9V85rRHerMK6yl8Z4MAdqMMcQO8FUbzOEDRBoTLDIpgTiJMnMgsWpwUnRQ1kZwU4ymNtS8DvbT3gX1RanFmkSF1rLI2W6-l3r-_OKgmvOYI3MHvqyMRyQHrrfw2SlfHexklwW6rrzXqlVj_AlZcrbyHTaMoZNcyFXV_w.jpg",
+      "source_published_at": "2026-12-31T13:53:40+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T14:16:53+01:00",
+      "published_at": "2026-12-31T14:16:53+01:00",
+      "expires_at": "2027-01-05T14:16:53+01:00",
+      "image": "images/2026-12-31/B01J14O3JE.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B01J14O3JE.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261231-67165",
+      "asin": "B0GR9LPTP2",
+      "title": "HP 303 Nero e Tricromia, Confezione da 2 Cartucce Inchiostro Originali",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 HP 303 Nero e Tricromia, Confezione da 2 Cartucce Inchiostro Originali\n💰 A soli 40,90€ invece di 49,99€ (-18%)\n🔎",
+      "price_new": 40.9,
+      "price_old": 49.99,
+      "discount": 18,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GR9LPTP2?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GR9LPTP2",
+          "title": "HP 303 Nero e Tricromia, Confezione da 2 Cartucce Inchiostro Originali",
+          "price_new": 40.9,
+          "price_old": 49.99,
+          "discount": 18,
+          "amazon_url": "https://www.amazon.it/dp/B0GR9LPTP2?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67165",
+      "source_image_url": "https://cdn4.telesco.pe/file/U3trj71rOU9_PttBFV9aT-I5ISYUScHS2AgTkp_2K17FONu_30auSJAVzCDzdRiJhnI7Z8dmdqHU__D9tnkxSbL66wAt3wAdC7lwEc2fv4xCTR_kbIvtYTqsfLxF0k_J9coNzRi_uZl1QaSXxDT0pwz7QMLeu7PzL5_yyZe5IsJz_y1IfwnP6pU3zj5-R1sfqDTlPENU6l521UPSRp8oTivIScZzWluddvufR0Xu7e4EL6WSR9TukH4Xu-i5IKY0RRK_Q-4ImgL7_vvDGZNQW1KLaH3p2oqAtBgLXHjPbPlpp1fufK-n-049wx2w8hV_EdJLTbeCd6X6LGdQpasakg.jpg",
+      "source_published_at": "2026-12-31T14:09:04+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T14:16:53+01:00",
+      "published_at": "2026-12-31T14:16:53+01:00",
+      "expires_at": "2027-01-05T14:16:53+01:00",
+      "image": "images/2026-12-31/B0GR9LPTP2.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0GR9LPTP2.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

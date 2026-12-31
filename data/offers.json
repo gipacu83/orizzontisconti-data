@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:36:59+01:00",
+  "updated_at": "2026-12-31T16:53:46+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -16350,7 +16350,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67132",
-      "source_image_url": "https://cdn4.telesco.pe/file/hsUG7H74U2oFey0XpniMl36WU65A_6oGJG1KGMbXMZUMZ_q4G2LD3SHUF_F5Y62qV5wgQBAvwi1v1Ik28eLsRV6B3ZvdvLtXYSaisvq-9VKOjjJjeZ3_LhXP5JILKffPacTGBMTopx7SbjRF-HqGIcLYSFFUTT9raT7dRv4U4snnXS8hEWQaGKvZe4t5lPT0-wYNtMIzCh9IaC9_VHPwVIYyy0nZuOUTfopCUfPuY9Rk7BL0dJDbWbbz2bHvV-QYhM6EX_Mxtp8XhL7aHSFaenkAZU3Cow5sLe8qV5npbJuP84kVa1dtTh-HUMc04_m1LxBRj-DwzJaG2O-llXqmng.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/TWWmo6RhXsj8gBR6EIDHmE8ZqzhrbV-FQOTjyBvlqZ6kdGTfPteVr7vykn1g3GjPBjs8nJmQfiP_Yd0dQiME57R0a9lmig9IlyHlrSn07Ac6lOOVUivIIywMtN6rnfAINVM3CH29gsFivb9VMwP52Wf7GHvvtFdh1ao1kirD6-BSyXphn0lWI0ab53p-7V_Szo4ugVzDTtWioufxF-709vjD_KGhs3vveTqvvOQRrepEEnCeEMCP7tvyjh7wfw9Rtw5vexQbxKGDUrNBAQ2PQAD5KC8vOuAf70XvRS4dUF6xTMPA6vsK5OfWIri7SXijKxkSRLZlGfIRM5BIeor6AQ.jpg",
       "source_published_at": "2026-12-30T16:58:45+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18541,6 +18541,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B078W5HNZT.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-31T16:36:59+01:00"
+    },
+    {
+      "id": "20261231-67175",
+      "asin": "B0H26LB25S",
+      "title": "2 Pezzi] Luce Notturna da Presa con Sensore Crepuscolare, 5 Livelli Dimmerabile, 3000K Bianco Caldo, Modalità ON/OFF/Auto, LED Soffuso a Ris",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 [2 Pezzi] Luce Notturna da Presa con Sensore Crepuscolare, 5 Livelli Dimmerabile, 3000K Bianco Caldo, Modalità ON/OFF/Auto, LED Soffuso a Risparmio Energetico per Cameretta, Corridoio, Cucina, Scale\n💰 A soli 10,44€ invece di 19,99€ (-48%)\n🔎",
+      "price_new": 10.44,
+      "price_old": 19.99,
+      "discount": 48,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H26LB25S?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0H26LB25S",
+          "title": "2 Pezzi] Luce Notturna da Presa con Sensore Crepuscolare, 5 Livelli Dimmerabile, 3000K Bianco Caldo, Modalità ON/OFF/Auto, LED Soffuso a Ris",
+          "price_new": 10.44,
+          "price_old": 19.99,
+          "discount": 48,
+          "amazon_url": "https://www.amazon.it/dp/B0H26LB25S?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67175",
+      "source_image_url": "https://cdn4.telesco.pe/file/i953tLCSGxe3g57zBr5WTHgtCI6Xc9MhkOxSidJtKztcK5XNXNAHZ-U-Uw5wdA1GApaagUHEDrjW0QN23SL1OpFps9G62dtRDQa4WHLRmeOMaT-J9kFYUu8jahkE6XB5zmcTtazJbp_VNKNk8ppLtgrrWnJ6d-991HFqKxaNqtvY_44XE7Vq0Bo2-VbtMpSXkwPfO1vR-I5-0qGdnKx1xrKQvj4h0VRVpTueXF_OC4EdtxMgmRwrAjhvaNWZx24zRRJRnD6gFZm5j8FR0nEqT7CI4TZIQWGyfzFDK7wbRI27rxEkg9lwgpcWF7aji3ciWWGlEggTetuh1JhmqHsBow.jpg",
+      "source_published_at": "2026-12-31T16:43:00+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T16:47:15+01:00",
+      "published_at": "2026-12-31T16:47:15+01:00",
+      "expires_at": "2027-01-05T16:47:15+01:00",
+      "image": "images/2026-12-31/B0H26LB25S.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0H26LB25S.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

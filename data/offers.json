@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T10:06:41+01:00",
+  "updated_at": "2026-12-31T10:20:44+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -12752,7 +12752,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67063",
-      "source_image_url": "https://cdn4.telesco.pe/file/cK0n14CuhSWZ0ql9_adfkPVQFZi4yrCNab0y4PBii46Yce4jpRZ9SWUDMfKUAoUxo6UBOx92sjY48KDAQGNgkeShbktkin6VXN4-iqI-TPVCyXh4X40ycZHXyFFBC7IVDCPo4-YyXXdMvFXQjTfTk85t_-3q_f9Tk_rZov3FoAgiq1LT5w_3TmhSFLc2oNuRO5esedYsjkY9NpahAXVVVP0fKwLc8NGQOzwz2Cu7dD08pyP57YWpue9eqEUQ0Z__2uk5xWHcmo9CDIa4H_cj6gc-vrsqSWp6bkHqy5ZEonCnaGy5cXd7jI6VGXzldOSmISvkvVIJTMaI9YHYmiCDrQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/tYa40NLNLZllJJJpP66rqV1CgpRZPifqLpue3ph2seWCYRot9DR_Zvu1vfwpUe64d5ZxZM_2rfobkzqFs1qRnHTu5cJlVIp4UU7rZqi25jPq1zhhrVUacAT6RpU0AUwjArIVfjfmYVxFtGZNQ2KiQ6KBlV5dzwYj4itk17NOcjQe78-w604dyJNuVifVHoO34iY9xUauXe8flM6xO7MG9Xj7BIjlDoFrqkRBdZEJEHdUzPdsG_TdYT2iQswgScjdpbkhekqQMwbVN13hy9NuJ1sZAoPFguXaHhPiu24hcj2gJI1KLjtQvW6J9OtiYfzXFOFnLHtBf9oxHMWfqRUJ5Q.jpg",
       "source_published_at": "2026-12-29T10:49:07+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T10:06:41+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -15118,7 +15119,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67106",
-      "source_image_url": "https://cdn4.telesco.pe/file/e9whnJTAm12ZHs6g1Silr0ar8lIv2kuwHaqadGfaGddxGC80kSK1ze493Ij6RTZ7FyUkzHK2i5Ts5wFFdpBcYUjnTYGzg5KJVWHy_VJyWw7w9jMqP22qjJdV5OB2-ki34gvlvCJg23cy5J9LsZ51KInjyOS2HZMhqwZA4iiF4_t-HkveZq0q2SQB9BBNDYzwLwHTzNw0wwsFSUW9jeR7Gc003stmSJpYShANHyBM4zeKFiZKxa41YVRvv0eW8IGcRwi0r9_gRChXYVW_I5lEG0YmjCUV9uKqHgylgjLoHp3970kvFKSJtR5tFfW5UYzNWZ3depkhqWMJvsJHPnvMFQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/GYCiGC7jJ_x4gl5qlFxJy4wB631dveRRvRWeV9GpISc--h08WNsyhSLlx7GCW4-TCCvVTZcpJJIUhvBDqd4pU2AIOeC7OxtIggZYMa0CJ_xxEMuS8CVJtkLGponLSLtAk8mE7yMRQp8HYIzY5l4oVRH-Y0z8xnviyeidoR755O432mYVfa8sSEuvWCgTFe-gftfwrhzNNbky59_HmCh_ASJCe6ut8gf314LrGZb_PzNgbnrz-Tp9j-_lAWiGG5sxfT2NnFmXCRjxKXIbV6sStFZchlE5IKawTo3ElzPEwyPeYpaigblgSn28yrxYGat2Y-NplHSd1zZLoDNYhW2rjg.jpg",
       "source_published_at": "2026-12-30T10:18:33+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -17376,6 +17377,31 @@
       "image": "images/2026-12-31/B0DSW6SF34.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0DSW6SF34.jpg",
       "image_source": "channel_logo"
+    },
+    {
+      "id": "20261231-B09S3V73RG",
+      "asin": "B09S3V73RG",
+      "title": "Nostromo - Filetti di tonno 6x180gr",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 15.6,
+      "price_old": 19.96,
+      "discount": 22,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B09S3V73RG?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83946",
+      "source_image_url": null,
+      "source_published_at": "2026-12-31T09:35:27+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T10:16:44+01:00",
+      "published_at": "2026-12-31T10:16:44+01:00",
+      "expires_at": "2027-01-05T10:16:44+01:00",
+      "image": "images/2026-12-31/B09S3V73RG.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B09S3V73RG.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

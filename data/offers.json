@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T09:06:57+01:00",
+  "updated_at": "2026-12-31T09:20:55+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T09:06:57+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -14822,7 +14823,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67102",
-      "source_image_url": "https://cdn4.telesco.pe/file/qRpYsSRbMMMoyc02Y_k65xL6WaMhysPtXTf5BxzFTKt-5RekancNyLU3LLt9IkZplfTD9oeCtD76J5liLq-vH3srQOUDdil_yAUKfLrJql-2CcT8ZBkRhoRoDLVRpiwJGzSETYd57qw23yuQTiF4GPxqUAxvYVNRmhxy5625G81vPfIv2ZpW7W-mK-I9X1SBzJVplJrFA1317amg6d1fR8VWhkAsVDJpxckemiohmFzGqXqfq-VNy4-ln92XzwEle2734JXWGnYPvo3CvsIYo_I3YSxJEnSXNdQyXFiuiBfhFId7Xo1wB2MHWNk1bZDvIfPzsDUhXAs-12PLf9MmOw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/JgPKlCOghuRfRI2PX5F_RMAwUIeyDwFgBBBLi8vxRFvI3VR0qxa2GAH8sNOIBwwVBf2FzRX2FEIQaGmV_0ZK46hssNzWqDr5-lvU1IdKT8v_6DEP1tsW4Tp_l-Sdf4xA5AKebRl_o3vB2-Xzmb4wRyvosXeD8ynfsOJNOfoGOTHkORlvQUld9Lq_dgVj6qEHr2SnhVsy42BcQm1j4XoBXb3MMXX9lStxVvKurl4bPj7Y0tODLxkYSr3oNue9c4AjkpYujVQxtHwo9XG1HGt6vGcqT4R9KAIvSDTRTlpbgx_tNj3OdZXTqKtl4zIZjXX_b0KQSTWWH1-wVkZBN-vrVw.jpg",
       "source_published_at": "2026-12-30T09:16:56+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -17190,6 +17191,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0F853V82B.jpg",
       "image_source": "amazon_logo",
       "logo_small": true
+    },
+    {
+      "id": "20261231-B0864K8V7S",
+      "asin": "B0864K8V7S",
+      "title": "Classico",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 4.49,
+      "price_old": 4.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0864K8V7S?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83944",
+      "source_image_url": null,
+      "source_published_at": "2026-12-31T08:49:16+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T09:16:39+01:00",
+      "published_at": "2026-12-31T09:16:39+01:00",
+      "expires_at": "2027-01-05T09:16:39+01:00",
+      "image": "images/2026-12-31/B0864K8V7S.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0864K8V7S.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261231-67146",
+      "asin": "B0BNYSVV3J",
+      "title": "Tapo T315 Sensore Temperatura Umidità Smart Display E-Ink 2.7 Hub Tapo",
+      "category": "Casa e cucina",
+      "description": "👀 Tapo T315 Sensore Temperatura Umidità Smart Display E-Ink 2.7 Hub Tapo\n💰 A soli 24,99€ invece di 29,99€ (-17%)\n🔎  \n⭐ 19355 Recensioni: 4.5 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 24.99,
+      "price_old": 29.99,
+      "discount": 17,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BNYSVV3J?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0BNYSVV3J",
+          "title": "Tapo T315 Sensore Temperatura Umidità Smart Display E-Ink 2.7 Hub Tapo",
+          "price_new": 24.99,
+          "price_old": 29.99,
+          "discount": 17,
+          "amazon_url": "https://www.amazon.it/dp/B0BNYSVV3J?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67146",
+      "source_image_url": "https://cdn4.telesco.pe/file/RFxRQuVBsp7RLyv6euznr0ZOI2UVcWiIb9SY6Ps_MMsD56wGz9u1WdufSu6OoCwrOJv3qbB9Ev3X-Qh5xf7OqDWW35deF1Mejuf-LAV8FRN5gnus9DTdZZ12t08iN924sXqT_KW3bGnDlDhxm9ZCySkjNOoJhNhAtI8-5FjFopv8NwAfU4lfTPZrznnr-_7fQT6-saNVD7lz4Q7mJJXJ2P2qhMRiSAVXfeTqzYzoo2rJrQUDkOpgm2HBvlH3XV1XV4Y_xGppgm7U4EZcgwuRSGZgv5mdDx3HNq-qqza5EjUZHY0h40fWIqYLdnqsyD5LOvUcr5O26_dq73dnC6368w.jpg",
+      "source_published_at": "2026-12-31T09:01:31+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T09:16:41+01:00",
+      "published_at": "2026-12-31T09:16:41+01:00",
+      "expires_at": "2027-01-05T09:16:41+01:00",
+      "image": "images/2026-12-31/B0BNYSVV3J.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0BNYSVV3J.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

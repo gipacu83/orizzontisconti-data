@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:09:13+01:00",
+  "updated_at": "2026-12-31T06:09:16+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -12841,8 +12841,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0GK268DXX.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-30T12:16:51+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-31T06:09:16+01:00"
     },
     {
       "id": "20261229-67064",
@@ -12878,8 +12877,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B07R29FDWX.jpg",
       "image_source": "channel_logo",
       "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
-      "telegram_published_at": "2026-12-30T12:16:51+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-31T06:09:16+01:00"
     },
     {
       "id": "20261229-B0GYSCC56H",
@@ -12905,8 +12903,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0GYSCC56H.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-30T12:22:26+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-31T06:09:16+01:00"
     },
     {
       "id": "20261229-67065",
@@ -12941,8 +12938,7 @@
       "image": "images/2026-12-31/B09ZBKRMG1.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B09ZBKRMG1.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-30T12:22:26+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-31T06:09:16+01:00"
     },
     {
       "id": "20261229-67066",
@@ -12977,8 +12973,7 @@
       "image": "images/2026-12-31/B0976XLG3T.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0976XLG3T.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-30T12:22:26+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2026-12-31T06:09:16+01:00"
     },
     {
       "id": "20261229-67067",

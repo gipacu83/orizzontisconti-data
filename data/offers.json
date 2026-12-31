@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:29:30+01:00",
+  "updated_at": "2026-12-31T16:36:55+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T16:21:43+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -16315,7 +16316,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67131",
-      "source_image_url": "https://cdn4.telesco.pe/file/dDn5UGk4lbF1_79u6nqPOzK61cHU2M5B8c9oQ0NrA_VynJ4RpE_03oeHvXSXPe7iYE1iygK0jOcndPzSsorQm76RZbLQOzmD40panbEag3EVZX-3YR6xR49a0U6jI44NH4BblXzI7UBoC4SymAfzuU3QCp-MEWxy_kLFxWqBe6ZWHniDg2Iey-Xnsn181TxL-z-WnwtzKoKjPYSh-5U1i5qGk238jKy9X_Y7Fmd6WEZc46TC7IeSt8ttzM4yHuIH4BOJxx6_RQLmOM701BGhKoB8YfWv9KvfbWT06-vCgo-rv7xLGSFLReKwCn1aeXckn3ZXzBzh3YSr3y4H5iC_fw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/ZnAcbPfZjCGProTMiQ6sVkyH_8VzWhYSxoo2IC7rHRA-ixCefAnwznuqW3Rmf5El0PXHwA3ain_fmN4A_MNJMmfc5ko38hZ83_0q8t4k-ze_QiyIBFQMS-jqlzfY_1bWDRxs6uX-K_e4VDtJSnzTixiQhOEeUosiEdKHcUSj5wBbEsZhwH5rbwL_6VxNXaMgjBWFW2kEOBoG50vkg4ojF_DuJt4TT0xr58jc1mGghZQovpAngsDBZZLHlC1nocuuAAJsgmNTZA2rves6O8aqBCP1LcbeDD4JI04J1yFlf7w-HPMfSNDSSf4EPV-W5AeYgAxBElIVgPVN6WGn9wVgjA.jpg",
       "source_published_at": "2026-12-30T16:43:21+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18506,6 +18507,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0B6CHGK25.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-31T16:21:43+01:00"
+    },
+    {
+      "id": "20261231-67174",
+      "asin": "B078W5HNZT",
+      "title": "Bosch Accessories 2608577273 HSS PointTeQ (10,5 x 87 x 133 mm) - Set da 5 Pezzi di Trapani per Metallo, Acciaio, Fusione o Plastica, Grigio ",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 Bosch Accessories 2608577273 HSS PointTeQ (10,5 x 87 x 133 mm) - Set da 5 Pezzi di Trapani per Metallo, Acciaio, Fusione o Plastica, Grigio (Argento), Ø 10.5 mm\n💰 A soli 24,41€ invece di 26,23€ (-7%)\n🔎",
+      "price_new": 24.41,
+      "price_old": 26.23,
+      "discount": 7,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B078W5HNZT?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B078W5HNZT",
+          "title": "Bosch Accessories 2608577273 HSS PointTeQ (10,5 x 87 x 133 mm) - Set da 5 Pezzi di Trapani per Metallo, Acciaio, Fusione o Plastica, Grigio ",
+          "price_new": 24.41,
+          "price_old": 26.23,
+          "discount": 7,
+          "amazon_url": "https://www.amazon.it/dp/B078W5HNZT?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67174",
+      "source_image_url": "https://cdn4.telesco.pe/file/VFsvWb-PjzGbS1Pxf9VwyZA21VirbQw0aw56-c4OOdIk1totnzgnOJ6vKiE_Uqsi4uVf1bXrY05vhb_GLJNK0rrpAHK2jGt32SrCQfJOwACR-dc2LEgYL3Q_a9W-C4tzumxa6mOg0g31SNAxmWoWofwAlykqC0kmivO8oy-bzRmr4XlcZY8UHo3MEjp5AJCELdLSJDV0PdWTPGCs5ECfxDHhLc3y3XNRVWs0ROZgOMfzrOjQYgo1dkDVHk7-kSt5bCeeGAy5TvYeKb71a8B9GP4lN_pDgL_xIQGrwCJDlW-6W0X2Y7J4_Qye8k_R9bqCBEjJJc9HfwOnuQU6RManlw.jpg",
+      "source_published_at": "2026-12-31T16:27:36+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T16:32:01+01:00",
+      "published_at": "2026-12-31T16:32:01+01:00",
+      "expires_at": "2027-01-05T16:32:01+01:00",
+      "image": "images/2026-12-31/B078W5HNZT.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B078W5HNZT.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

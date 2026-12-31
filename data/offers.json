@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:37:35+01:00",
+  "updated_at": "2026-12-31T14:55:04+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T14:37:35+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -15965,7 +15966,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67124",
-      "source_image_url": "https://cdn4.telesco.pe/file/VhRMlepfOQEqPs9Q8N0Asnf0FUkGgJTGDF34p_LW8tXza4aJ7zf7U48QHOFgbRLFkTO6528eHOT9YzkoKz9UPax2MEnHL-hLFQlfCJvgN1Tuw-DnhBCPsH7MB_8XX-PrZR_YXUAag10XxadtknI2AyhLKLspWGo-CiHksvsKsMoWqtyihK592tsR8xdBGsvAfiw6GVDopaZa66zHaCYo9yuXzHM_jnhzYkcywOZ-vSNjFi_xtMu9ds1k8rXKv6apgfn2UdHSbnYi4vG5ybY5qqOj6Av5qqt6SmhKJSVIQWP4O1fVLrh_n1FZC41ULb2Az6GCbHFWLJIuAeBYjKQ1Bw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/LcRlSJw179n3EFzmKPcJIrZFuhHAEvvbYmMtlNkng7my-B3qSVghlHtmI4b1nFykX0jwo9bOAljhVww0852v2QjVjXXYe11Yykif0KBjsLSDhVMv45JCvdbZL4Gg_0HBvbZIZDfdRez8P6JZGWrbRW4RFu8oyZFWyPBNvJ7iuoZMsvhmwH7UYliQGDJ8sa7Sr_ydH5TZun1tVu_S2bTdhLUMlacpVXXI0IBCUg2LItEie0BdHV5NRSXJIt1e6GC7xvDJgQ50Va9dQT29q80xWQCjkAfFXSwWsNBkV5S4B7yFeRii1uKuZlwfBySQb-aE73gORMj3BHCZzCu1K1Rstw.jpg",
       "source_published_at": "2026-12-30T14:55:38+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18169,6 +18170,40 @@
       "expires_at": "2027-01-05T14:16:53+01:00",
       "image": "images/2026-12-31/B0GR9LPTP2.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0GR9LPTP2.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261231-67167",
+      "asin": "B01NCXCY4L",
+      "title": "Bosch Professional Set Punte E Bit Per Legno, Pietra E Metallo, Accessori Per Utensili Di Foratura E Avvitamento, 103 Pezzi",
+      "category": "Casa e cucina",
+      "description": "👀 Bosch Professional Set Punte E Bit Per Legno, Pietra E Metallo, Accessori Per Utensili Di Foratura E Avvitamento, 103 Pezzi\n💰 A soli 24,99€ invece di 29,90€ (-16%)\n🔎  \n⭐ 8286 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 24.99,
+      "price_old": 29.9,
+      "discount": 16,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B01NCXCY4L?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B01NCXCY4L",
+          "title": "Bosch Professional Set Punte E Bit Per Legno, Pietra E Metallo, Accessori Per Utensili Di Foratura E Avvitamento, 103 Pezzi",
+          "price_new": 24.99,
+          "price_old": 29.9,
+          "discount": 16,
+          "amazon_url": "https://www.amazon.it/dp/B01NCXCY4L?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67167",
+      "source_image_url": "https://cdn4.telesco.pe/file/BYgHE98KTzILzB74WFCdKQvFjUpcLWw3temKQNeVQobkTZUiuzqcx81SgxOit3LvAvF6bn73wHuUssibbxkraTACyHMbxAmyHaG3xxHol2-PWlr_QTmLM5Xh2l7XFqGEwvqsMuE0kV0L-s8LTOivR6ob106o7aXBG35xhLCdnJMPLR7aFT1ITAHxSuVzjIKxeoULCgXeOPnEQ5w2ix1f_uChcWWovyLwBXnMG8c6oMC3CpM87KC3VkgHgpOd9INaiCfa_-NumNyPvjnlkd8dbmW2aKYA5Fuug-32W_lpN24mXFNYWf6XFxSIpmo2fd1mXX2jVlWiT_nvByxCfS17RA.jpg",
+      "source_published_at": "2026-12-31T14:39:50+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T14:47:28+01:00",
+      "published_at": "2026-12-31T14:47:28+01:00",
+      "expires_at": "2027-01-05T14:47:28+01:00",
+      "image": "images/2026-12-31/B01NCXCY4L.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B01NCXCY4L.jpg",
       "image_source": "channel_logo"
     }
   ]

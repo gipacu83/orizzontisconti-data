@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:39:33+01:00",
+  "updated_at": "2026-12-31T15:53:21+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T15:39:33+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -16131,7 +16132,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67128",
-      "source_image_url": "https://cdn4.telesco.pe/file/sGo39mXl9VzEvVulG4k21kXeGqiEuD0ecO2C43PXco5GRuleowkthx3iddDMmthsQ-wGNWn0BubYH1jT2cVCB-VtI2BWTlrtJQDhwDo-jtxWJCMsryAlchN_bVsSfb7K-4Yc3T3XuROkJxmeOX9UhInAbWsPt9Pp4zMs-3uBqKe-4SYnHvaqcWlvy-b15YdF3pQ0TcDUpUY2GqaWKKhsNh-_EI73sSWsTrhgvC2maVO_GvRpCikGiR7JSCT9P-skR0VMLprF55z5NMPSHEv7bEeqEndZsA-WYH4dl-JHJ_Uez83uWhEU8ACkIq6N6V9vGAldyi6IevpWoe3TWe14pw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/jyLhuckVux-sg8t1r71tX2EWHRHdKhChXO0J0xOLuqU05NMN8J4znvTXR_mynOCdZs5_1Db4RK5iKiBLDIcLPH5_2H8aqF1X8uHW8BfZdKpQaH-dnyvhGmBuI29MYZJgxSB8rNUsaL4WSomYOolg4Bq07PQEVOe885Ier_7w3EmtZ4mSUO-_e3Wo4EnmziGl1xfpB-iT3UmqqZOM-nM9vN72wT8IkIPv4xm5r-1tA1iHhYUlFov89e-5bSmH4T64RivOsOPSxOPXFsuPL8GVPi8I5MpdXbz4elJIJKU4g2wB8_6K9CvHIR0aICRsUV-buhbvuyCJEAFvXFkoiGgIkg.jpg",
       "source_published_at": "2026-12-30T15:57:12+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18375,6 +18376,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0FZCP6BK7.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-31T15:39:33+01:00"
+    },
+    {
+      "id": "20261231-B0G369H5FS",
+      "asin": "B0G369H5FS",
+      "title": "Gingerbread Harry - 24 Mini Personaggi",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 32.5,
+      "price_old": 50.0,
+      "discount": 35,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0G369H5FS?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83956",
+      "source_image_url": null,
+      "source_published_at": "2026-12-31T15:35:25+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T15:47:03+01:00",
+      "published_at": "2026-12-31T15:47:03+01:00",
+      "expires_at": "2027-01-05T15:47:03+01:00",
+      "image": "images/2026-12-31/B0G369H5FS.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0G369H5FS.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261231-67171",
+      "asin": "B0FR9RDLWM",
+      "title": "Colgate Max White Purple Serum 40ml, Booster Sbiancante Denti istantaneo, Sbianca istantaneamente, Formula a doppia azione per denti bianchi",
+      "category": "Casa e cucina",
+      "description": "👀 Colgate Max White Purple Serum 40ml, Booster Sbiancante Denti istantaneo, Sbianca istantaneamente, Formula a doppia azione per denti bianchi, tecnologia correzione immediata del colore\n💰 A soli 9,99€ invece di 19,99€ (-50%)\n🔎  \n⭐ 2671 Recensioni: 4.1 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 9.99,
+      "price_old": 19.99,
+      "discount": 50,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FR9RDLWM?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FR9RDLWM",
+          "title": "Colgate Max White Purple Serum 40ml, Booster Sbiancante Denti istantaneo, Sbianca istantaneamente, Formula a doppia azione per denti bianchi",
+          "price_new": 9.99,
+          "price_old": 19.99,
+          "discount": 50,
+          "amazon_url": "https://www.amazon.it/dp/B0FR9RDLWM?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67171",
+      "source_image_url": "https://cdn4.telesco.pe/file/K1DLoEuJAa4IOY6U0_S_2lHz32_YZ12hzYYfLVi-W7r_Tf8T6hqxpXmrbCp8Ajy5uXgAr9HTseczs0MlPNhKvIwVXbfmyRPswLmbT-CbnJ1SEaACdRbi-1xnb8NiJslYbzkb791etY-yE_Ks_gsQiUqtTaQxX9wb55x_N6lvVzQKO3GIK7cr0SVuyLTr-KKwoPlQ4itklV_wcVPuYdQ9G4W1OXFbYYG8x5UaVqZAqbut-yDrkKosWcTvOJ3ep1SSjPVcf4GpyAVFXdsi3mZwm7GXuHVGEaPtopsdk3w5wTt2Z0rZykpsYQI2Hy_WjtzPqNam3kpf8BEJv0VtLJfvYw.jpg",
+      "source_published_at": "2026-12-31T15:41:26+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T15:47:07+01:00",
+      "published_at": "2026-12-31T15:47:07+01:00",
+      "expires_at": "2027-01-05T15:47:07+01:00",
+      "image": "images/2026-12-31/B0FR9RDLWM.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0FR9RDLWM.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

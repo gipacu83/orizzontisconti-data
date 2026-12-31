@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:30:50+01:00",
+  "updated_at": "2026-12-31T15:39:30+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T15:30:50+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -16096,7 +16097,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67127",
-      "source_image_url": "https://cdn4.telesco.pe/file/B9EcBAHwQMhAl7V8vIX5pjrlz_hGev0gfylTELSSRV3KUf2tMaM5sbqej80XimDvEStc12TJZcdSjXwiJ0GZ_M84l8ccxpk09J7m8EqTiklM_vCYso6cU2mha2zhKZMLqi--YcUV-syqimuq33sf1ZI7cYMDiyypUlhCA9tHt0Qh_Nle8rnXEkXwgV54jMbtoUTSEjc4WVEg00TPEoPb39386Bkr5KA1A0L7c26LprP1EfIVM-zzKpKedHyIYUOO9l9lvBvV-Bklr4a-ThHkrxtvT85N13b4HlLjO85YuRdhR_RbxPtoQZvUuBVLF-eqtryFhXA1Pahjtt5cukiMjQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Ipmk4PkzVCQ5NpumA7KYb1dgawa_AhSdDor-U8_yhsT8v-OECzU1A97y4T-V3q2Tzro0GIlNW70SwReJD00XX7a8cSjZTfhZfwcNKFTKCjL31NTUz_Fg_HV7waK-bqgnGj0bwstOJcgdmkoy5F24AqXTlBRTqhFahRI4TM-xfMTXuUIQ4GM6Bx4i4Am-eBohQqceqPaKR7ULpGCt-YhrftKoDbd5q0AS7spd9oSFapCk8UhP9Q442TYrATDF09jV7jRHWMQs6HF7TOKKrCVdnPhxC--YMlUGCfSd4NSllc09XChfqljltErTCq2lhQz7dgSF6vxB6BP4I8GgNaKQdA.jpg",
       "source_published_at": "2026-12-30T15:41:48+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18337,6 +18338,40 @@
       "expires_at": "2027-01-05T15:17:36+01:00",
       "image": "images/2026-12-31/B0FMQBG11X.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0FMQBG11X.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261231-67170",
+      "asin": "B0FZCP6BK7",
+      "title": "Tapo P410M Presa Smart Esterna WiFi Matter IP54 Energia Alexa Google Timer",
+      "category": "Casa e cucina",
+      "description": "👀 Tapo P410M Presa Smart Esterna WiFi Matter IP54 Energia Alexa Google Timer\n💰 A soli 18,99€ invece di 24,99€ (-24%)\n🔎  \n⭐ 576 Recensioni: 4.7 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 18.99,
+      "price_old": 24.99,
+      "discount": 24,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FZCP6BK7?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FZCP6BK7",
+          "title": "Tapo P410M Presa Smart Esterna WiFi Matter IP54 Energia Alexa Google Timer",
+          "price_new": 18.99,
+          "price_old": 24.99,
+          "discount": 24,
+          "amazon_url": "https://www.amazon.it/dp/B0FZCP6BK7?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67170",
+      "source_image_url": "https://cdn4.telesco.pe/file/RPkAf45Xvp1TS0NfKrxN7LhiEvnsviSVld-zNzlBeGzIjTVnNREHVFO9uXLK1AnYduWcMZ7hZcFPpNHTFjNumPyFLBGLFSILajqjH4qYCa4P-imO290mLryaOe8WFdoRO62Fk_UZIXm2jNKzau6QR2Efkq5blDENrXicPEcNX6jaLSOmgeUR2IjLAGlEFNCAlpspCXcQcO_huBFW4E1kibOoYPTZVESTYK6WxjgUnHE21lesuJodgO2eDffhTZba0zjN1mC-BKlm6AshJt6Aulyhb2ENocKu1ovcXA9MVJ4YeQ7bVGX91Uu-mrVD82qKwoSrhxJHL6IsUmZP-oT7cA.jpg",
+      "source_published_at": "2026-12-31T15:26:05+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T15:32:23+01:00",
+      "published_at": "2026-12-31T15:32:23+01:00",
+      "expires_at": "2027-01-05T15:32:23+01:00",
+      "image": "images/2026-12-31/B0FZCP6BK7.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0FZCP6BK7.jpg",
       "image_source": "channel_logo"
     }
   ]

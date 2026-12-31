@@ -7,11 +7,12 @@
     "errors": 0,
     "queued": 76
   },
-  "last_run_at": "2026-12-31T08:07:04+01:00",
+  "last_run_at": "2026-12-31T08:21:44+01:00",
   "last_summary": {
-    "new": 0,
+    "new": 2,
     "skipped": 203,
-    "paused": false
+    "paused": false,
+    "skipped_no_image": 2
   },
   "paused": false,
   "seen": [
@@ -198,6 +199,8 @@
     "pallok/83939|B0H369CMJN",
     "pallok/83940|B0B5CXR2NN",
     "pallok/83941|B0HF1TWNCX",
+    "pallok/83942|B00DQMLUXU",
+    "pallok/83942|B0CNPW21VH",
     "salvatore_aranzulla_offerte/66866|B0FHJRWHHM",
     "salvatore_aranzulla_offerte/66867|B0FJD6ZSCG",
     "salvatore_aranzulla_offerte/66868|B0F1TGSYJ6",

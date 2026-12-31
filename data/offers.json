@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:07:08+01:00",
+  "updated_at": "2026-12-31T08:21:44+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T08:07:08+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -17031,6 +17032,56 @@
       "logo_small": true,
       "telegram_published_at": "2026-12-30T22:40:37+01:00",
       "telegram_dirty": true
+    },
+    {
+      "id": "20261231-B00DQMLUXU",
+      "asin": "B00DQMLUXU",
+      "title": "Coca-Cola Zero Zuccheri, 24x330ml",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 14.97,
+      "price_old": 19.74,
+      "discount": 24,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B00DQMLUXU?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83942",
+      "source_image_url": null,
+      "source_published_at": "2026-12-31T08:09:29+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T08:16:41+01:00",
+      "published_at": "2026-12-31T08:16:41+01:00",
+      "expires_at": "2027-01-05T08:16:41+01:00",
+      "image": "images/2026-12-31/B00DQMLUXU.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B00DQMLUXU.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261231-B0CNPW21VH",
+      "asin": "B0CNPW21VH",
+      "title": "Cocco",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 11.3,
+      "price_old": 18.54,
+      "discount": 39,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CNPW21VH?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83942",
+      "source_image_url": null,
+      "source_published_at": "2026-12-31T08:09:29+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T08:16:45+01:00",
+      "published_at": "2026-12-31T08:16:45+01:00",
+      "expires_at": "2027-01-05T08:16:45+01:00",
+      "image": "images/2026-12-31/B0CNPW21VH.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0CNPW21VH.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

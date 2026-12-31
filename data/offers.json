@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:38:00+01:00",
+  "updated_at": "2026-12-31T13:51:45+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T13:38:00+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -17736,7 +17737,7 @@
       "coupon_page": false,
       "amazon_url": "https://www.amazon.it/dp/B07XL3VL44?tag=orizzontiscon-21",
       "source_message_id": "pallok/83951",
-      "source_image_url": null,
+      "source_image_url": "https://cdn4.telesco.pe/file/gTOEF_1d3zlDIRCIeL8TX22FstTqQkcekA1bXi9GIWvgORmgOZRM0Tx0OgKvOEcaOC51ttNHv3RrnZVAKKbQvAbcA8nACnwnfu-5nPFG6BCWthZ7qT_vOMb6hdhNOhnFqEquZbdlSc1s_k8Bshzmln83MyPa1xniL1BPMnU060issK8vzoGhhmZwoDHFyP_JKOKenXYRtUy7Azua6FjnpEXUbSJDIgJe9kpYZKnnfTqshd87-497kHwEHRPC3F4-lIaKdN-aTbmyc3Rz9GUDi_G4KIdAgNvQILoEBJOfm5NCQ02h4vvqYf9WsdXQA_XF-DCZDFwTV_D0hewsoUtunw.jpg",
       "source_published_at": "2026-12-31T11:49:00+01:00",
       "status": "published",
       "telegram_status": "pending_queue",

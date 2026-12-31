@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:07:19+01:00",
+  "updated_at": "2026-12-31T12:21:40+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T12:07:19+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -15528,7 +15529,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67114",
-      "source_image_url": "https://cdn4.telesco.pe/file/dWUijaQs7edZ2fWuyef3VULzg7JJCAnINMWFs3ef_sFdhIdxb3wAcmtpA5-HpVyP0uMJ4I8LSprZo8BDdKXFppLS3i7QNPte-Ug44FRUOBIISnkCYU_HybYn7ojxaebUxg05OCGU-nBM7Hj0Pg1gEE2j5WLNAhqix4_QTqM1bieyAhsO9KF4wa-jEWOpXeFdQnTYOsMT2noXnX5EgWwY3GTwvhE_7M5PAIt5bezP16-ftBw0coiBvqkpdleSfCCIywgrp9DMJecpMWDz1Bl7RTHeYzbmcoSNHAmaNzCEUuuaPZRzGahUtZw_JqAwXN_CvvlfCXjsDBFRMw_f6vO47w.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/oJr_NvvfdPpzRvVI8t7Tw2c3gIjDegyu9hSBUkg2CHOy6LDdh3L4a8_QsszZkoOFxJM6ox_gxJUD_Cn4xImt19WWKbd3lrK89FKnPWeGq_jwihEQH9MclCkNZnmtAAHNYpXtZJ5xCAkVZ6x2a4XlXz8YO2r4vSmnlyvFWzni1hetp7qusq4sxAlnswC-5QpFQnjO5Qd4ci8_O-X-Z-0zX4Wi1qhQ2WNbLDm5szM6t4hGdGUNAfSsGAkVSZy9HO6zjKF4wLoTfWzGxlL0_A_qLuFQ2ReelJiZRa9DynqYcPkH1W4p73NzRZKYzQC3PLa5NsTX6WAkNj-oUqWB9nKmFQ.jpg",
       "source_published_at": "2026-12-30T12:21:42+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -17781,6 +17782,40 @@
       "expires_at": "2027-01-05T12:02:34+01:00",
       "image": "images/2026-12-31/B07G9N1Q43.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B07G9N1Q43.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261231-67157",
+      "asin": "B0DCW9LSYJ",
+      "title": "SanDisk 64GB Extreme Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, Action Cam, Drones, UHS-I, fino a 200 MB/s, 5K, ",
+      "category": "Tecnologia",
+      "description": "👀 SanDisk 64GB Extreme Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, Action Cam, Drones, UHS-I, fino a 200 MB/s, 5K, 4K, UHD, V30, Rescue PRO Deluxe, Class 10, U3) per Amazon\n💰 A soli 36,11€ invece di 41,99€ (-14%)\n🔎  \n⭐ 3597 Recensioni: 4.7 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 36.11,
+      "price_old": 41.99,
+      "discount": 14,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DCW9LSYJ?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DCW9LSYJ",
+          "title": "SanDisk 64GB Extreme Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, Action Cam, Drones, UHS-I, fino a 200 MB/s, 5K, ",
+          "price_new": 36.11,
+          "price_old": 41.99,
+          "discount": 14,
+          "amazon_url": "https://www.amazon.it/dp/B0DCW9LSYJ?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67157",
+      "source_image_url": "https://cdn4.telesco.pe/file/Bk5CxiuMuRbLFEcD68ehRhK2wvhLF-mX_312Lo4oZeq6ZycJTDcMRpUWqH-wPScP6xPaJTxvQXnTil-WLtRvOvirQ18EkDVsy6-pg8_fFhYG7_LcPooIv2lEdpSwd7Vxx62-roJm_ydtBbCmj5jnm5woLmvEwfAiKPLhGj0Yvw7X6vgfzETl80qlZbbovBb1p87xVXcFiJCRpNuupsw7E1CVq9ZWY_SX5WYmpAq2Vxd7LUTaEEtyCF7zVt6DQxEVyohxcjhwq2qWHsjpg6EqoQ7GArXVi__4w3L8KpAMoQdlHtQ6dNr8yEF0oyA6Etcmz2RPBBe9Q4AHynO39uYMUg.jpg",
+      "source_published_at": "2026-12-31T12:06:13+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T12:16:41+01:00",
+      "published_at": "2026-12-31T12:16:41+01:00",
+      "expires_at": "2027-01-05T12:16:41+01:00",
+      "image": "images/2026-12-31/B0DCW9LSYJ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0DCW9LSYJ.jpg",
       "image_source": "channel_logo"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:21:43+01:00",
+  "updated_at": "2026-12-31T12:41:07+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T12:21:43+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -15930,7 +15931,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67123",
-      "source_image_url": "https://cdn4.telesco.pe/file/JamD2OEKdJ5-h1a4czRhVMfWmXlEj8vUWWZX2w6kRK0_NB4gtQV3aHV7szKyWDg1pNUP7HKCq1HKnA3HR2iX1tpFmdcBMExrORd1br5cKLOyJg98cqtQpKlpdwAc6JqQeOvHefsAjGysRqd21Tfk4ZU3LTUiY3Lo-K4h_X19aEXk8tQqyFNnTsbmLRShviZRgT3wGT66HeRcvFh0IdNOIzYoqWqeCui1YnlAcYylm0Vji76KsyCzN5xN-a-XjkjT3URDXH0LakvgKHytsTuHHPgE5Jx11QqWMLRDtS4G04zv0aymWkJ-W099qTBPzTIj2yieV2NQ0EhaTmScJkRaqQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/nt59_78AAWf2WZ_oM7lmRHbcTDJsLYS7cb3BBTMaL8hpUIERrf_gxuhfWXRiHhJWhg0ZVQ0XiFYghFDPKBadABY3k9tP5zG95Hp9lFWDamYbt5XzSLX_MawMXr3-tLd-7R-IfsnU4cX8fe_Rf-ee80r8Hfeh67yOSxdM8j_4QROPV6NRungGtOVY39kOJW60gixW_Kar94AUa-ecOORqR85X0vfSlu5Y8xSg6VqWGvP46_c3-9b1s1oZE1zttovKsoTMJk3OZQ-KAqBQVj2T-bSPW_1Dg83Mia6rykQh6aygAqYwnyKEpBbx_k9xmGejeLjE48gkX19G1oSt6ZI0ww.jpg",
       "source_published_at": "2026-12-30T14:40:15+01:00",
       "status": "published",
       "telegram_status": "published",

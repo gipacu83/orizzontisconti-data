@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:55:29+01:00",
+  "updated_at": "2026-12-31T18:10:25+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -16542,7 +16542,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67136",
-      "source_image_url": "https://cdn4.telesco.pe/file/CWujzQL1a2Hb__GuVTSXXboFiEg8CqjMwGNj1NvXsnpulbyfGxQqVfpSs-0YRXXqfWLYAbtP0nON90EdOFmsX_ND8WB2o-3_BADRwqwwYjNUoeDCRmJfuYV-pAXfRndpmEiLDz_VK64NrGVMfVfl_nvqa-rQC1BtFsxfbASKXMJDG2qU0GIWbb4w1bScY3WCc53jcJIrICJK81PN1bGPOEsRXQjWW8Qm6YJMQrywrAHHZ5cRIz5OwbRh-fNSmiWj5rbx7fOC55bw1DR_ItkgeE7r7ricjnS__mg5T1vtGP3OQk8OljVj8-_EdqR_3Yc4DziWrWFDZLkaLrv83gqqAQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/DMYzwmgyWK-EkF1DfKudAwMGGSYuuqu3j7GiHDt75Y4xEM2nzRYansHZVhiFPmba6U7fTmXuMqZzCZ2mTGUbLxJBPRPEWT_c73wyToVnPCmL5OSKdrbJtCuW51YxmEZmjWH9LL-eRoZZBEiW0Y8LBfQ7MPLSmcyEfjm-7kHYclG0aP0Yhc4jIvYeLQ_uwYYU_b5gu6Wdi_KSCY1tcPD3NSOlM5WkVAusBwsLwxnF2SydfSTiaKRW6PD2WgFT4X2BKVgiwG-xA3RTSGxTBQ2-5M_iQrcyViIju3LEz9Qmbf2fUH_B85HW_GjDPmFWQRXt-OzVqIcvx4mcwqTSzSfFMw.jpg",
       "source_published_at": "2026-12-30T18:00:17+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -16577,7 +16577,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67137",
-      "source_image_url": "https://cdn4.telesco.pe/file/TBO3xYtKniK8BiIq6m0lKs9GH8KDyEpWgJJXewtN0BBHZuWnPRB7Z9px1ibHxotP5hoW040VOTY7xIa0Okpg-D9YxYVEjc5wh9TP-NCO8zzzxenLfy3C-klDYmekl3E9-AGIUZRFW8hR-nox7wrEpWdFT3trZT201eSHL87km521dmw9Y8C3nGOOzK42R1T-2C_Yg295qGIn8FIsuVWXzFYZ0yi1F62gkao_zH0qSJs7UfrAWWDHavjpW5UjDg8HKNL3Z2XEjx7nxMQJsgeR5V1VEr3uk82j6yMJPnTqeCVQJUJpDc59Pcdn38B74LBRlspCrIpzFxmy7K-tQcIkUQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/FIpxZ_EsqYSkjs__WE5Au0QdxVNcW33v-PPf2Lr_3kFfY8KoRYUeNrpHB-hSCtDSVlE7jX0MCLBkII8_5Q0Qgh6k5CH3DFNNSoeSEaQ4-LSXex-Q_G6uwWD1yKf6QizMv8MOd2WU2uYozWiPvHh1XjAx7qj2RwwWWUVucnjOkETjC2A73ShKH57E3OGCThCxP1bam8B0tKhCz-mFL1ajVCtDCTxUpXMVvHLk4SIthw3SXBdnOEEMV9kMWVgHGF6YUYVMHXg0DKZzl-oTyyKtYv_l8JEIrrOR6q4QAR07tKj5CP5oaQC-f6RuQNmmBF1BL5-gJi5f_CCV9ZuTjblnIw.jpg",
       "source_published_at": "2026-12-30T18:15:41+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18575,7 +18575,8 @@
       "image": "images/2026-12-31/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-31T17:55:29+01:00"
+      "telegram_published_at": "2026-12-31T17:55:29+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -18846,6 +18847,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B07D415N8X.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-31T17:55:29+01:00"
+    },
+    {
+      "id": "20261231-67180",
+      "asin": "B07M8J529S",
+      "title": "Philips Levapelucchi a Batteria per Tutti i Tessuti, Lame 8800 Giri/Min",
+      "category": "Casa e cucina",
+      "description": "👀 Philips Levapelucchi a Batteria per Tutti i Tessuti, Lame 8800 Giri/Min\n💰 A soli 10,09€ invece di 14,99€ (-33%)\n🔎  \n⭐ 9891 Recensioni: 4.5 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 10.09,
+      "price_old": 14.99,
+      "discount": 33,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B07M8J529S?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B07M8J529S",
+          "title": "Philips Levapelucchi a Batteria per Tutti i Tessuti, Lame 8800 Giri/Min",
+          "price_new": 10.09,
+          "price_old": 14.99,
+          "discount": 33,
+          "amazon_url": "https://www.amazon.it/dp/B07M8J529S?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67180",
+      "source_image_url": "https://cdn4.telesco.pe/file/KGrgqcYEvt4t6VqtxgPYjSTzU0KjnzIlC6lzluKm2YR_xzUvbVNLIgv2w_dYYbRyBILzydFnwvxdCojRh1QJfAu29DhBHcOQzbNqb31FPdLo3aF8a3T8wle0F6N_EqBDjKcKpRSMe_Aa1wKjTeGyB50rqId7UUzF3LfXZWEpKNVSsPGEguMpRnblbLBQ-o3_Q5jqj4OAe_AvhIxEANH7ZP8MzrI3fn9IVf-d0dni-2QUfuNfWDA9qRkCVVIq-GWSDDOdFZuIozj2sxJ50OmNpfwiPbMwPeS_qM_ThpSBGPmPFIQ9AYM9aSJfHd4Bs_KTb5wOm3_MohNpg7k0e0mXsA.jpg",
+      "source_published_at": "2026-12-31T17:59:57+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T18:02:56+01:00",
+      "published_at": "2026-12-31T18:02:56+01:00",
+      "expires_at": "2027-01-05T18:02:56+01:00",
+      "image": "images/2026-12-31/B07M8J529S.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B07M8J529S.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

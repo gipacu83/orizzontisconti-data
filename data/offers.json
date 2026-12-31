@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:10:27+01:00",
+  "updated_at": "2026-12-31T15:24:22+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T15:10:27+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -16035,7 +16036,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67126",
-      "source_image_url": "https://cdn4.telesco.pe/file/CjgcAqm4zAyppmMtLTnApmdzjzoNssbtIHhYkpISe38c4MobHDur5QQykkC6lYDFhOHPqm1bch1dNvqVcBkuC6-DVRhhSqttyHNu9_2ce8mNs_ofvjHawgA4zyPyRdHM47gI6x1-5EsdlZDA7D2tGk5merxObL-oyPfJxIAjgwHMmBDWVlOccNvInbVhYOp33VSWixE1n1qhWQKkN1a5Po5qhW4b_FnWQnq39veLGdVTz4OQwdT6P473tMIfnaZ-cnWjX0OcwHImh3ysVqAd4qdqFbjA4GZOyfvgR2LbqgYS6Wfo93D6SMXzT0HD_cySg42NG0A49milGhDwaBMCpQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Vi4-8I6Aw58CUgZm09LKn0rAkpb3sql9OWsJIbM3bmAjigADmni4Z2k0fi27CUp5RPUgHIvSCMhCO0kFr3Z41FAldkfLtwNr9WMgKCq4pH4iiwH96iqUbXheMNow6rc_pcxjoCNb9JyP9soiJAH2LmQfncogEHC6qqRqttH-RjxO9Z7pWiDY5ckIrwjx29f5eTVAYrtWhiMlnZc9Xa3lxrArlBIhIW4eo89EEA9zHh1fMr6ocgxxKth1DC0DCyjIOedeEvyd0ZvQ7ywvy2hwvhJZzhVRtx_40wGQVw6RDWAxrDSHisvU2Zu7S2iFXCh6ioe5ybs1AZ5CxeKdWJUgxA.jpg",
       "source_published_at": "2026-12-30T15:26:25+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18245,6 +18246,90 @@
       "expires_at": "2027-01-05T15:03:04+01:00",
       "image": "images/2026-12-31/B0F8JCL796.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0F8JCL796.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261231-B0BM8745TD",
+      "asin": "B0BM8745TD",
+      "title": "Palmolive Sapone Aquarium 12x300ml",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 15.84,
+      "price_old": 22.33,
+      "discount": 29,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BM8745TD?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83953",
+      "source_image_url": null,
+      "source_published_at": "2026-12-31T13:38:32+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T15:17:30+01:00",
+      "published_at": "2026-12-31T15:17:30+01:00",
+      "expires_at": "2027-01-05T15:17:30+01:00",
+      "image": "images/2026-12-31/B0BM8745TD.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0BM8745TD.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261231-B0FH6HRFBT",
+      "asin": "B0FH6HRFBT",
+      "title": "BEPER Cavatappi Elettrico Ricaricabile",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 11.94,
+      "price_old": 14.0,
+      "discount": 15,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FH6HRFBT?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83955",
+      "source_image_url": null,
+      "source_published_at": "2026-12-31T15:04:07+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T15:17:33+01:00",
+      "published_at": "2026-12-31T15:17:33+01:00",
+      "expires_at": "2027-01-05T15:17:33+01:00",
+      "image": "images/2026-12-31/B0FH6HRFBT.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0FH6HRFBT.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20261231-67169",
+      "asin": "B0FMQBG11X",
+      "title": "King C. Gillette Men's Optimal Heritage Ritual Kit Cura Barba Profumata",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 King C. Gillette Men's Optimal Heritage Ritual Kit Cura Barba Profumata\n💰 A soli 40,38€ invece di 43,52€ (-7%)\n🔎",
+      "price_new": 40.38,
+      "price_old": 43.52,
+      "discount": 7,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FMQBG11X?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FMQBG11X",
+          "title": "King C. Gillette Men's Optimal Heritage Ritual Kit Cura Barba Profumata",
+          "price_new": 40.38,
+          "price_old": 43.52,
+          "discount": 7,
+          "amazon_url": "https://www.amazon.it/dp/B0FMQBG11X?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67169",
+      "source_image_url": "https://cdn4.telesco.pe/file/OPp9v6Hq8-yAdsmDIJjNCbjdJQVDdJpS-KxEujcZkp3TKAe9O_HJklUm8eqdLYOoc_PhtDvuv9I8QGF3a7vBgaXHvSxOkcvVzC1eiCwWdZnvrFE6cWtxL776jHE5WPewk8Uc6-lgLyq_prQqQjgHDVNLGBs6syWrBfu646R6vYmkSo_S-rfw90QywxuGn5tAPeqWFBzid4F5nbh3YnmzSug_7qTa5XzEgDHGPq2gYs_k7GKdVXFc2-zrQiHtSXeprcyFxKrYwKIsbo2luTLDkXN60GctMENku85REvgGFi3VBPwUAam7FbGJufPQOw1L55IqkiICYKlz8yOK4rL-Dg.jpg",
+      "source_published_at": "2026-12-31T15:10:41+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T15:17:36+01:00",
+      "published_at": "2026-12-31T15:17:36+01:00",
+      "expires_at": "2027-01-05T15:17:36+01:00",
+      "image": "images/2026-12-31/B0FMQBG11X.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0FMQBG11X.jpg",
       "image_source": "channel_logo"
     }
   ]

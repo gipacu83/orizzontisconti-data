@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:54:31+01:00",
+  "updated_at": "2026-12-31T20:06:44+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -15118,7 +15118,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67106",
-      "source_image_url": "https://cdn4.telesco.pe/file/GYCiGC7jJ_x4gl5qlFxJy4wB631dveRRvRWeV9GpISc--h08WNsyhSLlx7GCW4-TCCvVTZcpJJIUhvBDqd4pU2AIOeC7OxtIggZYMa0CJ_xxEMuS8CVJtkLGponLSLtAk8mE7yMRQp8HYIzY5l4oVRH-Y0z8xnviyeidoR755O432mYVfa8sSEuvWCgTFe-gftfwrhzNNbky59_HmCh_ASJCe6ut8gf314LrGZb_PzNgbnrz-Tp9j-_lAWiGG5sxfT2NnFmXCRjxKXIbV6sStFZchlE5IKawTo3ElzPEwyPeYpaigblgSn28yrxYGat2Y-NplHSd1zZLoDNYhW2rjg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/nt59_78AAWf2WZ_oM7lmRHbcTDJsLYS7cb3BBTMaL8hpUIERrf_gxuhfWXRiHhJWhg0ZVQ0XiFYghFDPKBadABY3k9tP5zG95Hp9lFWDamYbt5XzSLX_MawMXr3-tLd-7R-IfsnU4cX8fe_Rf-ee80r8Hfeh67yOSxdM8j_4QROPV6NRungGtOVY39kOJW60gixW_Kar94AUa-ecOORqR85X0vfSlu5Y8xSg6VqWGvP46_c3-9b1s1oZE1zttovKsoTMJk3OZQ-KAqBQVj2T-bSPW_1Dg83Mia6rykQh6aygAqYwnyKEpBbx_k9xmGejeLjE48gkX19G1oSt6ZI0ww.jpg",
       "source_published_at": "2026-12-30T10:18:33+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -19091,6 +19091,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0CJF4PXD1.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-31T19:54:31+01:00"
+    },
+    {
+      "id": "20261231-67187",
+      "asin": "B0G6WYF52M",
+      "title": "Azororo Cover per Redmi Note 15 Pro 5G, Premium PU Pelle Custodia, Magnetica Carta Fessura Portafoglio Case, Flip Cavalletto Custodia per Re",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 Azororo Cover per Redmi Note 15 Pro 5G, Premium PU Pelle Custodia, Magnetica Carta Fessura Portafoglio Case, Flip Cavalletto Custodia per Redmi Note 15 Pro 5G - Nero\n💰 A soli 12,63€ invece di 13,99€ (-10%)\n🔎",
+      "price_new": 12.63,
+      "price_old": 13.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0G6WYF52M?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0G6WYF52M",
+          "title": "Azororo Cover per Redmi Note 15 Pro 5G, Premium PU Pelle Custodia, Magnetica Carta Fessura Portafoglio Case, Flip Cavalletto Custodia per Re",
+          "price_new": 12.63,
+          "price_old": 13.99,
+          "discount": 10,
+          "amazon_url": "https://www.amazon.it/dp/B0G6WYF52M?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67187",
+      "source_image_url": "https://cdn4.telesco.pe/file/Kv4MEjt3qAVGnDqtbIDSz30SeQ94sbLieNpCK1VESaEfYKkRZQXUhsVbz0dJKbcEbJjmiokVYCVMrXgI_nI54wXk5OvouMG2sX11w5iId9T_laaJ2YM0h994FE_7h2VADUMDxYU-XFXCdC_lWlVrznyx3OpHJwX9f2GBNQr3ovqHbveYS-mFfYaHTFIWk5TTPDIXqnRMdxa9Msr_jlWhfkj9x3VVYCC6VraO3_hwi56mteGReUOrSZvHZNzMpCOjN9sjygjJLElY5HyQvuAGWn6ckl7okG0RTsHS6yleWoFMagR2i_0FKwJB7OXh-VlLzHJQ_NG03YiC9969N-6thw.jpg",
+      "source_published_at": "2026-12-31T19:47:38+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T20:02:37+01:00",
+      "published_at": "2026-12-31T20:02:37+01:00",
+      "expires_at": "2027-01-05T20:02:37+01:00",
+      "image": "images/2026-12-31/B0G6WYF52M.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0G6WYF52M.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

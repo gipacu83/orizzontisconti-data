@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:24:49+01:00",
+  "updated_at": "2026-12-31T18:38:24+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -16664,7 +16664,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67138",
-      "source_image_url": "https://cdn4.telesco.pe/file/IWG849YLK9zNK6r_hbsNij2WE1LIzK__rqEWkQMW_Yr1T5_nFkxPeRyNgIOD5Gbq3qSexOI32EyYsRxH3h9rW45N-BOQ8NwOa-_hBUhEB5P1V2an-RAn7wK47a4vtHbSLUxdbzAf9k2U5mpk0x-M2YsFuZqixb6vX4KVHu3fzivO_08sTT5sAeb62P7tu3ETwL6yRphrCCs5Vw6ah74JgoFPPfmwWy4DXOYhKvOR2Wj8IgB4zFcNMt0VBubfV-XcZ_vWme0LVl4IfrYCn3_k_qKSrUHs9yklXYgxI1sB7vLHcXhdPEsu59OI1jFEmZJlipeQyygep0jtUOwhjuONmQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Abpqs_6kf-dEXVsn35kfjegcXBohS5pYuU9t5Y_BSrLFiGeAHGjX_tkceKoZgh2t8tmHzg2gmwmDJjhOXRdi9BPYkAN1eBNb71zWdIGkhq2ZtbcwpEmjcBnZe2zA9oconNvu8cMb5v_gbf6W6JcN1e9sYovcfgXi6F97SJEabChGVByaQM71rj3DefyxfI9Eqb5oA0UZyx4iR7sDvd-SztDlBjlf7m4tOIhk9dycNA9UyvSL6sEFQ_B51_p7ezqqu7Z7AntNTmu7nsZuy-RSwTD4BhHzlGj-2SGkvzyvnC8lSDUYQo3MdJ-s-tu_7TchQ7wIxR7Nbekj5APcL_oCCw.jpg",
       "source_published_at": "2026-12-30T18:31:04+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18575,7 +18575,8 @@
       "image": "images/2026-12-31/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-31T18:24:49+01:00"
+      "telegram_published_at": "2026-12-31T18:24:49+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -18881,6 +18882,74 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B07M8J529S.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-31T18:10:28+01:00"
+    },
+    {
+      "id": "20261231-67181",
+      "asin": "B0DXPNR85H",
+      "title": "JETech Pellicola Protettiva per Samsung Galaxy A56, 3 Pezzi",
+      "category": "Tecnologia",
+      "description": "👀 JETech Pellicola Protettiva per Samsung Galaxy A56, 3 Pezzi\n💰 A soli 8,11€ invece di 8,99€ (-10%)\n🔎  \n⭐ 44697 Recensioni: 4.6 / 5.0\n🚚 Venduto da SaiJi-Direct e spedito da Amazon",
+      "price_new": 8.11,
+      "price_old": 8.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DXPNR85H?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DXPNR85H",
+          "title": "JETech Pellicola Protettiva per Samsung Galaxy A56, 3 Pezzi",
+          "price_new": 8.11,
+          "price_old": 8.99,
+          "discount": 10,
+          "amazon_url": "https://www.amazon.it/dp/B0DXPNR85H?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67181",
+      "source_image_url": "https://cdn4.telesco.pe/file/ZzRQfx-oSa7WctM3X5iYMvqhlat7qBBHX8SHrhcYxriTtyHQ2yyYqmyY6WskJ3QxJF2GyPzQWcJXdN2Oi63utDi19qHXy9hhgX_5-7bONhvfhBBut85q_Ru2CVA7rYTqYnSuZXfDOUG6kfDEq9HnJ2Q3LMOOIelGwuOHg-3bCcVzD0tjO-uRwQ4f-5MKPtm_P3MRq5VDZmT1Pai8_crt8HsjrMreuNiixq50VMxZt_9dxf-3iMYAONEatY0_E3m8po1eHEd2JluHGPuA3zTIZfOxOr0x4j-JASi_brdFdkVYTcJ_Ezin_8gwQX3HvVwHlpacUE6HcKm4WyaByBqgcg.jpg",
+      "source_published_at": "2026-12-31T18:15:20+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T18:32:22+01:00",
+      "published_at": "2026-12-31T18:32:22+01:00",
+      "expires_at": "2027-01-05T18:32:22+01:00",
+      "image": "images/2026-12-31/B0DXPNR85H.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0DXPNR85H.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20261231-67182",
+      "asin": "B0F6V888G8",
+      "title": "the body source Lampada di Sale Himalayano (5-7 kg) con Varialuce, Completamente Naturale e Realizzata a Mano con Base in Legno [Classe di e",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 the body source Lampada di Sale Himalayano (5-7 kg) con Varialuce, Completamente Naturale e Realizzata a Mano con Base in Legno [Classe di efficienza energetica G]\n💰 A soli 25,64€ invece di 39,99€ (-36%)\n🔎",
+      "price_new": 25.64,
+      "price_old": 39.99,
+      "discount": 36,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0F6V888G8?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0F6V888G8",
+          "title": "the body source Lampada di Sale Himalayano (5-7 kg) con Varialuce, Completamente Naturale e Realizzata a Mano con Base in Legno [Classe di e",
+          "price_new": 25.64,
+          "price_old": 39.99,
+          "discount": 36,
+          "amazon_url": "https://www.amazon.it/dp/B0F6V888G8?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67182",
+      "source_image_url": "https://cdn4.telesco.pe/file/heLtpj-tUkpZk871QW19FA3ejvNVQK8ld-vpVuBajJWxXHut7nclJ9eYtrP-U6mpYOjaeaAMpZ9qrs7WIQ1_cvB-KdF_PekPm93SB6ixgWg20v24Wd4kJy3Xgf0yYBx4y4tnyaCcmN88rllMfNjmWTiJACtpI-oBtpa_TWw0nUTlQLjH8X-Q_8Ftyz6krKkYiMmA4A8jd8eN4g3aMoD6KGXaAlxF0R-9m4Ddw3XE3V6FfLzvAwWWHa1pWS761meecOKPxB0hOieWCE2cgtjhxVXPyuSjzH23lCpB0_-a90y8LM39CIa_Da9-7txDA1aIe39CsM1ROTqGz2oeOcdZ7A.jpg",
+      "source_published_at": "2026-12-31T18:30:42+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T18:32:22+01:00",
+      "published_at": "2026-12-31T18:32:22+01:00",
+      "expires_at": "2027-01-05T18:32:22+01:00",
+      "image": "images/2026-12-31/B0F6V888G8.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0F6V888G8.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

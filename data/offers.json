@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:11:04+01:00",
+  "updated_at": "2026-12-31T16:21:39+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -14013,7 +14013,8 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2026-12-31T16:11:04+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "telegram_dirty": true
     },
     {
       "id": "20261229-B0GF89TPFY",
@@ -16254,7 +16255,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67130",
-      "source_image_url": "https://cdn4.telesco.pe/file/iwmOu6C71KB3cHl6ju7aZFpzsmc6uJBvwLhLZ7CVq8Qk1A1O98_nrIWXR-9IqYjE-Q_HSo_WkN2wU2XaISe3HF0smuN_Ek2bfPp9dsFJiB8FKjybNqZWUp1LRfJgeFxq0qvfNGdZrpBjJhGGvVpU3ZRsE228HLOq8hyVe9bDbW2Ex5GhHlJIEN8jXpViVtUs3KR0pXhtivPefqd7SLIS4ySwX0hwVIeeNnrOOmbCiQ9VYFaYV4maYhRQgtGvnWffEZkEcPwzfciA--NwHPlzZmdSYYiH5EL-GzoQzOHG959QrhCDOXhOVuqnbR7gEFqD5pBRvIh2ypsbov0EB5VLCw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/OEAt_qvSnM4bgS9mR9HZeH2cO1aHY7uaZEFPPGSgrb972AJnhUGvlLDe8e8wNkaxOyGbF9Zuv1KpjdLMftxJnRXOBi-MwpGArAFHh0eT-a2HikeZAv49jMmwt7Uz1uxi-N-Jd0Loi32DLGKEdN8RzzlmB5sidKqBsyTioOhQm6QjkgbBbS_cGR2-MHwog_NXKqEELBOGAcioloS3m5u9Gi_6B9DpE1Nlnh4ySeYPFwOeuLZRo7os0AV1KwDDedZO0aM5-BKAhtgY6Y_X1KFKWd7ftbyZEFvBGZYPNYaGjhYGK1LG4k_oriwVdjQXvQD6LnRVy1J72lQ2QF5KC6TDdA.jpg",
       "source_published_at": "2026-12-30T16:27:57+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18471,6 +18472,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B09ZTXVNVD.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2026-12-31T16:11:04+01:00"
+    },
+    {
+      "id": "20261231-67173",
+      "asin": "B0B6CHGK25",
+      "title": "Tapo L610 Lampadina Smart WiFi GU10 Luce Calda 2700K 350lm 3.5W Alexa",
+      "category": "Casa e cucina",
+      "description": "👀 Tapo L610 Lampadina Smart WiFi GU10 Luce Calda 2700K 350lm 3.5W Alexa\n💰 A soli 7,99€ invece di 8,99€ (-11%)\n🔎  \n⭐ 34054 Recensioni: 4.4 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 7.99,
+      "price_old": 8.99,
+      "discount": 11,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0B6CHGK25?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0B6CHGK25",
+          "title": "Tapo L610 Lampadina Smart WiFi GU10 Luce Calda 2700K 350lm 3.5W Alexa",
+          "price_new": 7.99,
+          "price_old": 8.99,
+          "discount": 11,
+          "amazon_url": "https://www.amazon.it/dp/B0B6CHGK25?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67173",
+      "source_image_url": "https://cdn4.telesco.pe/file/puZvYCcT42thim20cYt_mAKILgGRC41dfbWDDqQdfOgKj7TvGACGXAFOMp06mB5oqYD-2mnE5feA-LIyrmClTEm28MSJh_kpqlVyEqiV3CoGlWHZWa9AjElo35WZrd5X3xDx79Y6TqLutWdJtaRMRJwPx8uc1_3n2JMOZ7OIhCETayjuFzUWXBbUGpkguiwHuLIRinM7amaSGv3CMvoLD2ZTkKOl7hK--NYgaol3GlZeSvuz5PZsR4au_BOTvI_ncIXBkiCi5_H51h4OtB0Le2I78fVqV7C3e9PF4nCE2FbkzuCzUMs96FRUgvd8kMIL63grX_7UL5AUP3hgm7ifSQ.jpg",
+      "source_published_at": "2026-12-31T16:12:12+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2026-12-31T16:16:43+01:00",
+      "published_at": "2026-12-31T16:16:43+01:00",
+      "expires_at": "2027-01-05T16:16:43+01:00",
+      "image": "images/2026-12-31/B0B6CHGK25.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-31/B0B6CHGK25.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

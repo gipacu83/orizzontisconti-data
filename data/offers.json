@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:09:22+01:00",
+  "updated_at": "2027-01-01T19:22:24+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -6610,7 +6610,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66947",
-      "source_image_url": "https://cdn4.telesco.pe/file/qNJRPlPXvWyQvo1LOg9HUy8k-yXp2Oz3SEPJR9rDnrDMcg2jSoehfKxYrSEkqtozd766GZo6Tm3Balt-PSR4AA9XVfgNPWDjACbXBuTmpnotg1UPWutlaTtXQsGgvCAwSoRL9Jbtf-YGD7pXpKM0DWOuGa-OSiQBS7YFoaMFrbECysu44AbnPGTe5OxmP_dbffyh7lmeNsZzvlPp_Hg24eON9WTeIubibRLlOGmDNukQUdQce-n1BNl2o9ngqrhL-1EffKQNsmSkDV2UPJi18zq1gy3Z4-oi1mQU7UdTwwZdixlVUW_hwfVyetINnjvzDfa6IBYCCQIBPeQGxl7SEA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Yf-4ek6pdVxXPWMPjUBNQRJ0GWj_PldFYXo1kcyEPZAffSMSDFzy73tNT61huCZmicj1MS32Llulw1-gXld4FhhspjHxT4RAvK6pc-6wsJAZ0MVNn9oyV6Il9PCKuLAl3miFPxUPCIGRW4ZqM5gZzelcg9nwNz0eLqvrqhWu-twrOm9d-h30tAUNfvtOJPX_L89LsdEC9NKG7apxm1bizhi3GqrPtRyTidarm13Sv4zq54DXJaZndmTPUvcGy9obJJWdrAPAgc_bP2cglF8Tvb8DzvvrZHjBYsSElRFA-Hb2uZQzFIQ8MWKChZfFvErg_T2DMV_ldfjbKmHA5P-rBA.jpg",
       "source_published_at": "2026-12-26T15:10:20+01:00",
       "status": "expired",
       "telegram_status": "published",
@@ -18575,7 +18575,8 @@
       "image": "images/2027-01-01/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T19:09:22+01:00"
+      "telegram_published_at": "2027-01-01T19:09:22+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -19044,7 +19045,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67185",
-      "source_image_url": "https://cdn4.telesco.pe/file/ZErsXd0osFVVMjRAO12mtSad3bDlR_klaoqN83fuHefArAbsBfIVDTYy3crnF4ccKcGLlEWquSZo7NFjmBjdKlNnWCyC85bC9sQdDBOe_Qwv6UkLoQe2Llxjad2Mg7kcqlAe6q4NB3nvXgfsrrpHoU2ZJMAiokyf3niEoELgazb3o8p9Wer8P5zmzrTA1HQscNSbZ19xr3DnqI_ZBJB3A4J_WZ7dCaYY6-dNoyR7INY5hVbnvqsgjOjgWhuSdWxH7n5V4k0UZgFUHzBwVEH0-M0NwasWrMpsO-GT8PjwVrgnV2olKsoXINZorOkPKCMTnL6llOQJHGtvnqB282Xfbw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/IQG8wvQbN0tu-wLMheMTcn9uX8iwkDl5QRBiETCMnbj26iTKY4Ag8GNvSbR1Bd5FsQWiZxq1Iu-3AdoB5WuDP-lB-qSJdDOmQjm2SyayUENbUDE47c-F8kum_75u7ffp4HEBJHbL7TM4XKB_VrkzNkf2BrRFZTMwSM2vWltQdLnJbKE8F9hO2-2_JR1eH3dfjTDJKJHZO0vgYtaYOP38ODxXBtBFW9yynD3rxa64UMNkxDWPEXaosGjPuusgR8q3X8l_f89axlicSzEmiQvxfW7OvEavwjYpK-I_ePK-ixVoYzHWiZ4fc9wmg4XLzDjIkQtRVsgFV3lYKeRTthWKlQ.jpg",
       "source_published_at": "2026-12-31T19:16:50+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -21237,6 +21238,31 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B06XCWCPSB.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2027-01-01T18:59:27+01:00"
+    },
+    {
+      "id": "20270101-B0F8W2Y1CS",
+      "asin": "B0F8W2Y1CS",
+      "title": "ZzzQuil Natura Melatonina 72 Pastiglie",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 19.99,
+      "price_old": 27.58,
+      "discount": 28,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0F8W2Y1CS?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83978",
+      "source_image_url": null,
+      "source_published_at": "2027-01-01T19:02:58+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T19:17:02+01:00",
+      "published_at": "2027-01-01T19:17:02+01:00",
+      "expires_at": "2027-01-06T19:17:02+01:00",
+      "image": "images/2027-01-01/B0F8W2Y1CS.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0F8W2Y1CS.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

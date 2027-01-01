@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:22:26+01:00",
+  "updated_at": "2027-01-01T11:39:44+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -17700,7 +17700,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67155",
-      "source_image_url": "https://cdn4.telesco.pe/file/NFl9VCLJCK5Q7htIZ5pQvUPknTQcgv7XpyjkoTsngGkJ-JwlhlXUkxDw0dZwslp9eDW2jgNIXI8FzO6XuEC-BEncL6yJpsLdOW27KX4nurHAJ5blly1TjdU5_9bR_q8ojAnOIRhn-6JSNyIsr9e8NEyIYrSohOLwQtlE90WFQG6tKslXPUgFKnY2lwxVjPjh4bxKroUvN7KJ3cPRgPzE7zm4RsHifFipI0C2KymPHOZXCDugjpTqFWll8bulD59Pkn6YFLsIWyhbsF8bm11JZwF1iMMMHbfsawnKWaEr0ZciT546ekaGXCCaDdyVCFkV3-lnvoLMRhfPKDuNdtrWeg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/CEM1FgLOSmQgTD3zn6PBmCm5DAB5v8wrQciH6VQCcS8dqbwMfXJxysJ9072o1tkfkB-L_S-XshgAM2VRcfN2dyZKIqenVsTxFoMLeAJH7nPumJ7TUdTgw2Jhpcj0K_kp-ajlgHnZ487ttVoY5whL26BoU-ZyZZe24inokw2pcGCZr-IIVYDqnaNY0-Vz5ns5oFiXXVpQfAyIHsf1hk_C_rLL5Z-Tot_eOUMXm1T9UN1rdYNY9JEK7zglNwl5Az_5r6n0FQlsdI_Rm0tVFVFSD7w-a54I0mJ6qAKJZqpw_KKSnAVsrrTAN50uF4n_WSr8lWyYP-u1JBvcrxB7Q6x8PA.jpg",
       "source_published_at": "2026-12-31T11:35:27+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -19805,6 +19805,40 @@
       "expires_at": "2027-01-06T11:17:16+01:00",
       "image": "images/2027-01-01/B0DZ26ZKNX.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0DZ26ZKNX.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20270101-67199",
+      "asin": "B0FZD2R2ML",
+      "title": "Sole Detersivo Lavatrice Bianco splendente 33 Lavaggi, Formula igienizzante, Detersivo Lavatrice Liquido Bianco Splendente, rimuove le macch",
+      "category": "Casa e cucina",
+      "description": "👀 Sole Detersivo Lavatrice Bianco splendente 33 Lavaggi, Formula igienizzante, Detersivo Lavatrice Liquido Bianco Splendente, rimuove le macchie a basse temperature\n💰 A soli 3,09€ invece di 5,99€ (-48%)\n🔎  \n⭐ 531 Recensioni: 4.5 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 3.09,
+      "price_old": 5.99,
+      "discount": 48,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FZD2R2ML?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FZD2R2ML",
+          "title": "Sole Detersivo Lavatrice Bianco splendente 33 Lavaggi, Formula igienizzante, Detersivo Lavatrice Liquido Bianco Splendente, rimuove le macch",
+          "price_new": 3.09,
+          "price_old": 5.99,
+          "discount": 48,
+          "amazon_url": "https://www.amazon.it/dp/B0FZD2R2ML?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67199",
+      "source_image_url": "https://cdn4.telesco.pe/file/N9CXQZD4tfCFiLieArhnELGlzKfFDQaOOWK6lMxrqbSS1fkJmIcQTUUrKi-nDeFerRp1HbUo8Z722b2PfBX6x0mPXOgoCnukqNDy63BJXtGUMV30oZ0aFuI39-0nuTGibbqU-Ln3TreEJdhM1BMjv4XjU_pljDqS-fk-q0sT1Fi4zPfY2WwhNVAfwItKq_-QNjoQmTUkFr5jc4YD_JrRUeDLa2ODoClxooLW6vYI0VNfsVbfTus4HwguIA4shvh3cFnvLUAvHNuvvl4vNYB6Kimx1wOyO-w-dtlue9YRqkYLyiBk-hBGUnBlNmsxQP_oIlBlHOYtKcmItyRZAJyDqQ.jpg",
+      "source_published_at": "2027-01-01T11:19:36+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T11:32:49+01:00",
+      "published_at": "2027-01-01T11:32:49+01:00",
+      "expires_at": "2027-01-06T11:32:49+01:00",
+      "image": "images/2027-01-01/B0FZD2R2ML.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0FZD2R2ML.jpg",
       "image_source": "channel_logo"
     }
   ]

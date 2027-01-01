@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:08:39+01:00",
+  "updated_at": "2027-01-01T14:22:17+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -18575,7 +18575,8 @@
       "image": "images/2027-01-01/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T14:08:39+01:00"
+      "telegram_published_at": "2027-01-01T14:08:39+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -20386,6 +20387,40 @@
       "expires_at": "2027-01-06T14:02:50+01:00",
       "image": "images/2027-01-01/B0G1SV33JW.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0G1SV33JW.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20270101-67210",
+      "asin": "B0BCKV8WM3",
+      "title": "ROSI ADATTATORE 90° ULTRAPIATTO 10A 2P+T/PRESA 10A 2P+T BIANCO SERIE EMILIA FLAT",
+      "category": "Casa e cucina",
+      "description": "👀 ROSI ADATTATORE 90° ULTRAPIATTO 10A 2P+T/PRESA 10A 2P+T BIANCO SERIE EMILIA FLAT\n💰 A soli 4,49€ invece di 9,50€ (-53%)\n🔎  \n⭐ 1936 Recensioni: 4.7 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 4.49,
+      "price_old": 9.5,
+      "discount": 53,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BCKV8WM3?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0BCKV8WM3",
+          "title": "ROSI ADATTATORE 90° ULTRAPIATTO 10A 2P+T/PRESA 10A 2P+T BIANCO SERIE EMILIA FLAT",
+          "price_new": 4.49,
+          "price_old": 9.5,
+          "discount": 53,
+          "amazon_url": "https://www.amazon.it/dp/B0BCKV8WM3?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67210",
+      "source_image_url": "https://cdn4.telesco.pe/file/X3NGhPepoERJXFJO0FEDSylsbjGg6OTTi6DxM0UMcirePpNKwVOwNwekhZkjmLxkfYUjJGTOjCg1Zxsq6V185A2VV089tpcLVcsRRtUsJnjecETAFYla4FCko1hNDLwwcAyqaumzthzB90oBgxBCGeIQvfnETNNV6gOEy_UXx01ENz-oNuhfwd3hZacN1aF2vqHl14mRrZZfQpLIAYM4ADUbOiwE1kIprjIf_tuPJFo1hhZlElOvECW2_sMtC80S5tOOl41eaBwRsj8pRHK31yUCXyc8vtlTHCuXeVLrj14tTMjawoMM7abufWu0mh5qzx-qWkCk0Ud0X75sn44bUA.jpg",
+      "source_published_at": "2027-01-01T14:08:54+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T14:16:54+01:00",
+      "published_at": "2027-01-01T14:16:54+01:00",
+      "expires_at": "2027-01-06T14:16:54+01:00",
+      "image": "images/2027-01-01/B0BCKV8WM3.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0BCKV8WM3.jpg",
       "image_source": "channel_logo"
     }
   ]

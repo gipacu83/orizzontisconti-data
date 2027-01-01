@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T17:23:41+01:00",
+  "updated_at": "2027-01-01T17:37:12+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -18575,7 +18575,8 @@
       "image": "images/2027-01-01/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T17:23:41+01:00"
+      "telegram_published_at": "2027-01-01T17:23:41+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -18834,7 +18835,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67179",
-      "source_image_url": "https://cdn4.telesco.pe/file/fH9dKc69bWFzYjfoyJBaCFRPyDxJSpG3PsZdJnZ8xzmeF4Es4HeUi9XFlIgNx4nBflc-cmO8AgLIYApwhUT-5DKQF3jJsD7ZAtwJYFAyXGJVf4I1SqA3T102m4nbFAilncwVSJSVekGH1A864-7uWxb7WMUV4UJApUizzCgIGwJXGPFtRlX_Z2cKxdypmuudxpwRhhyVmhd5aLA_a3U_RyRbwvsiD8QONwQO-zJl9OkYJreh1lNTmtq5-wccmQaI3HP3H29d0F0HefO6gLL-I_InPrCg80O7d7iTznnkwM0GxBG4naZW1mQIIKgdcgmPGkCcUnfsMU1fmXlCTrnaWA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/D7aSLc2-iPR8Wm2uW6ALfh9pEl2eZdbqGshJbvndJxKuohOlNjUQfC1XaSojK7bStcOYnPG0c4Vc3sNFTas4KcN6KwFdxbMqSqHcOtfGtOMxhGnOspTMKUfPvZY0n_pb7yqVG4Dw9haa_by1IHIFBmMUUDVnEh1kLsc3BWqzLqfMNFAOQych0YVuaUTAbtUqPdka9gIO_G55BAiTWRd4rEHbOp3Xie8uUXBYAc6Eip33OAzCU01qHrhbfiMKER8qZZ8Poc5ZqdrL1BO91nYPY2HL8ac_KQ0nqqs1BnSJq2hmTKptbUi9No4ukRO7ZfRtj_qaTC8swWJETxMgasG2Zg.jpg",
       "source_published_at": "2026-12-31T17:44:35+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -20949,6 +20950,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0GYYK7GPP.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2027-01-01T17:23:41+01:00"
+    },
+    {
+      "id": "20270101-67223",
+      "asin": "B0DJC9563Z",
+      "title": "Horizon Zero Dawn™ Remastered Edition",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 Horizon Zero Dawn™ Remastered Edition\n💰 A soli 15,49€ invece di 50,99€ (-70%)\n🔎",
+      "price_new": 15.49,
+      "price_old": 50.99,
+      "discount": 70,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DJC9563Z?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DJC9563Z",
+          "title": "Horizon Zero Dawn™ Remastered Edition",
+          "price_new": 15.49,
+          "price_old": 50.99,
+          "discount": 70,
+          "amazon_url": "https://www.amazon.it/dp/B0DJC9563Z?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67223",
+      "source_image_url": "https://cdn4.telesco.pe/file/QNPoZehhbQDLEIGc5OggbDpxK36uz05rWIiB305Y4mUrx0uNuTNXbTaHXJ99Owj6nABTLQb7ocriLQ-syhPmT3dMFhyXI8QOvgynysVQaGVWfX8RSZ_6rELqRSu09C7f1pF5MBm3mUlgeFbfFZDPzlqBS4Swot0GVYkenVAN-dNPBjenKN6--7e-usEDWk7nOAP4baZeSlVGyV4E4v92oyQfMTeV0cv3gwOOPpwohtFhyzUdbl7n_7py-unqHAo3cY_RN2vTEcaJ9oDE-kmkAs3ZJCF6n0rcupddHs0QN4KwIT74cGv6U7qUWhSaVAP3ZteJjvDRzjgDCH4Z1E2WxQ.jpg",
+      "source_published_at": "2027-01-01T17:28:53+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T17:32:13+01:00",
+      "published_at": "2027-01-01T17:32:13+01:00",
+      "expires_at": "2027-01-06T17:32:13+01:00",
+      "image": "images/2027-01-01/B0DJC9563Z.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0DJC9563Z.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

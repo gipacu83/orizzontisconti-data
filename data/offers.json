@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:54:19+01:00",
+  "updated_at": "2027-01-01T10:06:35+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -12752,7 +12752,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67063",
-      "source_image_url": "https://cdn4.telesco.pe/file/tYa40NLNLZllJJJpP66rqV1CgpRZPifqLpue3ph2seWCYRot9DR_Zvu1vfwpUe64d5ZxZM_2rfobkzqFs1qRnHTu5cJlVIp4UU7rZqi25jPq1zhhrVUacAT6RpU0AUwjArIVfjfmYVxFtGZNQ2KiQ6KBlV5dzwYj4itk17NOcjQe78-w604dyJNuVifVHoO34iY9xUauXe8flM6xO7MG9Xj7BIjlDoFrqkRBdZEJEHdUzPdsG_TdYT2iQswgScjdpbkhekqQMwbVN13hy9NuJ1sZAoPFguXaHhPiu24hcj2gJI1KLjtQvW6J9OtiYfzXFOFnLHtBf9oxHMWfqRUJ5Q.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/uSJcrAvyh_FWzLwFpJmcMPHedMKDGtA5feHX0fbuJbh9WyTuHTkesPZh1pcgP-z67AiCDeKvyqDWzV1CKExTMgy2e3buvFdN7xTHKn9LtoYQZ2dydC10v1HJbVUAUq1FP2rnuHIGzKDmjjdtE9ZJM3ticoR-cwIgN7Oc-37gXfPj-2eQd4CjBHnUKSnK5HBicOI5L9fyRfFzy9JdBIbxNpmlk6HZnhL11JJ6Ez-XiJKf44_ShRlDOhKOE4eq2PRJ8N4dWS8XGDz5AwjQpCbjqEblRDymjbmSFZNkLT1i6_h0_YcTSnb5oEQ7PbQTUsUluRJTWVqW-1B8foNarCpDmQ.jpg",
       "source_published_at": "2026-12-29T10:49:07+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -19411,6 +19411,40 @@
       "expires_at": "2027-01-06T09:47:26+01:00",
       "image": "images/2027-01-01/B0H94XNCT3.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H94XNCT3.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20270101-67193",
+      "asin": "B075FC8ZJ3",
+      "title": "Philips Bollitore Elettrico Daily, 1,7 L, Ebollizione rapida, Acciaio Inox",
+      "category": "Casa e cucina",
+      "description": "👀 Philips Bollitore Elettrico Daily, 1,7 L, Ebollizione rapida, Acciaio Inox\n💰 A soli 24,90€ invece di 54,99€ (-55%)\n🔎  \n⭐ 41508 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 24.9,
+      "price_old": 54.99,
+      "discount": 55,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B075FC8ZJ3?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B075FC8ZJ3",
+          "title": "Philips Bollitore Elettrico Daily, 1,7 L, Ebollizione rapida, Acciaio Inox",
+          "price_new": 24.9,
+          "price_old": 54.99,
+          "discount": 55,
+          "amazon_url": "https://www.amazon.it/dp/B075FC8ZJ3?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67193",
+      "source_image_url": "https://cdn4.telesco.pe/file/MA6B07P2k5l90IxbbE0dDw9Jf2qDX1mifGHcP8wiTSU1ZW-gULOIt7RfPQYVov5iX8ikikkMiNFZcjTWSC7gdLiqHymdiTmKEnlSSH_o7H2wmAiXCWdZGwB5Yli5rRV0Y9rHwc1U7JJIHa995o_Wr5A6lCi_nmUOUqFfxrUM53M0uGOo-PTPHVWg12ZsZYGpr0qi-pkS7iOzptVT5K6w1XSoxOSjTGXkyr8y5gfDvLc0L0WwBAaXHjEj6nd3IDrVOWKhLzO8JbTJzbjIhE9BHKLj5WMG7o1Vz0DCWdXgkDgic5fP-ye5C6W-yDg13Byngu7z3RaPCANQVIaQ5WIXKQ.jpg",
+      "source_published_at": "2027-01-01T09:47:19+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T10:02:28+01:00",
+      "published_at": "2027-01-01T10:02:28+01:00",
+      "expires_at": "2027-01-06T10:02:28+01:00",
+      "image": "images/2027-01-01/B075FC8ZJ3.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B075FC8ZJ3.jpg",
       "image_source": "channel_logo"
     }
   ]

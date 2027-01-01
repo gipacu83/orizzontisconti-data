@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:24:55+01:00",
+  "updated_at": "2027-01-01T15:36:06+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -15083,7 +15083,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67105",
-      "source_image_url": "https://cdn4.telesco.pe/file/olM0fvdZbH1bolveNMY8kYr3XkOtcj_XbJ0HiXqAma2UkyZmut2R8joSzB9qxh7eQy9XTXXTuuDyjWToGmkgRsdX3okwawsmX7fucyqGEvIKdhrZzAEpmUZLPxNp1nIqXHssRU8W35Bkes6vwZ7E-MSD6bJ-cnpZmFgbQlA_cDVzD-7QP-9-bO44eJanuh_zDrO9gBEwdkqB6vB1dqWeKV2J1MLt7CeO4Ng4d0BbgcG2kpUhMqCA6zKO9bkR67V_EGMjlON66P-TeZWrukTQ4RXGw5kAGgwLxPdAuIM_DgKrHwwI_6jY0wY7md6fdsANwO8MsINxVKgQ2t4d2lMgrg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/AnHj48-C2DTwQSo-jVkSra8McCnPG-bkvZUvtcQZJ-446rRBeAwV0Gzy-UaBFYs407Ywz_RiKeRXTzisHMTZpVN-Ux2-Cl4RaKmRYs7aAuQVYUHKsXDVrEaZ03qVTkIjT8V5IZwFoRwiv5iM4Jja2phmVU55b589eoI26d54ZYHFS0C9c3uAfXnrgkMwbZ8-3TWNKXvuunKIqC-fkub5UhJUgEb8fPBQvD1PZzYa3uZc0h4nYePDxX3Ra7Y465JIVEoSBUWfhNER_EXW-1fFIkl24mxs3r8dl0KKDrxyRGapYvx19Y_U8K5pPfd-r0qRw_ES4MwJooWWAgs4qrmEWg.jpg",
       "source_published_at": "2026-12-30T10:03:08+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -17247,7 +17247,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67147",
-      "source_image_url": "https://cdn4.telesco.pe/file/rraNSAi21fn4lJrDeAIJg3Ur22AxQMZ8YM_6cZ_oyKqRgwZ-NJtX2425e7e5INN5Gnjjf0jrAsJ4lqVWwdlCEU1xoiWqsC2vU3MmXed8SVknfW9rA0h3iE1L5uTfse_DSa1rVl0TlBZgveIUeDzTUOL9WqY4NoSYyYwuSgZI_GPoQDhkBilmPa1Xmmaxy1DUA4-CNfz9Vep9Gv4_6h6flMCgobShw4u0c-YSk5031PMqjpH2woU4crUMUwfudPW77J0sdrExCEXwGa36Dx2a1R4EOpk3NiSObboxTkBGoSzSRRI2FX74J5rEf1ZSsAXapdiviCnFYNKsCFHX1H7XJw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/JXvgVhRom-qxVCqkCwyx1vntlXF1dABLj3-XtP63zPKTu1aY2uWT9ISKPkJtNsD8yOdc0XNv1yNveBWpZL7e4q8Lf8EHtWESa0LMs9lwk6050kfl5bg58HjnmlJm4PLqtRf8yWCRHjy6hpfxcfS4DZgX64SGjeq8ZVHtdrXK3QVZAFbQF016ypYyEFNfBAaBvuTAWBVQOkC40eGci-dLIUq0pEMPtRHSf6JcTS6aV6tnaosr-L3JPzTOiLAOuaKcsr-MRY1g81rQCMeGOK2o-RijpIbv9-grFH89nV8eO1EzZhVNLza3lq7Eapg2IqHyyr26TXA4CdN1T4RoILOLiA.jpg",
       "source_published_at": "2026-12-31T09:16:54+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18575,7 +18575,8 @@
       "image": "images/2027-01-01/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T15:24:55+01:00"
+      "telegram_published_at": "2027-01-01T15:24:55+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -20643,6 +20644,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B001ANVK50.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2027-01-01T15:24:55+01:00"
+    },
+    {
+      "id": "20270101-67215",
+      "asin": "B0DSG2V4X9",
+      "title": "JETech Pellicola Protettiva per Samsung Galaxy A37/A36, 3 Pezzi",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 JETech Pellicola Protettiva per Samsung Galaxy A37/A36, 3 Pezzi\n💰 A soli 7,22€ invece di 8,99€ (-20%)\n🔎",
+      "price_new": 7.22,
+      "price_old": 8.99,
+      "discount": 20,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DSG2V4X9?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DSG2V4X9",
+          "title": "JETech Pellicola Protettiva per Samsung Galaxy A37/A36, 3 Pezzi",
+          "price_new": 7.22,
+          "price_old": 8.99,
+          "discount": 20,
+          "amazon_url": "https://www.amazon.it/dp/B0DSG2V4X9?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67215",
+      "source_image_url": "https://cdn4.telesco.pe/file/JA5m3AscMPz-NnHbRpi3BAzgrzbtPP3N7l2ouunrbw2CweWOoSto58eUA2VYuFV8uk3OC_f5_NTCEz0hk1TIr58btxrXAjcDJG3ES9Qz9kmcHJHOpOuAXIhZpM9ohnAplmcBMVdvFASSgiwcN24bUu9LF-Hw85oIqNIyIhpEFYnBa9oxgn1jxBDywjVY86hn1ZgJLmN8SflKEWsYZLR3p911Vggjx9t4Tq7dQ0sUl9G27JcrILROn-10Gwkd_GJ7GflKtU6ynJ0mWDDAlZ8cKAwaGRN6QaopsWLkip64lzk_pBe1-0QCjRylgX0XBS7oODxZJrLVlNU-WZ9i08Ympg.jpg",
+      "source_published_at": "2027-01-01T15:25:53+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T15:32:07+01:00",
+      "published_at": "2027-01-01T15:32:07+01:00",
+      "expires_at": "2027-01-06T15:32:07+01:00",
+      "image": "images/2027-01-01/B0DSG2V4X9.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0DSG2V4X9.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

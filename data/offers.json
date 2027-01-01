@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:28:29+01:00",
+  "updated_at": "2027-01-01T12:38:20+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -17944,7 +17944,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67159",
-      "source_image_url": "https://cdn4.telesco.pe/file/dFnmIFXEl0aKue0V2UOKiW9RVXGOr5x2aqrgSGvvqFTn8akmamRvDKh9tRh8yI6TbzukgEJRzjB7baB1ccF5saKVuiIKYEQkaM41Z3lrCLEElbL1LfakuxcxylMZtGIFyJOSlXe2Bvl5qsSJpB8GKiCFb-jUGZSFP0vnEt87xjnzlNuOPOjGA_EnORht8lUoGp80Zqe_z-wUyt6yq7_F2g7qcD8L3PyZ6E-podODjxJDwa94lg9Tr6tZXs33DkpD08kssAN899T1MLSo7a1rpi4EqaYP0qMCdNJhj06HA71QCOu220OXRb_VwEHHf2gWHHacrdwrVFqiRgz-hSZj0g.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/A6y-_0JT-t4f9lFhM50ldc_XJfK1G_G8emRfgKJLLd8ZyXNlVZOmAipIzdz5C5KhQgz2rqWGKYNnJ0rqA9KcZUtYbth9bwV1ZupgTDGnqmBZx-9oNrHR3mVW0nefk9GTZuD6QIFKaFI4MYtpjw5EHtgS1NykjAHnNBt0YJlh8d92G97jbevsqtUV0DyU0WVYxQB27TqIleJpqXuM0_rIiMYMy3rW45eD7AiY0-Uu4tqFPjETiUIMFewTe-Y_1wmMq8We-p00ulba30d6qpgOZHUYTlH43CEwh9jIDqeK77Oz1l84mv34xUaS-ouBqqzsSkRhw57TVR5i4RGd0Tanzg.jpg",
       "source_published_at": "2026-12-31T12:37:01+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18575,7 +18575,8 @@
       "image": "images/2027-01-01/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T12:21:52+01:00"
+      "telegram_published_at": "2027-01-01T12:21:52+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -19944,6 +19945,40 @@
       "expires_at": "2027-01-06T12:16:54+01:00",
       "image": "images/2027-01-01/B0GWCVH86K.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0GWCVH86K.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20270101-67203",
+      "asin": "B0CY58ZQHK",
+      "title": "Bilancia Pesa Persona Digitale, Healthkeep Pesa Persone di Alta Precisione con Tecnologia Step-On Display a LED, Design sottile, Peso Max. 1",
+      "category": "Casa e cucina",
+      "description": "👀 Bilancia Pesa Persona Digitale, Healthkeep Pesa Persone di Alta Precisione con Tecnologia Step-On Display a LED, Design sottile, Peso Max. 180 kg/ 400 lb, blu marmorizzato\n💰 A soli 15,82€ invece di 16,85€ (-6%)\n🔎  \n⭐ 17580 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 15.82,
+      "price_old": 16.85,
+      "discount": 6,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CY58ZQHK?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0CY58ZQHK",
+          "title": "Bilancia Pesa Persona Digitale, Healthkeep Pesa Persone di Alta Precisione con Tecnologia Step-On Display a LED, Design sottile, Peso Max. 1",
+          "price_new": 15.82,
+          "price_old": 16.85,
+          "discount": 6,
+          "amazon_url": "https://www.amazon.it/dp/B0CY58ZQHK?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67203",
+      "source_image_url": "https://cdn4.telesco.pe/file/YiNz5ZEreOMwDFcrpDHtdasy0EHGkgOPYGbAGLHQ4ro72mIXs1em-UYvdbXowbIkAHSYwHA4jArC0YqHKabJdOrljVTxKiRpPDN-o4VVsOaXtMOTFc_xzAPBYaNIDmXs4opvtSOxliZ1dwmxCouBaP8zaVDczBCOG8CS3VghmsCfyQbmV1HsHUV3Wa60KJ87WOEjCB_j1x1CGjoRBdIDok0YIC0hBZuNbOV9A_BR4Ct60bTuM2Q3g3R8y5UIHEpRX9TPVzzb1IhroOZTIi3MxsfgoKEUpMrdj1cFcERK26aAjtgpTFvNfUjvKDjuYLetH5oEK3NMBOnFJx_OLss_fA.jpg",
+      "source_published_at": "2027-01-01T12:21:12+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T12:32:11+01:00",
+      "published_at": "2027-01-01T12:32:11+01:00",
+      "expires_at": "2027-01-06T12:32:11+01:00",
+      "image": "images/2027-01-01/B0CY58ZQHK.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0CY58ZQHK.jpg",
       "image_source": "channel_logo"
     }
   ]

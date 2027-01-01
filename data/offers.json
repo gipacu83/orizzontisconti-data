@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T16:09:49+01:00",
+  "updated_at": "2027-01-01T16:20:44+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -18529,7 +18529,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67174",
-      "source_image_url": "https://cdn4.telesco.pe/file/VFsvWb-PjzGbS1Pxf9VwyZA21VirbQw0aw56-c4OOdIk1totnzgnOJ6vKiE_Uqsi4uVf1bXrY05vhb_GLJNK0rrpAHK2jGt32SrCQfJOwACR-dc2LEgYL3Q_a9W-C4tzumxa6mOg0g31SNAxmWoWofwAlykqC0kmivO8oy-bzRmr4XlcZY8UHo3MEjp5AJCELdLSJDV0PdWTPGCs5ECfxDHhLc3y3XNRVWs0ROZgOMfzrOjQYgo1dkDVHk7-kSt5bCeeGAy5TvYeKb71a8B9GP4lN_pDgL_xIQGrwCJDlW-6W0X2Y7J4_Qye8k_R9bqCBEjJJc9HfwOnuQU6RManlw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/mKmLZLEIg-hi8KqHqv6Db6dOfcX5MijirfSnZd-C4OHjvqDUEZTNqtNfTPPp6NHH1mq7jAn6_z7kul_TnBhIL4hJ0khb7A2f1byDQBckqGNonaSFpsR3LFhVfptFTFyfnrFR5QtcI6xjXyVZHtR8XWevNuxCd1AU3l-phmyU-abeOzmlRVvMBUwM9wgzviMjixAYfXbDbiRtOb7GZWTuFBzvck7TEx2UnDtzm7tZZo47WInTvRAXWuftCPDkcGgHX9Uk9XYX2rhlxbTs_A_bnU7oZCZm7i0ytSD47KyfJRBSCU5F0OAMoCHQ3xtCGg39oqbS08_6lPzY5IXWFlR4Aw.jpg",
       "source_published_at": "2026-12-31T16:27:36+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18575,7 +18575,8 @@
       "image": "images/2027-01-01/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T16:09:49+01:00"
+      "telegram_published_at": "2027-01-01T16:09:49+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -20748,6 +20749,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B00SP2ZKW8.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2027-01-01T16:09:49+01:00"
+    },
+    {
+      "id": "20270101-67218",
+      "asin": "B0HHFP137D",
+      "title": "Minismus Mensola Doccia Senza Foratura, Mensole Doccia Acciaio Spazzolato",
+      "category": "Casa e cucina",
+      "description": "👀 Minismus Mensola Doccia Senza Foratura, Mensole Doccia Acciaio Spazzolato\n💰 A soli 23,74€ invece di 24,99€ (-5%)\n🔎  \n⭐ 325 Recensioni: 4.1 / 5.0\n🚚 Venduto da Kranis B.V. e spedito da Amazon",
+      "price_new": 23.74,
+      "price_old": 24.99,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HHFP137D?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0HHFP137D",
+          "title": "Minismus Mensola Doccia Senza Foratura, Mensole Doccia Acciaio Spazzolato",
+          "price_new": 23.74,
+          "price_old": 24.99,
+          "discount": 5,
+          "amazon_url": "https://www.amazon.it/dp/B0HHFP137D?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67218",
+      "source_image_url": "https://cdn4.telesco.pe/file/tKP_5cbYLMDpvKoLgsjMwK4_0PqJj5EkVkfVipqm0X39MRS7jojKsRw5YIEzCquhljZ8lF7naZVHm0wRuupY-mdOOVkMUyQnFHEmKZdG2SP4N6Vzshj-7vabmpmtDA85oMZIxx7bY2TUibga_hQmRC4togYEzfA-2iUZRIzEyYcxno_0z_R1Q86znYpSc5uS41BpY8CnTh2JENLW44BKWQV2nlgrEiRegMmQY3ijlZw7UwPyGOqGyaFISMyCqXwhWogMUYqG03Kn8u3r_0kPBtw48PdOKBwLOYHpEEBaQ2SC5bwpYAyBKrdAAGBOq5upWyncspatzW-ZqqbZzHtcIw.jpg",
+      "source_published_at": "2027-01-01T16:12:00+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T16:16:36+01:00",
+      "published_at": "2027-01-01T16:16:36+01:00",
+      "expires_at": "2027-01-06T16:16:36+01:00",
+      "image": "images/2027-01-01/B0HHFP137D.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0HHFP137D.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

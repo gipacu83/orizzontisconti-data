@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:41:04+01:00",
+  "updated_at": "2027-01-01T18:50:53+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -17247,7 +17247,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67147",
-      "source_image_url": "https://cdn4.telesco.pe/file/JXvgVhRom-qxVCqkCwyx1vntlXF1dABLj3-XtP63zPKTu1aY2uWT9ISKPkJtNsD8yOdc0XNv1yNveBWpZL7e4q8Lf8EHtWESa0LMs9lwk6050kfl5bg58HjnmlJm4PLqtRf8yWCRHjy6hpfxcfS4DZgX64SGjeq8ZVHtdrXK3QVZAFbQF016ypYyEFNfBAaBvuTAWBVQOkC40eGci-dLIUq0pEMPtRHSf6JcTS6aV6tnaosr-L3JPzTOiLAOuaKcsr-MRY1g81rQCMeGOK2o-RijpIbv9-grFH89nV8eO1EzZhVNLza3lq7Eapg2IqHyyr26TXA4CdN1T4RoILOLiA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/rraNSAi21fn4lJrDeAIJg3Ur22AxQMZ8YM_6cZ_oyKqRgwZ-NJtX2425e7e5INN5Gnjjf0jrAsJ4lqVWwdlCEU1xoiWqsC2vU3MmXed8SVknfW9rA0h3iE1L5uTfse_DSa1rVl0TlBZgveIUeDzTUOL9WqY4NoSYyYwuSgZI_GPoQDhkBilmPa1Xmmaxy1DUA4-CNfz9Vep9Gv4_6h6flMCgobShw4u0c-YSk5031PMqjpH2woU4crUMUwfudPW77J0sdrExCEXwGa36Dx2a1R4EOpk3NiSObboxTkBGoSzSRRI2FX74J5rEf1ZSsAXapdiviCnFYNKsCFHX1H7XJw.jpg",
       "source_published_at": "2026-12-31T09:16:54+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18575,7 +18575,8 @@
       "image": "images/2027-01-01/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T18:23:35+01:00"
+      "telegram_published_at": "2027-01-01T18:23:35+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -21141,6 +21142,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0GR1KF471.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2027-01-01T18:23:35+01:00"
+    },
+    {
+      "id": "20270101-B0CMXKV1V4",
+      "asin": "B0CMXKV1V4",
+      "title": "Applica coupon 10% in pagina",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 17.99,
+      "price_old": 19.99,
+      "discount": 10,
+      "coupon_page": true,
+      "amazon_url": "https://www.amazon.it/dp/B0CMXKV1V4?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83977",
+      "source_image_url": null,
+      "source_published_at": "2027-01-01T18:10:34+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T18:45:08+01:00",
+      "published_at": "2027-01-01T18:45:08+01:00",
+      "expires_at": "2027-01-06T18:45:08+01:00",
+      "image": "images/2027-01-01/B0CMXKV1V4.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0CMXKV1V4.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270101-67227",
+      "asin": "B0HK8CPTRS",
+      "title": "Lexar E31 Chiavetta USB 128 GB USB 3.2 Gen 1",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 Lexar E31 Chiavetta USB 128 GB USB 3.2 Gen 1\n💰 A soli 18,99€ invece di 25,99€ (-27%)\n🔎",
+      "price_new": 18.99,
+      "price_old": 25.99,
+      "discount": 27,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HK8CPTRS?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0HK8CPTRS",
+          "title": "Lexar E31 Chiavetta USB 128 GB USB 3.2 Gen 1",
+          "price_new": 18.99,
+          "price_old": 25.99,
+          "discount": 27,
+          "amazon_url": "https://www.amazon.it/dp/B0HK8CPTRS?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67227",
+      "source_image_url": "https://cdn4.telesco.pe/file/Ygf5HZuotTFyNbW3mcNdR4TpCUS-DWWkZqKllUN3keTx0ohQqCjvXO_Fh9CTb9twPzfuALgIFyKk7r8CNVQntzz9_mOSLyg4xbtesibqdN1I5L0XwoDe9WRRkfrJNB-24Kop_4MWZ82H2cnIS5FOavW-kEHMQu-6JxSEBIlXiD4BSr0g1NvK2DzuBcyDasdLxauj6L8eHT8MojsguPJunn24_lBVfG0mGMyByDeMtmc-Kb_Fn4PWaD8gi9yq2q3lksz0K4cYDZGyNzf7I26cDNmp_W0TYf3A5jDAkEkvVDghpt9f6p80RIJgzILjjiXFbg_-jqjcQRu7Jt-sFqnE5w.jpg",
+      "source_published_at": "2027-01-01T18:30:29+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T18:45:09+01:00",
+      "published_at": "2027-01-01T18:45:09+01:00",
+      "expires_at": "2027-01-06T18:45:09+01:00",
+      "image": "images/2027-01-01/B0HK8CPTRS.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0HK8CPTRS.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

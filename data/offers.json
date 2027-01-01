@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:52:10+01:00",
+  "updated_at": "2027-01-01T09:10:53+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -15930,7 +15930,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67123",
-      "source_image_url": "https://cdn4.telesco.pe/file/RA6lKfLRgHI7XRK-SV_DXBYsEDhYWzpjC50TVhAjzrzDh6LtmjYfLQ9NNRUBM8oamHrngh5kIJgc0mCfTDZblWXqNUZ7W_hl95og936nlLf7Ie7T-8ERD5OQwmzcBrb1wUfKNlZ-e_f0RVksjzr-f3v1yblN4RSwT3mjABR7IMur4cG9WU69txFBe3DCOYXljGOBJTXupA5snCxq-bW8xvtGl86F2Bb-isOLNmH8bFF7SgdDQHFRPr7YA4r6--hL9JOkYGNm4ZhanF9BqbmSkbPB0TXGI65dMgwOnavdoTLHuHw2tg_qsHe_PH7XvE-G3iXfb_rsRs1mcT4iQO9U4A.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/AnHj48-C2DTwQSo-jVkSra8McCnPG-bkvZUvtcQZJ-446rRBeAwV0Gzy-UaBFYs407Ywz_RiKeRXTzisHMTZpVN-Ux2-Cl4RaKmRYs7aAuQVYUHKsXDVrEaZ03qVTkIjT8V5IZwFoRwiv5iM4Jja2phmVU55b589eoI26d54ZYHFS0C9c3uAfXnrgkMwbZ8-3TWNKXvuunKIqC-fkub5UhJUgEb8fPBQvD1PZzYa3uZc0h4nYePDxX3Ra7Y465JIVEoSBUWfhNER_EXW-1fFIkl24mxs3r8dl0KKDrxyRGapYvx19Y_U8K5pPfd-r0qRw_ES4MwJooWWAgs4qrmEWg.jpg",
       "source_published_at": "2026-12-30T14:40:15+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -17199,7 +17199,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67146",
-      "source_image_url": "https://cdn4.telesco.pe/file/RFxRQuVBsp7RLyv6euznr0ZOI2UVcWiIb9SY6Ps_MMsD56wGz9u1WdufSu6OoCwrOJv3qbB9Ev3X-Qh5xf7OqDWW35deF1Mejuf-LAV8FRN5gnus9DTdZZ12t08iN924sXqT_KW3bGnDlDhxm9ZCySkjNOoJhNhAtI8-5FjFopv8NwAfU4lfTPZrznnr-_7fQT6-saNVD7lz4Q7mJJXJ2P2qhMRiSAVXfeTqzYzoo2rJrQUDkOpgm2HBvlH3XV1XV4Y_xGppgm7U4EZcgwuRSGZgv5mdDx3HNq-qqza5EjUZHY0h40fWIqYLdnqsyD5LOvUcr5O26_dq73dnC6368w.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/QwMYQm_1eiBFots9O02fTFgD68OuYcGtTytw8Jq50BOrvxexj4B3Yxh7I_qjE6X3aYtZ4Yrgy9UGQczlop405Wip5zwKj4W4wnSRXoVUqsp2Y-kmJurEPozwP1lJPxQs-AxOenNnOaYvTLrSUVvUWDdEetZeYTiTUHQZFZqE_uEuVp7K1Op6kHG-42S28WVW95jrJIZvkGIEmMCF0ZuemztvukwtKIFMCHbDBvc15ooXg9fKyjxaF1lrz4HmBWIDfsHv8hbnURwFYfPBoj4m63jEUxjFDZAj09DQyhsTlRrCt3vYdQPRTa3y5vvwgHtQJMY-CgvI6Mda09xOxr29zA.jpg",
       "source_published_at": "2026-12-31T09:01:31+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -19305,6 +19305,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0B7NWHQS3.jpg",
       "image_source": "amazon_logo",
       "logo_small": true
+    },
+    {
+      "id": "20270101-67190",
+      "asin": "B0BJQVQ49Q",
+      "title": "Tapo S200D Dimmer Smart Remoto per Luci Azioni Intelligenti Hub Richiesto",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 Tapo S200D Dimmer Smart Remoto per Luci Azioni Intelligenti Hub Richiesto\n💰 A soli 12,99€ invece di 19,99€ (-35%)\n🔎",
+      "price_new": 12.99,
+      "price_old": 19.99,
+      "discount": 35,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BJQVQ49Q?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0BJQVQ49Q",
+          "title": "Tapo S200D Dimmer Smart Remoto per Luci Azioni Intelligenti Hub Richiesto",
+          "price_new": 12.99,
+          "price_old": 19.99,
+          "discount": 35,
+          "amazon_url": "https://www.amazon.it/dp/B0BJQVQ49Q?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67190",
+      "source_image_url": "https://cdn4.telesco.pe/file/kSL0nkF63Rlr7meY8w0RB_WrOWD2GF0Q35L2qdBFYYK29137O4Bsr_4Uc2V84GU9jzsUAttX24IiZdXW3jkMMJfjDK_V8r8Z0ogFz1ptUuealFVEzofUWx9buuVgLMT9xQon2o9FGBecWzFsYvPhQlOjiA41gDf4Gxfqa4i1PuKdfLNFl-nBFzk0rx_W0niZXiquHwlQG-lhUAkGqANJi2tt-jgtQZRBtOfeK7RBxdbxNBY6uQGsm_pGZHBRT3G-ajjdksiMsklnhQxgBpyk5y0F3ucP_CckyTJiYhmxG7qOdWiQl3w81gktyD9_FHcGGnLIjgQ2e2wlaGOEUh89_g.jpg",
+      "source_published_at": "2027-01-01T09:01:12+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T09:02:53+01:00",
+      "published_at": "2027-01-01T09:02:53+01:00",
+      "expires_at": "2027-01-06T09:02:53+01:00",
+      "image": "images/2027-01-01/B0BJQVQ49Q.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0BJQVQ49Q.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

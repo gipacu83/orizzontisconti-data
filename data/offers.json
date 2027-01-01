@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:39:44+01:00",
+  "updated_at": "2027-01-01T20:39:47+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -9456,7 +9456,7 @@
       "source_message_id": "pallok/83874",
       "source_image_url": null,
       "source_published_at": "2026-12-27T19:48:53+01:00",
-      "status": "published",
+      "status": "expired",
       "telegram_status": "published",
       "telegram_message_id": 402,
       "checked_at": "2026-12-27T20:32:00+01:00",
@@ -18575,8 +18575,7 @@
       "image": "images/2027-01-01/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T20:09:29+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-01T20:39:47+01:00"
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -21437,15 +21436,16 @@
       "source_image_url": null,
       "source_published_at": "2027-01-01T19:40:55+01:00",
       "status": "published",
-      "telegram_status": "pending",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 800,
       "checked_at": "2027-01-01T20:32:47+01:00",
       "published_at": "2027-01-01T20:32:47+01:00",
       "expires_at": "2027-01-06T20:32:47+01:00",
       "image": "images/2027-01-01/B0CX5BZ6TV.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0CX5BZ6TV.jpg",
       "image_source": "amazon_logo",
-      "logo_small": true
+      "logo_small": true,
+      "telegram_published_at": "2027-01-01T20:39:47+01:00"
     },
     {
       "id": "20270101-B0D41PWCS1",
@@ -21462,15 +21462,16 @@
       "source_image_url": null,
       "source_published_at": "2027-01-01T20:25:02+01:00",
       "status": "published",
-      "telegram_status": "pending",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 801,
       "checked_at": "2027-01-01T20:32:48+01:00",
       "published_at": "2027-01-01T20:32:48+01:00",
       "expires_at": "2027-01-06T20:32:48+01:00",
       "image": "images/2027-01-01/B0D41PWCS1.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0D41PWCS1.jpg",
       "image_source": "amazon_logo",
-      "logo_small": true
+      "logo_small": true,
+      "telegram_published_at": "2027-01-01T20:39:47+01:00"
     }
   ]
 }

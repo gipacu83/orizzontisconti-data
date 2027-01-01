@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:44:52+01:00",
+  "updated_at": "2027-01-01T10:50:49+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -19603,6 +19603,56 @@
       "image": "images/2027-01-01/B00EKTDJYG.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B00EKTDJYG.jpg",
       "image_source": "channel_logo"
+    },
+    {
+      "id": "20270101-B0CP5XDGQS",
+      "asin": "B0CP5XDGQS",
+      "title": "Avena in Polvere Senza Glutine 1kg",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 3.75,
+      "price_old": 9.78,
+      "discount": 62,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CP5XDGQS?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83966",
+      "source_image_url": null,
+      "source_published_at": "2027-01-01T10:35:32+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T10:46:43+01:00",
+      "published_at": "2027-01-01T10:46:43+01:00",
+      "expires_at": "2027-01-06T10:46:43+01:00",
+      "image": "images/2027-01-01/B0CP5XDGQS.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0CP5XDGQS.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270101-B09TWQ86V9",
+      "asin": "B09TWQ86V9",
+      "title": "Crema di Riso Vaniglia 1kg",
+      "category": "Bellezza",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 8.09,
+      "price_old": 9.49,
+      "discount": 15,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B09TWQ86V9?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83966",
+      "source_image_url": null,
+      "source_published_at": "2027-01-01T10:35:32+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T10:46:46+01:00",
+      "published_at": "2027-01-01T10:46:46+01:00",
+      "expires_at": "2027-01-06T10:46:46+01:00",
+      "image": "images/2027-01-01/B09TWQ86V9.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B09TWQ86V9.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

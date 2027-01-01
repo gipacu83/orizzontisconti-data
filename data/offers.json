@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:50:52+01:00",
+  "updated_at": "2027-01-01T11:06:35+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -17552,7 +17552,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67153",
-      "source_image_url": "https://cdn4.telesco.pe/file/QDz9UFI7i4uLncU9fTt7JIRXADUJTWlvczQL4ecgcRUvJzf9obmg7IULciCPgzDR_-o5Jx1NlnXzRBCFDBQSH5sIhyT9v_kMr25fBly-VeycCgLuJ2P7nyIIW7viJoDmPTDNDe_akTgv467j-XEhOs7eycUw69wJsqqHwYmEe1CvB-4NWCvBwtTKgnerINPa1Te0KYgb8ZNOwQP4Cgwfxi1_kAC_8T8GOy3qkM4Lot8SaN3Mw_XGT_zdlQ_v43hh2-TxFOfIyfB8eQIeAY8FQMcrDVZtfnW6N-B-pqUjfjPMBf3aqnQzbZId28W6EkpIx79H7N5kyO8RURcIgIno-Q.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/pDgebPUdNl8M9dabDTs3e5GlaCyAX_JH6ELXLgwp_q7in2Ej4HZdBbS_Odw2iqVOJ_ITeLcIwBCWK5kNpvbmg4BlowrhypufHQqX7dLdKi1tFlEIAq6MxL6ueqkXjem-qnQ4Kmu6abXCC8Dt9X2NLfBfpxfc35Ap2hyFKfLAhRNfyMSvNHX7z4pHWJ7GEN8y9g6gim7hZ6Snv7LzffZYxbnyUyFQY8EInKgPYWE6Q2XsL0_N4_TVb7tt6QthIE6qm9nxT-Z45YkcEs414Mf-bT4IBSzJAlpgOVvfYLFxBWw4h8GrU4NC2fLChdM-ACcHFOv5ScnfllbU2XlvSSusKg.jpg",
       "source_published_at": "2026-12-31T11:04:37+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -19648,6 +19648,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B09TWQ86V9.jpg",
       "image_source": "amazon_logo",
       "logo_small": true
+    },
+    {
+      "id": "20270101-67197",
+      "asin": "B0GVFCPY14",
+      "title": "Caricatore USB C, 2 Pezzi Caricabatterie Rapido 20W, 2Porto Presa USB Caricatore Multiplo PD & QC3.0 Carica Cellulare, Spina Tipo C Alimenta",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 Caricatore USB C, 2 Pezzi Caricabatterie Rapido 20W, 2Porto Presa USB Caricatore Multiplo PD & QC3.0 Carica Cellulare, Spina Tipo C Alimentatore per iPhone 17 16 15 Samsung, Spinotto Muro Adattatore\n💰 A soli 9,77€ invece di 13,99€ (-30%)\n🔎",
+      "price_new": 9.77,
+      "price_old": 13.99,
+      "discount": 30,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GVFCPY14?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GVFCPY14",
+          "title": "Caricatore USB C, 2 Pezzi Caricabatterie Rapido 20W, 2Porto Presa USB Caricatore Multiplo PD & QC3.0 Carica Cellulare, Spina Tipo C Alimenta",
+          "price_new": 9.77,
+          "price_old": 13.99,
+          "discount": 30,
+          "amazon_url": "https://www.amazon.it/dp/B0GVFCPY14?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67197",
+      "source_image_url": "https://cdn4.telesco.pe/file/C1k6YGSkKsO5PBGg6TB2YChCJeOhGf-nCi4-H6rokUgi00nxlplE3wBRBTmLvnfScBw8X_9Kpe8M_d9a5zqP2m1wX_oiTfT1VhpjPAIE3F0tIp-s8NvNN12paPMgbvycQ1gOn2Z27O2D1cZS-64YaiEL7myZdwQ1Rwodna2YFgRkzUo8lc9Wg9ZzEx6H7Y0k0NE9PiIeFhqj5maDLi44JCmtU6A-iJNmqvwRuYZrKA0uzyUuJ4RV52c9vF_8apfxrBvmPJ6vozA3rYfXuYn-eTqrLHZU9lEpBD5340pcQvj5oxlY7CS2kuleHgnuKQLwLAAvosPMNwh9dWqvYDDSbQ.jpg",
+      "source_published_at": "2027-01-01T10:48:50+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T11:02:20+01:00",
+      "published_at": "2027-01-01T11:02:20+01:00",
+      "expires_at": "2027-01-06T11:02:20+01:00",
+      "image": "images/2027-01-01/B0GVFCPY14.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0GVFCPY14.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

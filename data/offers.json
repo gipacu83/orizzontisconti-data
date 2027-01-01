@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:39:47+01:00",
+  "updated_at": "2027-01-01T20:51:37+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -15179,7 +15179,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67107",
-      "source_image_url": "https://cdn4.telesco.pe/file/AnHj48-C2DTwQSo-jVkSra8McCnPG-bkvZUvtcQZJ-446rRBeAwV0Gzy-UaBFYs407Ywz_RiKeRXTzisHMTZpVN-Ux2-Cl4RaKmRYs7aAuQVYUHKsXDVrEaZ03qVTkIjT8V5IZwFoRwiv5iM4Jja2phmVU55b589eoI26d54ZYHFS0C9c3uAfXnrgkMwbZ8-3TWNKXvuunKIqC-fkub5UhJUgEb8fPBQvD1PZzYa3uZc0h4nYePDxX3Ra7Y465JIVEoSBUWfhNER_EXW-1fFIkl24mxs3r8dl0KKDrxyRGapYvx19Y_U8K5pPfd-r0qRw_ES4MwJooWWAgs4qrmEWg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/cRqyziFK2X_ExNnrUWyG6EfWXi0DvoKvrWjK9GOL_1kGe7bs7AEXfEJh0shCEZbEObBmCc4vMU4pPJNIFQozSJVqzB-u_uTlbdGZlAcQiG5JFZtgurFTAGV0B1F2doxPt-Lr8KiwWPP8_K4Jw_RjVxzHuiGU_gBawbnBRczsgjx-8heW6bVjY56EmMKiFUB4HR_9IQVAaPpS0-TYp96Hjd_G1d62yubZ_O-bdhLR1ALHaVNxzmvqzhSlAnDCaxhyh9E8xsmtz0h4sJBmK-v6EKQOwMU-LD3zfQhYjqGrwfDoPKuzopM5OV1oX4jRlghQ5cIqf0Dd581jszLC3i_DUg.jpg",
       "source_published_at": "2026-12-30T10:33:57+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18575,7 +18575,8 @@
       "image": "images/2027-01-01/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T20:39:47+01:00"
+      "telegram_published_at": "2027-01-01T20:39:47+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -21472,6 +21473,56 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2027-01-01T20:39:47+01:00"
+    },
+    {
+      "id": "20270101-B087GRRX5V",
+      "asin": "B087GRRX5V",
+      "title": "Gimoka Orzo 64x Dolce Gusto",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 11.2,
+      "price_old": 15.0,
+      "discount": 25,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B087GRRX5V?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83978",
+      "source_image_url": null,
+      "source_published_at": "2027-01-01T19:02:58+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T20:46:53+01:00",
+      "published_at": "2027-01-01T20:46:53+01:00",
+      "expires_at": "2027-01-06T20:46:53+01:00",
+      "image": "images/2027-01-01/B087GRRX5V.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B087GRRX5V.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270101-B0D98B78YM",
+      "asin": "B0D98B78YM",
+      "title": "Chanteclair Detersivo 3x1575ml",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 9.64,
+      "price_old": 15.99,
+      "discount": 40,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0D98B78YM?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83980",
+      "source_image_url": null,
+      "source_published_at": "2027-01-01T20:25:02+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T20:46:53+01:00",
+      "published_at": "2027-01-01T20:46:53+01:00",
+      "expires_at": "2027-01-06T20:46:53+01:00",
+      "image": "images/2027-01-01/B0D98B78YM.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0D98B78YM.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

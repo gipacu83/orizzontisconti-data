@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:26:27+01:00",
+  "updated_at": "2027-01-01T20:39:44+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -17665,7 +17665,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67154",
-      "source_image_url": "https://cdn4.telesco.pe/file/JXvgVhRom-qxVCqkCwyx1vntlXF1dABLj3-XtP63zPKTu1aY2uWT9ISKPkJtNsD8yOdc0XNv1yNveBWpZL7e4q8Lf8EHtWESa0LMs9lwk6050kfl5bg58HjnmlJm4PLqtRf8yWCRHjy6hpfxcfS4DZgX64SGjeq8ZVHtdrXK3QVZAFbQF016ypYyEFNfBAaBvuTAWBVQOkC40eGci-dLIUq0pEMPtRHSf6JcTS6aV6tnaosr-L3JPzTOiLAOuaKcsr-MRY1g81rQCMeGOK2o-RijpIbv9-grFH89nV8eO1EzZhVNLza3lq7Eapg2IqHyyr26TXA4CdN1T4RoILOLiA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/qBaM9Q7eRXQcpOSl8mkKAIKMTxVpKIVfhZl7twijr0gU9IFF9D2nGShCSmrGWyEpvPlm4t-P9Ypv6x_7GiLjUhI2qHDBZDpmqMwejaN1p3BhFLLZ6HbOYmFfaoe7FzvjNlvJaaNJFCbbqh2Awt9pIm8miyoiUBHrQF_yoD4kJPAYqTE4nCzLQdf7PGRIKNB7RbitcUTmSujime3VbKCEfxpOYXs3Zyk71yhS0XJdc2OQjD78_YRoRH2dzlTi4F0Z6lCVRE507SDcif_AnuAJCbvAp62oZ6SbDLBmg8IAare6ouotTRQ9PPaE-Nc3aUyKDRNgEu-76thcelTzPNlnzQ.jpg",
       "source_published_at": "2026-12-31T11:20:02+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18575,7 +18575,8 @@
       "image": "images/2027-01-01/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T20:09:29+01:00"
+      "telegram_published_at": "2027-01-01T20:09:29+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -21420,6 +21421,56 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0DQV2Z796.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2027-01-01T20:09:29+01:00"
+    },
+    {
+      "id": "20270101-B0CX5BZ6TV",
+      "asin": "B0CX5BZ6TV",
+      "title": "DRAGON BALL FIGHTERZ PS5",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 14.99,
+      "price_old": 19.99,
+      "discount": 25,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CX5BZ6TV?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83979",
+      "source_image_url": null,
+      "source_published_at": "2027-01-01T19:40:55+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T20:32:47+01:00",
+      "published_at": "2027-01-01T20:32:47+01:00",
+      "expires_at": "2027-01-06T20:32:47+01:00",
+      "image": "images/2027-01-01/B0CX5BZ6TV.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0CX5BZ6TV.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270101-B0D41PWCS1",
+      "asin": "B0D41PWCS1",
+      "title": "VOUNOT Carrello Spesa + borsa termica",
+      "category": "Moda",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 37.94,
+      "price_old": 43.22,
+      "discount": 12,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0D41PWCS1?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83980",
+      "source_image_url": null,
+      "source_published_at": "2027-01-01T20:25:02+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T20:32:48+01:00",
+      "published_at": "2027-01-01T20:32:48+01:00",
+      "expires_at": "2027-01-06T20:32:48+01:00",
+      "image": "images/2027-01-01/B0D41PWCS1.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0D41PWCS1.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

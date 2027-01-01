@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:51:33+01:00",
+  "updated_at": "2027-01-01T14:08:35+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -18171,7 +18171,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67165",
-      "source_image_url": "https://cdn4.telesco.pe/file/U3trj71rOU9_PttBFV9aT-I5ISYUScHS2AgTkp_2K17FONu_30auSJAVzCDzdRiJhnI7Z8dmdqHU__D9tnkxSbL66wAt3wAdC7lwEc2fv4xCTR_kbIvtYTqsfLxF0k_J9coNzRi_uZl1QaSXxDT0pwz7QMLeu7PzL5_yyZe5IsJz_y1IfwnP6pU3zj5-R1sfqDTlPENU6l521UPSRp8oTivIScZzWluddvufR0Xu7e4EL6WSR9TukH4Xu-i5IKY0RRK_Q-4ImgL7_vvDGZNQW1KLaH3p2oqAtBgLXHjPbPlpp1fufK-n-049wx2w8hV_EdJLTbeCd6X6LGdQpasakg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/YaL1pLr1MfNIEF0D27_8VulJrZJitx4Rc6EkMR8qCWa2AqFZqGOUu-hesWyQVOJwBxydUiU7eR7HGLJtQ6jbl2MevIVL5_XiLyZ4SZyfoQoue7NcEsLviC6qDBvyGR0T3CqyraA9tGSXe9UDMFHS5cpJhGWf2kgHW824DOZ8lB8SBjSfJ6b-45GhkOASY5rMI0_mJT6Sixzu0yq6FNMBkXTmbzy2k-iVcNK0CiD50tXCh7E3HY74fhUUZPUI9fbJ4Jy6OUxu9YL63IE2rw0Q8vlab_3reNycfYyHULrwL15cI0a4jVk28VPQkkMdaTWy4KXEwOAoXOooeNKDBdKNIA.jpg",
       "source_published_at": "2026-12-31T14:09:04+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18575,7 +18575,8 @@
       "image": "images/2027-01-01/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T13:51:33+01:00"
+      "telegram_published_at": "2027-01-01T13:51:33+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -20323,6 +20324,65 @@
       "expires_at": "2027-01-06T13:46:47+01:00",
       "image": "images/2027-01-01/B09XMJ45RY.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B09XMJ45RY.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20270101-B01KMJ9OXW",
+      "asin": "B01KMJ9OXW",
+      "title": "Popcorn in 3 Minuti, 1200W",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 16.9,
+      "price_old": 29.9,
+      "discount": 43,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B01KMJ9OXW?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83971",
+      "source_image_url": null,
+      "source_published_at": "2027-01-01T13:53:03+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T14:02:48+01:00",
+      "published_at": "2027-01-01T14:02:48+01:00",
+      "expires_at": "2027-01-06T14:02:48+01:00",
+      "image": "images/2027-01-01/B01KMJ9OXW.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B01KMJ9OXW.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270101-67209",
+      "asin": "B0G1SV33JW",
+      "title": "Qasyfanc Magnetica Cover per iPhone 15 Pro Max, Trasparente",
+      "category": "Tecnologia",
+      "description": "👀 Qasyfanc Magnetica Cover per iPhone 15 Pro Max, Trasparente\n💰 A soli 7,59€ invece di 8,99€ (-16%)\n🔎  \n⭐ 2950 Recensioni: 4.6 / 5.0\n🚚 Venduto da Qasyfanc EU e spedito da Amazon",
+      "price_new": 7.59,
+      "price_old": 8.99,
+      "discount": 16,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0G1SV33JW?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0G1SV33JW",
+          "title": "Qasyfanc Magnetica Cover per iPhone 15 Pro Max, Trasparente",
+          "price_new": 7.59,
+          "price_old": 8.99,
+          "discount": 16,
+          "amazon_url": "https://www.amazon.it/dp/B0G1SV33JW?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67209",
+      "source_image_url": "https://cdn4.telesco.pe/file/We6PN6RiXKnVZyiP56CE80kr0xkCYb4maokGo53BQPrL8UpNjvuudLDAXxjbLEcPzWfNnQj9KYA8envZ41ANja1GyvZkRuZVr5m09clfOXEgGG6KSr3pgwxael2mDLPOpSphPAnGW5EAja2Xh75RaR9RieUOLcBxl63NQQJzidC_eOXcWCvaxPA2_iOx2kl3sHr_qQxEhdraPGGMsy2FRFYlVL6BQ_zTn4Yrc4lIM9qdrUfAF1Ve-IGYER98ljhek2Qb7XDwcU8gszni8x40o7zrI3aNaTb_m2s2kKKsPVVh2VOLYFugMb7vRKytRTElLEiC4OzUwPj7MTc2gInzSg.jpg",
+      "source_published_at": "2027-01-01T13:53:30+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T14:02:50+01:00",
+      "published_at": "2027-01-01T14:02:50+01:00",
+      "expires_at": "2027-01-06T14:02:50+01:00",
+      "image": "images/2027-01-01/B0G1SV33JW.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0G1SV33JW.jpg",
       "image_source": "channel_logo"
     }
   ]

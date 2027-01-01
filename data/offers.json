@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:25:42+01:00",
+  "updated_at": "2027-01-01T13:40:26+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -17751,7 +17751,7 @@
       "coupon_page": false,
       "amazon_url": "https://www.amazon.it/dp/B07XL3VL44?tag=orizzontiscon-21",
       "source_message_id": "pallok/83951",
-      "source_image_url": "https://cdn4.telesco.pe/file/gTOEF_1d3zlDIRCIeL8TX22FstTqQkcekA1bXi9GIWvgORmgOZRM0Tx0OgKvOEcaOC51ttNHv3RrnZVAKKbQvAbcA8nACnwnfu-5nPFG6BCWthZ7qT_vOMb6hdhNOhnFqEquZbdlSc1s_k8Bshzmln83MyPa1xniL1BPMnU060issK8vzoGhhmZwoDHFyP_JKOKenXYRtUy7Azua6FjnpEXUbSJDIgJe9kpYZKnnfTqshd87-497kHwEHRPC3F4-lIaKdN-aTbmyc3Rz9GUDi_G4KIdAgNvQILoEBJOfm5NCQ02h4vvqYf9WsdXQA_XF-DCZDFwTV_D0hewsoUtunw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/o0YS1lQHDNWCyUrIlVUpPU1qSqbZACPWq0QcQK_iIgc3c14odxBI81f1F4z2UOdevXUvrNNXmgswW-0f0NXrYiLDClv7cev47kSOgaa_2IhtzcnY2s1cGt_cFw-BZWHtj5u_CUjrELg0d-Y4GnGWgb4bFUhGKigVwCcxnqt2kZntoIMwjuNnrK3bD6KvxknO9fU8bh1sQ39XHsglgxjobgSjhYQPo2SmSpzsv5LP6jpHguOS5RNL5c80Ku_iK7YaysTo857KEsWcaJKexYRPTXSLIrNE0EJ7iX0K-xrE_bCjpG-g0sKG5nv7ybtMGDzWP3J5OITFWJApXLF1102rWg.jpg",
       "source_published_at": "2026-12-31T11:49:00+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18575,7 +18575,8 @@
       "image": "images/2027-01-01/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T13:25:42+01:00"
+      "telegram_published_at": "2027-01-01T13:25:42+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -20222,6 +20223,65 @@
       "expires_at": "2027-01-06T13:17:37+01:00",
       "image": "images/2027-01-01/B0BX6F9GFX.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0BX6F9GFX.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20270101-B0G6K4FF2G",
+      "asin": "B0G6K4FF2G",
+      "title": "Google Pixel Buds 2a - Auricolari",
+      "category": "Tecnologia",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 99.0,
+      "price_old": 133.69,
+      "discount": 26,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0G6K4FF2G?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83970",
+      "source_image_url": null,
+      "source_published_at": "2027-01-01T13:21:44+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T13:32:47+01:00",
+      "published_at": "2027-01-01T13:32:47+01:00",
+      "expires_at": "2027-01-06T13:32:47+01:00",
+      "image": "images/2027-01-01/B0G6K4FF2G.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0G6K4FF2G.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270101-67207",
+      "asin": "B0D8GLH5PK",
+      "title": "lampada da scrivania,lampada da lettura,dimmerabile lampada da tavolocon porta USB, 3 modalità di illuminazione, lampada da comodino pieghev",
+      "category": "Casa e cucina",
+      "description": "👀 lampada da scrivania,lampada da lettura,dimmerabile lampada da tavolocon porta USB, 3 modalità di illuminazione, lampada da comodino pieghevole per lettura,unghie,lavoro,studiare,ufficio,dormitorio\n💰 A soli 17,68€ invece di 21,99€ (-20%)\n🔎  \n⭐ 914 Recensioni: 4.6 / 5.0\n🚚 Venduto da TRIPLETTT e spedito da Amazon",
+      "price_new": 17.68,
+      "price_old": 21.99,
+      "discount": 20,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0D8GLH5PK?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0D8GLH5PK",
+          "title": "lampada da scrivania,lampada da lettura,dimmerabile lampada da tavolocon porta USB, 3 modalità di illuminazione, lampada da comodino pieghev",
+          "price_new": 17.68,
+          "price_old": 21.99,
+          "discount": 20,
+          "amazon_url": "https://www.amazon.it/dp/B0D8GLH5PK?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67207",
+      "source_image_url": "https://cdn4.telesco.pe/file/M8CYTcg_owKIlrUYF2u78bymjDRmPxc7KPgKn-isbpsxE68NG-I-1SDzZRKp7KsKRBwHKbbSzPz0aHKwg2PRkDarfmUdpDaZrrCX7hkRyZIGUJVxqeII4C9edIzN2G9nhJzGkKglmwcoEK3ye2pzz53R-OtDtbiRiMe8HMte_qdhl_55MnMjm9eARyqSwyJ01fW9qeYQpwOlxh66ULeDpJJIvAI3XXeXd1PJR9VMA5B3HPG2VIrHqJ46v8KiLzBZItdyLYSPoYSQOJrtD387UYczVKiGTs7Qcoxsr0N4eSAUDiPWFUAr8LwWG-RREogqw0KFXQcA2HnGnFK-ynqXbQ.jpg",
+      "source_published_at": "2027-01-01T13:22:42+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T13:32:52+01:00",
+      "published_at": "2027-01-01T13:32:52+01:00",
+      "expires_at": "2027-01-06T13:32:52+01:00",
+      "image": "images/2027-01-01/B0D8GLH5PK.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0D8GLH5PK.jpg",
       "image_source": "channel_logo"
     }
   ]

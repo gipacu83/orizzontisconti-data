@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:53:27+01:00",
+  "updated_at": "2027-01-01T16:09:46+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -18494,7 +18494,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67173",
-      "source_image_url": "https://cdn4.telesco.pe/file/puZvYCcT42thim20cYt_mAKILgGRC41dfbWDDqQdfOgKj7TvGACGXAFOMp06mB5oqYD-2mnE5feA-LIyrmClTEm28MSJh_kpqlVyEqiV3CoGlWHZWa9AjElo35WZrd5X3xDx79Y6TqLutWdJtaRMRJwPx8uc1_3n2JMOZ7OIhCETayjuFzUWXBbUGpkguiwHuLIRinM7amaSGv3CMvoLD2ZTkKOl7hK--NYgaol3GlZeSvuz5PZsR4au_BOTvI_ncIXBkiCi5_H51h4OtB0Le2I78fVqV7C3e9PF4nCE2FbkzuCzUMs96FRUgvd8kMIL63grX_7UL5AUP3hgm7ifSQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/JoqIhugY21hy6u80I3H1_-6KFV5jSlnmPHD5dcEdlKyY6KjPMK-VeqhuvY_Rqcm__hbR3-9J2lnx9I1vfZZbmfv_2T0VjI0-t4l8pPWEP7w1WpgC0HXVIZ0Sqbw-C9cQ2YlQMpyWS751G3DcXkKcehjW0scAcsrzGGTvtJAICoSacMZnH1PK3Q5zWFCdE9RpxKpx8j2lQ1iDpzUCLbILaHwPKwk5sIcYQ-QWLU1t8O4K7Te9cLe8biPFjL4TGIyHputkbSX3YiVUkzG_Tk3nLHAbfUXydOE7zAbZjcZH0ljspZH9N3f2DLKKnTr35EKd3t5sFLR5c5OaLMOuuISG0g.jpg",
       "source_published_at": "2026-12-31T16:12:12+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18575,7 +18575,8 @@
       "image": "images/2027-01-01/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T15:53:27+01:00"
+      "telegram_published_at": "2027-01-01T15:53:27+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -20713,6 +20714,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0DKBNGFPN.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2027-01-01T15:53:27+01:00"
+    },
+    {
+      "id": "20270101-67217",
+      "asin": "B00SP2ZKW8",
+      "title": "Bulk Creatina Monoidrato Polvere, Senza aroma, 500 g",
+      "category": "Casa e cucina",
+      "description": "👀 Bulk Creatina Monoidrato Polvere, Senza aroma, 500 g\n💰 A soli 10,99€ invece di 15,99€ (-31%)\n🔎  \n⭐ 10250 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 10.99,
+      "price_old": 15.99,
+      "discount": 31,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B00SP2ZKW8?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B00SP2ZKW8",
+          "title": "Bulk Creatina Monoidrato Polvere, Senza aroma, 500 g",
+          "price_new": 10.99,
+          "price_old": 15.99,
+          "discount": 31,
+          "amazon_url": "https://www.amazon.it/dp/B00SP2ZKW8?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67217",
+      "source_image_url": "https://cdn4.telesco.pe/file/MJe7alyHlnReFjRaJtmKn6o14pncbmpmkcerbunuVccGqVE2IatlK763fkwAR_2Su2pZNzyKTP8La2ZZFZvpsxYNdf1n9KXLHBQDT6Oktm3aMITY0X4uufZeTEXsmNdIHTpgTYd0KI196gKXt5ODXu-75p8uA1Lsmn8QVEYDFnjvaNtlJQ4XuEM-yO6mQznX_Pzn6K9oEq31RFNFQGES39ktF3zXljZp5qi34HE01nn4xNut9ehIY7UFA1N6WpKgzgKXK6gzjjYqtJUDx07w8TU4q7jrNydnUWGXs2A9pg4wmUJCj2N5f7SNO5-UtoWCtJQ35mUiJnoMNRFSAI3N_w.jpg",
+      "source_published_at": "2027-01-01T15:56:37+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T16:03:03+01:00",
+      "published_at": "2027-01-01T16:03:03+01:00",
+      "expires_at": "2027-01-06T16:03:03+01:00",
+      "image": "images/2027-01-01/B00SP2ZKW8.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B00SP2ZKW8.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

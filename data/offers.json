@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T03:37:03+01:00",
+  "updated_at": "2027-01-01T03:37:06+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -11802,8 +11802,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0F54SPMXK.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-31T04:38:41+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-01T03:37:06+01:00"
     },
     {
       "id": "20261228-67046",
@@ -11864,8 +11863,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0CZXW4PRS.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-31T04:38:41+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-01T03:37:06+01:00"
     },
     {
       "id": "20261228-67047",
@@ -11926,8 +11924,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0FKNK6H9Q.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-31T04:38:41+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-01T03:37:06+01:00"
     },
     {
       "id": "20261228-67048",
@@ -12059,9 +12056,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0GWZWTT73.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-31T04:51:53+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-01T03:37:06+01:00",
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "id": "20261228-67052",
@@ -12122,8 +12118,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0F5CNZGCT.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-31T04:51:53+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-01T03:37:06+01:00"
     },
     {
       "id": "20261228-67053",

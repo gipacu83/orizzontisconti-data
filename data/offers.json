@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T16:36:11+01:00",
+  "updated_at": "2027-01-01T16:55:00+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -17247,7 +17247,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67147",
-      "source_image_url": "https://cdn4.telesco.pe/file/JXvgVhRom-qxVCqkCwyx1vntlXF1dABLj3-XtP63zPKTu1aY2uWT9ISKPkJtNsD8yOdc0XNv1yNveBWpZL7e4q8Lf8EHtWESa0LMs9lwk6050kfl5bg58HjnmlJm4PLqtRf8yWCRHjy6hpfxcfS4DZgX64SGjeq8ZVHtdrXK3QVZAFbQF016ypYyEFNfBAaBvuTAWBVQOkC40eGci-dLIUq0pEMPtRHSf6JcTS6aV6tnaosr-L3JPzTOiLAOuaKcsr-MRY1g81rQCMeGOK2o-RijpIbv9-grFH89nV8eO1EzZhVNLza3lq7Eapg2IqHyyr26TXA4CdN1T4RoILOLiA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/rraNSAi21fn4lJrDeAIJg3Ur22AxQMZ8YM_6cZ_oyKqRgwZ-NJtX2425e7e5INN5Gnjjf0jrAsJ4lqVWwdlCEU1xoiWqsC2vU3MmXed8SVknfW9rA0h3iE1L5uTfse_DSa1rVl0TlBZgveIUeDzTUOL9WqY4NoSYyYwuSgZI_GPoQDhkBilmPa1Xmmaxy1DUA4-CNfz9Vep9Gv4_6h6flMCgobShw4u0c-YSk5031PMqjpH2woU4crUMUwfudPW77J0sdrExCEXwGa36Dx2a1R4EOpk3NiSObboxTkBGoSzSRRI2FX74J5rEf1ZSsAXapdiviCnFYNKsCFHX1H7XJw.jpg",
       "source_published_at": "2026-12-31T09:16:54+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18564,7 +18564,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67175",
-      "source_image_url": "https://cdn4.telesco.pe/file/i953tLCSGxe3g57zBr5WTHgtCI6Xc9MhkOxSidJtKztcK5XNXNAHZ-U-Uw5wdA1GApaagUHEDrjW0QN23SL1OpFps9G62dtRDQa4WHLRmeOMaT-J9kFYUu8jahkE6XB5zmcTtazJbp_VNKNk8ppLtgrrWnJ6d-991HFqKxaNqtvY_44XE7Vq0Bo2-VbtMpSXkwPfO1vR-I5-0qGdnKx1xrKQvj4h0VRVpTueXF_OC4EdtxMgmRwrAjhvaNWZx24zRRJRnD6gFZm5j8FR0nEqT7CI4TZIQWGyfzFDK7wbRI27rxEkg9lwgpcWF7aji3ciWWGlEggTetuh1JhmqHsBow.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/EkUSAHjcWX0XyVhj800R7BXdgbj9ZuJReLE6Tmj1st1h5rapCBXhV7xTSR14vRvHFWwjt-D6_F7w408OyvESVnIIURjYmbow2Cy9TZXukRoUqj_-AVoNx8MeqY1pwRjHTKydogkvnm3a1C46QNkUMX6zSRz4UEH8c7sX9oDoKFclTvVi5zc-XaBnpexAviaSSo3YyYWztg3EfkC03fZeaaWJxYuQh1YnKUFPK84G-LxbyU97Mc5tzcKKOHMf9T9NEZ5A-TuZ76wxA5uzEvX7cwqkpzUjvQEVzgeCV72EItGXoPlxObKtPb-LfLk_He0ZhOsO4ly1eb1vJ_cGjWJfOQ.jpg",
       "source_published_at": "2026-12-31T16:43:00+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18575,7 +18575,8 @@
       "image": "images/2027-01-01/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T16:20:46+01:00"
+      "telegram_published_at": "2027-01-01T16:20:46+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -18677,7 +18678,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67176",
-      "source_image_url": "https://cdn4.telesco.pe/file/vn5QYAZ5UQOIKp6B92wLH6xxsLkpqf7WJSiXmMVeD7aDGEDNlSKmLsJjh7qVGdIaPlvmWEDla8Y4Ho2PuE-cnWKDIKhNUab9Bo60fn4CMgGQJ1QTRinMgqT0nOWnL88Y39ubT2eBumpg-Zj3h8ldEk_eTeU7gPfKH8DHdLmc8gmuOcv5C3wx9hXoGHdSS0SLyNjRwZqAGd6KZPbEbJaRe9qDX1D70oE1ZhYocpJjjko3Er86Q2UplBe-EexkS-bb_KozT31W4bgh2J99hUtlcWb73BqkdN5USIKA1HBLVf05-6BG7jSVI_SexVi4lwJmND7EnI7KIUvmxwBEfVvZcg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/CTxKoDdc0xWlD5wfiqLHHbFTtfgP30AFVrpwg3_QWW6gsXRhHzo2vLQPysKmbgabo2w7JWF92d3RovpwIY1Z0PVDPMdD7hHrJUtvy6G5mwE6oQWEqj2lu6a2sc5krT03Vnr6u3UrmHV94im2K4dBnQ44Zq6yClb-rATH8PC8i-KNSE6cCnkngBPZHd1kPPL7Anhcw6_D0MrUGzSTywl5ldlKXuxpF5I7wRrIs-TKQ9tI2OqWqj9FCHbZYK2FU0LLza4eXUY_l6Lytx3hxF_zj9-cH0akSNvEH5DFwd88KJYWTDZk_XkpEBoEMC6cb7xv2-6Vf52RV2cboEtdNDjBzQ.jpg",
       "source_published_at": "2026-12-31T16:58:23+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -20783,6 +20784,99 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0HHFP137D.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2027-01-01T16:20:46+01:00"
+    },
+    {
+      "id": "20270101-B0G2X8SF37",
+      "asin": "B0G2X8SF37",
+      "title": "Asics Game FF Clay Scarpe da Donna",
+      "category": "Casa e cucina",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 55.99,
+      "price_old": 70.99,
+      "discount": 21,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0G2X8SF37?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83974",
+      "source_image_url": null,
+      "source_published_at": "2027-01-01T16:29:12+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T16:47:36+01:00",
+      "published_at": "2027-01-01T16:47:36+01:00",
+      "expires_at": "2027-01-06T16:47:36+01:00",
+      "image": "images/2027-01-01/B0G2X8SF37.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0G2X8SF37.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270101-67219",
+      "asin": "B0GR5ZNHRZ",
+      "title": "Xbox Controller Wireless Forza Horizon 6 (Edizione limitata) Series X|S, One, PC e dispositivi abilitati per il cloud",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 Xbox Controller Wireless Forza Horizon 6 (Edizione limitata) Series X|S, One, PC e dispositivi abilitati per il cloud\n💰 A soli 69,90€ invece di 89,99€ (-22%)\n🔎",
+      "price_new": 69.9,
+      "price_old": 89.99,
+      "discount": 22,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GR5ZNHRZ?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0GR5ZNHRZ",
+          "title": "Xbox Controller Wireless Forza Horizon 6 (Edizione limitata) Series X|S, One, PC e dispositivi abilitati per il cloud",
+          "price_new": 69.9,
+          "price_old": 89.99,
+          "discount": 22,
+          "amazon_url": "https://www.amazon.it/dp/B0GR5ZNHRZ?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67219",
+      "source_image_url": "https://cdn4.telesco.pe/file/IBvMU7pm6mQfH-h6a972x5Cid1_81vhaEnMN1QYzhe2kVnQcyTU43c13h089uUqDiKFWNAo2pU8EQktqGbF2uPSLF-pxUAQsUca6TU0-nTJ70CpqfMLCUcHbYlXnjRmzAad3s5KhnAj9i6vMeqAOXdbOQkco62fSgxe7CMpM6Pa4aIshdUK76kRC6wRKyEsSaIrlmYQ7Up4XpJa0poDXMd9WLIauaH7lexpRG3mlE_Z1-WIk1SUf9FFKHghBLb75mzdYoMN9Rt5MJE1gdsTRU4rSiuybrX0SiY6IR3MOjOqba5W3pQCWUbwbmsxjyBTTTt3f0K3GK59cx_KXcB1SSQ.jpg",
+      "source_published_at": "2027-01-01T16:27:21+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T16:47:38+01:00",
+      "published_at": "2027-01-01T16:47:38+01:00",
+      "expires_at": "2027-01-06T16:47:38+01:00",
+      "image": "images/2027-01-01/B0GR5ZNHRZ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0GR5ZNHRZ.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20270101-67220",
+      "asin": "B076CW33JZ",
+      "title": "SodaStream Fuse – 2x bottiglie in plastica 1L per gasare l’acqua, nera",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 SodaStream Fuse – 2x bottiglie in plastica 1L per gasare l’acqua, nera\n💰 A soli 12,34€ invece di 23,99€ (-49%)\n🔎",
+      "price_new": 12.34,
+      "price_old": 23.99,
+      "discount": 49,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B076CW33JZ?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B076CW33JZ",
+          "title": "SodaStream Fuse – 2x bottiglie in plastica 1L per gasare l’acqua, nera",
+          "price_new": 12.34,
+          "price_old": 23.99,
+          "discount": 49,
+          "amazon_url": "https://www.amazon.it/dp/B076CW33JZ?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67220",
+      "source_image_url": "https://cdn4.telesco.pe/file/bZ6eoNOy4eJbS-Hx0RQlwsLcltIRVHjpNnKIM7x_RKZ_BeHns26-6uduMzWljO9f9lrUIyCuEeA4B_3w4YW_Om2_nw83bUB1IVg4y2jXHNqeXogTxVFfTzy2PVy5a47_NpJZbDTingY8ZRGbwvo4MtaDW__ZKQMiC-svHcXQihUfI_HLJovtRTsLAgGKRgrqHCcVPgDcyQVxyjzV_Df7wH2dWjFd-Z9hb3Iv_Z2l8EJLfmUjIKYaijftzOdVZPrCoGbC_Y1-LUjKMQSrOw4GxdJ6AkiuZNOzu6THWziqYx1_pV336Jv_xU8XGfaM40PT_sYbMM9deYQUjVWazHmYBg.jpg",
+      "source_published_at": "2027-01-01T16:42:45+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T16:47:39+01:00",
+      "published_at": "2027-01-01T16:47:39+01:00",
+      "expires_at": "2027-01-06T16:47:39+01:00",
+      "image": "images/2027-01-01/B076CW33JZ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B076CW33JZ.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

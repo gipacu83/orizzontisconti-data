@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:39:47+01:00",
+  "updated_at": "2027-01-01T11:51:42+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -17787,7 +17787,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67156",
-      "source_image_url": "https://cdn4.telesco.pe/file/eJJf8AucnIAJ78Hh6pfsNawxFr3S0UM7v4w3PLbU39UDKIJhWtv5LX6mDJldQjXF1x8Gnfx1b3efTvGguvF-dmKJ-5WMxP-_F0sof5Fm7hEcrOqlAU1kSnLpuEYPkbtZ4eiommxxC1Ism15fUS8s-GXyt3R5pkmXl3PGtjqMoYhFn-lKM7yjgvyO1iA2FHZkXcdbglWo0F1Nm_0Miux4xBjsqrV0l6hC9Ywj5ZZKzY_qjtxTlbfwm642fAE9pUNi5kqku0Y_beAwg3drAHVcWNpfSNecFumvb1eyLP3JymtccCYu6OosxfVaDyaeBmFm2D9vBxsVBceENrcXJXhgow.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/JyOmdTTbzZ7aYaQm_rvwDQ2ttrEETq1Y2m7Jjgs-lf185-6fwUg42yf3K9oDRFiI5oed5AOyCzbHSpHxZBV0WxBTGy85TAkEruq58PJg7ZS-d7F9jca_hht4taQitXPLjDYugFJCcQvhtY8SasYn5rmkiNR0GqCuKsbiR_GB8y1oBvKoLBaEUCKlh2SKrv74JBOIX8np_uCc5exnwfGJzj39veuNzM7d4d4kSU33XyKB9Mv3OD4JWpa4buQR13PzNxfhw33Ui68s_7ucRoJXyQSSDIQ2DyqBfJZUKwocHxA-OYdFhtiKoZhI-eWoHpsWvrURJlTXEZrHR3kJavCWAw.jpg",
       "source_published_at": "2026-12-31T11:50:51+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18575,7 +18575,8 @@
       "image": "images/2027-01-01/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T11:39:47+01:00"
+      "telegram_published_at": "2027-01-01T11:39:47+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -19834,6 +19835,40 @@
       "expires_at": "2027-01-06T11:32:49+01:00",
       "image": "images/2027-01-01/B0FZD2R2ML.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0FZD2R2ML.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20270101-67200",
+      "asin": "B0C4F7M1RG",
+      "title": "SONGMICS Borsa per Albero di Natale con Ruote da 4 cm, fino a 228 cm",
+      "category": "Casa e cucina",
+      "description": "👀 SONGMICS Borsa per Albero di Natale con Ruote da 4 cm, fino a 228 cm\n💰 A soli 22,60€ invece di 27,99€ (-19%)\n🔎  \n⭐ 386 Recensioni: 4.4 / 5.0\n🚚 Venduto da SONGMICS HOME IT e spedito da Amazon",
+      "price_new": 22.6,
+      "price_old": 27.99,
+      "discount": 19,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0C4F7M1RG?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0C4F7M1RG",
+          "title": "SONGMICS Borsa per Albero di Natale con Ruote da 4 cm, fino a 228 cm",
+          "price_new": 22.6,
+          "price_old": 27.99,
+          "discount": 19,
+          "amazon_url": "https://www.amazon.it/dp/B0C4F7M1RG?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67200",
+      "source_image_url": "https://cdn4.telesco.pe/file/qdjK3Y1p2sUlKH8FAfdyapJvFCD1XzkYFAH4uWKXnthUxf8w0xzzU4BW-aw9pdeVK6PZs-9q6i3D28cRAfEEFqFHzChm-wKEecduRwj9twMaCTF-FGsqUUk82qxoUl7UQX6henBwjSkJANXIU9dnB1nkZyrx8Ei-6qt03T0d_PaBxC_Zv3Tj3YtlLd4r51V-McrAiQHvDRuRLPJg9TmlQa8hVI4Rc9rB8SZCrGp8W_o2tejHcSNvV-keLBYBwnybYW9oCf8SQ1HMpPJaS_h_QoJOOECg5gGZOcOgGqg63wX6GuKfBmHFISkGugBEBiMXYRyL69QqGQkTTF_MAzon9g.jpg",
+      "source_published_at": "2027-01-01T11:35:01+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T11:46:48+01:00",
+      "published_at": "2027-01-01T11:46:48+01:00",
+      "expires_at": "2027-01-06T11:46:48+01:00",
+      "image": "images/2027-01-01/B0C4F7M1RG.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0C4F7M1RG.jpg",
       "image_source": "channel_logo"
     }
   ]

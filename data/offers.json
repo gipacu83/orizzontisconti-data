@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:40:29+01:00",
+  "updated_at": "2027-01-01T13:51:30+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -18575,7 +18575,8 @@
       "image": "images/2027-01-01/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T13:40:29+01:00"
+      "telegram_published_at": "2027-01-01T13:40:29+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -20285,6 +20286,40 @@
       "expires_at": "2027-01-06T13:32:52+01:00",
       "image": "images/2027-01-01/B0D8GLH5PK.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0D8GLH5PK.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20270101-67208",
+      "asin": "B09XMJ45RY",
+      "title": "SONGMICS Contenitore per Palline di Natale, 128 Posti, 64,5 x 34 x 33,5 cm",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 SONGMICS Contenitore per Palline di Natale, 128 Posti, 64,5 x 34 x 33,5 cm\n💰 A soli 23,99€ invece di 31,99€ (-25%)\n🔎",
+      "price_new": 23.99,
+      "price_old": 31.99,
+      "discount": 25,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B09XMJ45RY?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B09XMJ45RY",
+          "title": "SONGMICS Contenitore per Palline di Natale, 128 Posti, 64,5 x 34 x 33,5 cm",
+          "price_new": 23.99,
+          "price_old": 31.99,
+          "discount": 25,
+          "amazon_url": "https://www.amazon.it/dp/B09XMJ45RY?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67208",
+      "source_image_url": "https://cdn4.telesco.pe/file/Z2SjMsqsqbMWf42AKKrlkM4KMLmLaCDD0u3KiQZiVuUTQpDK23IfG5Nlb_FiSnVWhCYZYDyfmAGCSh3NybpnbujhDE6shwab1DNBmvWbl9cJGuResYm_SPiIpt0eiKfVxmMNCixeK5rcTl267elKtn3H7Pg-zoMc6eheVtua9nrdOmqajTUoSqm1GCnRDwLdhr6Po4Qilw15R7MYWq2CPUZmAdQiyrbTMGug2a5aHEfqIl2aqoCC11Kj_zKCXouGHPWShD3m2Rc5mpzCzRokXxGbk3-pZfZmoOUbvNcjBXhElhA5FmGlUlRPIR6ybtM0GITnrgUf8MAKOxHfn6ZetA.jpg",
+      "source_published_at": "2027-01-01T13:38:07+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T13:46:47+01:00",
+      "published_at": "2027-01-01T13:46:47+01:00",
+      "expires_at": "2027-01-06T13:46:47+01:00",
+      "image": "images/2027-01-01/B09XMJ45RY.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B09XMJ45RY.jpg",
       "image_source": "channel_logo"
     }
   ]

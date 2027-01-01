@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:40:47+01:00",
+  "updated_at": "2027-01-01T09:54:16+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -17247,7 +17247,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67147",
-      "source_image_url": "https://cdn4.telesco.pe/file/JXvgVhRom-qxVCqkCwyx1vntlXF1dABLj3-XtP63zPKTu1aY2uWT9ISKPkJtNsD8yOdc0XNv1yNveBWpZL7e4q8Lf8EHtWESa0LMs9lwk6050kfl5bg58HjnmlJm4PLqtRf8yWCRHjy6hpfxcfS4DZgX64SGjeq8ZVHtdrXK3QVZAFbQF016ypYyEFNfBAaBvuTAWBVQOkC40eGci-dLIUq0pEMPtRHSf6JcTS6aV6tnaosr-L3JPzTOiLAOuaKcsr-MRY1g81rQCMeGOK2o-RijpIbv9-grFH89nV8eO1EzZhVNLza3lq7Eapg2IqHyyr26TXA4CdN1T4RoILOLiA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/rraNSAi21fn4lJrDeAIJg3Ur22AxQMZ8YM_6cZ_oyKqRgwZ-NJtX2425e7e5INN5Gnjjf0jrAsJ4lqVWwdlCEU1xoiWqsC2vU3MmXed8SVknfW9rA0h3iE1L5uTfse_DSa1rVl0TlBZgveIUeDzTUOL9WqY4NoSYyYwuSgZI_GPoQDhkBilmPa1Xmmaxy1DUA4-CNfz9Vep9Gv4_6h6flMCgobShw4u0c-YSk5031PMqjpH2woU4crUMUwfudPW77J0sdrExCEXwGa36Dx2a1R4EOpk3NiSObboxTkBGoSzSRRI2FX74J5rEf1ZSsAXapdiviCnFYNKsCFHX1H7XJw.jpg",
       "source_published_at": "2026-12-31T09:16:54+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -17337,7 +17337,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67148",
-      "source_image_url": "https://cdn4.telesco.pe/file/ooAlSUuKunjc1LNcMzFmnNfSO5QdgCSBzy-g_QGrWdaARMlSGi8nq22lcA1Wdcok79Jzog4pF6VWVPf0LWvpSb_9pT6cRL_gx9b0k1huMkpHZisZpv-f88AyLXQq0NNgM1yq96r_y9E3z3ex2PIpHPuUTyPV8Irw1GlFMyE1fJZ8loEph6KcJNO0yIswc5YsniRInkISEXX5P7nGPLz4-usASN8Ziy09d_ama8jVCWCHL4qqfZMWa7fMlpBGhL9ezpAXUrj3RLlEZdBrp8H3dYM6oCV73JO2SBIqim222v1G7llGgsQtOegkLFcau_gJCgzJGpSVgB1zBHmQESKAeA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/HsS3bPk6xWfG0VFSJmBAAB9kSKRQaC-KNMZogIHs69FVmFyNl7nfCE8pGaShaGsTZ3-lZ8HfwgV-c3VDuoqvY1UJB8EslbM9ri-z8pNJWv6NT6dcudPUWYyQy7BYNo5lzuKSbzlP4dxsr1B2NQIwWpQ8xF7eDj1jVJaOcufocM0zbUI72mnOJvr7eg5KDY4SJkTrofRRg6m1ehI28yBGmcRuldFJ6ee_qRraeIi2Lzx3x7GpyfpKyUKcxU8JawotgAb8fm089iFFRRfMj9zvJBSjrmYUpEDHHGeu-ATuyn_gAJBF8QYEAZR_u-oixSqee2cZamAV7WlFKcummCfMEA.jpg",
       "source_published_at": "2026-12-31T09:47:42+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -19357,6 +19357,65 @@
       "expires_at": "2027-01-06T09:32:42+01:00",
       "image": "images/2027-01-01/B0CZLCRP88.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0CZLCRP88.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20270101-B0FN89VZZZ",
+      "asin": "B0FN89VZZZ",
+      "title": "1000 mg di BCAA per Compressa",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 11.99,
+      "price_old": 21.99,
+      "discount": 45,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FN89VZZZ?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83965",
+      "source_image_url": null,
+      "source_published_at": "2027-01-01T09:43:19+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T09:47:24+01:00",
+      "published_at": "2027-01-01T09:47:24+01:00",
+      "expires_at": "2027-01-06T09:47:24+01:00",
+      "image": "images/2027-01-01/B0FN89VZZZ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0FN89VZZZ.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270101-67192",
+      "asin": "B0H94XNCT3",
+      "title": "ECOVACS T90 MAX PRO OMNI Robot Aspirapolvere Lavapavimenti 40000 Pa",
+      "category": "Casa e cucina",
+      "description": "👀 ECOVACS T90 MAX PRO OMNI Robot Aspirapolvere Lavapavimenti 40000 Pa\n💰 A soli 401,00€ invece di 599,00€ (-33%)\n🔎  \n⭐ 349 Recensioni: 4.5 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 401.0,
+      "price_old": 599.0,
+      "discount": 33,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H94XNCT3?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0H94XNCT3",
+          "title": "ECOVACS T90 MAX PRO OMNI Robot Aspirapolvere Lavapavimenti 40000 Pa",
+          "price_new": 401.0,
+          "price_old": 599.0,
+          "discount": 33,
+          "amazon_url": "https://www.amazon.it/dp/B0H94XNCT3?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67192",
+      "source_image_url": "https://cdn4.telesco.pe/file/jBhQpnPvDZ7YYna_ktvCn77-3vwMPW9LVSfUkeXeEupdnLdONL5RdR2sVQ8utrZm_v9CQIR2KVvhwk41Dw8THaFIS3K5JibJ1CH0TMlROQWVZ9p3ublDQwHQPYlR38kWEkgmK7qOF6PQRs-VHVzGQmQ3WZPLbrxozxRrFWFXfSSWcZY4TVgluWiwfwzb7KZUeHadN6mlaLQZ82JCn7S8aTJT1CdUcf4ACRC6EA1EaxD_4EdSJXCs39tRZnxqpRaqmeoRxkkGSi_9O2JoHtxjpeJInkjjd7gBr6sVefRfnsHsU3E3mUYwnoIBx5eE6qccoKRdcp8e4WenAp7XRm-gug.jpg",
+      "source_published_at": "2027-01-01T09:31:58+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T09:47:26+01:00",
+      "published_at": "2027-01-01T09:47:26+01:00",
+      "expires_at": "2027-01-06T09:47:26+01:00",
+      "image": "images/2027-01-01/B0H94XNCT3.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H94XNCT3.jpg",
       "image_source": "channel_logo"
     }
   ]

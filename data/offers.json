@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:07:14+01:00",
+  "updated_at": "2027-01-01T21:09:30+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -18575,7 +18575,8 @@
       "image": "images/2027-01-01/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T20:51:41+01:00"
+      "telegram_published_at": "2027-01-01T20:51:41+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",

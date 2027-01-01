@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:41:01+01:00",
+  "updated_at": "2027-01-01T18:41:04+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -9204,7 +9204,7 @@
       "source_message_id": "salvatore_aranzulla_offerte/67003",
       "source_image_url": "https://cdn4.telesco.pe/file/Jrkk5-bmal0yj2ZQ4hPRDgn7xNdPlbypNmSmwFjTYp1PyBS4isRkk7JRlWDU0oN0OS4iAfi_iaSO-NIwHo25mOLM8lI6r6U_AoPufBpUOAl8ZBIL9IR6-alJ462kq2VB3oIYCPy9QBUdOlEd2b_NxNBQHNHhMm2jGzTWUaKGH1O3lI5u5XrMI6HixbS2Yq_qumbnTjEBnTMkn_J-NERZ9gR6bXnQM8EqsbTF0b7xPOyqFY-ssbpxG7muRDOzJDKqAANHrvEWdv_-yf72jmaMEKwSU-SnPgkdozxk16gbvF5x2i6Nk_z05PPgAM53ubA2Qzyy_qhyMfA5etjmFITRYA.jpg",
       "source_published_at": "2026-12-27T18:30:39+01:00",
-      "status": "published",
+      "status": "expired",
       "telegram_status": "published",
       "telegram_message_id": 394,
       "checked_at": "2026-12-27T18:32:38+01:00",

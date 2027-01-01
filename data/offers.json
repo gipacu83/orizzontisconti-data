@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T16:55:03+01:00",
+  "updated_at": "2027-01-01T17:08:57+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -18575,7 +18575,8 @@
       "image": "images/2027-01-01/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T16:55:03+01:00"
+      "telegram_published_at": "2027-01-01T16:55:03+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -18738,7 +18739,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67177",
-      "source_image_url": "https://cdn4.telesco.pe/file/JbhV-PWboziJEd47PiPHaqT2X01sqondRgNuskWaGk56X7ZCAeJlxIWWxxkf8pbaYWmStUgqn1DpLly4QGpP3fbiUYNyo-8fn_GibvJqGlsjAl7diUvDjx-UHWIV8MT5vqX33ulf4Bq9hD4vLdQUeg6FUmiOLCt5vfyuSeDHm_KUjbZO8BHj9w65hnKa-5uUi0rbe3LKCNeiN3pzv_NlZXWpvoWOPa6ffFzdt5v42ocqCTL1jOix5s4elKW4XG2VlBR1oZGB__o4PMMGjiPWq7b6yFSbGPWVWJMVJCaD2AIaA9B6Sa8HsGj1Tt1ESIyUAlPMWuQbFoP-5B_kZiRnJQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/KcErzDmhBxPGekm3Si3tZfJ-nyf3DyWXjpYwNU9lOrqCrAKG7TnCCiZjr1w99RqwOePeDQSHQ44qLxDyL7nQY9sslaRMEXn64P5iyuFjsLCNvYnmjxM1PLs6NFeEg85Zje3DEXouvcWzx1AKnzSExnTVgdT7eiYkr4Wmjz5507h55ZK-we8MfuN4Q73r7n1qBTlbN6Ji4QoO1S41oRumD4kokcsWHw4KmtMMVxkMfEU9yoM5TYrmX_nt3NoXVLv_7Foc7kQV7qO78q9ZUMxoN2IvQ3-c8M-WqVm158zvWNxd8hwlzrId26DpnsfCTQO5_A6gWMDP6XiHalv3N-i2Ew.jpg",
       "source_published_at": "2026-12-31T17:13:47+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -20879,6 +20880,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B076CW33JZ.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2027-01-01T16:55:03+01:00"
+    },
+    {
+      "id": "20270101-67221",
+      "asin": "B0CB8BH6CR",
+      "title": "Kiprim Metro Laser, 50m Professionale Misuratore Laser Distanza Regali Uomo",
+      "category": "Casa e cucina",
+      "description": "👀 Kiprim Metro Laser, 50m Professionale Misuratore Laser Distanza Regali Uomo\n💰 A soli 21,42€ invece di 22,99€ (-7%)\n🔎  \n⭐ 7522 Recensioni: 4.4 / 5.0\n🚚 Venduto da Kiprim Direct EU e spedito da Amazon",
+      "price_new": 21.42,
+      "price_old": 22.99,
+      "discount": 7,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CB8BH6CR?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0CB8BH6CR",
+          "title": "Kiprim Metro Laser, 50m Professionale Misuratore Laser Distanza Regali Uomo",
+          "price_new": 21.42,
+          "price_old": 22.99,
+          "discount": 7,
+          "amazon_url": "https://www.amazon.it/dp/B0CB8BH6CR?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67221",
+      "source_image_url": "https://cdn4.telesco.pe/file/VAElhCOLNxxfJLALWkFMT2fn_lt7fRIiMK7sOX_tmPYdYINwJk1gQhAphtQZzocMY0_8b0_CkFngkjP9PJzXwQkwg9JY4PAGMZ1ozI82nv6z5MKBkuDYqZXRdw3RBhf2Z7vrWmjbFhACAWp50JwQOHGHI8czMH-O0bbiN-9HBaNRkorvIcWZIKJyXCRYMfaOTZ_x_Ddzrm8JRdmxez03W7_RKUrA4tzvFh_dYaFI7cc4ohF0yxYzkZ7XDR6JXP7O-o7fIrBt5u63z8qnsItrGCvWl8qDllp7TQP533DPf1d2cf897XGG70ubpAxY0ma57svBGR_3Sa5_QAejT7WGTw.jpg",
+      "source_published_at": "2027-01-01T16:58:09+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T17:02:50+01:00",
+      "published_at": "2027-01-01T17:02:50+01:00",
+      "expires_at": "2027-01-06T17:02:50+01:00",
+      "image": "images/2027-01-01/B0CB8BH6CR.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0CB8BH6CR.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:40:53+01:00",
+  "updated_at": "2027-01-01T14:54:38+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -18575,7 +18575,8 @@
       "image": "images/2027-01-01/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T14:40:53+01:00"
+      "telegram_published_at": "2027-01-01T14:40:53+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -20537,6 +20538,40 @@
       "expires_at": "2027-01-06T14:32:51+01:00",
       "image": "images/2027-01-01/B0F2HZVJMB.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0F2HZVJMB.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20270101-67212",
+      "asin": "B0DFYKGYSX",
+      "title": "KOKOKA Custodia Case per AirPods 5/AirPods 4 con Kit di Pulizia, Cloud Grey",
+      "category": "Casa e cucina",
+      "description": "👀 KOKOKA Custodia Case per AirPods 5/AirPods 4 con Kit di Pulizia, Cloud Grey\n💰 A soli 7,70€ invece di 8,99€ (-14%)\n🔎  \n⭐ 5532 Recensioni: 4.5 / 5.0\n🚚 Venduto da KOKOKA e spedito da Amazon",
+      "price_new": 7.7,
+      "price_old": 8.99,
+      "discount": 14,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DFYKGYSX?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DFYKGYSX",
+          "title": "KOKOKA Custodia Case per AirPods 5/AirPods 4 con Kit di Pulizia, Cloud Grey",
+          "price_new": 7.7,
+          "price_old": 8.99,
+          "discount": 14,
+          "amazon_url": "https://www.amazon.it/dp/B0DFYKGYSX?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67212",
+      "source_image_url": "https://cdn4.telesco.pe/file/d8kuHb6xSd-qWTOEY9O2c38HOYCVCVR3sOgmICJ0LMA2J7btN7LEaJMcczUxVfBo2Q-hSyos9Jj1t1C-Mc8KajHEBMfrVGuV6aUSJOApIBkVnDUdqjS1QmkgX_eZRRj1IdRx19gNciZSydm8S9LzMOS1J3rtJGSWLsmvBmXHkJm-ZG6ZrSTrCB_mLRXSSr3nQnAy_jWFePvynCfh6IT4ARKXLFU3zGjp9Ve8XkwQSPEjVWsWsv9WtB1s1cNo5ykMggU-ea52-qscb70ybU_BbWVJuN8IRDJVlWDhWxv6WSFb99HJk-RUkYvgLHkwmaRpKBSNUAhAtWtrhMhWrX4Eag.jpg",
+      "source_published_at": "2027-01-01T14:39:42+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T14:47:21+01:00",
+      "published_at": "2027-01-01T14:47:21+01:00",
+      "expires_at": "2027-01-06T14:47:21+01:00",
+      "image": "images/2027-01-01/B0DFYKGYSX.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0DFYKGYSX.jpg",
       "image_source": "channel_logo"
     }
   ]

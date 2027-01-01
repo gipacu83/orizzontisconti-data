@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:55:48+01:00",
+  "updated_at": "2027-01-01T20:09:26+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -15299,11 +15299,12 @@
       "checked_at": "2026-12-30T11:16:41+01:00",
       "published_at": "2026-12-30T11:16:41+01:00",
       "expires_at": "2027-01-04T11:16:41+01:00",
-      "image": "images/2026-12-30/B0H6JXT5PF.jpg",
-      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2026-12-30/B0H6JXT5PF.jpg",
+      "image": "images/2027-01-01/B0H6JXT5PF.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H6JXT5PF.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-30T16:37:24+01:00"
+      "telegram_published_at": "2026-12-30T16:37:24+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261230-67109",
@@ -17665,7 +17666,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67154",
-      "source_image_url": "https://cdn4.telesco.pe/file/JXvgVhRom-qxVCqkCwyx1vntlXF1dABLj3-XtP63zPKTu1aY2uWT9ISKPkJtNsD8yOdc0XNv1yNveBWpZL7e4q8Lf8EHtWESa0LMs9lwk6050kfl5bg58HjnmlJm4PLqtRf8yWCRHjy6hpfxcfS4DZgX64SGjeq8ZVHtdrXK3QVZAFbQF016ypYyEFNfBAaBvuTAWBVQOkC40eGci-dLIUq0pEMPtRHSf6JcTS6aV6tnaosr-L3JPzTOiLAOuaKcsr-MRY1g81rQCMeGOK2o-RijpIbv9-grFH89nV8eO1EzZhVNLza3lq7Eapg2IqHyyr26TXA4CdN1T4RoILOLiA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/qBaM9Q7eRXQcpOSl8mkKAIKMTxVpKIVfhZl7twijr0gU9IFF9D2nGShCSmrGWyEpvPlm4t-P9Ypv6x_7GiLjUhI2qHDBZDpmqMwejaN1p3BhFLLZ6HbOYmFfaoe7FzvjNlvJaaNJFCbbqh2Awt9pIm8miyoiUBHrQF_yoD4kJPAYqTE4nCzLQdf7PGRIKNB7RbitcUTmSujime3VbKCEfxpOYXs3Zyk71yhS0XJdc2OQjD78_YRoRH2dzlTi4F0Z6lCVRE507SDcif_AnuAJCbvAp62oZ6SbDLBmg8IAare6ouotTRQ9PPaE-Nc3aUyKDRNgEu-76thcelTzPNlnzQ.jpg",
       "source_published_at": "2026-12-31T11:20:02+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -18575,7 +18576,8 @@
       "image": "images/2027-01-01/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T19:40:11+01:00"
+      "telegram_published_at": "2027-01-01T19:40:11+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -19114,7 +19116,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67187",
-      "source_image_url": "https://cdn4.telesco.pe/file/Kv4MEjt3qAVGnDqtbIDSz30SeQ94sbLieNpCK1VESaEfYKkRZQXUhsVbz0dJKbcEbJjmiokVYCVMrXgI_nI54wXk5OvouMG2sX11w5iId9T_laaJ2YM0h994FE_7h2VADUMDxYU-XFXCdC_lWlVrznyx3OpHJwX9f2GBNQr3ovqHbveYS-mFfYaHTFIWk5TTPDIXqnRMdxa9Msr_jlWhfkj9x3VVYCC6VraO3_hwi56mteGReUOrSZvHZNzMpCOjN9sjygjJLElY5HyQvuAGWn6ckl7okG0RTsHS6yleWoFMagR2i_0FKwJB7OXh-VlLzHJQ_NG03YiC9969N-6thw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/llvvy6qLHfOKz3oEcykEfmg5IXNdU-P6zdUxM2cUOv1oDQ68EhCn1N9nla9AaDvxXIe6yi3T-CCvq5FPaBl_raZT9cPLDtrjTsnLhhPUiRPDWCsseqFd2RpJgNPN-xJq8E3TAb6yfZNoMk4zxLJipSsTCHh49KIA98BE3LqahIAgDfsGpjUALrXk_AUrDwpKFWEy_CE4tmpcI9MChNscyiv02KBlokNhVfKFcuBF8ciQRj6up9iugH22O5ueGlAhY8Hd6ct1XJrL51vPnmLbAz3ARkAj7ES__dcBIT0NoCs5mtLvoVNWfGH9-EmgwaUz0r04XKbtVsKOl8xUCr4sMg.jpg",
       "source_published_at": "2026-12-31T19:47:38+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -21324,6 +21326,99 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2027-01-01T19:55:48+01:00"
+    },
+    {
+      "id": "20270101-B0CWMBWR4C",
+      "asin": "B0CWMBWR4C",
+      "title": "Neutro Roberts Sapone Liquido 8x400ml",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 11.99,
+      "price_old": 19.99,
+      "discount": 40,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CWMBWR4C?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83978",
+      "source_image_url": null,
+      "source_published_at": "2027-01-01T19:02:58+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T20:02:49+01:00",
+      "published_at": "2027-01-01T20:02:49+01:00",
+      "expires_at": "2027-01-06T20:02:49+01:00",
+      "image": "images/2027-01-01/B0CWMBWR4C.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0CWMBWR4C.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270101-67231",
+      "asin": "B0H8DX8K56",
+      "title": "Qasyfanc Magnetica Cover per iPhone 18 Pro Max / 17 Pro Max, Borgogna",
+      "category": "Tecnologia",
+      "description": "📉 MINIMO STORICO 📉\n👀 Qasyfanc Magnetica Cover per iPhone 18 Pro Max / 17 Pro Max, Borgogna\n💰 A soli 9,74€ invece di 11,99€ (-19%)\n🔎",
+      "price_new": 9.74,
+      "price_old": 11.99,
+      "discount": 19,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H8DX8K56?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0H8DX8K56",
+          "title": "Qasyfanc Magnetica Cover per iPhone 18 Pro Max / 17 Pro Max, Borgogna",
+          "price_new": 9.74,
+          "price_old": 11.99,
+          "discount": 19,
+          "amazon_url": "https://www.amazon.it/dp/B0H8DX8K56?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67231",
+      "source_image_url": "https://cdn4.telesco.pe/file/XVgAN090pwcVtuUm6SjOtIg9gkeCfgaN-NESYPqIZ8SstKUlbYcXKZIvYnW3ZvWaOUA7IU7BKbc3PEjyPQcOTEMR4lCXZ4eWEv-pR3vnyZ2yRwr4uyKaRxw4I5t3qafJvz5VNqAlGDEbGYFNKLX5YaxwnRRNAc8uWg1LjAaaaSQeXuHqRYKVlx57zbX2k0ymC-OjooasdUa-C8jvci2wIfT1YNGr7xhsfF1vM1Kj5SGaIkJe-4b0lq_ZVLE0E81PQjXlugnWXzyldKrXrHhrmtSSoyg1pfjnmVMGdh0fAoIYbCQhOgzlNBVlzIJ4JgJQ9aBE7NBMpjFvAHO4WLOILw.jpg",
+      "source_published_at": "2027-01-01T19:31:59+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T20:02:54+01:00",
+      "published_at": "2027-01-01T20:02:54+01:00",
+      "expires_at": "2027-01-06T20:02:54+01:00",
+      "image": "images/2027-01-01/B0H8DX8K56.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H8DX8K56.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20270101-67232",
+      "asin": "B0DQV2Z796",
+      "title": "Ciabatta Multipresa con USB Ricarica Rapida PD20W,Italian Spina 16A,Bianco",
+      "category": "Casa e cucina",
+      "description": "👀 Ciabatta Multipresa con USB Ricarica Rapida PD20W,Italian Spina 16A,Bianco\n💰 A soli 27,43€ invece di 31,99€ (-14%)\n🔎  \n⭐ 591 Recensioni: 4.7 / 5.0\n🚚 Venduto da ELESHOCK e spedito da Amazon",
+      "price_new": 27.43,
+      "price_old": 31.99,
+      "discount": 14,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DQV2Z796?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DQV2Z796",
+          "title": "Ciabatta Multipresa con USB Ricarica Rapida PD20W,Italian Spina 16A,Bianco",
+          "price_new": 27.43,
+          "price_old": 31.99,
+          "discount": 14,
+          "amazon_url": "https://www.amazon.it/dp/B0DQV2Z796?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67232",
+      "source_image_url": "https://cdn4.telesco.pe/file/qZeOzJIYnBA6X2GLz5FgvJvndcXqdT-NWeU2I7GjVvRCXmezj5x3Y6k9DnY-heNuR3RnmoFouNp17I0dDFcfTh-JnzOP-kFxQBOktM5GOSxzAVY7PEn0F67lRess_lrYUTCenjlZ5LVNZR11AITn2HWfLx7m16_B8yQeutR4h9EsoQY9J8REhOVoZp_mrzLiV5l10KGPkdru5peIuO866A-cBOZ_oCzvm2tteb0BUR6-yLSZfUoacdPcIFTzd7kcw0bCkHF2GrmYJGJBY25F8Ro2dJ0KHKzTcIH9iFNyS1fzovGshDAPF9H3OLYYKVmnZOjrc9vQWNPrEpeQM5TNOg.jpg",
+      "source_published_at": "2027-01-01T19:47:21+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T20:02:55+01:00",
+      "published_at": "2027-01-01T20:02:55+01:00",
+      "expires_at": "2027-01-06T20:02:55+01:00",
+      "image": "images/2027-01-01/B0DQV2Z796.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0DQV2Z796.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

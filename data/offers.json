@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:20:51+01:00",
+  "updated_at": "2027-01-01T09:40:44+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -17252,7 +17252,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67147",
-      "source_image_url": "https://cdn4.telesco.pe/file/rraNSAi21fn4lJrDeAIJg3Ur22AxQMZ8YM_6cZ_oyKqRgwZ-NJtX2425e7e5INN5Gnjjf0jrAsJ4lqVWwdlCEU1xoiWqsC2vU3MmXed8SVknfW9rA0h3iE1L5uTfse_DSa1rVl0TlBZgveIUeDzTUOL9WqY4NoSYyYwuSgZI_GPoQDhkBilmPa1Xmmaxy1DUA4-CNfz9Vep9Gv4_6h6flMCgobShw4u0c-YSk5031PMqjpH2woU4crUMUwfudPW77J0sdrExCEXwGa36Dx2a1R4EOpk3NiSObboxTkBGoSzSRRI2FX74J5rEf1ZSsAXapdiviCnFYNKsCFHX1H7XJw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/JXvgVhRom-qxVCqkCwyx1vntlXF1dABLj3-XtP63zPKTu1aY2uWT9ISKPkJtNsD8yOdc0XNv1yNveBWpZL7e4q8Lf8EHtWESa0LMs9lwk6050kfl5bg58HjnmlJm4PLqtRf8yWCRHjy6hpfxcfS4DZgX64SGjeq8ZVHtdrXK3QVZAFbQF016ypYyEFNfBAaBvuTAWBVQOkC40eGci-dLIUq0pEMPtRHSf6JcTS6aV6tnaosr-L3JPzTOiLAOuaKcsr-MRY1g81rQCMeGOK2o-RijpIbv9-grFH89nV8eO1EzZhVNLza3lq7Eapg2IqHyyr26TXA4CdN1T4RoILOLiA.jpg",
       "source_published_at": "2026-12-31T09:16:54+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -19328,6 +19328,40 @@
       "expires_at": "2027-01-06T09:02:53+01:00",
       "image": "images/2027-01-01/B0BJQVQ49Q.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0BJQVQ49Q.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20270101-67191",
+      "asin": "B0CZLCRP88",
+      "title": "iVoler Chiaro Cover Magnetica per iPhone 17e / iPhone 16e 6.1 Pollici, Compatibile con MagSafe, [Anti Ingiallimento] [Antiurto di Grado Mili",
+      "category": "Tecnologia",
+      "description": "👀 iVoler Chiaro Cover Magnetica per iPhone 17e / iPhone 16e 6.1 Pollici, Compatibile con MagSafe, [Anti Ingiallimento] [Antiurto di Grado Militare] Custodia Trasparente Sottile Rigida PC Case\n💰 A soli 7,55€ invece di 7,95€ (-5%)\n🔎  \n⭐ 14881 Recensioni: 4.4 / 5.0\n🚚 Venduto da HKBHmall e spedito da Amazon",
+      "price_new": 7.55,
+      "price_old": 7.95,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CZLCRP88?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0CZLCRP88",
+          "title": "iVoler Chiaro Cover Magnetica per iPhone 17e / iPhone 16e 6.1 Pollici, Compatibile con MagSafe, [Anti Ingiallimento] [Antiurto di Grado Mili",
+          "price_new": 7.55,
+          "price_old": 7.95,
+          "discount": 5,
+          "amazon_url": "https://www.amazon.it/dp/B0CZLCRP88?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67191",
+      "source_image_url": "https://cdn4.telesco.pe/file/acKrTVbGkQeVOcCCJp9kIuNK5o4lBkyoSzVXtwmOJP6eIbvVN4KS2DHjZ-lTgiCUTvlCgfrIBUtylpF_DO74F_aIIk4UOd5rSQDHH4-bngXEjsEsWV5h32RFC-W73aIl1iurh5V4Fm_KR2zFhdWT568BXROdQakeoP_mqEO9rWO9TEzE4AeN96vwBfaHkvhsKy6HVKxob6SDLcr8G1nfZp2iWicqhSuRF0IxXp1zxnZ049kExSOaVPDPhnSNe8dFIgZ45ARqLTWkRgPHUMaGF3EE2_pGHbmCbgYtj2dp-i5-5UbyoM9ixfyzdtVeI5FDK2_z6_UsFlP45ie67NJwkw.jpg",
+      "source_published_at": "2027-01-01T09:16:37+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T09:32:42+01:00",
+      "published_at": "2027-01-01T09:32:42+01:00",
+      "expires_at": "2027-01-06T09:32:42+01:00",
+      "image": "images/2027-01-01/B0CZLCRP88.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0CZLCRP88.jpg",
       "image_source": "channel_logo"
     }
   ]

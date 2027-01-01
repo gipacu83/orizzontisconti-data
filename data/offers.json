@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:22:26+01:00",
+  "updated_at": "2027-01-01T19:40:08+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -18575,7 +18575,8 @@
       "image": "images/2027-01-01/B0H26LB25S.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H26LB25S.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T19:22:26+01:00"
+      "telegram_published_at": "2027-01-01T19:22:26+01:00",
+      "telegram_dirty": true
     },
     {
       "id": "20261231-B09SHZM5F8",
@@ -19079,7 +19080,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67186",
-      "source_image_url": "https://cdn4.telesco.pe/file/En4cNadSFACcq9UK4J-36IrGamZrLi8IQMjEWPSzv-NCEx7LScPc0dY1JM_SMIpugmEAUavA8yQ1_uvR3mhjmXK6RxwGNoFM9ND5oVpAIIkZ3lFj_hm1PqnifrOfL8ZnTg48FDKs-bV2ueanGDQOjrxrUOwRL-PDm_PxAMWIQ_VFaD1MD9nolIm-qWXXw7ehEbSw_scKh3-gyawL30EDS_yHXH9aRBqiu5JV4R9WEec8P0iCtBGXqUvVkf785s1rMpBAAAvKCx90vSre3da8vinuZNRaxkgggQOzmvn2SEeHAhqEemvv7Kq57ChjghyYQlXVuiDt2wWa1wh0tQ1L3g.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Dhi_hA5LH3iIg9zukFLwNdyzbYSCId6URv83mpl1TDMfAlh83o1YNVhlHdKCsMAyZhxfc34iKiXas4QrXGQ9dBzNwkq8t437PrELoMKnhEWJvYMuzTIY2MNPDckTIvQR9sVOcgbmlwnGJDkIywKF4Gbes5zLyq6AA5bfqc0_FArY0MDLnPUpjFz9XeLwJTreBK4FJfDIoAmxZh2_j45aaArxt5yOZWyKei0bAQJGLc6uvbNNxNg0n1ga8gTgWBC37WW9fdAhCp3dNbCNHnw715-t4fckN44FbbQ7QywuhIdkc4drE1RZ_HhKC0IvX1iyiRDAv_Wus1CImkB1tEnBRw.jpg",
       "source_published_at": "2026-12-31T19:32:14+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -21263,6 +21264,40 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2027-01-01T19:22:26+01:00"
+    },
+    {
+      "id": "20270101-67230",
+      "asin": "B01JUJYXP4",
+      "title": "JETech Pellicola Protettiva per iPad Pro 11\" & iPad Air 5/4 10,9\", 1 Pezzo",
+      "category": "Casa e cucina",
+      "description": "👀 JETech Pellicola Protettiva per iPad Pro 11\" & iPad Air 5/4 10,9\", 1 Pezzo\n💰 A soli 9,02€ invece di 9,99€ (-10%)\n🔎  \n⭐ 323485 Recensioni: 4.6 / 5.0\n🚚 Venduto da JE EU Store e spedito da Amazon",
+      "price_new": 9.02,
+      "price_old": 9.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B01JUJYXP4?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B01JUJYXP4",
+          "title": "JETech Pellicola Protettiva per iPad Pro 11\" & iPad Air 5/4 10,9\", 1 Pezzo",
+          "price_new": 9.02,
+          "price_old": 9.99,
+          "discount": 10,
+          "amazon_url": "https://www.amazon.it/dp/B01JUJYXP4?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67230",
+      "source_image_url": "https://cdn4.telesco.pe/file/A5lBGRSVPcj26Oxkq8vpkv-1UVrP8Qpj73Mj6qmDaS_y-xFQ51PKSKNDtf9RWaW7MUrfvFdS8VXlkERXg35zFcskhRTFo9RSD49M1jLxkE30kSj4vWGifNgvKkyKTKQzzrtAl0KSjwaT0TJ285j4WuIyNwqImW1wqU2jMDHxuTrZOr1thIfaOaQCm73NCHLErfnSD0_0eVTQMO3S7kKgAhOwMZO3o-9A8XuDmC7izD8BFy4mxLDcH58tVd1fbSa1Fs6nKcmTFSf1O9waIU2JuXT0vo_bSRrBGvQbzt2PpB5I9jdue6eO5JKN0njavJWwC_TCEf_TM6HpNLn6Y5s7OQ.jpg",
+      "source_published_at": "2027-01-01T19:16:36+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T19:33:04+01:00",
+      "published_at": "2027-01-01T19:33:04+01:00",
+      "expires_at": "2027-01-06T19:33:04+01:00",
+      "image": "images/2027-01-01/B01JUJYXP4.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B01JUJYXP4.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:21:07+01:00",
+  "updated_at": "2027-01-01T08:38:14+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -19265,6 +19265,56 @@
       "logo_small": true,
       "telegram_published_at": "2026-12-31T21:37:30+01:00",
       "telegram_dirty": true
+    },
+    {
+      "id": "20270101-B0H363DVCS",
+      "asin": "B0H363DVCS",
+      "title": "Kinder, Bambola Befana 205gr",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 9.99,
+      "price_old": 12.49,
+      "discount": 20,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H363DVCS?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83962",
+      "source_image_url": null,
+      "source_published_at": "2027-01-01T08:06:53+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T08:32:13+01:00",
+      "published_at": "2027-01-01T08:32:13+01:00",
+      "expires_at": "2027-01-06T08:32:13+01:00",
+      "image": "images/2027-01-01/B0H363DVCS.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0H363DVCS.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270101-B0B7NWHQS3",
+      "asin": "B0B7NWHQS3",
+      "title": "Star Wars",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 7.99,
+      "price_old": 9.99,
+      "discount": 20,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0B7NWHQS3?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83962",
+      "source_image_url": null,
+      "source_published_at": "2027-01-01T08:06:53+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-01T08:32:14+01:00",
+      "published_at": "2027-01-01T08:32:14+01:00",
+      "expires_at": "2027-01-06T08:32:14+01:00",
+      "image": "images/2027-01-01/B0B7NWHQS3.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0B7NWHQS3.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

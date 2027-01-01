@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:26:24+01:00",
+  "updated_at": "2027-01-01T20:26:27+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -9430,7 +9430,7 @@
       "source_message_id": "ultimaofferta/60352",
       "source_image_url": null,
       "source_published_at": "2026-12-27T20:16:04+01:00",
-      "status": "published",
+      "status": "expired",
       "telegram_status": "published",
       "telegram_message_id": 401,
       "checked_at": "2026-12-27T20:17:35+01:00",

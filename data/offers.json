@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:06:35+01:00",
+  "updated_at": "2027-01-01T10:06:38+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -7824,7 +7824,7 @@
       "source_message_id": "salvatore_aranzulla_offerte/66971",
       "source_image_url": "https://cdn4.telesco.pe/file/ZQ_aY8qcZfXgeHnbWPvJ2QIuBdPPTr9R6887W3Ej3r9N5iLAu2pgBwjdXXYMppsQjJDyBc3LSWHgHCTeIXefB3Xn24WTft31YkI3-_tw27XIGY32qmq4_oMEbmyvEv29u8U7GqT2kE7y1sYbeNf5KxozmwsBpopnKHv19JG3-QYS_TqgTOgWpJyR9su9Xg95hqgB0fBR48VumJhilvhEp1Z33nJ-_vNMJR0XW4a10Ab8C_qVdd2uDCYRslUdhUckAT_3cggiQ3ns08So90psTTL_T21t1ozfukluNQFVgwOIGf3HlGv2LpK47wqGyFrTu2XUd6vYOw-V0ZtRqhLkew.jpg",
       "source_published_at": "2026-12-27T09:47:16+01:00",
-      "status": "published",
+      "status": "expired",
       "telegram_status": "published",
       "telegram_message_id": 351,
       "checked_at": "2026-12-27T10:02:35+01:00",
@@ -17397,8 +17397,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B09V1945ZL.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-31T13:51:49+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-01T10:06:38+01:00"
     },
     {
       "id": "20261231-67150",
@@ -17433,8 +17432,7 @@
       "image": "images/2027-01-01/B08H9J3Z3F.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B08H9J3Z3F.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-31T14:06:48+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-01T10:06:38+01:00"
     },
     {
       "id": "20261231-67151",
@@ -17469,8 +17467,7 @@
       "image": "images/2027-01-01/B0GNMZCWXB.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0GNMZCWXB.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-31T14:06:48+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-01T10:06:38+01:00"
     },
     {
       "id": "20261231-67152",
@@ -17505,8 +17502,7 @@
       "image": "images/2027-01-01/B0FSK1SPL6.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0FSK1SPL6.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2026-12-31T14:06:48+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-01T10:06:38+01:00"
     },
     {
       "id": "20261231-B0748KVJN7",
@@ -17532,8 +17528,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-01/B0748KVJN7.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2026-12-31T14:06:48+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-01T10:06:38+01:00"
     },
     {
       "id": "20261231-67153",
@@ -19438,7 +19433,7 @@
       "source_image_url": "https://cdn4.telesco.pe/file/MA6B07P2k5l90IxbbE0dDw9Jf2qDX1mifGHcP8wiTSU1ZW-gULOIt7RfPQYVov5iX8ikikkMiNFZcjTWSC7gdLiqHymdiTmKEnlSSH_o7H2wmAiXCWdZGwB5Yli5rRV0Y9rHwc1U7JJIHa995o_Wr5A6lCi_nmUOUqFfxrUM53M0uGOo-PTPHVWg12ZsZYGpr0qi-pkS7iOzptVT5K6w1XSoxOSjTGXkyr8y5gfDvLc0L0WwBAaXHjEj6nd3IDrVOWKhLzO8JbTJzbjIhE9BHKLj5WMG7o1Vz0DCWdXgkDgic5fP-ye5C6W-yDg13Byngu7z3RaPCANQVIaQ5WIXKQ.jpg",
       "source_published_at": "2027-01-01T09:47:19+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2027-01-01T10:02:28+01:00",
       "published_at": "2027-01-01T10:02:28+01:00",

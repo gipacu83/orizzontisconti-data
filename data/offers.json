@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T13:07:43+01:00",
+  "updated_at": "2027-01-02T13:21:52+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -20291,7 +20291,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67207",
-      "source_image_url": "https://cdn4.telesco.pe/file/M8CYTcg_owKIlrUYF2u78bymjDRmPxc7KPgKn-isbpsxE68NG-I-1SDzZRKp7KsKRBwHKbbSzPz0aHKwg2PRkDarfmUdpDaZrrCX7hkRyZIGUJVxqeII4C9edIzN2G9nhJzGkKglmwcoEK3ye2pzz53R-OtDtbiRiMe8HMte_qdhl_55MnMjm9eARyqSwyJ01fW9qeYQpwOlxh66ULeDpJJIvAI3XXeXd1PJR9VMA5B3HPG2VIrHqJ46v8KiLzBZItdyLYSPoYSQOJrtD387UYczVKiGTs7Qcoxsr0N4eSAUDiPWFUAr8LwWG-RREogqw0KFXQcA2HnGnFK-ynqXbQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/oYmjYv9PBdzN_xbT90A7AypD35MII2h9MipN7cT3kcEnBqAv-fx48Lx1xUExnpLqW8e_MhEakiIW8B3MXRRyG5Tu4cmPiL3hoUQTvzXmuXNDTYnEM5Kf3VVLy5RrPJZbv1Mfpe28dMN0C1nexAO8fR7PYHdFaZwM6sSFvYc8ylrEg2mZYHEttBgnRGbCyNTLWl8pajaQ-n2wfHLQZgBjH-WzwCSlc40_f7z7K09yEtsReSVToX761SoSa3QrN8LsJCo6p017A3b4hLZ2saLhAWNKVJea3ClNvW3-EDcMhDRKAN2HZy7x1GP_-YAjaV4VH9Gw1jflHqf3ZTnKpisr5g.jpg",
       "source_published_at": "2027-01-01T13:22:42+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -22394,6 +22394,31 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0F6D3PKNQ.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2027-01-02T13:07:43+01:00"
+    },
+    {
+      "id": "20270102-B00GTVHC1O",
+      "asin": "B00GTVHC1O",
+      "title": "200ml, rimuove i residui di colla",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 5.47,
+      "price_old": 8.78,
+      "discount": 38,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B00GTVHC1O?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83990",
+      "source_image_url": null,
+      "source_published_at": "2027-01-02T13:10:27+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T13:16:47+01:00",
+      "published_at": "2027-01-02T13:16:47+01:00",
+      "expires_at": "2027-01-07T13:16:47+01:00",
+      "image": "images/2027-01-02/B00GTVHC1O.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B00GTVHC1O.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

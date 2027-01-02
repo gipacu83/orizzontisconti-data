@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T14:41:24+01:00",
+  "updated_at": "2027-01-02T14:53:29+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -19349,7 +19349,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67192",
-      "source_image_url": "https://cdn4.telesco.pe/file/XCm0PatlUgsHEKSBQ1E_g7TW7-qqPocj4fi0n8SO-eUKuR0vkpdS-5-1xF0kE3SUOBA8J_sg-919oSTFH5VJmacsJqrL3y9dyBowXgmBi9yEc6rNlTFbuDBEhMQiVjLRjIxk0KSG2ABei2tPKidICboTZecWeKRrL9bSj2YGpDK4u8u7K2EKSu_JyiBB2hBd-Jnug8CK3DHmCFyLGBp6uPkmWk8GAPQVdxJlkGPBvXjxHpXVCpZyeY8gKtAfJUNExI1i1CAPYOXP0GYCOmdYEbHT6F1dV6i_gnpoTfkH2aeQH4XRq8pNCgzl57NIsz43iDc8ht4ScGJd4uSBAHGn5g.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/TVC8rq1c5By2psHuYqszNJ1DHZnL08QSZAG2OJ8lwknBRPvS8CGQg5JVBb8aF5-9L4yaQ8m8C8lyPEdewWzXDFhQtJXD6oo6hHgH5VfRa1qsKlvnqCfCa11XBXWmxZl6Nh5o95rR9Z_u8rFnwifBniMuepy1kDxHcIiS04CzLYyrU7iNcjFhj7cK6PILOoCnNfEFS928H2gpWd-iMb629o-pnbA66ml5ghZ6NdK0F-cK-eJ6_c4wh4ymXs_u7hV5ydYhBKRHn76TGTUwYRe0dnrCxXexK990pq59uhoSwP2jcKlupmEvoDBZDx31jg68OWjy30v85mZZQ5KF-uNUKg.jpg",
       "source_published_at": "2027-01-01T09:31:58+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -22568,6 +22568,99 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2027-01-02T14:22:22+01:00"
+    },
+    {
+      "id": "20270102-B0HQ7FD6SJ",
+      "asin": "B0HQ7FD6SJ",
+      "title": "Enervit Oat Bar Mirtilli 12x50g",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 18.48,
+      "price_old": 23.9,
+      "discount": 23,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HQ7FD6SJ?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83991",
+      "source_image_url": null,
+      "source_published_at": "2027-01-02T13:54:24+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T14:47:14+01:00",
+      "published_at": "2027-01-02T14:47:14+01:00",
+      "expires_at": "2027-01-07T14:47:14+01:00",
+      "image": "images/2027-01-02/B0HQ7FD6SJ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0HQ7FD6SJ.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270102-67254",
+      "asin": "B00OM8PMPE",
+      "title": "Vimar 0P32731 Avvolgicavo Con Disgiuntore Termico Di Protezione, Nero, ‎27.5 x 20 x 37.5 cm, 4.62 Kg",
+      "category": "Casa e cucina",
+      "description": "👀 Vimar 0P32731 Avvolgicavo Con Disgiuntore Termico Di Protezione, Nero, ‎27.5 x 20 x 37.5 cm, 4.62 Kg\n💰 A soli 36,99€ invece di 47,76€ (-23%)\n🔎  \n⭐ 4611 Recensioni: 4.7 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 36.99,
+      "price_old": 47.76,
+      "discount": 23,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B00OM8PMPE?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B00OM8PMPE",
+          "title": "Vimar 0P32731 Avvolgicavo Con Disgiuntore Termico Di Protezione, Nero, ‎27.5 x 20 x 37.5 cm, 4.62 Kg",
+          "price_new": 36.99,
+          "price_old": 47.76,
+          "discount": 23,
+          "amazon_url": "https://www.amazon.it/dp/B00OM8PMPE?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67254",
+      "source_image_url": "https://cdn4.telesco.pe/file/nBgRKqhlMQstUlprIt_NjG2dPFgG797vc0UHZBo5hCGSkCtoRzx2eTtICsuY2dDQCS2toMJO7KeMs3s4qQSPR-et_FUttch0xddB54Fk36I-h_gzppihp3JLA46Yh1SD6kycDyKxuhQMfhZ6UAnGU9V8uxA2OtOJOPR_LMN761jz-XYhU7u17iqnkxGEff8QizpFQu0UE3i_PFBcwhpJBB_wki5Zbq2AhzoPxkE5k4a6ADI5wmoSE-DDw6uiko766oYD4EWIZWVr4uMZ5ZOLQXGC6g8a_OORG0GbtDHaDN0jn6VRZA62f_qfRuxMoIJhxovUlZf0WnRK6mEWq6eyIg.jpg",
+      "source_published_at": "2027-01-02T14:24:20+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T14:47:19+01:00",
+      "published_at": "2027-01-02T14:47:19+01:00",
+      "expires_at": "2027-01-07T14:47:19+01:00",
+      "image": "images/2027-01-02/B00OM8PMPE.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B00OM8PMPE.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20270102-67255",
+      "asin": "B01A9GXEOI",
+      "title": "Logitech M171 Mouse Wireless per PC - Nero",
+      "category": "Casa e cucina",
+      "description": "👀 Logitech M171 Mouse Wireless per PC - Nero\n💰 A soli 8,60€ invece di 13,99€ (-39%)\n🔎  \n⭐ 21671 Recensioni: 4.5 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 8.6,
+      "price_old": 13.99,
+      "discount": 39,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B01A9GXEOI?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B01A9GXEOI",
+          "title": "Logitech M171 Mouse Wireless per PC - Nero",
+          "price_new": 8.6,
+          "price_old": 13.99,
+          "discount": 39,
+          "amazon_url": "https://www.amazon.it/dp/B01A9GXEOI?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67255",
+      "source_image_url": "https://cdn4.telesco.pe/file/UqccjBNpuGdzAWfAd1QLiPhtTgJ5GL68G3cbclp67P32HOUY7SlgApNqYxv1D_bOg-Pide0SEHZWk_gAm5IDy61JRm2oDr0Y5cMirvFnOg7wONEAPMimGLiCjyZVNtQ527a8-UBHi3tPJOYLBmCXitl6prk9P2XY_pkee2KBkrxgT5tTIpsWXOM5ZbQAmJTeinoHlB1WklNM3SGRlYeqfTz4WWdwtCTABTcjiBvdh8bx1ZgdLngbkOaX_iyJI0tZVYTJoypnhW7Z_ni8_MuQ12y2VFrVXUFiy36frYZHttRALeSDjb6uFJvmaDb10MQ-5SjyQTmXVErHZnzG7-nGxA.jpg",
+      "source_published_at": "2027-01-02T14:39:45+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T14:47:19+01:00",
+      "published_at": "2027-01-02T14:47:19+01:00",
+      "expires_at": "2027-01-07T14:47:19+01:00",
+      "image": "images/2027-01-02/B01A9GXEOI.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B01A9GXEOI.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

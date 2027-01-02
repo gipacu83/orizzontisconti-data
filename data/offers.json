@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T10:24:18+01:00",
+  "updated_at": "2027-01-02T10:24:21+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -9961,7 +9961,7 @@
       "source_message_id": "pallok/83879",
       "source_image_url": null,
       "source_published_at": "2026-12-28T09:36:31+01:00",
-      "status": "published",
+      "status": "expired",
       "telegram_status": "published",
       "telegram_message_id": 420,
       "checked_at": "2026-12-28T10:16:50+01:00",
@@ -9997,7 +9997,7 @@
       "source_message_id": "salvatore_aranzulla_offerte/67015",
       "source_image_url": "https://cdn4.telesco.pe/file/M8eW2kFubK0-tn4Lc5jhHmf8X96CWBOwDqykFXQB8pI5fxCRvlMKcNH3-Rtn7KNWVbj4IeD8zXxUy-r4-t4glJmglb0HTeGHjx0mAJb3jXuoqzpq5fSSgLLVOVnUmw1fQmqiBONmhGdUHzqrgY1yJT86FyghKViHlcZ-WrFj3bg3bfCX9we0DVDxHDlnJ5KJtzpJndAWO3aQJ5gtHZHLI8LlSDs_NRU1Wa5bO1dM-QjpoPMU1rh1MDkRoZibK1SOn0EjK2lu1wMsfT7FxVXAc77ys-pCJLx7gthxE1RvslwpTtg9FXZIoXoZoOa2bPg9z2SOdA90wHbhd1bvZTJLCQ.jpg",
       "source_published_at": "2026-12-28T10:02:44+01:00",
-      "status": "published",
+      "status": "expired",
       "telegram_status": "published",
       "telegram_message_id": 421,
       "checked_at": "2026-12-28T10:16:54+01:00",
@@ -19910,8 +19910,7 @@
       "image": "images/2027-01-02/B08BHZ7TY2.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B08BHZ7TY2.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T13:51:33+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T10:24:21+01:00"
     },
     {
       "id": "20270101-B0030KN2Q6",
@@ -19937,8 +19936,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0030KN2Q6.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2027-01-01T14:08:39+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T10:24:21+01:00"
     },
     {
       "id": "20270101-67202",
@@ -19973,8 +19971,7 @@
       "image": "images/2027-01-02/B0GWCVH86K.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0GWCVH86K.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T14:08:39+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T10:24:21+01:00"
     },
     {
       "id": "20270101-67203",
@@ -20009,8 +20006,7 @@
       "image": "images/2027-01-02/B0CY58ZQHK.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0CY58ZQHK.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T14:08:39+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T10:24:21+01:00"
     },
     {
       "id": "20270101-B0D6NQ9CZD",
@@ -20036,8 +20032,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0D6NQ9CZD.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2027-01-01T14:08:39+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T10:24:21+01:00"
     },
     {
       "id": "20270101-B01MSTSMN9",
@@ -21921,7 +21916,7 @@
       "source_image_url": "https://cdn4.telesco.pe/file/I1JGo_N9OTFoBrTBLTYoj1ndPBbIiR26B30djtQJBq5uoMlvEh1wdIcdnhYzO5VDxY1XLLLZJOAxeE7uIl9qcsPLHDHm8b3FELgR5QlgrgQDGyfzS6KxzvuvV4R9p30_G_Uoar3GgOez4lw5qDTXpp0a4_YcFT7JxjHlWXzttpYwGyGo4a419XgIUXUUabsiMTUl4_LD0qonBbagkROVjqIRxCij1S-6z-Q3gb6eXMSapyRJKeYHQT0G5_zMMBhrIFqDPFnJoeVI9o_x_2BzJIRdmM2POLnD_1YgyyH0rA5Ib-npH6bF7hW1lNRDiH3vdNl70q5GUQgvy5sLmAx6sg.jpg",
       "source_published_at": "2027-01-02T10:02:39+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2027-01-02T10:17:30+01:00",
       "published_at": "2027-01-02T10:17:30+01:00",

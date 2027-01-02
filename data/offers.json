@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T05:11:21+01:00",
+  "updated_at": "2027-01-02T05:11:24+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -15635,8 +15635,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0CW3KYTPL.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2027-01-01T07:09:10+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T05:11:24+01:00"
     },
     {
       "id": "20261230-67117",
@@ -15698,8 +15697,7 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
-      "telegram_published_at": "2027-01-01T07:22:16+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T05:11:24+01:00"
     },
     {
       "id": "20261230-B0DB1753RZ",
@@ -15725,8 +15723,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0DB1753RZ.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2027-01-01T07:22:16+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T05:11:24+01:00"
     },
     {
       "id": "20261230-67119",
@@ -15787,8 +15784,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0DGQT7HSB.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2027-01-01T07:22:16+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T05:11:24+01:00"
     },
     {
       "id": "20261230-67121",
@@ -15849,8 +15845,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0HHGWQHSK.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2027-01-01T07:39:20+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T05:11:24+01:00"
     },
     {
       "id": "20261230-B0FPXDM828",

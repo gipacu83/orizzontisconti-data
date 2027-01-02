@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:51:35+01:00",
+  "updated_at": "2027-01-02T13:07:41+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -20230,7 +20230,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67206",
-      "source_image_url": "https://cdn4.telesco.pe/file/cB6fds_pUTuIfrvpLk7xKjS-gam-eEoNqOdqMKfeqs_3IZTEMPQBCdZAq4Xkh0EU-sZ830WxejjRwELA7NbHqeoULdGZBmCDJxZkkGYrnCSFdPKaHOKuY-V-nlxV-zrRa2nxQcQagodGdF1g30xpQN-1bG8sOmmpuXIt21KBZTMvQ010QyoO-nEDQnWR4A3rhIy_u_ZIu6O4-jrOPYmLV1w41Inv5tWnYgh3I6V6dNkQYSZHOSJv2gAWtk0QiHgq8ApfMvwpidiXu3HU7uHTcP9zLJoB0s9LyBPshl6_L2h0NPlsprAsXttcIlrY0I7D7-6iBqmffyHwmG0G_EiFjA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/gDad17PyRUJluCpPwgHziymwo43Zbr9r2Lt4HzJHK7vxAVViM-ir09R-Gq4hVmk8Pue5xlXbVzmTd4NIi-UmFwwHTB3iHBd47AYn3gkG20m5A-GbM7-veZezC8rYZ4FSNjWInT91NCjKpKNE8y8DsqEf6F8KmkdYSaU8Qzvx63vpmj-lpgVQ-NNgFSO-X4EkiBpn5Z6ADmbSRr4goX7jyAnBamI033bd1niKvRCAavxxhiU_M5NIekj3eT8RqxYUqXqZADTn6DAsm2NPHDAhRlFAfHpm8Kab8gAHbJJkSw2G0x4XV9DyqkW0uVYcyfrGsQMIxi0DhajaGU1MuwwjQg.jpg",
       "source_published_at": "2027-01-01T13:07:20+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -22359,6 +22359,40 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2027-01-02T12:51:35+01:00"
+    },
+    {
+      "id": "20270102-67249",
+      "asin": "B0F6D3PKNQ",
+      "title": "Tapo H110 Smart Hub IR IoT Matter per Sensori Tapo Alexa Siri Timer",
+      "category": "Casa e cucina",
+      "description": "👀 Tapo H110 Smart Hub IR IoT Matter per Sensori Tapo Alexa Siri Timer\n💰 A soli 19,99€ invece di 24,99€ (-20%)\n🔎  \n⭐ 1150 Recensioni: 4.5 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 19.99,
+      "price_old": 24.99,
+      "discount": 20,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0F6D3PKNQ?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0F6D3PKNQ",
+          "title": "Tapo H110 Smart Hub IR IoT Matter per Sensori Tapo Alexa Siri Timer",
+          "price_new": 19.99,
+          "price_old": 24.99,
+          "discount": 20,
+          "amazon_url": "https://www.amazon.it/dp/B0F6D3PKNQ?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67249",
+      "source_image_url": "https://cdn4.telesco.pe/file/szp3uk-QbNup-MoGdIyT0Hc5clQipqzu8rWYQOuDy3PrcWMeTReVMpOHRRTTPLh-uY8j6qb5q_R8x-Uk4mAIdT7gMdGi6Xj5-FqcI2Di3dApBUrWidPOM7QuSHTX_zRwCfh0spfudWc-126Uo75Q_dolHyt7HnvRRSxJPn7y-ERsANEgkeueW8Whl7zQXKXStcjJbQpLBGjq_yrZwj5vzktz0C43IU0OIAfQ6Pyn4lnTCNGpxuULKOKB0d5GpmIxbd4w5Wog53Bj3C5nPqqQpl5UYJ2rJpVzXzAD0ZZ463pqoTjbMmiVOwggWcHD9ieKqm-ovhvqmPefpd-J9aGYKg.jpg",
+      "source_published_at": "2027-01-02T12:51:56+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T13:02:24+01:00",
+      "published_at": "2027-01-02T13:02:24+01:00",
+      "expires_at": "2027-01-07T13:02:24+01:00",
+      "image": "images/2027-01-02/B0F6D3PKNQ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0F6D3PKNQ.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

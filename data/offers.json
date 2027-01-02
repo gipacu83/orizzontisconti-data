@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T17:10:27+01:00",
+  "updated_at": "2027-01-02T17:25:07+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -20972,7 +20972,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67223",
-      "source_image_url": "https://cdn4.telesco.pe/file/QNPoZehhbQDLEIGc5OggbDpxK36uz05rWIiB305Y4mUrx0uNuTNXbTaHXJ99Owj6nABTLQb7ocriLQ-syhPmT3dMFhyXI8QOvgynysVQaGVWfX8RSZ_6rELqRSu09C7f1pF5MBm3mUlgeFbfFZDPzlqBS4Swot0GVYkenVAN-dNPBjenKN6--7e-usEDWk7nOAP4baZeSlVGyV4E4v92oyQfMTeV0cv3gwOOPpwohtFhyzUdbl7n_7py-unqHAo3cY_RN2vTEcaJ9oDE-kmkAs3ZJCF6n0rcupddHs0QN4KwIT74cGv6U7qUWhSaVAP3ZteJjvDRzjgDCH4Z1E2WxQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/SjYijbY-V1BZmfzBXtlrEm8zMKdSqIK9ifAmvEqDIwLInaiQMF59VGEXkd95E530F7MjAX-a_27gdlVh3CsR4wta4IET1RSKeqe5NDGukl8Tvgnv2Roa23c1-pYj3Dua9YNvoriKoPJOegyEs4tPRoeoqL-Ljv9DM0g4SxEGXpbyQKmc2K2-3jjy9bEF9C6AqAbNPZvMX_Um3bGUmqxH283fKulzDBuE6wSLnl9Rp6MuZfGq0KwntIsQ5FuqBVwjkf-iOxKzB8ZIEYtDmqmz0igtEvHLefJ_nTcG7ETZ9csrJEKvG7Sh6dKinoflLnaGBtJj1qoHDx5-AmyIK0pEjQ.jpg",
       "source_published_at": "2027-01-01T17:28:53+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -23109,6 +23109,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0D95QZPW3.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2027-01-02T17:10:27+01:00"
+    },
+    {
+      "id": "20270102-B0BNY31DY9",
+      "asin": "B0BNY31DY9",
+      "title": "David Beckham, Eau de Toilette 100ml",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 10.14,
+      "price_old": 14.5,
+      "discount": 30,
+      "coupon_page": true,
+      "amazon_url": "https://www.amazon.it/dp/B0BNY31DY9?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83995",
+      "source_image_url": null,
+      "source_published_at": "2027-01-02T17:11:37+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T17:17:35+01:00",
+      "published_at": "2027-01-02T17:17:35+01:00",
+      "expires_at": "2027-01-07T17:17:35+01:00",
+      "image": "images/2027-01-02/B0BNY31DY9.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0BNY31DY9.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270102-67265",
+      "asin": "B0DHKQRKVC",
+      "title": "FANTON 47408 Multipresa SLIM 4 prese bipasso senza cavo, utile per posti stretti, dietro a mobili e comodini",
+      "category": "Casa e cucina",
+      "description": "👀 FANTON 47408 Multipresa SLIM 4 prese bipasso senza cavo, utile per posti stretti, dietro a mobili e comodini\n💰 A soli 10,88€ invece di 13,81€ (-21%)\n🔎  \n⭐ 29 Recensioni: 4.4 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 10.88,
+      "price_old": 13.81,
+      "discount": 21,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DHKQRKVC?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DHKQRKVC",
+          "title": "FANTON 47408 Multipresa SLIM 4 prese bipasso senza cavo, utile per posti stretti, dietro a mobili e comodini",
+          "price_new": 10.88,
+          "price_old": 13.81,
+          "discount": 21,
+          "amazon_url": "https://www.amazon.it/dp/B0DHKQRKVC?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67265",
+      "source_image_url": "https://cdn4.telesco.pe/file/UOgbQfwmnk8gXV_7MV3WKydC7bR8v82DwJvFuhNZHzKJTGVuSkc9Lk1y7_UJUNsKEmAtJvcx1jNBAuGXd63HIfRs98swXxxSY9iTfDprcwKSIxbFS2aBLM8QGhlUU2HOYGT9bORv6vQBtaX1YZB0_HW1ort4VfFbLgjnCVvXVLkabls4OqIB3bXBcoSfjHTtkYkl7u19gcNHgMjSore6Adi5sXzL8UBESPt9AWbTYTXkk-lcm-eoDfw6KkCOmUl-616ODiaITdp_MOPeMYtaFK-5AtFmgrLc1a7cW1z8n03W4EmzQDmI-KnmIO7mHlwxXoYa3ZwUQCXP1AYF5wmenA.jpg",
+      "source_published_at": "2027-01-02T17:13:38+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T17:17:38+01:00",
+      "published_at": "2027-01-02T17:17:38+01:00",
+      "expires_at": "2027-01-07T17:17:38+01:00",
+      "image": "images/2027-01-02/B0DHKQRKVC.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0DHKQRKVC.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

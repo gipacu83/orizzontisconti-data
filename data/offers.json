@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T08:55:18+01:00",
+  "updated_at": "2027-01-02T09:06:57+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -19257,7 +19257,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67190",
-      "source_image_url": "https://cdn4.telesco.pe/file/kSL0nkF63Rlr7meY8w0RB_WrOWD2GF0Q35L2qdBFYYK29137O4Bsr_4Uc2V84GU9jzsUAttX24IiZdXW3jkMMJfjDK_V8r8Z0ogFz1ptUuealFVEzofUWx9buuVgLMT9xQon2o9FGBecWzFsYvPhQlOjiA41gDf4Gxfqa4i1PuKdfLNFl-nBFzk0rx_W0niZXiquHwlQG-lhUAkGqANJi2tt-jgtQZRBtOfeK7RBxdbxNBY6uQGsm_pGZHBRT3G-ajjdksiMsklnhQxgBpyk5y0F3ucP_CckyTJiYhmxG7qOdWiQl3w81gktyD9_FHcGGnLIjgQ2e2wlaGOEUh89_g.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/G1L_mI-SGgdYCPKzNddEFz9l_WEE6Cce2glQXO2GNv0cgQEFhlcu_U4zMnkgewnrDAS-6O_uXFMAGA04ACXig1T3BBbt5rOwijPXnV1PYHL924soaDGhGPhU4POGGY3r8QKeZObumMkgApEzYd-jiAe5UnfbkLMR4MZU3xIjQfLiOGYWUeWVzw_qf35E7ugGBGOucAX8RzCL3Qud4zJ_S_8D4bliK8YkEKIZznVBT2fDs4pLWUUnWP0Joxz9m65rz7sC0Bt6fPNpJ-izLqXT-VfYQo4QAUzoBlqeRHJGhEAMce5Gn_c14bcJMVvkcexsgg6c5pNazrrZdFKrT_VM4g.jpg",
       "source_published_at": "2027-01-01T09:01:12+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -21727,6 +21727,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0CZXRLP1G.jpg",
       "image_source": "amazon_logo",
       "logo_small": true
+    },
+    {
+      "id": "20270102-B0020MMCJI",
+      "asin": "B0020MMCJI",
+      "title": "Nautica Classic Eau de Toilette 100ml",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 10.78,
+      "price_old": 15.4,
+      "discount": 30,
+      "coupon_page": true,
+      "amazon_url": "https://www.amazon.it/dp/B0020MMCJI?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83981",
+      "source_image_url": null,
+      "source_published_at": "2027-01-02T08:09:41+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T09:02:15+01:00",
+      "published_at": "2027-01-02T09:02:15+01:00",
+      "expires_at": "2027-01-07T09:02:15+01:00",
+      "image": "images/2027-01-02/B0020MMCJI.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0020MMCJI.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270102-67235",
+      "asin": "B0DCW9C85P",
+      "title": "SanDisk 64GB Ultra Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, UHS-I, fino a 150 MB/s, Full HD Video, V10, con pr",
+      "category": "Tecnologia",
+      "description": "👀 SanDisk 64GB Ultra Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, UHS-I, fino a 150 MB/s, Full HD Video, V10, con prestazioni app A1, Class 10, U1) per Amazon\n💰 A soli 21,08€ invece di 35,78€ (-41%)\n🔎  \n⭐ 2399 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 21.08,
+      "price_old": 35.78,
+      "discount": 41,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DCW9C85P?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DCW9C85P",
+          "title": "SanDisk 64GB Ultra Go scheda microSDXC + adattatore SD (per smartphones e Tablet Android, UHS-I, fino a 150 MB/s, Full HD Video, V10, con pr",
+          "price_new": 21.08,
+          "price_old": 35.78,
+          "discount": 41,
+          "amazon_url": "https://www.amazon.it/dp/B0DCW9C85P?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67235",
+      "source_image_url": "https://cdn4.telesco.pe/file/SNmq9rafjUgalx6esBkqmKcQPdR03h5KbV3uyCI5tg6wmSVGnPoUdCWzURpF9qpnNc45drkXHQ5-lfiaAqRk1PY76qh4mkq7I4YOaODeElwKQvrN73Y7xqriOHE1Ey9AhGqISesoD8KNJIvXif1pr9WY90KYW1RBMBRwllvxlli8PGatSXnLtku-QYLH8aBosRqci9G6gX_wNWyhfMWs8IK_0eIDOWdpXC7gFSYpKu4bejGiSpVF4l7hwb3gpYfPY-ehtw1DUZcKi9NHOtD88YT7-rm0xMfhoaeCMz2XsA9bEa8CD7adl1aRj0hK9MFzusK-x8rsDTu4asG2Rh5wuw.jpg",
+      "source_published_at": "2027-01-02T09:01:03+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T09:02:20+01:00",
+      "published_at": "2027-01-02T09:02:20+01:00",
+      "expires_at": "2027-01-07T09:02:20+01:00",
+      "image": "images/2027-01-02/B0DCW9C85P.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0DCW9C85P.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

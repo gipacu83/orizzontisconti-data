@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T16:41:31+01:00",
+  "updated_at": "2027-01-02T16:51:52+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -20867,7 +20867,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67220",
-      "source_image_url": "https://cdn4.telesco.pe/file/bZ6eoNOy4eJbS-Hx0RQlwsLcltIRVHjpNnKIM7x_RKZ_BeHns26-6uduMzWljO9f9lrUIyCuEeA4B_3w4YW_Om2_nw83bUB1IVg4y2jXHNqeXogTxVFfTzy2PVy5a47_NpJZbDTingY8ZRGbwvo4MtaDW__ZKQMiC-svHcXQihUfI_HLJovtRTsLAgGKRgrqHCcVPgDcyQVxyjzV_Df7wH2dWjFd-Z9hb3Iv_Z2l8EJLfmUjIKYaijftzOdVZPrCoGbC_Y1-LUjKMQSrOw4GxdJ6AkiuZNOzu6THWziqYx1_pV336Jv_xU8XGfaM40PT_sYbMM9deYQUjVWazHmYBg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/YXw2JdDiiXyg5LMZIZoEAuNhekrMIkUl90epVDH5hpRnd1IJGlD2jnsZocAi-YeJST3SJ3EKnIA0ccDUECSRhA2P78gOobqOfOXiL0QefKpcaHSSw2EWN7eLjnnlpqvTQUerE9DJ4dQWk2tJrjbmoYSX71IWcYBObLpTZtlP0I4KfgSkUHEuySuXVfsR3rGXsehIBouNs3hfBOF1OYu6vWEiXVlqm7I8pkSy9GY42YtPjg7Tp_8a8EU8rrNcbN8ktzwf-dfwv0_wdAMywFQcm4z1tZJpTAfYfVTT7VZkrcPAV5ZxmL4L_yVtAAEsWSnHDzzW0sdIikXy2rszUsLbqw.jpg",
       "source_published_at": "2027-01-01T16:42:45+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -20902,7 +20902,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67221",
-      "source_image_url": "https://cdn4.telesco.pe/file/VAElhCOLNxxfJLALWkFMT2fn_lt7fRIiMK7sOX_tmPYdYINwJk1gQhAphtQZzocMY0_8b0_CkFngkjP9PJzXwQkwg9JY4PAGMZ1ozI82nv6z5MKBkuDYqZXRdw3RBhf2Z7vrWmjbFhACAWp50JwQOHGHI8czMH-O0bbiN-9HBaNRkorvIcWZIKJyXCRYMfaOTZ_x_Ddzrm8JRdmxez03W7_RKUrA4tzvFh_dYaFI7cc4ohF0yxYzkZ7XDR6JXP7O-o7fIrBt5u63z8qnsItrGCvWl8qDllp7TQP533DPf1d2cf897XGG70ubpAxY0ma57svBGR_3Sa5_QAejT7WGTw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/ftJE2O2FLDDCoHmOz5K2GNlNsDxb6mLQLpAz-HHj0iuWa527bdVpIT1EQZ3Vsjf1NbujkoRhJEoUeGFtVUzgg7wMmxrqVk_RN3fptnaff-pYutVcd0s3849b5TQj6nNmCOstbyBLKURpxD46MkEiYcMFQS03YOaYmQQ-TnX9GPtDrf9H-O44TzsaIyuWYEaOVSn88JtsQF5udZdSDKcYVlKhWseDXH05oDCTcRo_UtN3c8doTKsQR8SBWSG8Q6t7HBoTCLj99STB3RL2jIFTLvWeOxBpj9hvnVcQZ7FRVWPt5EFYBfJVy5PRK_5OCmJdivy9bg4S9a0Jk3vxirB0pQ.jpg",
       "source_published_at": "2027-01-01T16:58:09+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -23013,6 +23013,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B07QQZDHMR.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2027-01-02T16:41:31+01:00"
+    },
+    {
+      "id": "20270102-B0CTR3KJNX",
+      "asin": "B0CTR3KJNX",
+      "title": "Mercusys Router 4G con Sim Cat4",
+      "category": "Tecnologia",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 44.99,
+      "price_old": 49.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CTR3KJNX?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83994",
+      "source_image_url": null,
+      "source_published_at": "2027-01-02T16:30:04+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T16:47:03+01:00",
+      "published_at": "2027-01-02T16:47:03+01:00",
+      "expires_at": "2027-01-07T16:47:03+01:00",
+      "image": "images/2027-01-02/B0CTR3KJNX.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0CTR3KJNX.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270102-67263",
+      "asin": "B0HR8W211W",
+      "title": "L'offerta termina alle: 23:59",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 Misxi 2 Pezzi PC Cover con Vetro Temperato per Apple Watch Series 12 42mm\n💰 A soli 12,34€ invece di 12,99€ (-5%)\n🕙 L'offerta termina alle: 23:59\n🔎",
+      "price_new": 12.34,
+      "price_old": 12.99,
+      "discount": 5,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HR8W211W?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0HR8W211W",
+          "title": "L'offerta termina alle: 23:59",
+          "price_new": 12.34,
+          "price_old": 12.99,
+          "discount": 5,
+          "amazon_url": "https://www.amazon.it/dp/B0HR8W211W?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67263",
+      "source_image_url": "https://cdn4.telesco.pe/file/XQ2xCNwbkjNOykVkU9PinuDOdcR_-9wCaEFlPPWWlTbDxMBhQzRfAezsl45ZbM7TzMOA69hgoosQaQwjuaDjHvhqI98I-7OeQIkVrBFE-bBsW_YDz4rb8FqwCv8So284MMIMrbHN_mvdxT75zl6RER5UU4CDQ9WdcwNCIA2U7kNxOZ1xRWQNGOGiIrudpOBIkdnxRpPraj1ShK-zvkG_RDqPqTSDan428682JBYO6mGZo6WUR3EqfOw0K9-px2y_7sFUFez51A-xhpJ81wPVaRJFAV3i50NbA7epQ-Yq17Z93P5uqbZy63q4vBP_cODFPV3MEm-72JugfhXh1qO7YQ.jpg",
+      "source_published_at": "2027-01-02T16:42:52+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T16:47:04+01:00",
+      "published_at": "2027-01-02T16:47:04+01:00",
+      "expires_at": "2027-01-07T16:47:04+01:00",
+      "image": "images/2027-01-02/B0HR8W211W.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0HR8W211W.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

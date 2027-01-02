@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T10:09:27+01:00",
+  "updated_at": "2027-01-02T10:24:18+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -21895,6 +21895,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0GX2BLWJV.jpg",
       "image_source": "amazon_logo",
       "logo_small": true
+    },
+    {
+      "id": "20270102-67239",
+      "asin": "B095CLQ1PT",
+      "title": "Tapo C210 2K 3MP Telecamera WiFi Interno Videocamera Sorveglianza 360° PTZ",
+      "category": "Casa e cucina",
+      "description": "👀 Tapo C210 2K 3MP Telecamera WiFi Interno Videocamera Sorveglianza 360° PTZ\n💰 A soli 22,99€ invece di 39,99€ (-43%)\n🔎  \n⭐ 53953 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 22.99,
+      "price_old": 39.99,
+      "discount": 43,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B095CLQ1PT?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B095CLQ1PT",
+          "title": "Tapo C210 2K 3MP Telecamera WiFi Interno Videocamera Sorveglianza 360° PTZ",
+          "price_new": 22.99,
+          "price_old": 39.99,
+          "discount": 43,
+          "amazon_url": "https://www.amazon.it/dp/B095CLQ1PT?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67239",
+      "source_image_url": "https://cdn4.telesco.pe/file/I1JGo_N9OTFoBrTBLTYoj1ndPBbIiR26B30djtQJBq5uoMlvEh1wdIcdnhYzO5VDxY1XLLLZJOAxeE7uIl9qcsPLHDHm8b3FELgR5QlgrgQDGyfzS6KxzvuvV4R9p30_G_Uoar3GgOez4lw5qDTXpp0a4_YcFT7JxjHlWXzttpYwGyGo4a419XgIUXUUabsiMTUl4_LD0qonBbagkROVjqIRxCij1S-6z-Q3gb6eXMSapyRJKeYHQT0G5_zMMBhrIFqDPFnJoeVI9o_x_2BzJIRdmM2POLnD_1YgyyH0rA5Ib-npH6bF7hW1lNRDiH3vdNl70q5GUQgvy5sLmAx6sg.jpg",
+      "source_published_at": "2027-01-02T10:02:39+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T10:17:30+01:00",
+      "published_at": "2027-01-02T10:17:30+01:00",
+      "expires_at": "2027-01-07T10:17:30+01:00",
+      "image": "images/2027-01-02/B095CLQ1PT.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B095CLQ1PT.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

@@ -7,10 +7,10 @@
     "errors": 0,
     "queued": 65
   },
-  "last_run_at": "2027-01-02T10:09:24+01:00",
+  "last_run_at": "2027-01-02T10:24:18+01:00",
   "last_summary": {
     "new": 1,
-    "skipped": 149,
+    "skipped": 150,
     "paused": false
   },
   "paused": false,
@@ -612,6 +612,7 @@
     "salvatore_aranzulla_offerte/67232|B0DQV2Z796",
     "salvatore_aranzulla_offerte/67235|B0DCW9C85P",
     "salvatore_aranzulla_offerte/67236|B0H7X6X69M",
+    "salvatore_aranzulla_offerte/67239|B095CLQ1PT",
     "ultimaofferta/60306|B0FJ9XG43W",
     "ultimaofferta/60312|B0HMR6XKRK",
     "ultimaofferta/60319|B0C2S2J7JP",

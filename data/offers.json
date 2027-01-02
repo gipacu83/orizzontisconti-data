@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T09:38:07+01:00",
+  "updated_at": "2027-01-02T09:52:29+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4369,7 +4369,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66881",
-      "source_image_url": "https://cdn4.telesco.pe/file/YI-4oNAgshOyCr4AA_ORsFf59ObbsD-k3BfyVvTlYpMwODye9yfl94ZmP-oahfr2O2xL9jI1sYsx7TihZ52Tn0A4fjOxFQHSdiEOhnr2AuNKUWeTZ6TC72Ivqruu7jAD_3ltLy5qzKgxkRAM3sDSskLDKaWFvcafcb9fyNX3FB3QfRFaLmD_xw5haXGXa-yR3BwUklnG1_5O6sz9tmH8b3FcCgafiqxBRrhwBs672suSF6OMHakjC1FWYDZVtV67NRZ3R2nnoE3-K4NJkFoLBEX4SGa4Cuc-gNnV53vRAqY7h2t8EB3bz2aXKok4236_udcbgdpmArP2T-uUoVoBog.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/VALMz1k5Wjefd2NoQKKPOa_H1LEIDpbrbhnSm-0k_D1kCsKVyY87kKdCXnsuWr-L_fU8Bofo3CZY5nQuqhc2QRonk7WkBVrcyfqodjE_q-9v7iFHWLyLhthDZohFAvOthVhOsquPlrDapg0R1uFrvaQrFYYcE2eLfEtFIhgNrBecOqtZIQhbskdsaklOKHIIA3hwWPFnszvRNo14ASLuceH2cWTe0UN5cce1OST8Y6K00kop93LwrZVri6dcMtUgWFr7xyuhCzBQ1QYiDfLysNZlnxLscD6ui_4jJcQP_lMmF2MMZK5Apk2D_YmDWHuk026Jk9y93_Hp31tdFHXVVw.jpg",
       "source_published_at": "2026-12-25T09:31:59+01:00",
       "status": "expired",
       "telegram_status": "published",
@@ -19384,7 +19384,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67193",
-      "source_image_url": "https://cdn4.telesco.pe/file/MA6B07P2k5l90IxbbE0dDw9Jf2qDX1mifGHcP8wiTSU1ZW-gULOIt7RfPQYVov5iX8ikikkMiNFZcjTWSC7gdLiqHymdiTmKEnlSSH_o7H2wmAiXCWdZGwB5Yli5rRV0Y9rHwc1U7JJIHa995o_Wr5A6lCi_nmUOUqFfxrUM53M0uGOo-PTPHVWg12ZsZYGpr0qi-pkS7iOzptVT5K6w1XSoxOSjTGXkyr8y5gfDvLc0L0WwBAaXHjEj6nd3IDrVOWKhLzO8JbTJzbjIhE9BHKLj5WMG7o1Vz0DCWdXgkDgic5fP-ye5C6W-yDg13Byngu7z3RaPCANQVIaQ5WIXKQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/GuqrvSwep5aM5ZlyCXdM_6XmDz8s7JMFmnkDDmb_u_QLtJEztqS6Vp2PlyBnS98fwRU1JxXk8z-THYHVVWdfLUMiKkOHW948Je81vRsC5QG7UH2xrjpOjj2ER-I-a-mc9faK5FWPN-uwIvR4lhDhZ4LP9WSUL5Eyz4sQlu3jJABMdveWTQs5u20To5ZrBb-JTXmtznha--PuTSJsygQLcLpXt3XJyUq3mWe4rWQgvg_aHweXnHGn3ihJ3Pwtvsjrb5bxjMY8HpyXyJMEqgqtRJcenzPFxcLsbMhOj70wZVzxgFJtwpqKALgVlXBrIDa_OSR0lop-oTMD1xn41nLetQ.jpg",
       "source_published_at": "2027-01-01T09:47:19+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -21855,6 +21855,31 @@
       "image": "images/2027-01-02/B0H7X6X69M.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0H7X6X69M.jpg",
       "image_source": "channel_logo"
+    },
+    {
+      "id": "20270102-B0GMQ5P3BT",
+      "asin": "B0GMQ5P3BT",
+      "title": "Dove 0% Sali Melon Fresh, 6x150ml",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 11.89,
+      "price_old": 16.99,
+      "discount": 30,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GMQ5P3BT?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83983",
+      "source_image_url": null,
+      "source_published_at": "2027-01-02T09:00:56+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T09:46:59+01:00",
+      "published_at": "2027-01-02T09:46:59+01:00",
+      "expires_at": "2027-01-07T09:46:59+01:00",
+      "image": "images/2027-01-02/B0GMQ5P3BT.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0GMQ5P3BT.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

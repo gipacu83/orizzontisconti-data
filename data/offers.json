@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T15:38:03+01:00",
+  "updated_at": "2027-01-02T15:52:06+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -20736,7 +20736,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67217",
-      "source_image_url": "https://cdn4.telesco.pe/file/MJe7alyHlnReFjRaJtmKn6o14pncbmpmkcerbunuVccGqVE2IatlK763fkwAR_2Su2pZNzyKTP8La2ZZFZvpsxYNdf1n9KXLHBQDT6Oktm3aMITY0X4uufZeTEXsmNdIHTpgTYd0KI196gKXt5ODXu-75p8uA1Lsmn8QVEYDFnjvaNtlJQ4XuEM-yO6mQznX_Pzn6K9oEq31RFNFQGES39ktF3zXljZp5qi34HE01nn4xNut9ehIY7UFA1N6WpKgzgKXK6gzjjYqtJUDx07w8TU4q7jrNydnUWGXs2A9pg4wmUJCj2N5f7SNO5-UtoWCtJQ35mUiJnoMNRFSAI3N_w.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/s9E9WeCX8gedUgM98ET_k_bZpjk5OpN1hMlbHvR4-xe3JPZQzAR7wmYu6RyDMOMqFQr2Yti_zann2dhmN7CHW0rQrAwuq1S4bqqVzykYtDNd_sFtJiTTBODiojSb2ZmnI_82hVbSzkF5fbUVM1e4WJu9KdnaF0VrjDOt-bwfPcxfpDVZmYdqYPwobqBcRs7nT2j1uVzdsTnC37ogbieI7LKQzrtNWiIyfTh8sCXWcfGFgAHjHjrtshU6ShoTqQPN4ydBw0QM6ujk8VMOI6Wb1Rf6jTRzLDHY3e6T-exFz1HrAL_8oM2bBWv_2-eTcCq7Rvq56nQKBkwLbMgoBPPmSw.jpg",
       "source_published_at": "2027-01-01T15:56:37+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -22795,6 +22795,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0DQ5NTHB8.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2027-01-02T15:38:03+01:00"
+    },
+    {
+      "id": "20270102-B0C3RRVM72",
+      "asin": "B0C3RRVM72",
+      "title": "Climatizzatore Monosplit WiFi",
+      "category": "Tecnologia",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 610.36,
+      "price_old": 728.27,
+      "discount": 16,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0C3RRVM72?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83993",
+      "source_image_url": null,
+      "source_published_at": "2027-01-02T15:39:35+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T15:46:58+01:00",
+      "published_at": "2027-01-02T15:46:58+01:00",
+      "expires_at": "2027-01-07T15:46:58+01:00",
+      "image": "images/2027-01-02/B0C3RRVM72.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0C3RRVM72.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270102-67259",
+      "asin": "B002Y0OWWQ",
+      "title": "Dailies AquaComfort Plus lenti a contatto giornaliere | 30 pz | -08.50 dpt",
+      "category": "Casa e cucina",
+      "description": "👀 Dailies AquaComfort Plus lenti a contatto giornaliere | 30 pz | -08.50 dpt\n💰 A soli 16,49€ invece di 19,84€ (-17%)\n🔎  \n⭐ 149 Recensioni: 4.4 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 16.49,
+      "price_old": 19.84,
+      "discount": 17,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B002Y0OWWQ?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B002Y0OWWQ",
+          "title": "Dailies AquaComfort Plus lenti a contatto giornaliere | 30 pz | -08.50 dpt",
+          "price_new": 16.49,
+          "price_old": 19.84,
+          "discount": 17,
+          "amazon_url": "https://www.amazon.it/dp/B002Y0OWWQ?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67259",
+      "source_image_url": "https://cdn4.telesco.pe/file/nnTn76LMbXfEPc8vdazxeLSS-T8YVHRaMOM5ser7Tmu5LyMjCmIvzgOZHgno5N5hRa9wRnF-8Rcvpqw-DfeFD34eNR7a4s7jGWmGUMhu57n4XpwV5hh0PWQKHsny4m9u9KZLkTXnHCCg4r80ALoQbRlY65sPMWiwKyQYwH_QFPDxtcMurY3kAbPdkWDEBGccNHvO61uhIAChfMy8mti0t9whbXAqcZqV6gBDnHDw81cWBkPOBOpTqZGp0J7cHViUc6nWYv9ChJZgLtVGGlwuzq0mVeLf80RGCcika465RlqgdH9ZT4Fq7CmEuUJjoX9VHQ320OgR4Aa-jVBPew1dXA.jpg",
+      "source_published_at": "2027-01-02T15:41:20+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T15:46:59+01:00",
+      "published_at": "2027-01-02T15:46:59+01:00",
+      "expires_at": "2027-01-07T15:46:59+01:00",
+      "image": "images/2027-01-02/B002Y0OWWQ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B002Y0OWWQ.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

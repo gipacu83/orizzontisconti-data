@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T09:06:59+01:00",
+  "updated_at": "2027-01-02T09:24:33+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -19288,7 +19288,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67191",
-      "source_image_url": "https://cdn4.telesco.pe/file/acKrTVbGkQeVOcCCJp9kIuNK5o4lBkyoSzVXtwmOJP6eIbvVN4KS2DHjZ-lTgiCUTvlCgfrIBUtylpF_DO74F_aIIk4UOd5rSQDHH4-bngXEjsEsWV5h32RFC-W73aIl1iurh5V4Fm_KR2zFhdWT568BXROdQakeoP_mqEO9rWO9TEzE4AeN96vwBfaHkvhsKy6HVKxob6SDLcr8G1nfZp2iWicqhSuRF0IxXp1zxnZ049kExSOaVPDPhnSNe8dFIgZ45ARqLTWkRgPHUMaGF3EE2_pGHbmCbgYtj2dp-i5-5UbyoM9ixfyzdtVeI5FDK2_z6_UsFlP45ie67NJwkw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/k07LiUZSuBd6gOpVrOXG6AQEQ9q6SOOR4ZB0u57G9M6F5ZRIOFBhVuJeWtHnHXRtODjByQnfPYwM4NY_NHLMEGlPigCrthNCO2Rs9sSYv4L25EqQlO8AJmMX4D_uAT1XrQfoPK1BJ66Hx91GoMGiRJFNvGUDBG5aYG2GistqhApBaR51oeYtZqi_4DgZaOjKf9iVj0jgruj1YYWgZn_Tv7Gu03gqrLs7UV6ZUR2NL-Yb5COYwvmzj4Zf-8p1RTfgeWS9yXMr4Thd9GmPELgQNePrQB20YNw2qwLRrAxzUJBSkzV8ytB62ZPWwQl0bwjNLoQgAaRMgu9dNq2T67MtzA.jpg",
       "source_published_at": "2027-01-01T09:16:37+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -21781,6 +21781,31 @@
       "image": "images/2027-01-02/B0DCW9C85P.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0DCW9C85P.jpg",
       "image_source": "channel_logo"
+    },
+    {
+      "id": "20270102-B0GR18F8VD",
+      "asin": "B0GR18F8VD",
+      "title": "Dove Men+Care Uomo, 6x200ml",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 15.84,
+      "price_old": 18.07,
+      "discount": 12,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GR18F8VD?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83983",
+      "source_image_url": null,
+      "source_published_at": "2027-01-02T09:00:56+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T09:17:35+01:00",
+      "published_at": "2027-01-02T09:17:35+01:00",
+      "expires_at": "2027-01-07T09:17:35+01:00",
+      "image": "images/2027-01-02/B0GR18F8VD.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0GR18F8VD.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

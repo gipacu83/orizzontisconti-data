@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:10:25+01:00",
+  "updated_at": "2027-01-02T12:21:57+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -19995,7 +19995,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67203",
-      "source_image_url": "https://cdn4.telesco.pe/file/YiNz5ZEreOMwDFcrpDHtdasy0EHGkgOPYGbAGLHQ4ro72mIXs1em-UYvdbXowbIkAHSYwHA4jArC0YqHKabJdOrljVTxKiRpPDN-o4VVsOaXtMOTFc_xzAPBYaNIDmXs4opvtSOxliZ1dwmxCouBaP8zaVDczBCOG8CS3VghmsCfyQbmV1HsHUV3Wa60KJ87WOEjCB_j1x1CGjoRBdIDok0YIC0hBZuNbOV9A_BR4Ct60bTuM2Q3g3R8y5UIHEpRX9TPVzzb1IhroOZTIi3MxsfgoKEUpMrdj1cFcERK26aAjtgpTFvNfUjvKDjuYLetH5oEK3NMBOnFJx_OLss_fA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/l9u1C1UBPiAAMTESXe34fSqpGMda1nPCfY1eAi81NokHESBIlCLUIXuHG5WAHvg4_NmsqBjIs-zv4XzAt7d2OZ7cp7a0gTjDWAVci1n_JrsM-A9D6Ncj0xPg7tixbTfKMIX-PkSsmvCxof9FTt-8Qf5BqaPmQe8OCKS23_30kd9dru4qJg62jUzXLgz-11ihxQsDSuyrvQ6VP9R-E3-Yrg22zBcv2W0dbJLkzg1YJO0kwF2c9kvvEFycPVJbyndp9ZEhlD8CF2jmuuBmiEqGziKGHjokoc5jG9LGLXUP_hIVfCB7ytr64clMejbcoxsNXIkyUXUrgYFATTln5socQw.jpg",
       "source_published_at": "2027-01-01T12:21:12+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -22272,6 +22272,40 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2027-01-02T12:10:25+01:00"
+    },
+    {
+      "id": "20270102-67246",
+      "asin": "B0BZMLKXL4",
+      "title": "Tapo C510W 2K 3MP Telecamera WiFi Esterno Videocamera Sorveglianza 360° PTZ",
+      "category": "Casa e cucina",
+      "description": "👀 Tapo C510W 2K 3MP Telecamera WiFi Esterno Videocamera Sorveglianza 360° PTZ\n💰 A soli 36,99€ invece di 39,99€ (-8%)\n🔎  \n⭐ 12635 Recensioni: 4.6 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 36.99,
+      "price_old": 39.99,
+      "discount": 8,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BZMLKXL4?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0BZMLKXL4",
+          "title": "Tapo C510W 2K 3MP Telecamera WiFi Esterno Videocamera Sorveglianza 360° PTZ",
+          "price_new": 36.99,
+          "price_old": 39.99,
+          "discount": 8,
+          "amazon_url": "https://www.amazon.it/dp/B0BZMLKXL4?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67246",
+      "source_image_url": "https://cdn4.telesco.pe/file/Ff89-xaUQlnNlMWCfg5Clgs9_y0utyT2niRs1CzpiMxrYTgIw50gwj9M8ugshnaN45y-NNkyGEiuM5T0QXvh9RD6dpV-gGdoixz3nJuJgWRe1yIoPuhhy-fJ67nwPcqJhaSry709NJ1vqlezmtm0wXspP3_0sw-9uZbF24glbPjtNBHUt_u9uQqjwTVUqcN9rtCeHanuXxhCV7xFQAY_mhyoWmwIXgnlK2FUuNiUz0sxh0HT2jjmFKZiUM-4n0ocry9dSLCmfRMQY_PSn5y5NRnoxn5qxTRXutGBUMacCW-dRl97iuQFqRz5FvlYOa9s9wyuN7liU5d-3Oeto5PmSA.jpg",
+      "source_published_at": "2027-01-02T12:05:47+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T12:16:50+01:00",
+      "published_at": "2027-01-02T12:16:50+01:00",
+      "expires_at": "2027-01-07T12:16:50+01:00",
+      "image": "images/2027-01-02/B0BZMLKXL4.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0BZMLKXL4.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

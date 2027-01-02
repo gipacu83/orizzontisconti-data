@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T09:24:36+01:00",
+  "updated_at": "2027-01-02T09:38:04+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -19349,7 +19349,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67192",
-      "source_image_url": "https://cdn4.telesco.pe/file/jBhQpnPvDZ7YYna_ktvCn77-3vwMPW9LVSfUkeXeEupdnLdONL5RdR2sVQ8utrZm_v9CQIR2KVvhwk41Dw8THaFIS3K5JibJ1CH0TMlROQWVZ9p3ublDQwHQPYlR38kWEkgmK7qOF6PQRs-VHVzGQmQ3WZPLbrxozxRrFWFXfSSWcZY4TVgluWiwfwzb7KZUeHadN6mlaLQZ82JCn7S8aTJT1CdUcf4ACRC6EA1EaxD_4EdSJXCs39tRZnxqpRaqmeoRxkkGSi_9O2JoHtxjpeJInkjjd7gBr6sVefRfnsHsU3E3mUYwnoIBx5eE6qccoKRdcp8e4WenAp7XRm-gug.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/TVC8rq1c5By2psHuYqszNJ1DHZnL08QSZAG2OJ8lwknBRPvS8CGQg5JVBb8aF5-9L4yaQ8m8C8lyPEdewWzXDFhQtJXD6oo6hHgH5VfRa1qsKlvnqCfCa11XBXWmxZl6Nh5o95rR9Z_u8rFnwifBniMuepy1kDxHcIiS04CzLYyrU7iNcjFhj7cK6PILOoCnNfEFS928H2gpWd-iMb629o-pnbA66ml5ghZ6NdK0F-cK-eJ6_c4wh4ymXs_u7hV5ydYhBKRHn76TGTUwYRe0dnrCxXexK990pq59uhoSwP2jcKlupmEvoDBZDx31jg68OWjy30v85mZZQ5KF-uNUKg.jpg",
       "source_published_at": "2027-01-01T09:31:58+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -21801,6 +21801,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0GR18F8VD.jpg",
       "image_source": "amazon_logo",
       "logo_small": true
+    },
+    {
+      "id": "20270102-B0CZP4M6YX",
+      "asin": "B0CZP4M6YX",
+      "title": "adidas Essentials 3-Stripes Shirt Donna",
+      "category": "Moda",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 16.8,
+      "price_old": 27.99,
+      "discount": 40,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CZP4M6YX?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83982",
+      "source_image_url": null,
+      "source_published_at": "2027-01-02T08:32:51+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T09:32:14+01:00",
+      "published_at": "2027-01-02T09:32:14+01:00",
+      "expires_at": "2027-01-07T09:32:14+01:00",
+      "image": "images/2027-01-02/B0CZP4M6YX.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0CZP4M6YX.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270102-67236",
+      "asin": "B0H7X6X69M",
+      "title": "Tapo L901-6 Striscia LED Wi-Fi Smart 6m con Doppio Sensore di Movimento, Controllo Vocale Compatibile con Alexa e Google Assistant, Luci LED",
+      "category": "Casa e cucina",
+      "description": "📉 MINIMO STORICO 📉\n👀 Tapo L901-6 Striscia LED Wi-Fi Smart 6m con Doppio Sensore di Movimento, Controllo Vocale Compatibile con Alexa e Google Assistant, Luci LED per Diversi Scenari Quotidiani con Controllo da App\n💰 A soli 39,99€ invece di 49,99€ (-20%)\n🔎",
+      "price_new": 39.99,
+      "price_old": 49.99,
+      "discount": 20,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0H7X6X69M?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0H7X6X69M",
+          "title": "Tapo L901-6 Striscia LED Wi-Fi Smart 6m con Doppio Sensore di Movimento, Controllo Vocale Compatibile con Alexa e Google Assistant, Luci LED",
+          "price_new": 39.99,
+          "price_old": 49.99,
+          "discount": 20,
+          "amazon_url": "https://www.amazon.it/dp/B0H7X6X69M?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67236",
+      "source_image_url": "https://cdn4.telesco.pe/file/pmeyTX7a5yX-dnSdDbxHURWC0U546yfEkkzWH3RMYl9pqUM0CCwc3iX-A3ukp8xq3-aNY7M-QOPIOKZNq7PwPuONot0w46nfrk5UCd72linguZQ60pQIpKkorZdLSI-11bqF6rj_9IRksVGylIk5Pc15e2441hjEgTAXkfuWhtCgl9bwIyIlTdtgsS1LHdjX8Cjb-e_N1nW1h7i8olCbejPmmMXjelEggZxjMvJekGXdre6WmggyFp4diQbQkTlGsOTqAYMY12jy6kpKH-Am6xUW0WnREI4iHdzmsXXH9oEW9X6sKAOwCbNp4fJuAqjwsn5Yjt3qfEeejgRIi-evpg.jpg",
+      "source_published_at": "2027-01-02T09:16:28+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T09:32:19+01:00",
+      "published_at": "2027-01-02T09:32:19+01:00",
+      "expires_at": "2027-01-07T09:32:19+01:00",
+      "image": "images/2027-01-02/B0H7X6X69M.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0H7X6X69M.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

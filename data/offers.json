@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T16:10:18+01:00",
+  "updated_at": "2027-01-02T16:23:28+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -22917,6 +22917,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0C9LNLSHY.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2027-01-02T16:10:18+01:00"
+    },
+    {
+      "id": "20270102-67261",
+      "asin": "B0FNBPKPQX",
+      "title": "R-fun Custodia per AirPods Pro 3 (2025), Silicone Morbido, Nero",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 R-fun Custodia per AirPods Pro 3 (2025), Silicone Morbido, Nero\n💰 A soli 5,69€ invece di 6,99€ (-19%)\n🔎",
+      "price_new": 5.69,
+      "price_old": 6.99,
+      "discount": 19,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FNBPKPQX?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FNBPKPQX",
+          "title": "R-fun Custodia per AirPods Pro 3 (2025), Silicone Morbido, Nero",
+          "price_new": 5.69,
+          "price_old": 6.99,
+          "discount": 19,
+          "amazon_url": "https://www.amazon.it/dp/B0FNBPKPQX?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67261",
+      "source_image_url": "https://cdn4.telesco.pe/file/fy8OG-b-srlFf2ORZR0WPPQgTYnAChbKoGKexdeF70kk9n2qnOzxKfzCh2qHkHFf-C5AQDgvJ5G3p9QY4Q0eszNiCdyU4-KCw04HinPJ8RExYHoav7pbGlQj9SwuubzcRTORl8IrkfUOFGaICaMDJFv_C49zc0wkiK5vQMftGw216tmgTfY9hPCN9pa-PWLkQOGIi8jeruZzo6BFB_ZFEgcOQQRLpJ_cwepMzYwz44qTFSlQcvYAJVCR3eI2vyoWQktNjFcKUHjqJLPTY0uarnqlwtwZ2phq8ERKL6E6Q6FXZY9bhedc40y4LahA8D__uRDhyapBnD-iqbmtEFKDYQ.jpg",
+      "source_published_at": "2027-01-02T16:12:05+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T16:17:21+01:00",
+      "published_at": "2027-01-02T16:17:21+01:00",
+      "expires_at": "2027-01-07T16:17:21+01:00",
+      "image": "images/2027-01-02/B0FNBPKPQX.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0FNBPKPQX.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

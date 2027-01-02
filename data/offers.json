@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T15:38:00+01:00",
+  "updated_at": "2027-01-02T15:38:03+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -11207,7 +11207,7 @@
       "source_message_id": "ultimaofferta/60372",
       "source_image_url": null,
       "source_published_at": "2026-12-28T15:25:43+01:00",
-      "status": "published",
+      "status": "expired",
       "telegram_status": "published",
       "telegram_message_id": 461,
       "checked_at": "2026-12-28T15:32:25+01:00",
@@ -11243,7 +11243,7 @@
       "source_message_id": "salvatore_aranzulla_offerte/67036",
       "source_image_url": "https://cdn4.telesco.pe/file/GhEhbrWj00trgPGYlqSWQHIQo8QQeSMY_3P5WIvn4dnc1fE8npI1SuHTV9_h0T7QT9uyUHGMSZHx6g-gpI3OT-AinE5azJKRLSH7Lq2jnCdXf40CWtV8iT-p7djEb7vfAQtqqRNhJkpiaN2WFMJK6BxPu04ekOnOJl3d9DRh8dEAhZDoP1yuRCYDVql4baQRh8fzJrWsV3TjKMguxBGPxSk-DyotUx8L6w37ewC-F_NKWvFCYULx0bC0c16AEH5ZLMHMXPqqWUrn_XAmFJERpKBlTVq1BDsoki3NnEJdEWSRUmPKR6MuTJeh5TmXr7yuHsTqXOO2RYmBIcxtxx0rMA.jpg",
       "source_published_at": "2026-12-28T15:25:52+01:00",
-      "status": "published",
+      "status": "expired",
       "telegram_status": "published",
       "telegram_message_id": 462,
       "checked_at": "2026-12-28T15:32:26+01:00",
@@ -22786,14 +22786,15 @@
       "source_image_url": "https://cdn4.telesco.pe/file/k4H-HEc16MqcGcIiqPT2JCOj8BTpuVJbKtHL-OwIfnhPjPvzDN5ebID6eNHom-8JxSin3lRReLanSR5xL2CGRs2SVzw0I4uJYXwQDpyS-zZXyvNvNUHAtwz1Svrz_2kT1neAhHxTcMsO5bT5Mk8l2_hsqRFfGd_58YH9-6WvmRPC6wennHMrIpkXybEBz8Qbxa5abBoUxBF6TX3goeyBETMDikDthmyJoBdEnlbQNQI2NvisTRyP0aRGNVV9GK04e4FLdOONEtqIRxKRUGxpeARY6m-Yu5aVW38IffQLMLbYPX6k4BI5GM0bh2EQyqWPj7XQKeb7EY9lgTpLDjfKIw.jpg",
       "source_published_at": "2027-01-02T15:25:56+01:00",
       "status": "published",
-      "telegram_status": "pending",
-      "telegram_message_id": null,
+      "telegram_status": "published",
+      "telegram_message_id": 846,
       "checked_at": "2027-01-02T15:32:29+01:00",
       "published_at": "2027-01-02T15:32:29+01:00",
       "expires_at": "2027-01-07T15:32:29+01:00",
       "image": "images/2027-01-02/B0DQ5NTHB8.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0DQ5NTHB8.jpg",
-      "image_source": "channel_logo"
+      "image_source": "channel_logo",
+      "telegram_published_at": "2027-01-02T15:38:03+01:00"
     }
   ]
 }

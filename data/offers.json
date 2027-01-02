@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T15:08:49+01:00",
+  "updated_at": "2027-01-02T15:25:05+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -20666,7 +20666,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67215",
-      "source_image_url": "https://cdn4.telesco.pe/file/JA5m3AscMPz-NnHbRpi3BAzgrzbtPP3N7l2ouunrbw2CweWOoSto58eUA2VYuFV8uk3OC_f5_NTCEz0hk1TIr58btxrXAjcDJG3ES9Qz9kmcHJHOpOuAXIhZpM9ohnAplmcBMVdvFASSgiwcN24bUu9LF-Hw85oIqNIyIhpEFYnBa9oxgn1jxBDywjVY86hn1ZgJLmN8SflKEWsYZLR3p911Vggjx9t4Tq7dQ0sUl9G27JcrILROn-10Gwkd_GJ7GflKtU6ynJ0mWDDAlZ8cKAwaGRN6QaopsWLkip64lzk_pBe1-0QCjRylgX0XBS7oODxZJrLVlNU-WZ9i08Ympg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/P2E-G2KuXayL-NZBF0XdM0vg59wseyPDUJlBuCdiwqiz3XxBwxS4juiHYTDyN0mBk5WH8Xzgjvi5ONZ91AtmVUisCiRrm0PrI7ly9LaiFN7l1zKOYjbVc3QWlOCutzPytQiUST_Efhm0moplrJImCjvR7Fzu-PPXRX7fsmsUf5TDWq2mdjfR4UgR47UObe75e06YqEKhJf19ivfnKUl-wYtfWCOiytVInBmpxYTlYSkiA8HtJzpHDyFd-tgIxAMCTP1fq1eshCnBdWJoiVuXfb7S90Ry_q3899RwzUIWz4ODd3jpH2bVVq20-AiYxyvwLaXuCD3gqZqTSXkGEjH0Rw.jpg",
       "source_published_at": "2027-01-01T15:25:53+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -22725,6 +22725,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0C1G9H8TP.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2027-01-02T15:08:49+01:00"
+    },
+    {
+      "id": "20270102-67257",
+      "asin": "B0C4F1M8DJ",
+      "title": "SONGMICS Contenitore per Palline di Natale, 64 Posti, 33,5 x 33,5 x 34 cm",
+      "category": "Casa e cucina",
+      "description": "👀 SONGMICS Contenitore per Palline di Natale, 64 Posti, 33,5 x 33,5 x 34 cm\n💰 A soli 18,97€ invece di 24,99€ (-24%)\n🔎  \n⭐ 2453 Recensioni: 4.6 / 5.0\n🚚 Venduto da SONGMICS HOME IT e spedito da Amazon",
+      "price_new": 18.97,
+      "price_old": 24.99,
+      "discount": 24,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0C4F1M8DJ?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0C4F1M8DJ",
+          "title": "SONGMICS Contenitore per Palline di Natale, 64 Posti, 33,5 x 33,5 x 34 cm",
+          "price_new": 18.97,
+          "price_old": 24.99,
+          "discount": 24,
+          "amazon_url": "https://www.amazon.it/dp/B0C4F1M8DJ?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67257",
+      "source_image_url": "https://cdn4.telesco.pe/file/NLzBVGhj2w2q6IHy0-z_AfXYTp2oehHjcdlGtsGAfqgnHmL4P6-QdB88dd-uJrg3HwwsVP0LYH6yncUFS57lyd3F9AR9STwvS7DshoHc7oV1KFfHCDu3fX8O-ryrRGeoJWPiUKQMRkD9U4Xr61_ZLlPlc27BXDDK51WKKs_le2g3HTxCi_y_aaegEqlSzmIuh_lbiuxunHcZqlMXY-aHVoImvsrPh-hSp_tCROng3YLj9TDVtlIcYcr0txBEQnbPjuTRZCzfOcqyS5Q-DHK5xJSwua3PHiVbYA_7FarWLDbgpFj5GQAahYIK_86738ID-ZVUQk-5Bzj8jjcmdveVKw.jpg",
+      "source_published_at": "2027-01-02T15:10:33+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T15:17:41+01:00",
+      "published_at": "2027-01-02T15:17:41+01:00",
+      "expires_at": "2027-01-07T15:17:41+01:00",
+      "image": "images/2027-01-02/B0C4F1M8DJ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0C4F1M8DJ.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

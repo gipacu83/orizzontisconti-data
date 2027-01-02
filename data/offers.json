@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T13:39:44+01:00",
+  "updated_at": "2027-01-02T13:51:52+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -20387,7 +20387,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67209",
-      "source_image_url": "https://cdn4.telesco.pe/file/We6PN6RiXKnVZyiP56CE80kr0xkCYb4maokGo53BQPrL8UpNjvuudLDAXxjbLEcPzWfNnQj9KYA8envZ41ANja1GyvZkRuZVr5m09clfOXEgGG6KSr3pgwxael2mDLPOpSphPAnGW5EAja2Xh75RaR9RieUOLcBxl63NQQJzidC_eOXcWCvaxPA2_iOx2kl3sHr_qQxEhdraPGGMsy2FRFYlVL6BQ_zTn4Yrc4lIM9qdrUfAF1Ve-IGYER98ljhek2Qb7XDwcU8gszni8x40o7zrI3aNaTb_m2s2kKKsPVVh2VOLYFugMb7vRKytRTElLEiC4OzUwPj7MTc2gInzSg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/XuD7mXNQARZ155PjvNM03jBkpDfV45nbvxlGxPz1t3SIrfOWNnjywDGGHS5m5pVonZ7zrgBo_csckLr2IG5IHbsxJ0Euh2OeGwVFsXGYZtcWmu1WM4QLpGptYCQSFbsIDyTDmtyZrcfyRnIN-hlbvuukhBZ-qHV_DtMGh2fTs4vp8GLV4bswArwPBn8i83C4pTbIAjxx_97MsAqD5W7bfGPJuRYZAq1nNcbGD83jfj-F-HvA7g1MrrWfiPIZPn6dFKm1drMi8rki5HgSylxyqoLx8VLs7lxkAwka1LOleLdHz9ns0Fm8UpQLx_PGeHlcGMNvgfCr_pwkMw_CPwU5XA.jpg",
       "source_published_at": "2027-01-01T13:53:30+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -22455,6 +22455,40 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0DG2JW1HN.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2027-01-02T13:39:44+01:00"
+    },
+    {
+      "id": "20270102-67251",
+      "asin": "B0FGJPK6BJ",
+      "title": "Tapo C246D 3MP+3MP Telecamera WiFi Esterno Doppio Obiettivo 360° Pan/Tilt",
+      "category": "Casa e cucina",
+      "description": "👀 Tapo C246D 3MP+3MP Telecamera WiFi Esterno Doppio Obiettivo 360° Pan/Tilt\n💰 A soli 64,99€ invece di 79,99€ (-19%)\n🔎  \n⭐ 18339 Recensioni: 4.7 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 64.99,
+      "price_old": 79.99,
+      "discount": 19,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FGJPK6BJ?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0FGJPK6BJ",
+          "title": "Tapo C246D 3MP+3MP Telecamera WiFi Esterno Doppio Obiettivo 360° Pan/Tilt",
+          "price_new": 64.99,
+          "price_old": 79.99,
+          "discount": 19,
+          "amazon_url": "https://www.amazon.it/dp/B0FGJPK6BJ?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67251",
+      "source_image_url": "https://cdn4.telesco.pe/file/Va6sHAMXf9TYsN3_14rRoqyoRFLpwiXGwGAYmISZE9DtbxOwm_yCf_UJL310F1xTl_vj-Zf7ItN04sAYBeqqhbID5YB0CgG7QJEQlDikAkUsDIq9tdRm8eT0AnJhJthDggEL1IQV2yp-kgG7CHN3XnSveVGhQKYEAlXv5iZmsy-XFrBTfx71Rzcr3F7cjgcvRK_9kbdGrmzXZB5SbQABmKBz5BBrE6xfQty08qkUPGsNg3hokyKIZ6Bkbbb6VIC1B2LiR5JufIVxfBG8yL28mz3JbF4A2KjJgGIO9dzRInW5HoForNa_t1wmje2UWBTURcWZMvqxL58uz3w-0TfMjg.jpg",
+      "source_published_at": "2027-01-02T13:38:08+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T13:46:41+01:00",
+      "published_at": "2027-01-02T13:46:41+01:00",
+      "expires_at": "2027-01-07T13:46:41+01:00",
+      "image": "images/2027-01-02/B0FGJPK6BJ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0FGJPK6BJ.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

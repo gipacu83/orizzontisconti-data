@@ -2,7 +2,7 @@
 """OrizzontiSconti: importa @pallok (ultime 48 ore, Europe/Rome), genera card,
 salva dati/immagini nel repo e pubblica su Telegram. Nessun segreto nei file:
 il token arriva solo dalla variabile d'ambiente TELEGRAM_BOT_TOKEN."""
-import argparse, hashlib, html, json, os, re, sys, textwrap, unicodedata
+import argparse, hashlib, html, json, os, re, sys, textwrap, time, unicodedata
 import urllib.error, urllib.parse, urllib.request, uuid
 from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
@@ -16,7 +16,9 @@ CHANNEL = os.environ.get("TELEGRAM_CHANNEL", "@orizzontisconti")
 SOURCE_URLS = [u.strip() for u in os.environ.get("SOURCE_URLS", "https://t.me/s/pallok,https://t.me/s/ultimaofferta,https://t.me/s/salvatore_aranzulla_offerte").split(",") if u.strip()]
 RAW_BASE = "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main"
 MAX_NEW = int(os.environ.get("MAX_NEW_PER_RUN", "40"))
-MAX_TELEGRAM = int(os.environ.get("MAX_TELEGRAM_PER_RUN", "5"))
+# 0 = nessun limite: pubblica tutta la coda a ogni run (ordine Gianpaolo 2 gen 2027).
+MAX_TELEGRAM = int(os.environ.get("MAX_TELEGRAM_PER_RUN", "0"))
+TELEGRAM_PAUSE = float(os.environ.get("TELEGRAM_PAUSE_SECONDS", "1.2"))
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36", "Accept-Language": "it-IT,it;q=0.9"}
 
 # ---------- util ----------
@@ -438,8 +440,22 @@ def telegram_call(token, method, fields, file_field=None, file_path=None):
     else:
         req = urllib.request.Request(url, data=urllib.parse.urlencode(fields).encode(),
                                      headers={"Content-Type": "application/x-www-form-urlencoded"})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    # Protezione anti-blocco Telegram: su 429 aspetta retry_after e riprova,
+    # senza perdere l'offerta (resta in coda solo se Telegram limita oltre i tentativi).
+    for attempt in range(6):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            if exc.code != 429 or attempt == 5:
+                raise
+            wait = 5
+            try:
+                payload = json.loads(exc.read().decode("utf-8", "ignore"))
+                wait = int(payload.get("parameters", {}).get("retry_after", wait))
+            except Exception:
+                pass
+            time.sleep(min(wait, 120) + 1)
 
 def telegram_caption(offer):
     if str(offer.get("source_message_id","")).startswith("salvatore_aranzulla_offerte/"):
@@ -615,7 +631,7 @@ def phase_publish(root=ROOT, token=None):
                     summary["deleted_expired"] += 1
                 except Exception:
                     summary["errors"] += 1
-    for offer in offers:
+    for offer in sorted(offers, key=lambda o: o.get("source_published_at") or "", reverse=True):
         expired = offer.get("expires_at") and datetime.fromisoformat(offer["expires_at"]) <= now
         if expired and offer.get("status") == "published":
             offer["status"] = "expired"
@@ -633,7 +649,7 @@ def phase_publish(root=ROOT, token=None):
             continue
         if not token:
             offer["telegram_status"] = "pending_no_token"; continue
-        if summary["published"] >= MAX_TELEGRAM:
+        if MAX_TELEGRAM > 0 and summary["published"] >= MAX_TELEGRAM:
             if offer.get("telegram_status") != "published":
                 offer["telegram_status"] = "pending_queue"
             summary["queued"] += 1; continue
@@ -657,6 +673,7 @@ def phase_publish(root=ROOT, token=None):
                 offer["telegram_message_id"] = publish_telegram(token, offer, root/offer["image"])
             offer["telegram_status"] = "published"; offer["telegram_published_at"] = iso(now)
             summary["published"] += 1
+            time.sleep(TELEGRAM_PAUSE)  # pausa breve tra messaggi, anti flood Telegram
         except Exception as exc:  # mai loggare il token
             offer["telegram_status"] = "error"
             detail = str(exc)

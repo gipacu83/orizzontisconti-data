@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:57:05+01:00",
+  "updated_at": "2027-01-02T12:10:23+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -19960,7 +19960,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67202",
-      "source_image_url": "https://cdn4.telesco.pe/file/fCEDeUbr-czFvqZks9EK4s5RMqJI7y4uPZWuWduLUY5aoBZZuLp5cb5RJLNuMSw6PN3sVdJurR88zfS-0S_GUQPYilORq0m75K2fQb2-IlBCOce4xFOvk8bgExUFajvUjsuZsDivraKM7vEgoA2FtQ4qvdLMEp_0FLcqmDi4sL9YeVyPI8J3feb-kB_bwkCmcdzrt7KMeIVFALnbqv-2EMcryvrAduiNjKDqEHGhvB8AT1bG7aCLjDwLfDNaSSbnh7aGArCt5rqBXma2he1X5-Cu756_AKbj98bb4lJwkBTOQ-jUvS139k9BeeGNEiu2j1bt4A5mrUqg6ksw0UOlYw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/MrBKBhLnz1tPVPUkFYbx1oRwjFmv7lEQua93_Fy3W9dKMl_a5CBuKR73AzPovOTgJfFTbOD-Fac0Q3fOD5PRvyuPMvlIr8tHG6tQa3iVx7PIkfG8Vjc--sa1pSDk7f4TqbhqBxnEDU79ee0rCnvQkzuHZXbrJBdW6V1ZPrimG_cZwvvGrzJRXmUKFYiL6HbYQOWR5q6u3MtZGu3ul7WjcWxfttEKXk0kpzb4y87oQ4PRjrqkXDuSuWIuoRuHJh15uvePba__LzPx0L9ruBNxwISn1xPUMLaSfgt4qXV1wirnCwk5aFr9wNaitkbRgftxaYQ-_p-EphLCSGaNQ5vk4g.jpg",
       "source_published_at": "2027-01-01T12:05:49+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -22220,6 +22220,56 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0DTJ35Q1M.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2027-01-02T11:57:05+01:00"
+    },
+    {
+      "id": "20270102-B0GYPQ4KJB",
+      "asin": "B0GYPQ4KJB",
+      "title": "Wc Net Gel Salty Breeze 700ml",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 1.99,
+      "price_old": 2.99,
+      "discount": 33,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GYPQ4KJB?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83985",
+      "source_image_url": null,
+      "source_published_at": "2027-01-02T10:26:07+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T12:02:50+01:00",
+      "published_at": "2027-01-02T12:02:50+01:00",
+      "expires_at": "2027-01-07T12:02:50+01:00",
+      "image": "images/2027-01-02/B0GYPQ4KJB.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0GYPQ4KJB.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270102-B0FQJZN83W",
+      "asin": "B0FQJZN83W",
+      "title": "Igiene",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 12.99,
+      "price_old": 17.99,
+      "discount": 28,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0FQJZN83W?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83987",
+      "source_image_url": null,
+      "source_published_at": "2027-01-02T11:34:37+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T12:02:52+01:00",
+      "published_at": "2027-01-02T12:02:52+01:00",
+      "expires_at": "2027-01-07T12:02:52+01:00",
+      "image": "images/2027-01-02/B0FQJZN83W.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0FQJZN83W.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T13:21:55+01:00",
+  "updated_at": "2027-01-02T13:39:40+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -22420,6 +22420,40 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_published_at": "2027-01-02T13:21:55+01:00"
+    },
+    {
+      "id": "20270102-67250",
+      "asin": "B0DG2JW1HN",
+      "title": "Pic Solution Kappy Aerosol a Micropistone Silenzioso, per Trattamento di Aerosol Terapia, Completo di Accessori, Bianco Blu e Azzurro",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 Pic Solution Kappy Aerosol a Micropistone Silenzioso, per Trattamento di Aerosol Terapia, Completo di Accessori, Bianco Blu e Azzurro\n💰 A soli 37,96€ invece di 42,11€ (-10%)\n🔎",
+      "price_new": 37.96,
+      "price_old": 42.11,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0DG2JW1HN?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0DG2JW1HN",
+          "title": "Pic Solution Kappy Aerosol a Micropistone Silenzioso, per Trattamento di Aerosol Terapia, Completo di Accessori, Bianco Blu e Azzurro",
+          "price_new": 37.96,
+          "price_old": 42.11,
+          "discount": 10,
+          "amazon_url": "https://www.amazon.it/dp/B0DG2JW1HN?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67250",
+      "source_image_url": "https://cdn4.telesco.pe/file/ZwlFx_a0IIpabm8yFGnjI5hSf2XUQqJy0Uks3OMmYSAWy7m-672pPkKydXI32ghU-mou3Yq7TSfNds-DVYZVdkR0hu5DkXN09thLh1EI-t0EKwXs3IxoB8b-AfnLxdePl3t6oa8_JQPv_5bTXqeItpchK9v2Up6VgCMBPJpgi-Z5Tdg-8-eEfzx3rnTAt_A7OQsPyEnrKWTHlW2I0W_m7KOsnrqGXVZ1BTDLtw9rzSrcTX30uvN94glgASKJUavNEtnayHnW1ZMaKYyoKgBpjNJHOngZ0qWamtWe70cLwQLudzE-oMgQQ2SiJIihIaCut899f1V6PpQZPdCDRI9Jug.jpg",
+      "source_published_at": "2027-01-02T13:22:44+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T13:32:38+01:00",
+      "published_at": "2027-01-02T13:32:38+01:00",
+      "expires_at": "2027-01-07T13:32:38+01:00",
+      "image": "images/2027-01-02/B0DG2JW1HN.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0DG2JW1HN.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

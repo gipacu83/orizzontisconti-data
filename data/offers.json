@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T14:53:32+01:00",
+  "updated_at": "2027-01-02T15:08:46+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -20631,7 +20631,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67214",
-      "source_image_url": "https://cdn4.telesco.pe/file/d2Rn4Qq7np93gwNoaAD_DPy7iJvvbugWbZPs-lPce9ctCmmF-5nj_eFMt6HlevT-pXbZdJ9g0yLhg8c67tPc7q4JBC24Fe8e8Pxnh1dFMjoigsWpwZ96MUII4AIY32n2Qwlrqh7kF8kAQvpAQvl7SVu1Dzw-0z16bj9d1gHe4AtZod7sAAuP_4iOGXtRWfZ6TsgaKw0T6bncWIXEWKyCraff2vytVwqbq6zBHUrtRjZnMjnDfXAEYlgF_jTH-JBST60lYOzCIDAy4eG5pALsv1gbrGEGzaZ-qYbkYZUakJY3qINTnX1Ev7GQ_fJJyZu3tw9-f4MINC5bNMefmYBQAA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/MJdUDz2qXwdPI5d7-3g99JG8CVrypavFbtpE_qPK2a7FijwgvqMz092Bah6Qtt0a8gtC1HDBHMyB-iv1yN422wTBqGYI6eYLzCDk7y8glhjWof5gkMHw51n5kWdA1EQ11E3QQktN4RpEcamqQsRpUgRJAKu0jNQ2qwZUTGuRv2qjhmD4Z5IvV2M5v9qHe6rLyz6IZRgHgu_rVb_B_DN21s5xJGxVl2QMmJcrXgBqTONW7pG9riftsCVo4LdUpi-N7aPlxudKioWhnxRPk0vvtkDktQ7a_D3ilwPlXSF3WfTw0I2g3jTM784v88mn_DXNvKD0Pqv4nje3Bze7IS_YVA.jpg",
       "source_published_at": "2027-01-01T15:10:30+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -22664,6 +22664,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B01A9GXEOI.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2027-01-02T14:53:32+01:00"
+    },
+    {
+      "id": "20270102-B0CVQR87YM",
+      "asin": "B0CVQR87YM",
+      "title": "Enervit Keto Coco Almond 8x35g",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 12.09,
+      "price_old": 15.99,
+      "discount": 24,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CVQR87YM?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83991",
+      "source_image_url": null,
+      "source_published_at": "2027-01-02T13:54:24+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T15:02:26+01:00",
+      "published_at": "2027-01-02T15:02:26+01:00",
+      "expires_at": "2027-01-07T15:02:26+01:00",
+      "image": "images/2027-01-02/B0CVQR87YM.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0CVQR87YM.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270102-67256",
+      "asin": "B0C1G9H8TP",
+      "title": "OCONDA 24 Pezzi Gommini per Sedie Rotondi, Nero Fit:14-20mm",
+      "category": "Casa e cucina",
+      "description": "👀 OCONDA 24 Pezzi Gommini per Sedie Rotondi, Nero Fit:14-20mm\n💰 A soli 12,18€ invece di 14,99€ (-19%)\n🔎  \n⭐ 9337 Recensioni: 4.5 / 5.0\n🚚 Venduto da OCONDA e spedito da Amazon",
+      "price_new": 12.18,
+      "price_old": 14.99,
+      "discount": 19,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0C1G9H8TP?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0C1G9H8TP",
+          "title": "OCONDA 24 Pezzi Gommini per Sedie Rotondi, Nero Fit:14-20mm",
+          "price_new": 12.18,
+          "price_old": 14.99,
+          "discount": 19,
+          "amazon_url": "https://www.amazon.it/dp/B0C1G9H8TP?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67256",
+      "source_image_url": "https://cdn4.telesco.pe/file/QJ0uIo5yb4XlKvRnz8n7ASmc5CooxjGLUhhJt4NvunV6Xrzy43873UcI7UM6tj2UFriRAB8BQKaeS_RilMJcJTWKpuIsDCRHshei4hbV6DFDogV8Uxmcxu13wGiLPekjxOotxrwKlSvWJgWdWhUnIFjIyqYo3hRSPQ29wcNkNrO2W9FAfouD9bQvBuytMxYGwgsnbWNdnTjMHVeDEuJq9NL3toQV_cgRsxaQuBWo5BZuuuGeLZ1oUmBAsu18y1Bq-ZFcALglCylHLnidbcWY_ABelDkQ3H6s4h9kNTra3PG-25ryYkCaq2br0BCieCPR3G2AIpRswUJ3TXZX74QYfA.jpg",
+      "source_published_at": "2027-01-02T14:55:08+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T15:02:29+01:00",
+      "published_at": "2027-01-02T15:02:29+01:00",
+      "expires_at": "2027-01-07T15:02:29+01:00",
+      "image": "images/2027-01-02/B0C1G9H8TP.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0C1G9H8TP.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T15:52:09+01:00",
+  "updated_at": "2027-01-02T16:10:15+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -20771,7 +20771,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67218",
-      "source_image_url": "https://cdn4.telesco.pe/file/tKP_5cbYLMDpvKoLgsjMwK4_0PqJj5EkVkfVipqm0X39MRS7jojKsRw5YIEzCquhljZ8lF7naZVHm0wRuupY-mdOOVkMUyQnFHEmKZdG2SP4N6Vzshj-7vabmpmtDA85oMZIxx7bY2TUibga_hQmRC4togYEzfA-2iUZRIzEyYcxno_0z_R1Q86znYpSc5uS41BpY8CnTh2JENLW44BKWQV2nlgrEiRegMmQY3ijlZw7UwPyGOqGyaFISMyCqXwhWogMUYqG03Kn8u3r_0kPBtw48PdOKBwLOYHpEEBaQ2SC5bwpYAyBKrdAAGBOq5upWyncspatzW-ZqqbZzHtcIw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/uVFgOVZmPcxtouG5STScFEIbPOMl-u34vR1glh9mgIO6VStITKnlw3jsYXgv4zX60HT5UaqCjFnRr3Y34Tjjpel7egpmJMGJz9dPTZ2i81m0wRrLATdynBeA9AYKPxg66BNd0Oz_K-a-z3NjFrRWqpv6EdmpsaGnPcxCGm_fY_eRZTDd_6JRJP5WXVKGHV2c9DkFan4p1rWeivkQPE1manjLDjf0-NDeDcXHZdD8KUB9CHCdo4VWpyo2uoFHP6LqZWKQ5Lcf08bgLm7lmYgqND_DPokSUlPCIwIDreKpIwkS0acGa1WtrnsoQrI4yTLnJrCvotq2DNl8ml5G843Gyw.jpg",
       "source_published_at": "2027-01-01T16:12:00+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -22856,6 +22856,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B002Y0OWWQ.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2027-01-02T15:52:09+01:00"
+    },
+    {
+      "id": "20270102-B07GTCSHFT",
+      "asin": "B07GTCSHFT",
+      "title": "Caramello",
+      "category": "Casa e cucina",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 0.75,
+      "price_old": 8.1,
+      "discount": 91,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B07GTCSHFT?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83992",
+      "source_image_url": null,
+      "source_published_at": "2027-01-02T14:38:17+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T16:02:58+01:00",
+      "published_at": "2027-01-02T16:02:58+01:00",
+      "expires_at": "2027-01-07T16:02:58+01:00",
+      "image": "images/2027-01-02/B07GTCSHFT.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B07GTCSHFT.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270102-67260",
+      "asin": "B0C9LNLSHY",
+      "title": "Healthkeep Bilancia Pesapersone Digitale 180 kg, Precisione 0,1 kg",
+      "category": "Altro",
+      "description": "📉 MINIMO STORICO 📉\n👀 Healthkeep Bilancia Pesapersone Digitale 180 kg, Precisione 0,1 kg\n💰 A soli 9,28€ invece di 12,99€ (-29%)\n🔎",
+      "price_new": 9.28,
+      "price_old": 12.99,
+      "discount": 29,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0C9LNLSHY?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B0C9LNLSHY",
+          "title": "Healthkeep Bilancia Pesapersone Digitale 180 kg, Precisione 0,1 kg",
+          "price_new": 9.28,
+          "price_old": 12.99,
+          "discount": 29,
+          "amazon_url": "https://www.amazon.it/dp/B0C9LNLSHY?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67260",
+      "source_image_url": "https://cdn4.telesco.pe/file/WNCYYZROjI7c378RZ-ryvgffuIVrL1-z0g2H3InoBP_m-5i2iRrpmEBffpdXNX5klPw1eIaMlVe1pni_VivVfbUI94lMXG561uZqgrEJfXPS9XIQGDdPjyUZHh_FecTYqKXkkJwbbyCrqY_3_YIJdxL66g3fxi3CCElavfvGQH98Mj017D5qAWEwyPsiaMclWnE0kcPtoBLRGHrKm_lz6NuNrOWqwHWFQOKbQ-ivghJdVXW2sdDt0ARyP3jf4R6c9J4scJ2M8Bb5uihmyAS_AfOPn9YTJqw1kEewbfOVcG_5fRrz5Hx0NhstoEuFQGDz50_acCmAzJaxNZSI2emZZg.jpg",
+      "source_published_at": "2027-01-02T15:56:41+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T16:02:59+01:00",
+      "published_at": "2027-01-02T16:02:59+01:00",
+      "expires_at": "2027-01-07T16:02:59+01:00",
+      "image": "images/2027-01-02/B0C9LNLSHY.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0C9LNLSHY.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

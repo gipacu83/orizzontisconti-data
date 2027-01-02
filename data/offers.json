@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:38:30+01:00",
+  "updated_at": "2027-01-02T12:38:33+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -10536,7 +10536,7 @@
       "source_message_id": "pallok/83882",
       "source_image_url": null,
       "source_published_at": "2026-12-28T11:32:58+01:00",
-      "status": "published",
+      "status": "expired",
       "telegram_status": "published",
       "telegram_message_id": 439,
       "checked_at": "2026-12-28T12:32:05+01:00",
@@ -10562,7 +10562,7 @@
       "source_message_id": "pallok/83883",
       "source_image_url": null,
       "source_published_at": "2026-12-28T12:16:56+01:00",
-      "status": "published",
+      "status": "expired",
       "telegram_status": "published",
       "telegram_message_id": 440,
       "checked_at": "2026-12-28T12:32:06+01:00",
@@ -10588,7 +10588,7 @@
       "source_message_id": "pallok/83883",
       "source_image_url": null,
       "source_published_at": "2026-12-28T12:16:56+01:00",
-      "status": "published",
+      "status": "expired",
       "telegram_status": "published",
       "telegram_message_id": 441,
       "checked_at": "2026-12-28T12:32:09+01:00",
@@ -10624,7 +10624,7 @@
       "source_message_id": "salvatore_aranzulla_offerte/67024",
       "source_image_url": "https://cdn4.telesco.pe/file/Rviy1Vj6KaiP7pZzJxrH_yQDWzwlEdUfalyKS-Fyqhk40fOLVn356NPWZYRA1EckRNmerZDt0QNNpCNybfgCgjKWlaEqYeEFfk5zsMuynXTJTAZpAJ_Urfxdw7Ije96ygz1FRB6fCBllFr0DkV7Co1wvxJMcRxxMwVOjwbOsGo7Y8vpg3rGithKlISiLhfbtdkerwFhfwTbqBU_c3zZBA6kCaBPpIFBflipw54k2WAFuuoHBk-UsLQcTrkXRTqNb-6BDfhUVY0Mvrsvm9eSDgvrVZkO9g4Ss3u-RTGqv6Tc0jMGW9roObtlixQuoCASEEOhkOIK3IDSxaynBMgNi3g.jpg",
       "source_published_at": "2026-12-28T12:21:15+01:00",
-      "status": "published",
+      "status": "expired",
       "telegram_status": "published",
       "telegram_message_id": 442,
       "checked_at": "2026-12-28T12:32:10+01:00",

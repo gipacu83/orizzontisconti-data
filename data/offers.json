@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T08:51:09+01:00",
+  "updated_at": "2027-01-02T08:51:12+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -18784,8 +18784,7 @@
       "image": "images/2027-01-02/B0DWWV5CY2.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0DWWV5CY2.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T12:07:38+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T08:51:12+01:00"
     },
     {
       "id": "20261231-B0DVTD4JNZ",
@@ -18811,8 +18810,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0DVTD4JNZ.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2027-01-01T12:07:38+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T08:51:12+01:00"
     },
     {
       "id": "20261231-67179",
@@ -18847,8 +18845,7 @@
       "image": "images/2027-01-02/B07D415N8X.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B07D415N8X.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T12:07:38+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T08:51:12+01:00"
     },
     {
       "id": "20261231-67180",
@@ -18918,8 +18915,7 @@
       "image": "images/2027-01-02/B0DXPNR85H.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0DXPNR85H.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T12:21:52+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T08:51:12+01:00"
     },
     {
       "id": "20261231-67182",
@@ -18954,8 +18950,7 @@
       "image": "images/2027-01-02/B0F6V888G8.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0F6V888G8.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T12:21:52+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T08:51:12+01:00"
     },
     {
       "id": "20261231-67183",
@@ -21678,7 +21673,7 @@
       "source_image_url": null,
       "source_published_at": "2027-01-02T08:09:41+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2027-01-02T08:46:57+01:00",
       "published_at": "2027-01-02T08:46:57+01:00",
@@ -21703,7 +21698,7 @@
       "source_image_url": null,
       "source_published_at": "2027-01-02T08:32:51+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2027-01-02T08:47:00+01:00",
       "published_at": "2027-01-02T08:47:00+01:00",
@@ -21728,7 +21723,7 @@
       "source_image_url": null,
       "source_published_at": "2027-01-02T08:32:51+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2027-01-02T08:47:02+01:00",
       "published_at": "2027-01-02T08:47:02+01:00",

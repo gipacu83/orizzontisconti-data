@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T10:38:10+01:00",
+  "updated_at": "2027-01-02T10:38:13+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -10032,7 +10032,7 @@
       "source_message_id": "salvatore_aranzulla_offerte/67016",
       "source_image_url": "https://cdn4.telesco.pe/file/vuwFurB71FEzAxtAV1eFLbJszF5Y3iP26bdz2DzxkQJA3kJbG_Ce6YHrCjoNAc-TyV_HRpuI30GiNkccwfYvG19KLZUIeczlwzvqm8KfvLUaJT52rjI98Kk_ZwrKLzoaU7ZHnrtRj6AMDzWr6p7AYYGwFNAA91a8V6VQ-N87g5n9KY-HLsJ83e4WzqdysqVZGw4oD-SdxfJ31FWu_ylWHAUsj9qdxbGyDKLo0gxBwgkuF6ww6TnxPSESWZeVRlTRntGnm-NNXg5SzgjLjFew4x7WIaNF2KVjSd4rV0xJbn26_qXFruhKGkV0chzMsMeD2pvtbasjELSv6SB6g5w50Q.jpg",
       "source_published_at": "2026-12-28T10:18:11+01:00",
-      "status": "published",
+      "status": "expired",
       "telegram_status": "published",
       "telegram_message_id": 422,
       "checked_at": "2026-12-28T10:31:53+01:00",
@@ -20058,8 +20058,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B01MSTSMN9.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2027-01-01T14:22:20+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T10:38:13+01:00"
     },
     {
       "id": "20270101-B00SP314AO",
@@ -20085,8 +20084,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B00SP314AO.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2027-01-01T14:22:20+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T10:38:13+01:00"
     },
     {
       "id": "20270101-67204",
@@ -20121,8 +20119,7 @@
       "image": "images/2027-01-02/B0CGZSFJT3.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0CGZSFJT3.jpg",
       "image_source": "channel_logo",
-      "telegram_published_at": "2027-01-01T14:22:20+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T10:38:13+01:00"
     },
     {
       "id": "20270101-B0CNPXF916",
@@ -20148,8 +20145,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0CNPXF916.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2027-01-01T14:22:20+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T10:38:13+01:00"
     },
     {
       "id": "20270101-B099FD9GTQ",
@@ -20175,8 +20171,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B099FD9GTQ.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2027-01-01T14:40:53+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T10:38:13+01:00"
     },
     {
       "id": "20270101-67205",
@@ -21940,7 +21935,7 @@
       "source_image_url": null,
       "source_published_at": "2027-01-02T10:26:07+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2027-01-02T10:32:30+01:00",
       "published_at": "2027-01-02T10:32:30+01:00",
@@ -21975,7 +21970,7 @@
       "source_image_url": "https://cdn4.telesco.pe/file/MVlB8kCMhLTf8_mAVp6UAvcoxBYZxIcvh1WMatSQ0Ddard9HtzWh0Fom_dp7JuQqCYNrvTYpVFTDLEqEK115LkMXRulWJRyy3ZjVZ2Wm9yLBCNTH3O8A4WUpwK2vDnftYLsW6MbD8JJCSSFTcV0YLcqX8DWHQMC0DdH7zR-IIJrEhhaT1ZPEZkadcUUJFqWK6DiQYvKxxEe11mXtOIyzyH1JH9RqsQmWsDLAe6hbE3qbvLY2OarDJzL7Ecz6p2Zzn2gw8HhhbC4Rm52ydn5uzHXs049Jc7iOtJB-fIEIFEzxKYwgtdzrKu0Z303SMFsw3UONTSQSKWA2kx4vsMfi6Q.jpg",
       "source_published_at": "2027-01-02T10:18:01+01:00",
       "status": "published",
-      "telegram_status": "pending",
+      "telegram_status": "pending_queue",
       "telegram_message_id": null,
       "checked_at": "2027-01-02T10:32:32+01:00",
       "published_at": "2027-01-02T10:32:32+01:00",

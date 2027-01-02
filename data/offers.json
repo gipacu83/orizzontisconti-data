@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T10:50:54+01:00",
+  "updated_at": "2027-01-02T11:10:21+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4824,7 +4824,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66898",
-      "source_image_url": "https://cdn4.telesco.pe/file/TJ0FOvps8rxwkyNGRy3jYW3HDROsDj27kuUT8GToarWxIdzm1a1fLQ1lhCpyzc94Qc_aTqIo8D5Vs2ioTAfI3ypt-miq12NUM8nbZ7taXWYmY5OdhM1ZUzBY5giZFKBjP5ViuC_Lz02eI-XfxeiZxljAELkBvjUYigIBZL-Uqa3FUzHrDn_RhVi6TuLBgjk-tST1ZTL0qDo4mjfLZwEOUzSncTFmNAZVbW608ZkJUQEAyF4tTQxJdDi2_P22PCMnwlAk7PIhdKoNAhKcnbN3qgaG7GWHW-74TRYbx6mfxy7cV7q-zf2WRRANe-JIhmMCAmg0kS-L6W0jP5NKjaZYew.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/k2lX78vgJvf2cIobkbikqtcgOS0ovF3WIzpeq_JeWGCbK9qE8SsqVmnXeckMOnoo75VTsNZb2hkphiWVmAH6jlM3m6HzgvJKTSc6y6UQV1jzmsqJEBd9j5hKa_b9mLOep1kdQknQ_MurJhSw8zuwRABrgUWMAlHvjvMJUa58lUgSzodQpr-WiaTP54ddPa6430-yK4TsR_vMAYMABHJBsQvkD_CjLa_Y4GLA1VKzHrinWQa6MpcaWpyAMTyJv1D18GrNXm4m_nhfG3Iexl3HrMPnXqhyFQYNOjH6NV2OrNmfK7kRt2XBauQc4dhpWwaPdDD7e2tmfluHsSDE_L_PYQ.jpg",
       "source_published_at": "2026-12-25T14:09:08+01:00",
       "status": "expired",
       "telegram_status": "published",
@@ -19794,7 +19794,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67198",
-      "source_image_url": "https://cdn4.telesco.pe/file/JYQ08I6Kn1ZeIBCYdkWBxFxxqLGShgjAv6QrOw6bH4cy1e6YPXiVHsv9LgobuX91k0vkJohdK8aiTqQ7jB4KB-9qzSMAcECNshSWI6AS32cmFdzvJwB-TCn8neZk--C9Xd1Wibeh3ES4vMuDIVR6VMWBAdB47zMI3PDvVnDnkH25s2yVHyfAbgxCHWMdzDJQrN4G6_DrK80TPz2k7m39Uu3Jl1q_urU4MUA57drFJwk-RBT_mX_f2fUiu8n4TO9N7eKPrG74_pVSuvEV8l_y5O0oOF2VZZZtQ4ScwPtxqvWoRlUstlVA7pQx1L05t2FyQFk0l5RBGGF65HzC3oKITA.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/NMPFOMP0DyNR8N5iamoYj0tG4KS3NNjzRLV0QLEPwVDnXVHIelfoHe3TuIG_tDBE7xPGwWIFRtOBDdCj33sCiVoYYCZVKVA9kWWm5VGbC09Qolv_jPbe_is7X3tVYyjbN1fR1VmBVRl8l271cjQYuULUWfwiU54eAu4koML8ZDskVRSHmA0I5mDdsvcG1ghGhabXgGUtS_kjMytaZInQqxgl9dRwynpM0sHv9RvnChFn0NS1StOpHB4qOir1SEWMJIejWdtRudJFSsw-7DDfoZNYl5dJoauQ006hb6joEpN0fJvWvk5YtfZdFb5esxkc3agAr_G-dinNffw-JITr6Q.jpg",
       "source_published_at": "2027-01-01T11:04:15+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -22057,6 +22057,31 @@
       "image": "images/2027-01-02/B0DQPRFBPC.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0DQPRFBPC.jpg",
       "image_source": "channel_logo"
+    },
+    {
+      "id": "20270102-B0B56SPK6F",
+      "asin": "B0B56SPK6F",
+      "title": "Crisis Core Final Fantasy VII Reunion PS5",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 9.9,
+      "price_old": 14.9,
+      "discount": 34,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0B56SPK6F?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83986",
+      "source_image_url": null,
+      "source_published_at": "2027-01-02T10:57:52+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T11:03:11+01:00",
+      "published_at": "2027-01-02T11:03:11+01:00",
+      "expires_at": "2027-01-07T11:03:11+01:00",
+      "image": "images/2027-01-02/B0B56SPK6F.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0B56SPK6F.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

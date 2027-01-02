@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T16:31:46+01:00",
+  "updated_at": "2027-01-02T16:41:28+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -17552,7 +17552,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67153",
-      "source_image_url": "https://cdn4.telesco.pe/file/pDgebPUdNl8M9dabDTs3e5GlaCyAX_JH6ELXLgwp_q7in2Ej4HZdBbS_Odw2iqVOJ_ITeLcIwBCWK5kNpvbmg4BlowrhypufHQqX7dLdKi1tFlEIAq6MxL6ueqkXjem-qnQ4Kmu6abXCC8Dt9X2NLfBfpxfc35Ap2hyFKfLAhRNfyMSvNHX7z4pHWJ7GEN8y9g6gim7hZ6Snv7LzffZYxbnyUyFQY8EInKgPYWE6Q2XsL0_N4_TVb7tt6QthIE6qm9nxT-Z45YkcEs414Mf-bT4IBSzJAlpgOVvfYLFxBWw4h8GrU4NC2fLChdM-ACcHFOv5ScnfllbU2XlvSSusKg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Qf2xAajA3dTMM_BsnwjsjPYwXM-5HCvFsBYc6uFpECZy8CCZ_perU5zaoREjxJMA4ZLxHn26cABQbqiOxAHDSXuwj1dYPoan09oYSzONm9OdYFPnU3oaAOAMnq2AHYjFQc3o8Jwnh9qfpV-qWOJdrOA8bfTCKbOzvH7fex90tcc2Mot89EPixRpaEK1AWUZOYyG6cUcJeD68lA8d4nhxVKaup1Snd5Eb4KWAD-_exE5ugioZhYZPQZc5VzDSO8lQ43o8JUcQ5seoEggapPca5ECZ3CvnCasLkZIsSWTwcNO9D0KVr-2yZvirVplU7holdgHFxbBcUbwUD0fPUdLHMQ.jpg",
       "source_published_at": "2026-12-31T11:04:37+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -22952,6 +22952,65 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0FNBPKPQX.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2027-01-02T16:23:32+01:00"
+    },
+    {
+      "id": "20270102-B07KRCW6LZ",
+      "asin": "B07KRCW6LZ",
+      "title": "TP-Link Archer WiFi Adattatore USB",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 9.99,
+      "price_old": 13.99,
+      "discount": 29,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B07KRCW6LZ?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83994",
+      "source_image_url": null,
+      "source_published_at": "2027-01-02T16:30:04+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T16:33:08+01:00",
+      "published_at": "2027-01-02T16:33:08+01:00",
+      "expires_at": "2027-01-07T16:33:08+01:00",
+      "image": "images/2027-01-02/B07KRCW6LZ.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B07KRCW6LZ.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270102-67262",
+      "asin": "B07QQZDHMR",
+      "title": "JETech Pellicola Protettiva per iPad 9ª/8ª/7ª Gen 10,2\", 2 Pezzi",
+      "category": "Casa e cucina",
+      "description": "👀 JETech Pellicola Protettiva per iPad 9ª/8ª/7ª Gen 10,2\", 2 Pezzi\n💰 A soli 11,72€ invece di 12,99€ (-10%)\n🔎  \n⭐ 125385 Recensioni: 4.6 / 5.0\n🚚 Venduto da JE EU Store e spedito da Amazon",
+      "price_new": 11.72,
+      "price_old": 12.99,
+      "discount": 10,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B07QQZDHMR?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B07QQZDHMR",
+          "title": "JETech Pellicola Protettiva per iPad 9ª/8ª/7ª Gen 10,2\", 2 Pezzi",
+          "price_new": 11.72,
+          "price_old": 12.99,
+          "discount": 10,
+          "amazon_url": "https://www.amazon.it/dp/B07QQZDHMR?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67262",
+      "source_image_url": "https://cdn4.telesco.pe/file/fvgJC-Pib-hi1b9o_S4xAxPgjGISBKkwIHG1UMHphI7teLmtrTBsAzGik0eQvN0Bwuo2jsYCRnoeEKDfjXATESL8NZt5eR37ZQkLszs3FBrIP0yNpA_0h6bkru92oO9GJqgOWmxBlbmYyR2yXBFvWlSMC7bTgvRdCXc5BwWQC0-FrKHa2tqQWr3pNwNLtZYcqdBaJEOFb7y4r9rqMPDzh1K7mA2ova0b1NgTpqFU7vldYK_bM3YlBxvZkjyf4z7jKWDdPV48EBwWBeRh_I3-ggm-d2Jk-_gTAmpD_jyzYrcSXzKQYlEwWfqSBcBrfDJf2ts-sef9TGvK3wrs4o3Gdw.jpg",
+      "source_published_at": "2027-01-02T16:27:29+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T16:33:12+01:00",
+      "published_at": "2027-01-02T16:33:12+01:00",
+      "expires_at": "2027-01-07T16:33:12+01:00",
+      "image": "images/2027-01-02/B07QQZDHMR.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B07QQZDHMR.jpg",
+      "image_source": "channel_logo"
     }
   ]
 }

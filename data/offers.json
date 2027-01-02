@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:38:33+01:00",
+  "updated_at": "2027-01-02T12:51:32+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -20195,7 +20195,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67205",
-      "source_image_url": "https://cdn4.telesco.pe/file/MqlZ6COhHgsx2a3No-B5GQ2Vh-ZiTqTf7sSu1elgDvSNmT-deW2KIuzmiiM541a5RcVMNk0q74LpZYEgD_pimqOuiJjDnM4m-DzefTBjqXqJ2qYvfMYms_ptQQzHuGBD-mDq3TmU1IwphsAeaZ7nGYLMMTG_ly4dzrO0ylTOdj6ztfxjOCgj5zbWOGU1XzBq09q0z-y9DI7kD8MuD6UvdTDhKjqbGd3uzeMWfMJWTCUExFhkIqrjs38zCVOv3nZMs8JIINS8cAvcg-yFhI5jZL12Z_gT6RLQsPQ_QDXHpY5wiVXQW88YZFmTRNvhY2b44r5cvtPkWAm21chuaJVWUw.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/Iq9xPj-PtDRUSgNrInW2kgcVXDGzdNTs7VLcCcFa8yEuWzkf7XLjU1wTra04Z6pJHaslIhmavTNkBOndtAQpZcduNZUCi8wJfCXzY60BHM-TkqGZEUuHEWPox657cu3NQHa4m066PInRIzi5WCVxyVDiYDiJbhJguBWiGHgLebg1caGRCuKdHiRrL2h7Vq18tj34rzkL3Jh4usg9hG1X98yjaoFNviUPZUCHTXkAIMcAq7bxIyvWypw13bl1tVR1nblVs0TzfD253ywmxHgBU5RQTmQzs4V5ojG-CHHu1jLabEd2FA6XDPcNUx6pOjb3jQ3VHY1WtysmKrrpAUHVKw.jpg",
       "source_published_at": "2027-01-01T12:51:56+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -22307,6 +22307,56 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0BZMLKXL4.jpg",
       "image_source": "channel_logo",
       "telegram_published_at": "2027-01-02T12:22:00+01:00"
+    },
+    {
+      "id": "20270102-B0D22PQWJX",
+      "asin": "B0D22PQWJX",
+      "title": "Apple Alimentatore USB-C da 140W",
+      "category": "Casa e cucina",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 76.38,
+      "price_old": 94.3,
+      "discount": 19,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0D22PQWJX?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83988",
+      "source_image_url": "https://cdn4.telesco.pe/file/X8ywsudgDY_FIQrCbnFhmY37yVtqd2sYV0MYznB-Yy1Ptw1TlfqIqNywLuLKbBis9WjW5LAGM0dr-dv_LTe1z76CSssTae5lAjVJ5afFEz_voMprwu-_qrmj5Wotc0bmIC3NNyFJwEwNYzocsYO303jsfdbhi38HSQv_qEHL7UgBn3rf325P4TrrvlNCL1da3q2YydR8i9ozyMSjQgG1yN9XM3YFALvjIYHhDaKkTAYFziKG91q6_7fPzKcOiIXJC9ORMMPtzKqapOpZavtSv27lyQ2PQs2w_DsKwAwGcoDjuXhZ6JH0f8rIwdRxNCQN7Qau1SwgcR1qL7w7D3bjFw.jpg",
+      "source_published_at": "2027-01-02T12:19:08+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T12:46:48+01:00",
+      "published_at": "2027-01-02T12:46:48+01:00",
+      "expires_at": "2027-01-07T12:46:48+01:00",
+      "image": "images/2027-01-02/B0D22PQWJX.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0D22PQWJX.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270102-B0GXJMN2H2",
+      "asin": "B0GXJMN2H2",
+      "title": "Applica coupon 25% in pagina",
+      "category": "Auto e fai da te",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 5.99,
+      "price_old": 7.99,
+      "discount": 25,
+      "coupon_page": true,
+      "amazon_url": "https://www.amazon.it/dp/B0GXJMN2H2?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83989",
+      "source_image_url": null,
+      "source_published_at": "2027-01-02T12:41:31+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T12:46:49+01:00",
+      "published_at": "2027-01-02T12:46:49+01:00",
+      "expires_at": "2027-01-07T12:46:49+01:00",
+      "image": "images/2027-01-02/B0GXJMN2H2.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0GXJMN2H2.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

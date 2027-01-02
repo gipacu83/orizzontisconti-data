@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T10:24:21+01:00",
+  "updated_at": "2027-01-02T10:38:10+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -19567,7 +19567,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67196",
-      "source_image_url": "https://cdn4.telesco.pe/file/c-gREULhv4o8CC3Ow1O1L70tTZ9H7gFvlzosomIFG3hA2a0s-j8Oj-YOZYVqNcZ3mNe_h6LgagjXBMOb5ijcfYnakLvp6Zx892fVC-sQWXSNaIxMN7PwGW59T_Qx8RHEj61KTSJ2x3Y2LakgFoigtbEVDXufgV_lTwgAMAJ7TBxIgR_C_6C22amLOGZdJkYzMv7OS3q4ewdU_FBvWAHbeKXzg6N5LPrZ44wYwLQtpLZ-O0aJUydActWOM3LmCOcNvYT86UW6Rga-P0_ZeTnQJD8Zgj0mG39sKaKMpiH7FSXHSTfyQS2T8ypQKpctVV_hhcI7NLSPCPce7HkZDfyaMg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/rqj12_Wi4ZeJ8nyFQNEtgFnc2DGEhokWeEi6duVlenxxkzZLTm9He0Qioq9yy8rGU8eRmRgE-drAc7rtrf9mkE-Gz8Ab2anJKGqfzOgTsUfr2Dn3TzuO9HkTm_GDs6ZXIurq6vIy5H_Vwp-MjiDJSxq-2UOCYKqwHzPmIC8W7WXo68hO_nxcisfJ_ymEIOyo5k2ko35T8N8AJXft82A3A1McuBe1e4wWfbJViIzEa5xBKRdsP3g25gIkf2j4Guj_Un1Lynq8XTai3egp5jhHk93Jq1CYXx-C9xAER-8EvHmLy2z_y44asv-eVrFoIY0ZRUR9MATzqawkiCTsQrD4SQ.jpg",
       "source_published_at": "2027-01-01T10:33:26+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -21923,6 +21923,65 @@
       "expires_at": "2027-01-07T10:17:30+01:00",
       "image": "images/2027-01-02/B095CLQ1PT.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B095CLQ1PT.jpg",
+      "image_source": "channel_logo"
+    },
+    {
+      "id": "20270102-B0BV2MV328",
+      "asin": "B0BV2MV328",
+      "title": "Omino Bianco Vivo Gel 3x900ml",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 9.98,
+      "price_old": 14.97,
+      "discount": 33,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0BV2MV328?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83985",
+      "source_image_url": null,
+      "source_published_at": "2027-01-02T10:26:07+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T10:32:30+01:00",
+      "published_at": "2027-01-02T10:32:30+01:00",
+      "expires_at": "2027-01-07T10:32:30+01:00",
+      "image": "images/2027-01-02/B0BV2MV328.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0BV2MV328.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270102-67240",
+      "asin": "B00XI8XC6U",
+      "title": "Omino Bianco Additivo Igienizzante Liquido per Bucato, 900 ml",
+      "category": "Casa e cucina",
+      "description": "👀 Omino Bianco Additivo Igienizzante Liquido per Bucato, 900 ml\n💰 A soli 2,00€ invece di 3,68€ (-46%)\n🔎  \n⭐ 2790 Recensioni: 4.2 / 5.0\n🚚 Venduto e spedito da Amazon",
+      "price_new": 2.0,
+      "price_old": 3.68,
+      "discount": 46,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B00XI8XC6U?tag=orizzontiscon-21",
+      "products": [
+        {
+          "asin": "B00XI8XC6U",
+          "title": "Omino Bianco Additivo Igienizzante Liquido per Bucato, 900 ml",
+          "price_new": 2.0,
+          "price_old": 3.68,
+          "discount": 46,
+          "amazon_url": "https://www.amazon.it/dp/B00XI8XC6U?tag=orizzontiscon-21"
+        }
+      ],
+      "source_message_id": "salvatore_aranzulla_offerte/67240",
+      "source_image_url": "https://cdn4.telesco.pe/file/MVlB8kCMhLTf8_mAVp6UAvcoxBYZxIcvh1WMatSQ0Ddard9HtzWh0Fom_dp7JuQqCYNrvTYpVFTDLEqEK115LkMXRulWJRyy3ZjVZ2Wm9yLBCNTH3O8A4WUpwK2vDnftYLsW6MbD8JJCSSFTcV0YLcqX8DWHQMC0DdH7zR-IIJrEhhaT1ZPEZkadcUUJFqWK6DiQYvKxxEe11mXtOIyzyH1JH9RqsQmWsDLAe6hbE3qbvLY2OarDJzL7Ecz6p2Zzn2gw8HhhbC4Rm52ydn5uzHXs049Jc7iOtJB-fIEIFEzxKYwgtdzrKu0Z303SMFsw3UONTSQSKWA2kx4vsMfi6Q.jpg",
+      "source_published_at": "2027-01-02T10:18:01+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T10:32:32+01:00",
+      "published_at": "2027-01-02T10:32:32+01:00",
+      "expires_at": "2027-01-07T10:32:32+01:00",
+      "image": "images/2027-01-02/B00XI8XC6U.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B00XI8XC6U.jpg",
       "image_source": "channel_logo"
     }
   ]

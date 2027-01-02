@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:38:01+01:00",
+  "updated_at": "2027-01-02T11:48:21+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -19384,7 +19384,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/67193",
-      "source_image_url": "https://cdn4.telesco.pe/file/GuqrvSwep5aM5ZlyCXdM_6XmDz8s7JMFmnkDDmb_u_QLtJEztqS6Vp2PlyBnS98fwRU1JxXk8z-THYHVVWdfLUMiKkOHW948Je81vRsC5QG7UH2xrjpOjj2ER-I-a-mc9faK5FWPN-uwIvR4lhDhZ4LP9WSUL5Eyz4sQlu3jJABMdveWTQs5u20To5ZrBb-JTXmtznha--PuTSJsygQLcLpXt3XJyUq3mWe4rWQgvg_aHweXnHGn3ihJ3Pwtvsjrb5bxjMY8HpyXyJMEqgqtRJcenzPFxcLsbMhOj70wZVzxgFJtwpqKALgVlXBrIDa_OSR0lop-oTMD1xn41nLetQ.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/XCm0PatlUgsHEKSBQ1E_g7TW7-qqPocj4fi0n8SO-eUKuR0vkpdS-5-1xF0kE3SUOBA8J_sg-919oSTFH5VJmacsJqrL3y9dyBowXgmBi9yEc6rNlTFbuDBEhMQiVjLRjIxk0KSG2ABei2tPKidICboTZecWeKRrL9bSj2YGpDK4u8u7K2EKSu_JyiBB2hBd-Jnug8CK3DHmCFyLGBp6uPkmWk8GAPQVdxJlkGPBvXjxHpXVCpZyeY8gKtAfJUNExI1i1CAPYOXP0GYCOmdYEbHT6F1dV6i_gnpoTfkH2aeQH4XRq8pNCgzl57NIsz43iDc8ht4ScGJd4uSBAHGn5g.jpg",
       "source_published_at": "2027-01-01T09:47:19+01:00",
       "status": "published",
       "telegram_status": "published",
@@ -22101,6 +22101,56 @@
       "image": "images/2027-01-02/B0B7NKLDXW.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0B7NKLDXW.jpg",
       "image_source": "channel_logo"
+    },
+    {
+      "id": "20270102-B0CT65BFVL",
+      "asin": "B0CT65BFVL",
+      "title": "Smac Scioglicalcare Spray 12x650ml",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 20.99,
+      "price_old": 31.08,
+      "discount": 32,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0CT65BFVL?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83987",
+      "source_image_url": null,
+      "source_published_at": "2027-01-02T11:34:37+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T11:40:05+01:00",
+      "published_at": "2027-01-02T11:40:05+01:00",
+      "expires_at": "2027-01-07T11:40:05+01:00",
+      "image": "images/2027-01-02/B0CT65BFVL.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0CT65BFVL.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270102-B0HSCJH874",
+      "asin": "B0HSCJH874",
+      "title": "Candeggina",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 4.99,
+      "price_old": 9.99,
+      "discount": 50,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0HSCJH874?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83987",
+      "source_image_url": null,
+      "source_published_at": "2027-01-02T11:34:37+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T11:40:06+01:00",
+      "published_at": "2027-01-02T11:40:06+01:00",
+      "expires_at": "2027-01-07T11:40:06+01:00",
+      "image": "images/2027-01-02/B0HSCJH874.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0HSCJH874.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
     }
   ]
 }

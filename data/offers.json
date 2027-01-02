@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T09:52:32+01:00",
+  "updated_at": "2027-01-02T10:09:24+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -4439,7 +4439,7 @@
         }
       ],
       "source_message_id": "salvatore_aranzulla_offerte/66883",
-      "source_image_url": "https://cdn4.telesco.pe/file/HB3atakucknThGjdoFJrunnLe6WHrQXYIMdlcJN8YAOLXjVFNFdq_GoPDTurnsTTB0dcKBG9dkXeiUKe5krH0UO0sjc5fFBsq1qu27r2byLeRgq-kyXfpqPeg_wSBfyyGOXrO_wUwFrG3dTE142xsBm_Vhim1i2c8RJL-bYhU0knBVC6D4a04rH5BhTiOrouD_M9yY5D0I_V6M6n4pUSalCtzs4ZhacIfIE9vyxtOXAYjC52pnCnjrr5HpaIB0qHogX5IFV-aaTO9YuxJyxA_oGKoTac6F3k1sA9A8NVNF8-5dFJSxwotLDyFJBJtkfAW8fjN-LpYfRSAe_vmUFwHg.jpg",
+      "source_image_url": "https://cdn4.telesco.pe/file/CGMHy0oqc81I69bjDsfoiUir9JLdnd3lnOoJXQwUeBDkEOmNta8i6Q7rlWCdpJGJ6kqGuEAcfdAnUY4IctWxl9skDgawY1Erh1nOlZsHYn5mXg5ucIG1mt9HUybsBBNkI98TLUXQJzvw1yxOJTTkkMkfUHX38-8jg0X7NcJNL7aWYWNIwDa1jke30L4ulJWNOPTfuec8lLPnOcMgYoyhsIPhbwTGsy5huOc-s7FhZjKWfuzGHwShBuXGiMnpUhgXXobBARDwhqJYlMJvxtGg4FCIFcH79BfyG9GyTsyfqtzb_0MSIcbAzT7PmL_0X0LDFkoTbx54vv9Q4BUYRXZ46A.jpg",
       "source_published_at": "2026-12-25T10:02:47+01:00",
       "status": "expired",
       "telegram_status": "published",
@@ -21873,6 +21873,31 @@
       "expires_at": "2027-01-07T09:46:59+01:00",
       "image": "images/2027-01-02/B0GMQ5P3BT.jpg",
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0GMQ5P3BT.jpg",
+      "image_source": "amazon_logo",
+      "logo_small": true
+    },
+    {
+      "id": "20270102-B0GX2BLWJV",
+      "asin": "B0GX2BLWJV",
+      "title": "DREAME AirStyle Pro 2 Multistyler 7 in 1",
+      "category": "Altro",
+      "description": "Offerta segnalata nelle ultime 48 ore e controllata da OrizzontiSconti. Verifica variante, venditore e totale finale su Amazon prima di acquistare.",
+      "price_new": 159.0,
+      "price_old": 199.0,
+      "discount": 20,
+      "coupon_page": false,
+      "amazon_url": "https://www.amazon.it/dp/B0GX2BLWJV?tag=orizzontiscon-21",
+      "source_message_id": "pallok/83984",
+      "source_image_url": null,
+      "source_published_at": "2027-01-02T09:41:43+01:00",
+      "status": "published",
+      "telegram_status": "pending",
+      "telegram_message_id": null,
+      "checked_at": "2027-01-02T10:02:47+01:00",
+      "published_at": "2027-01-02T10:02:47+01:00",
+      "expires_at": "2027-01-07T10:02:47+01:00",
+      "image": "images/2027-01-02/B0GX2BLWJV.jpg",
+      "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0GX2BLWJV.jpg",
       "image_source": "amazon_logo",
       "logo_small": true
     }

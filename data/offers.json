@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T03:55:33+01:00",
+  "updated_at": "2027-01-02T03:55:35+01:00",
   "offers": [
     {
       "id": "20261224-B0FL7YV2LY",
@@ -13592,8 +13592,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B071L86DCT.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2027-01-01T04:53:53+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T03:55:35+01:00"
     },
     {
       "id": "20261229-67078",
@@ -13864,8 +13863,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B07ZLMY1WT.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2027-01-01T04:53:53+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T03:55:35+01:00"
     },
     {
       "id": "20261229-67085",
@@ -13962,8 +13960,7 @@
       "image_source": "amazon_logo",
       "logo_small": true,
       "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
-      "telegram_published_at": "2027-01-01T05:07:34+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T03:55:35+01:00"
     },
     {
       "id": "20261229-B0GMGYCTLM",
@@ -13989,8 +13986,7 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0GMGYCTLM.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2027-01-01T05:07:34+01:00",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T03:55:35+01:00"
     },
     {
       "id": "20261229-B0GX17PSN8",
@@ -14016,9 +14012,8 @@
       "image_url": "https://raw.githubusercontent.com/gipacu83/orizzontisconti-data/main/images/2027-01-02/B0GX17PSN8.jpg",
       "image_source": "amazon_logo",
       "logo_small": true,
-      "telegram_published_at": "2027-01-01T05:07:34+01:00",
-      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>",
-      "telegram_dirty": true
+      "telegram_published_at": "2027-01-02T03:55:35+01:00",
+      "telegram_error": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     {
       "id": "20261229-B0GF89TPFY",
